@@ -13,8 +13,15 @@
 [Python Cheat Sheet](https://labex.io/pythoncheatsheet/) is a quick reference for Python 3. Copy a short example, check its output or open a chapter for a walkthrough and practice questions. The material draws on [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) and contributions from the [community](contributors/contributors.json).
 
 - [Quick reference](https://labex.io/pythoncheatsheet/#quick-reference) · [Built-in functions](https://labex.io/pythoncheatsheet/#builtin) · [Standard library](https://labex.io/pythoncheatsheet/#modules) · [Blog](https://labex.io/pythoncheatsheet/blog)
-- [One-page PDF](public/labex-python-cheatsheet.pdf) · [Nine-page PDF](https://labex.io/cheatsheets/pdf/python-cheatsheet.pdf)
+- [One-page quick reference (PDF)](public/labex-python-cheatsheet.pdf) · [Nine-page guide with examples (PDF)](https://labex.io/cheatsheets/pdf/python-cheatsheet.pdf)
 - [English](https://labex.io/pythoncheatsheet/) · [中文](https://labex.io/pythoncheatsheet/zh) · [Español](https://labex.io/pythoncheatsheet/es) · [Français](https://labex.io/pythoncheatsheet/fr) · [Deutsch](https://labex.io/pythoncheatsheet/de) · [日本語](https://labex.io/pythoncheatsheet/ja) · [Русский](https://labex.io/pythoncheatsheet/ru) · [한국어](https://labex.io/pythoncheatsheet/ko) · [Português](https://labex.io/pythoncheatsheet/pt)
+
+<a href="https://labex.io/pythoncheatsheet/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="public/screenshots/dark.png">
+    <img src="public/screenshots/light.png" alt="Python Cheat Sheet homepage with search, PDF downloads and examples for numbers, strings and lists">
+  </picture>
+</a>
 
 ## Hands-on Labs on LabEx
 
@@ -73,6 +80,8 @@ Search works locally without credentials. To use DocSearch, supply `VITE_DOCSEAR
 ## Contributing
 
 See the [contributing guide](docs/pages/en/contributing.md), [content and translation guide](docs/I18N.md) and [code of conduct](CODE_OF_CONDUCT.md).
+
+Both printable editions share a [Markdown source and rendering instructions](https://github.com/labex-labs/labex-cheatsheets#regenerating-the-pdfs) in LabEx Cheat Sheets.
 
 ## License
 
