@@ -101,5 +101,5 @@ test
 - [读写文件](/cheatsheet/reading-and-writing-files)
 - [异常处理](/cheatsheet/exception-handling)
 - [装饰器](/cheatsheet/decorators)
-- [每位开发者都应知道的 10 个基本文件系统操作](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

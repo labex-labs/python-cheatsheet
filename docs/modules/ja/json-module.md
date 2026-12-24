@@ -143,7 +143,7 @@ with open("filename.json", "w") as f:
 - [チートシート：JSON と YAML](/cheatsheet/json-yaml)
 - [チートシート：辞書](/cheatsheet/dictionaries)
 - [チートシート：ファイルの読み書き](/cheatsheet/reading-and-writing-files)
-- [ブログ：Python データ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [dict()](/builtin/dict)
 - [str()](/builtin/str)
 - [open()](/builtin/open)

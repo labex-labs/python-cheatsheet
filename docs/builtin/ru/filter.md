@@ -47,7 +47,6 @@ print(even_numbers)
 
 - [map()](/builtin/map): Применяет функцию к каждому элементу итерируемого объекта и возвращает итератор с результатами.
 - [iter()](/builtin/iter): Возвращает объект итератора.
-- [List Comprehensions](/blog/python-comprehensions-step-by-step): Краткий способ создания списков, часто используемый как альтернатива `filter()`.
 - [Comprehensions](/cheatsheet/comprehensions)
 - [Functions](/cheatsheet/functions)
 - [reduce()](/modules/functools-module#reduce)

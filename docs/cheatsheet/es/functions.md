@@ -274,7 +274,6 @@ Los cierres lambda permiten que las funciones lambda capturen y utilicen variabl
 
 ## Enlaces relevantes
 
-- [\*args y \*\*kwargs explicados](/blog/python-easy-args-kwargs)
 - [Args y Kwargs](/cheatsheet/args-and-kwargs)
 - [Decoradores](/cheatsheet/decorators)
 - [Flujo de Control](/cheatsheet/control-flow)

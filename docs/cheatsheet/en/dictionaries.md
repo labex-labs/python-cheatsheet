@@ -386,11 +386,9 @@ When merging dictionaries with the `**` unpacking operator, if both dictionaries
 
 ## Relevant links
 
-- [Python Data Types Blog Post](/blog/python-data-types)
-- [Python \*args and \*\*kwargs Made Easy](/blog/python-easy-args-kwargs)
+- [Data Types](/cheatsheet/basics#data-types)
 - [Comprehensions](/cheatsheet/comprehensions)
 - [Args and Kwargs](/cheatsheet/args-and-kwargs)
-- [Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
 - [dict()](/builtin/dict)
 - [len()](/builtin/len)
 - [iter()](/builtin/iter)

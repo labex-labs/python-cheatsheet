@@ -6,8 +6,6 @@ labUrl: 'https://labex.io/es/labs/python-python-file-and-directory-path-manipula
 
 # Manejo de Rutas de Archivos y Directorios
 
-Para una inmersión profunda en las operaciones prácticas del sistema de archivos, consulte nuestra publicación de blog: [10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer](/blog/python-pathlib-essentials).
-
 Hay dos módulos principales en Python que se ocupan de la manipulación de rutas.
 Uno es el módulo [os.path](/modules/os-module) y el otro es el módulo [pathlib](/modules/pathlib-module).
 
@@ -538,5 +536,5 @@ for i in p.rglob('*'):
 ## Enlaces relevantes
 
 - [Lectura y Escritura de Archivos](/cheatsheet/reading-and-writing-files)
-- [10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

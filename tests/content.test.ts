@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { parseHTML } from 'linkedom'
 import { expect, it } from 'vitest'
 import { SITE_PATH, SUPPORTED_LOCALES } from '../shared/site'
+import { blogDestination } from '../worker/redirects'
 import { searchIndex } from '../src/client/search'
 import { examples } from '../src/lib/examples'
 import { canonical, href, pages, route } from '../src/lib/site'
@@ -88,4 +89,36 @@ it('ranks Python aliases and function names without listing unrelated sections',
   expect(find('slicing')[0].url).toBe(href('en', 'cheatsheet/lists-and-tuples'))
   expect(find('slicing').some(result => result.url.endsWith('#getting-sublists-with-slices'))).toBe(true)
   expect(find('slicing').some(result => result.url.endsWith('#negative-indexes'))).toBe(false)
+})
+
+it('keeps all former blog destinations in the localized reference and search index', () => {
+  const targets = [
+    ['python-comprehensions-step-by-step', 'cheatsheet/comprehensions'],
+    ['python-data-types', 'cheatsheet/basics'],
+    ['python-decorators-for-beginners', 'cheatsheet/decorators'],
+    ['python-easy-args-kwargs', 'cheatsheet/args-and-kwargs'],
+    ['python-sets-what-why-how', 'cheatsheet/sets'],
+    ['python-pathlib-essentials', 'modules/pathlib-module#pathrglob'],
+    ['python-3-14-breaking-free-from-gil', 'modules/threading-module#cpython-314-gil'],
+    ['python-uv-package-manager', 'cheatsheet/virtual-environments#uv'],
+    ['python-projects-with-poetry-and-vscode-part-1', 'cheatsheet/virtual-environments#poetry'],
+    ['python-projects-with-poetry-and-vscode-part-2', 'cheatsheet/virtual-environments#vs-code'],
+    ['python-projects-with-poetry-and-vscode-part-3', 'cheatsheet/packaging#poetry'],
+  ]
+  expect(read('sitemap.xml')).not.toContain('/blog')
+  for (const lang of SUPPORTED_LOCALES) {
+    const index: Parameters<typeof searchIndex>[0] = JSON.parse(read('search/' + lang + '.json'))
+    expect(index.some(item => item.url.includes('/blog'))).toBe(false)
+    expect(blogDestination(href(lang, 'blog'))).toBe(href(lang))
+    for (const [slug, target] of targets) {
+      const destination = blogDestination(href(lang, 'blog/' + slug))!
+      const [path, id] = destination.split('#')
+      expect(slug === 'python-data-types' ? path : destination).toBe(href(lang, target))
+      const page = index.find(item => item.url === path)
+      expect(page, destination).toBeDefined()
+      if (slug === 'python-data-types' || target.includes('#')) {
+        expect(page!.sections.some(section => section[1] === id), destination).toBe(true)
+      }
+    }
+  }
 })

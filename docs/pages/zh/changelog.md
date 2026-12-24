@@ -10,7 +10,7 @@ description: "查看 Python 速查表最近的产品、内容和文档更新。"
 ## 近期亮点
 
 - 站点已整合 LabEx 交互实验、PDF 下载和多语言支持。
-- 博客文章、模块参考和内置函数内容仍在持续扩充。
+- 实用示例已合并到对应章节，原文章链接会自动跳转。
 - 导航、测验追踪和内容质量会持续进行改进和发布。
 
 [在 GitHub 上查看完整更新日志。](https://github.com/labex-labs/python-cheatsheet/blob/master/docs/pages/en/changelog.md)

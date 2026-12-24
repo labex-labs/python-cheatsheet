@@ -33,6 +33,6 @@ print(ord('a'))
 ## Enlaces relevantes
 
 - [Hoja de trucos: Manipulación de cadenas](/cheatsheet/manipulating-strings)
-- [Blog: Tipos de datos de Python](/blog/python-data-types)
+- [Tipos de Datos](/cheatsheet/basics#tipos-de-datos)
 - [chr()](/builtin/chr)
 - [ascii()](/builtin/ascii)

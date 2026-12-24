@@ -48,6 +48,5 @@ unhashable type: 'list'
 - [Diccionarios](/cheatsheet/dictionaries)
 - [id()](/builtin/id)
 - [Conjuntos (Sets)](/cheatsheet/sets)
-- [Python Sets: Qué, Por Qué y Cómo](/blog/python-sets-what-why-how)
 - [frozenset()](/builtin/frozenset)
 - [object()](/builtin/object)

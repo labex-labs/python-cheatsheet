@@ -206,7 +206,7 @@ L'opérateur _Walrus_, ou **Opérateur d'Expression d'Affectation**, a été int
 
 ## Types de Données
 
-Comprendre les types de données est l'une des bases les plus importantes de Python. Python possède neuf types de données intégrés principaux qui couvrent presque tout ce dont vous aurez besoin :
+Ce tableau regroupe les types intégrés courants selon les données stockées.
 
 | Type de Donnée                                             | Exemples                                 | Description                                  |
 | ---------------------------------------------------------- | ---------------------------------------- | -------------------------------------------- |
@@ -250,7 +250,16 @@ coordinates = (10, 20)     # tuple
 unique_ids = {1, 2, 3}     # set
 ```
 
-Pour un guide complet avec des exemples visuels et des explications détaillées sur quand utiliser chaque type, consultez : [Types de Données Python : Un Guide Visuel pour Débutants](/blog/python-data-types).
+### Choisir une clé de dictionnaire
+
+Les clés d’un dictionnaire et les éléments d’un ensemble doivent être hachables. Un tuple convient si tous ses éléments le sont. Utilisez `frozenset` si l’ordre importe peu.
+
+```python
+scores = {("Ada", 1): 98}
+scores["Ada", 1]  # 98
+edges = {frozenset({"A", "B"}): 7}
+edges[frozenset({"B", "A"})]  # 7
+```
 
 ## Concaténation et Réplication
 
@@ -574,8 +583,7 @@ La fonction `int()` convertit une chaîne en un entier. Donc `int('42')` retourn
 
 ## Liens Pertinents
 
-- [Types de Données Python : Un Guide Visuel pour Débutants](/blog/python-data-types)
-- [Compréhensions Python Étape par Étape](/blog/python-comprehensions-step-by-step)
+- [Compréhensions](/cheatsheet/comprehensions)
 - [Flux de Contrôle](/cheatsheet/control-flow)
 - [Fonctions](/cheatsheet/functions)
 - [Listes et Tuples](/cheatsheet/lists-and-tuples)

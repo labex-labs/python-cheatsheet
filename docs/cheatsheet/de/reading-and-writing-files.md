@@ -119,6 +119,6 @@ Modus `'w'` öffnet die Datei zum Schreiben und überschreibt vorhandene Inhalte
 
 - [Datei- und Verzeichnispfade](/cheatsheet/file-directory-path)
 - [JSON und YAML](/cheatsheet/json-yaml)
-- [10 wesentliche Dateisystemoperationen, die jeder Entwickler kennen sollte](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [print()](/builtin/print)

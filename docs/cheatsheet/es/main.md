@@ -66,5 +66,5 @@ El modismo `if __name__ == "__main__":` permite que un archivo de Python actúe 
 
 - [Funciones](/cheatsheet/functions)
 - [Empaquetado](/cheatsheet/packaging)
-- [Proyectos de Python con Poetry y VSCode. Parte 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Poetry](/cheatsheet/virtual-environments#poetry)
 - [import()](/builtin/import)

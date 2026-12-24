@@ -195,7 +195,7 @@ The _Walrus Operator_, or **Assignment Expression Operator** was firstly introdu
 
 ## Data Types
 
-Understanding data types is one of the most important Python basics. Python has nine core built-in data types that cover almost everything you'll need:
+The table groups common built-in types by the kind of data they hold.
 
 | Data Type                                                  | Examples                                 | Description                           |
 | ---------------------------------------------------------- | ---------------------------------------- | ------------------------------------- |
@@ -239,7 +239,16 @@ coordinates = (10, 20)     # tuple
 unique_ids = {1, 2, 3}     # set
 ```
 
-For a comprehensive guide with visual examples and detailed explanations of when to use each type, see: [Python Data Types: A Visual Guide for Beginners](/blog/python-data-types).
+### Choosing a dictionary key
+
+Dictionary keys and set members must be hashable. A tuple works only if every item is hashable. Use `frozenset` when order does not matter.
+
+```python
+scores = {("Ada", 1): 98}
+scores["Ada", 1]  # 98
+edges = {frozenset({"A", "B"}): 7}
+edges[frozenset({"B", "A"})]  # 7
+```
 
 ## Concatenation and Replication
 
@@ -563,8 +572,7 @@ The `int()` function converts a string to an integer. So `int('42')` returns the
 
 ## Relevant Links
 
-- [Python Data Types: A Visual Guide for Beginners](/blog/python-data-types)
-- [Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [Comprehensions](/cheatsheet/comprehensions)
 - [Control Flow](/cheatsheet/control-flow)
 - [Functions](/cheatsheet/functions)
 - [Lists and Tuples](/cheatsheet/lists-and-tuples)

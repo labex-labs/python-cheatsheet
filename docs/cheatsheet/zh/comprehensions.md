@@ -12,7 +12,32 @@ labUrl: 'https://labex.io/zh/labs/python-python-comprehensions-633649?course=pyt
 >
 > 列表推导式提供了一种简洁的方式来创建列表。 [...] 或者创建满足特定条件的数据子序列。
 
-阅读 [Python 列表推导式：分步介绍](/blog/python-comprehensions-step-by-step) 以获得更深入的介绍。
+## 从循环到列表推导式
+
+按照嵌套循环的顺序阅读各个 `for` 子句。先过滤每一行，再转换数据。循环后的 `if` 用来筛选元素，循环前的 `if ... else` 用来选择值。
+
+```python
+rows = [[1, -2], [0, 3]]
+squares = []
+for row in rows:
+    for n in row:
+        if n > 0:
+            squares.append(n ** 2)
+
+squares = [
+    n ** 2
+    for row in rows
+    for n in row
+    if n > 0
+]
+print(squares)  # [1, 9]
+```
+
+如果只需求和，可以把生成器传给 `sum`，省去中间列表。
+
+```python
+sum(n ** 2 for row in rows for n in row if n > 0)  # 10
+```
 
 ## 列表推导式
 
@@ -185,9 +210,7 @@ c = {'name': 'Pooka', 'age': 5}
 
 ## 相关链接
 
-- [Python 列表推导式：分步介绍](/blog/python-comprehensions-step-by-step)
 - [Python 列表和元组](/cheatsheet/lists-and-tuples)
 - [Python 集合](/cheatsheet/sets)
 - [Python 字典](/cheatsheet/dictionaries)
-- [Python 集合：是什么、为什么以及如何使用](/blog/python-sets-what-why-how)
-- [Python 数据类型博客文章](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)

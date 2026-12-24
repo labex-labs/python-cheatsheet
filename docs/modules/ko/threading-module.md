@@ -13,6 +13,21 @@ import threading
 
 스레드는 네트워크 요청이나 파일 작업처럼 I/O를 기다릴 때 유용합니다. 하지만 CPU를 많이 쓰는 Python 코드를 빠르게 만드는 데는 보통 가장 좋은 방법이 아닙니다.
 
+## CPython 3.14 & GIL
+
+CPython 3.14에서도 기본적으로 GIL이 활성화됩니다. 3.13부터는 빌드 설정과 실행 중인 프로세스의 상태를 따로 확인할 수 있습니다. 네이티브 확장 모듈을 불러오면 GIL이 다시 활성화될 수 있습니다.
+
+```python
+import sys
+import sysconfig
+
+free_threaded = sysconfig.get_config_var("Py_GIL_DISABLED") == 1
+print("Free-threaded build:", free_threaded)
+print("GIL enabled:", sys._is_gil_enabled())
+```
+
+자유 스레딩 빌드에서도 함께 처리해야 하는 공유 상태 변경은 잠금으로 보호하세요. [CPython](https://docs.python.org/3/howto/free-threading-python.html)
+
 ## 스레드 시작하기
 
 ```python

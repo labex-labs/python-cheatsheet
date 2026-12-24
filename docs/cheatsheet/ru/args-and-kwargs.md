@@ -10,8 +10,6 @@ labUrl: 'https://labex.io/ru/labs/python-python-args-and-kwargs-633646?course=py
 >
 > `*args` и `**kwargs` могут показаться пугающими, но правда в том, что их не так уж сложно понять, и они могут наделить ваши функции большой гибкостью.
 
-Прочтите статью [Python \*args и \*\*kwargs Made Easy](/blog/python-easy-args-kwargs) для более глубокого введения.
-
 ## Args и Kwargs
 
 `*args` и `**kwargs` позволяют передавать неопределенное количество позиционных и именованных аргументов при вызове функции.
@@ -94,11 +92,27 @@ keywords: {'key1': 'arg1', 'key2': 'arg2'} as <class 'dict'>
 Параметр `**kwargs` собирает именованные аргументы в словарь. Это позволяет функции принимать любое количество именованных аргументов.
 :::
 
+## Распаковка аргументов при вызове
+
+`*` распаковывает итерируемый объект в позиционные аргументы, а `**` передаёт элементы словаря как именованные аргументы. Повторная передача одного параметра вызывает `TypeError`.
+
+```python
+def label(name, count, *, unit):
+    return f"{name}: {count} {unit}"
+
+values = ("Tea", 2)
+options = {"unit": "cups"}
+print(label(*values, **options))
+```
+
+```output
+Tea: 2 cups
+```
+
 ## Relevant links
 
 - [Функции](/cheatsheet/functions)
 - [Списки и Кортежи](/cheatsheet/lists-and-tuples)
 - [Словари Python](/cheatsheet/dictionaries)
-- [Python \*args и \*\*kwargs Made Easy](/blog/python-easy-args-kwargs)
 - [tuple()](/builtin/tuple)
 - [dict()](/builtin/dict)

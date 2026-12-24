@@ -42,7 +42,7 @@ print(pow(2, 3, 5))  # 2**3 は 8 であり、8 % 5 は 3 です
 
 ## Relevant links
 
-- [ブログ：Python データ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [divmod()](/builtin/divmod)
 - [abs()](/builtin/abs)
 - [int()](/builtin/int)

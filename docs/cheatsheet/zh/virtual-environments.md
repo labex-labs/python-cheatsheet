@@ -147,83 +147,24 @@ workon HelloWorld
 
 ## Poetry
 
-> **来自 [Poetry 网站](https://python-poetry.org/)**
->
-> Poetry 是一个用于 Python 中依赖管理和打包的工具。它允许您声明项目所依赖的库，它将为您管理（安装/更新）它们。
-
-1. 安装 Poetry
+用 [Poetry](https://python-poetry.org/docs/) 创建项目，将测试工具加入开发依赖组。提交 `pyproject.toml` 和 `poetry.lock` 后，协作者可以运行 `poetry install` 安装依赖。
 
 ```bash
-pip install --user poetry
+poetry new demo
+cd demo
+poetry add requests
+poetry add --group dev pytest
+poetry run python -c "import requests"
 ```
 
-2. 创建一个新项目
+### VS Code
+
+在项目目录下查看解释器路径。在 VS Code 中执行 `Python: Select Interpreter` 并选择该路径。添加测试后，用最后一条命令运行测试。
 
 ```bash
-poetry new my-project
+poetry env info --executable
+poetry run pytest
 ```
-
-这将创建一个 my-project 目录：
-
-```plaintext
-my-project
-├── pyproject.toml
-├── README.rst
-├── poetry_demo
-│   └── __init__.py
-└── tests
-    ├── __init__.py
-    └── test_poetry_demo.py
-```
-
-pyproject.toml 文件将协调您的项目及其依赖项：
-
-```toml
-[tool.poetry]
-name = "my-project"
-version = "0.1.0"
-description = ""
-authors = ["your name <your@mail.com>"]
-
-[tool.poetry.dependencies]
-python = "*"
-
-[tool.poetry.dev-dependencies]
-pytest = "^3.4"
-```
-
-3. 包
-
-要向项目中添加依赖项，您可以在 tool.poetry.dependencies 部分指定它们：
-
-```toml
-[tool.poetry.dependencies]
-pendulum = "^1.4"
-```
-
-此外，您可以不手动修改 pyproject.toml 文件，而是使用 add 命令，它会自动找到合适的版本约束。
-
-```bash
-poetry add pendulum
-```
-
-要安装 pyproject.toml 中列出的依赖项：
-
-```bash
-poetry install
-```
-
-要删除依赖项：
-
-```bash
-poetry remove pendulum
-```
-
-有关更多信息，请查看[文档](https://poetry.eustace.io/docs/)或在此处阅读：
-
-- [使用 Poetry 和 VSCode 的 Python 项目。第 1 部分](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [使用 Poetry 和 VSCode 的 Python 项目。第 2 部分](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [使用 Poetry 和 VSCode 的 Python 项目。第 3 部分](/blog/python-projects-with-poetry-and-vscode-part-3)
 
 ## Pipenv
 
@@ -294,55 +235,36 @@ conda activate HelloWorld
 conda deactivate
 ```
 
-## UV
+## uv
 
-> **来自 [UV 文档](https://docs.astral.sh/uv/)**
->
-> UV 是一个极其快速的 Python 包安装程序和解析器，设计为 pip 和 pip-tools 工作流程的直接替代品。UV 比 pip 快 10-100 倍，并提供统一的包管理、虚拟环境创建和 Python 版本管理。
-
-1. 安装 UV
+[uv](https://docs.astral.sh/uv/guides/projects/) 会按需创建项目环境。用 `uv add` 添加依赖，用 `uv run` 在该环境中执行命令。
 
 ```bash
-# 使用 curl (Linux/macOS)
-curl -LsSf https://astral.sh/uv/install.sh | sh
-
-# 使用 pip 或 pipx
-pip install uv
-```
-
-2. 创建一个带有虚拟环境的新项目
-
-```bash
-uv init my-project
-cd my-project
-```
-
-3. 添加依赖项
-
-```bash
+uv init demo
+cd demo
 uv add requests
+uv add --dev pytest
+uv run python -c "import requests"
 ```
 
-4. 在项目环境中运行命令
+提交 `pyproject.toml` 和 `uv.lock`。克隆项目后，用 `uv sync --locked` 恢复环境。如果锁文件需要更新，命令会报错。
 
 ```bash
-uv run python script.py
+uv sync --locked
+uv run --locked python -V
 ```
 
-5. 手动激活虚拟环境（可选）
+### uv run --script
+
+单文件脚本可以把 Python 版本要求和依赖直接写进脚本。请在空目录中运行以下命令。
 
 ```bash
-source .venv/bin/activate  # Linux/macOS
-.venv\Scripts\activate     # Windows
+uv init --script report.py --python 3.12
+uv add --script report.py requests
+uv run --script report.py
 ```
-
-UV 以卓越的速度和便利性自动管理虚拟环境、Python 版本和依赖项。
 
 ## 相关链接
 
 - [打包](/cheatsheet/packaging)
-- [使用 Poetry 和 VSCode 的 Python 项目。第 1 部分](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [使用 Poetry 和 VSCode 的 Python 项目。第 2 部分](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [使用 Poetry 和 VSCode 的 Python 项目。第 3 部分](/blog/python-projects-with-poetry-and-vscode-part-3)
-- [UV：闪电般快速的 Python 包管理器](/blog/python-uv-package-manager)
 - [import()](/builtin/import)

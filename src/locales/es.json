@@ -4,8 +4,7 @@
     "categories": {
       "cheatsheet": "Hoja de referencia",
       "modules": "Biblioteca estándar",
-      "builtin": "Funciones integradas",
-      "blog": "Blog"
+      "builtin": "Funciones integradas"
     }
   },
   "navbar": {
@@ -98,7 +97,6 @@
     "challenges": "Desafíos",
     "pythonLab": "Python en línea",
     "gitLab": "Git en línea",
-    "blog": "Blog",
     "teams": "Equipos",
     "pricing": "Precios",
     "terminal": "Terminal Linux en línea",
@@ -138,15 +136,6 @@
     "copyLink": "Copiar enlace",
     "print": "Imprimir",
     "output": "Resultado"
-  },
-  "blog": {
-    "previous": "Anterior",
-    "newerPosts": "Publicaciones más recientes",
-    "next": "Siguiente",
-    "olderPosts": "Publicaciones más antiguas",
-    "readArticle": "Leer artículo",
-    "title": "Blog - Hoja de referencia Python",
-    "description": "Estos artículos proporcionan una mirada más profunda al contenido de la Hoja de referencia Python."
   },
   "navigation": {
     "basics": "Básicos",

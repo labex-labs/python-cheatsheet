@@ -242,7 +242,7 @@ t.substitute(name=name)
 ## Relevante Links
 
 - [Strings manipulieren](/cheatsheet/manipulating-strings)
-- [Python Datentypen Blogbeitrag](/blog/python-data-types)
+- [Datentypen](/cheatsheet/basics#datentypen)
 - [format()](/builtin/format)
 - [print()](/builtin/print)
 - [str()](/builtin/str)

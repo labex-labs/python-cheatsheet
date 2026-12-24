@@ -38,7 +38,7 @@ print(bin(1000))
 
 ## 관련 링크
 
-- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [치트 시트: 문자열 포매팅](/cheatsheet/string-formatting)
 - [int()](/builtin/int)
 - [hex()](/builtin/hex)

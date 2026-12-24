@@ -12,8 +12,6 @@ Python ist mit mehreren integrierten Datentypen ausgestattet, die uns bei der Or
 >
 > Eine Menge ist eine ungeordnete Sammlung ohne doppelte Elemente. Zu den grundlegenden Verwendungszwecken gehören die Mitgliedschaftsprüfung und das Eliminieren doppelter Einträge.
 
-Lesen Sie [Python Sets: What, Why and How](/blog/python-sets-what-why-how) für eine tiefere Referenz.
-
 ## Initialisieren einer Menge
 
 Es gibt zwei Möglichkeiten, Mengen zu erstellen: mit geschweiften Klammern `{}` und der integrierten Funktion `set()`.
@@ -247,9 +245,22 @@ What does `symmetric_difference()` return for two sets?
 The `symmetric_difference()` method returns a set containing elements that are in either set, but not in both sets.
 :::
 
+## Mitgliedschaft wiederholt prüfen
+
+Erstelle die Menge für die Suche nur einmal. Filtere die ursprüngliche Liste, damit Reihenfolge und doppelte Werte erhalten bleiben.
+
+```python
+allowed = {"red", "blue"}
+colors = ["red", "green", "blue", "red"]
+print([c for c in colors if c in allowed])
+```
+
+```output
+['red', 'blue', 'red']
+```
+
 ## Relevante Links
 
-- [Python Data Types Blog Post](/blog/python-data-types)
-- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
+- [Datentypen](/cheatsheet/basics#datentypen)
 - [Python Dictionaries](/cheatsheet/dictionaries)
 - [Python Lists and Tuples](/cheatsheet/lists-and-tuples)

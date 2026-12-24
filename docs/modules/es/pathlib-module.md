@@ -5,8 +5,6 @@ description: 'El módulo pathlib, introducido en Python 3.4, ofrece una forma or
 
 # Módulo Python Pathlib
 
-Para una inmersión profunda en operaciones prácticas del sistema de archivos, consulte nuestra publicación de blog: [10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer](/blog/python-pathlib-essentials).
-
 El módulo `pathlib` se agregó en Python 3.4, ofreciendo una forma orientada a objetos para manejar rutas del sistema de archivos.
 
 > **Pathlib frente al Módulo OS**
@@ -15,6 +13,38 @@ El módulo `pathlib` se agregó en Python 3.4, ofreciendo una forma orientada a 
 >
 >
 > Para una mirada más profunda a ambos, consulte la página [Rutas de Archivos y Directorios](/cheatsheet/file-directory-path).
+
+## Path.rglob()
+
+Busca archivos de Python en subdirectorios. Excluye las carpetas y ordena las rutas relativas para obtener resultados reproducibles.
+
+```python
+from pathlib import Path
+
+root = Path("src")
+files = sorted(
+    p.relative_to(root)
+    for p in root.rglob("*.py")
+    if p.is_file()
+)
+for path in files:
+    print(path)
+```
+
+## Path.replace()
+
+Escribe en un archivo temporal del mismo sistema de archivos. Sustituye el destino solo si se completa la escritura. Se sobrescribirá el archivo existente.
+
+```python
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+target = Path("report.txt")
+with TemporaryDirectory(dir=target.parent) as folder:
+    draft = Path(folder) / target.name
+    draft.write_text("Done\n", encoding="utf-8")
+    draft.replace(target)
+```
 
 ## Rutas de Linux y Windows
 

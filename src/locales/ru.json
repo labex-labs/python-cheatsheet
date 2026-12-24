@@ -4,8 +4,7 @@
     "categories": {
       "cheatsheet": "Шпаргалка",
       "modules": "Стандартная библиотека",
-      "builtin": "Встроенные функции",
-      "blog": "Блог"
+      "builtin": "Встроенные функции"
     }
   },
   "navbar": {
@@ -98,7 +97,6 @@
     "challenges": "Задания",
     "pythonLab": "Python онлайн",
     "gitLab": "Git онлайн",
-    "blog": "Блог",
     "teams": "Для команд",
     "pricing": "Тарифы",
     "terminal": "Терминал Linux онлайн",
@@ -138,15 +136,6 @@
     "copyLink": "Копировать ссылку",
     "print": "Печать",
     "output": "Результат"
-  },
-  "blog": {
-    "previous": "Предыдущая",
-    "newerPosts": "Новые записи",
-    "next": "Следующая",
-    "olderPosts": "Старые записи",
-    "readArticle": "Читать статью",
-    "title": "Блог - Шпаргалка Python",
-    "description": "Эти статьи предоставляют более глубокий взгляд на содержание шпаргалки Python."
   },
   "navigation": {
     "basics": "Основы",

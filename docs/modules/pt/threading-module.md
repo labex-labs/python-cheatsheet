@@ -13,6 +13,21 @@ import threading
 
 Threads são úteis quando se espera por E/S, como requisições de rede ou operações de arquivo. Normalmente não são a melhor forma de acelerar código Python pesado em CPU.
 
+## CPython 3.14 & GIL
+
+O CPython 3.14 ainda ativa o GIL por padrão. Desde a versão 3.13, é possível verificar a compilação e o processo em execução separadamente. Carregar uma extensão nativa pode reativar o GIL.
+
+```python
+import sys
+import sysconfig
+
+free_threaded = sysconfig.get_config_var("Py_GIL_DISABLED") == 1
+print("Free-threaded build:", free_threaded)
+print("GIL enabled:", sys._is_gil_enabled())
+```
+
+Use um bloqueio para alterações que precisam ocorrer juntas no estado compartilhado, mesmo em uma compilação sem GIL. [CPython](https://docs.python.org/3/howto/free-threading-python.html)
+
 ## Iniciando uma thread
 
 ```python

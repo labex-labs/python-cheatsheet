@@ -33,6 +33,6 @@ print(ord('a'))
 ## 相关链接
 
 - [速查表：操作字符串](/cheatsheet/manipulating-strings)
-- [博客：Python 数据类型](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [chr()](/builtin/chr)
 - [ascii()](/builtin/ascii)

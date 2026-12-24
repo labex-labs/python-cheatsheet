@@ -386,11 +386,9 @@ dict_c
 
 ## 相关链接
 
-- [Python 数据类型博客文章](/blog/python-data-types)
-- [Python \*args 和 \*\*kwargs 变得简单](/blog/python-easy-args-kwargs)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [推导式 (Comprehensions)](/cheatsheet/comprehensions)
 - [Args 和 Kwargs](/cheatsheet/args-and-kwargs)
-- [Python 推导式分步指南](/blog/python-comprehensions-step-by-step)
 - [dict()](/builtin/dict)
 - [len()](/builtin/len)
 - [iter()](/builtin/iter)

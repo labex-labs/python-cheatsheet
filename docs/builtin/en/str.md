@@ -52,7 +52,7 @@ str()
 
 - [Cheat Sheet: Manipulating Strings](/cheatsheet/manipulating-strings)
 - [Cheat Sheet: String Formatting](/cheatsheet/string-formatting)
-- [Blog: Python Data Types](/blog/python-data-types)
+- [Data Types](/cheatsheet/basics#data-types)
 - [repr()](/builtin/repr)
 - [ascii()](/builtin/ascii)
 - [bytes()](/builtin/bytes)

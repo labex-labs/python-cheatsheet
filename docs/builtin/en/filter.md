@@ -47,7 +47,6 @@ In this example, the `is_even` function is defined to determine whether a number
 
 - [map()](/builtin/map): Apply a function to every item of an iterable and return an iterator of the results.
 - [iter()](/builtin/iter): Return an iterator object.
-- [List Comprehensions](/blog/python-comprehensions-step-by-step): A concise way to create lists, often used as an alternative to `filter()`.
 - [Comprehensions](/cheatsheet/comprehensions)
 - [Functions](/cheatsheet/functions)
 - [reduce()](/modules/functools-module#reduce)

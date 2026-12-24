@@ -6,7 +6,7 @@ labUrl: 'https://labex.io/ja/labs/python-python-decorators-633654?course=python-
 
 # Python デコレータ
 
-Python のデコレータは、関数やクラスを拡張するための簡潔で再利用可能な方法を提供します。実践的な例とパターンについては、関連記事の[Python デコレータ：コードをレベルアップするためのシンプルなパターン](/blog/python-decorators-for-beginners)をお読みください。
+Python のデコレータは、関数やクラスを拡張するための簡潔で再利用可能な方法を提供します。
 
 ## 基本的なデコレータ
 
@@ -218,10 +218,33 @@ Hi! My name is James
 >
 > このカウントの例は、Patrick Loeber の[YouTube チュートリアル](https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV)に触発されています。
 
+## 関数の実行時間を測る
+
+`wraps` は関数名とドキュメンテーション文字列を保持します。例外が発生しても `finally` で経過時間を記録できます。
+
+```python
+from functools import wraps
+from time import perf_counter
+
+def timed(fn):
+    @wraps(fn)
+    def wrapper(*args, **kwargs):
+        start = perf_counter()
+        try:
+            return fn(*args, **kwargs)
+        finally:
+            print(f"{fn.__name__}: {perf_counter() - start:.6f}s")
+    return wrapper
+
+@timed
+def total(values):
+    return sum(values)
+
+print(total([2, 3]))
+```
+
 ## 関連リンク
 
-- [Python デコレータ：コードをレベルアップするためのシンプルなパターン](/blog/python-decorators-for-beginners)
-- [Python \*args と \*\*kwargs の簡単な使い方](/blog/python-easy-args-kwargs)
 - [関数](/cheatsheet/functions)
 - [Args と Kwargs](/cheatsheet/args-and-kwargs)
 - [classmethod()](/builtin/classmethod)

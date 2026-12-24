@@ -66,5 +66,5 @@ Python ファイルをスクリプトとして直接実行すると、`__name__`
 
 - [Functions](/cheatsheet/functions)
 - [Packaging](/cheatsheet/packaging)
-- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Poetry](/cheatsheet/virtual-environments#poetry)
 - [import()](/builtin/import)

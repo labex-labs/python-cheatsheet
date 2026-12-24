@@ -84,7 +84,7 @@ b
 - [치트시트: OOP 기본](/cheatsheet/oop-basics)
 - [치트시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
 - [치트시트: 딕셔너리](/cheatsheet/dictionaries)
-- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [object()](/builtin/object)
 - [list()](/builtin/list)
 - [dict()](/builtin/dict)

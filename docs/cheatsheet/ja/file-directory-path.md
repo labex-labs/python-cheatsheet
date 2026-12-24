@@ -6,8 +6,6 @@ labUrl: 'https://labex.io/ja/labs/python-python-file-and-directory-path-manipula
 
 # ファイルとディレクトリのパスの処理
 
-実用的なファイルシステム操作の詳細については、ブログ記事をご覧ください：[すべての開発者が知っておくべき 10 の必須ファイルシステム操作](/blog/python-pathlib-essentials)。
-
 Python でパス操作を扱う主要なモジュールは 2 つあります。
 1 つは [os.path](/modules/os-module) モジュール、もう 1 つは [pathlib](/modules/pathlib-module) モジュールです。
 
@@ -532,5 +530,5 @@ for i in p.rglob('*'):
 ## 関連リンク
 
 - [ファイルの読み書き](/cheatsheet/reading-and-writing-files)
-- [すべての開発者が知っておくべき 10 の必須ファイルシステム操作](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

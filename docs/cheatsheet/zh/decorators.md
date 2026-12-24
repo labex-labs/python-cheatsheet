@@ -6,7 +6,7 @@ labUrl: 'https://labex.io/zh/labs/python-python-decorators-633654?course=python-
 
 # Python 装饰器
 
-Python 装饰器提供了一种简洁且可重用的方式来扩展函数或类。阅读配套文章 [Python 装饰器：提升代码水平的简单模式](/blog/python-decorators-for-beginners) 以获取实用的示例和模式。
+Python 装饰器提供了一种简洁且可重用的方式来扩展函数或类。
 
 ## 基础装饰器
 
@@ -218,10 +218,33 @@ Hi! My name is James
 >
 > 此计数示例的灵感来源于 Patrick Loeber 的 [YouTube 教程](https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV)。
 
+## 为函数计时
+
+`wraps` 保留函数名和文档字符串。即使函数抛出异常，`finally` 也会记录耗时。
+
+```python
+from functools import wraps
+from time import perf_counter
+
+def timed(fn):
+    @wraps(fn)
+    def wrapper(*args, **kwargs):
+        start = perf_counter()
+        try:
+            return fn(*args, **kwargs)
+        finally:
+            print(f"{fn.__name__}: {perf_counter() - start:.6f}s")
+    return wrapper
+
+@timed
+def total(values):
+    return sum(values)
+
+print(total([2, 3]))
+```
+
 ## 相关链接
 
-- [Python 装饰器：提升代码水平的简单模式](/blog/python-decorators-for-beginners)
-- [Python \*args 和 \*\*kwargs 轻松掌握](/blog/python-easy-args-kwargs)
 - [函数](/cheatsheet/functions)
 - [Args 和 Kwargs](/cheatsheet/args-and-kwargs)
 - [classmethod()](/builtin/classmethod)

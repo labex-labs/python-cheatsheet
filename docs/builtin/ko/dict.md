@@ -65,7 +65,7 @@ type(a)
 
 - [`iter()`](/builtin/iter)
 - [딕셔너리](/cheatsheet/dictionaries)
-- [Python 데이터 타입](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [`len()`](/builtin/len)
 - [`list()`](/builtin/list)
 - [`tuple()`](/builtin/tuple)

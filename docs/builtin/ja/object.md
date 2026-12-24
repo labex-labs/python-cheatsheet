@@ -34,7 +34,7 @@ Note: 設定できる属性はありません。`o.name = "test"` は AttributeE
 ## Relevant links
 
 - [Cheat Sheet: OOP Basics](/cheatsheet/oop-basics)
-- [Blog: Python Data Types](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [isinstance()](/builtin/isinstance)
 - [issubclass()](/builtin/issubclass)
 - [dir()](/builtin/dir)

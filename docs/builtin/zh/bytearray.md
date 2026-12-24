@@ -50,7 +50,7 @@ bytearray(b'hello!')
 
 - [备忘单：读取和写入文件](/cheatsheet/reading-and-writing-files)
 - [备忘单：列表和元组](/cheatsheet/lists-and-tuples)
-- [博客：Python 数据类型](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [bytes()](/builtin/bytes)
 - [str()](/builtin/str)
 - [memoryview()](/builtin/memoryview)

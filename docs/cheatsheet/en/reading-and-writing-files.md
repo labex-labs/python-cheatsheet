@@ -120,6 +120,6 @@ Mode `'w'` opens the file for writing and overwrites any existing content. Mode 
 
 - [File and directory Paths](/cheatsheet/file-directory-path)
 - [JSON and YAML](/cheatsheet/json-yaml)
-- [10 Essential File System Operations Every Developer Should Know](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [print()](/builtin/print)

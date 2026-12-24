@@ -36,7 +36,7 @@ print(oct(1000))
 
 ## 関連リンク
 
-- [ブログ：Python データ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [チートシート：文字列フォーマット](/cheatsheet/string-formatting)
 - [bin()](/builtin/bin)
 - [hex()](/builtin/hex)

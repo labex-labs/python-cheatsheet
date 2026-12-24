@@ -31,6 +31,5 @@ frozenset({1, 2, 3})
 
 - [`set()`](/builtin/set)
 - [Sets](/cheatsheet/sets)
-- [Python Sets: Was, Warum und Wie](/blog/python-sets-what-why-how)
 - [`tuple()`](/builtin/tuple)
 - [`hash()`](/builtin/hash)

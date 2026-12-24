@@ -66,7 +66,7 @@ True
 ## 相关链接
 
 - [备忘单：控制流](/cheatsheet/control-flow)
-- [博客：Python 数据类型](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [all()](/builtin/all)
 - [any()](/builtin/any)
 - [int()](/builtin/int)

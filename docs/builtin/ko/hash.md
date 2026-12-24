@@ -48,6 +48,5 @@ unhashable type: 'list'
 - [딕셔너리](/cheatsheet/dictionaries)
 - [id()](/builtin/id)
 - [집합 (Sets)](/cheatsheet/sets)
-- [Python 집합: 무엇을, 왜, 어떻게](/blog/python-sets-what-why-how)
 - [frozenset()](/builtin/frozenset)
 - [object()](/builtin/object)

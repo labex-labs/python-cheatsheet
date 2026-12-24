@@ -52,7 +52,7 @@ str()
 
 - [Cheat Sheet: Manipulación de Cadenas](/cheatsheet/manipulating-strings)
 - [Cheat Sheet: Formato de Cadenas](/cheatsheet/string-formatting)
-- [Blog: Tipos de Datos de Python](/blog/python-data-types)
+- [Tipos de Datos](/cheatsheet/basics#tipos-de-datos)
 - [repr()](/builtin/repr)
 - [ascii()](/builtin/ascii)
 - [bytes()](/builtin/bytes)

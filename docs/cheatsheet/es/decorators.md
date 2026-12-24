@@ -7,7 +7,7 @@ labUrl: 'https://labex.io/es/labs/python-python-decorators-633654?course=python-
 # Decoradores de Python
 
 Un Decorador de Python proporciona una forma concisa y reutilizable de extender
-una función o una clase. Lea el artículo complementario [Python Decorators: Simple Patterns to Level Up Your Code](/blog/python-decorators-for-beginners) para ver ejemplos prácticos y patrones.
+una función o una clase.
 
 ## Decorador básico
 
@@ -223,10 +223,33 @@ Hi! My name is James
 >
 > Este ejemplo de conteo está inspirado en el [tutorial de YouTube](https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV) de Patrick Loeber.
 
+## Medir el tiempo de una función
+
+`wraps` conserva el nombre y la documentación. El bloque `finally` registra el tiempo incluso si la llamada lanza una excepción.
+
+```python
+from functools import wraps
+from time import perf_counter
+
+def timed(fn):
+    @wraps(fn)
+    def wrapper(*args, **kwargs):
+        start = perf_counter()
+        try:
+            return fn(*args, **kwargs)
+        finally:
+            print(f"{fn.__name__}: {perf_counter() - start:.6f}s")
+    return wrapper
+
+@timed
+def total(values):
+    return sum(values)
+
+print(total([2, 3]))
+```
+
 ## Enlaces relevantes
 
-- [Python Decorators: Simple Patterns to Level Up Your Code](/blog/python-decorators-for-beginners)
-- [Python \*args and \*\*kwargs Made Easy](/blog/python-easy-args-kwargs)
 - [Funciones](/cheatsheet/functions)
 - [Args y Kwargs](/cheatsheet/args-and-kwargs)
 - [classmethod()](/builtin/classmethod)

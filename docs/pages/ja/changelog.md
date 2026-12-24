@@ -10,7 +10,7 @@ description: "Python チートシートの最新の製品、コンテンツ、�
 ## 最近のハイライト
 
 - サイトに LabEx のインタラクティブラボ、PDF ダウンロード、多言語対応が追加されました。
-- ブログ記事、モジュール参照、組み込み関数コンテンツが継続的に追加されています。
+- 実用例を各章に統合しました。以前の記事へのリンクは該当する章に転送されます。
 - ナビゲーション、クイズ追跡、コンテンツ品質の改善を継続的にリリースしています。
 
 [GitHub で完全な更新履歴を開く。](https://github.com/labex-labs/python-cheatsheet/blob/master/docs/pages/en/changelog.md)

@@ -40,7 +40,7 @@ True
 
 - [치트 시트: 제어 흐름](/cheatsheet/control-flow)
 - [치트 시트: 컴프리헨션](/cheatsheet/comprehensions)
-- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [any()](/builtin/any)
 - [bool()](/builtin/bool)
 - [list()](/builtin/list)

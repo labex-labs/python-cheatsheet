@@ -341,7 +341,7 @@ random.uniform(1, 5)
 ## Liens pertinents
 
 - [Cheat Sheet : Listes et Tuples](/cheatsheet/lists-and-tuples)
-- [Blog : Types de données Python](/blog/python-data-types)
+- [Types de Données](/cheatsheet/basics#types-de-donnees)
 - [list()](/builtin/list)
 - [set()](/builtin/set)
 - [int()](/builtin/int)

@@ -108,6 +108,6 @@ Die anyconfig-Bibliothek abstrahiert das zugrunde liegende Konfigurationsdateifo
 - [Dateien lesen und schreiben](/cheatsheet/reading-and-writing-files)
 - [Python-Wörterbücher](/cheatsheet/dictionaries)
 - [Das json-Modul](/modules/json-module)
-- [10 wesentliche Dateioperationen, die jeder Entwickler kennen sollte](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [dict()](/builtin/dict)

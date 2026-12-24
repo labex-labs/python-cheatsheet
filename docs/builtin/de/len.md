@@ -56,7 +56,7 @@ the list is not empty!
 - [Cheat Sheet: Listen und Tupel](/cheatsheet/lists-and-tuples)
 - [Cheat Sheet: Wörterbücher](/cheatsheet/dictionaries)
 - [Cheat Sheet: Mengen](/cheatsheet/sets)
-- [Blog: Python Datentypen](/blog/python-data-types)
+- [Datentypen](/cheatsheet/basics#datentypen)
 - [list()](/builtin/list)
 - [tuple()](/builtin/tuple)
 - [dict()](/builtin/dict)

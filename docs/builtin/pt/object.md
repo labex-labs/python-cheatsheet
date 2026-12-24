@@ -34,7 +34,7 @@ Nota: Ele não tem atributos que você possa definir. `o.name = "test"` levantar
 ## Links relevantes
 
 - [Cheat Sheet: Noções Básicas de OOP](/cheatsheet/oop-basics)
-- [Blog: Tipos de Dados Python](/blog/python-data-types)
+- [Tipos de Dados](/cheatsheet/basics#tipos-de-dados)
 - [isinstance()](/builtin/isinstance)
 - [issubclass()](/builtin/issubclass)
 - [dir()](/builtin/dir)

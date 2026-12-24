@@ -613,5 +613,5 @@ O flag `re.VERBOSE` permite que você adicione espaços em branco e comentários
 
 - [Manipulando Strings](/cheatsheet/manipulating-strings)
 - [Formatação de Strings](/cheatsheet/string-formatting)
-- [Postagem do Blog sobre Tipos de Dados Python](/blog/python-data-types)
+- [Tipos de Dados](/cheatsheet/basics#tipos-de-dados)
 - [compile()](/builtin/compile)

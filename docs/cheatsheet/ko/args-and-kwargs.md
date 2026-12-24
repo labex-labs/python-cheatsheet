@@ -10,8 +10,6 @@ labUrl: 'https://labex.io/ko/labs/python-python-args-and-kwargs-633646?course=py
 >
 > `*args` 및 `**kwargs`는 무서울 수 있지만, 사실 이해하기 어렵지 않으며 함수에 많은 유연성을 부여할 수 있는 힘을 가지고 있습니다.
 
-더 깊은 소개를 원하시면 [Python \*args 및 \*\*kwargs 쉽게 사용하기](/blog/python-easy-args-kwargs) 문서를 읽어보세요.
-
 ## Args 및 Kwargs
 
 `*args`와 `**kwargs`를 사용하면 함수를 호출할 때 정의되지 않은 수의 인자 및 키워드를 전달할 수 있습니다.
@@ -94,11 +92,27 @@ keywords: {'key1': 'arg1', 'key2': 'arg2'} as <class 'dict'>
 `**kwargs` 매개변수는 키워드 인수를 딕셔너리로 수집합니다. 이를 통해 함수는 임의의 수의 키워드 인수를 허용할 수 있습니다.
 :::
 
+## 함수 호출 시 인자 풀기
+
+`*`는 이터러블을 위치 인자로, `**`는 매핑을 키워드 인자로 풀어 전달합니다. 같은 매개변수에 값을 두 번 전달하면 `TypeError`가 발생합니다.
+
+```python
+def label(name, count, *, unit):
+    return f"{name}: {count} {unit}"
+
+values = ("Tea", 2)
+options = {"unit": "cups"}
+print(label(*values, **options))
+```
+
+```output
+Tea: 2 cups
+```
+
 ## 관련 링크
 
 - [함수](/cheatsheet/functions)
 - [리스트 및 튜플](/cheatsheet/lists-and-tuples)
 - [Python 딕셔너리](/cheatsheet/dictionaries)
-- [Python \*args 및 \*\*kwargs 쉽게 사용하기](/blog/python-easy-args-kwargs)
 - [tuple()](/builtin/tuple)
 - [dict()](/builtin/dict)

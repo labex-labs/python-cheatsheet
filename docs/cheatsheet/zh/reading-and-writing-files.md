@@ -119,6 +119,6 @@ Bacon is not a vegetable.
 
 - [文件和目录路径](/cheatsheet/file-directory-path)
 - [JSON 和 YAML](/cheatsheet/json-yaml)
-- [每位开发者都应知道的 10 个基本文件系统操作](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [print()](/builtin/print)

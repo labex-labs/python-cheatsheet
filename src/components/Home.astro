@@ -76,7 +76,6 @@ const { home, common, tools, sidebar, codeBlock } = translations(lang)
   <div id="directory">
     <div class="index-heading">
       <h2>{home.directory}</h2>
-      <a href={href(lang, 'blog')}>{sidebar.categories.blog} →</a>
     </div>
     <nav class="jump-links" aria-label={common.contents}>
       {groups.map(({ id, items }) => <a href={'#' + id}>{sidebar.categories[id]} <span>{items.length}</span></a>)}

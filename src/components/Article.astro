@@ -8,12 +8,11 @@ import Icon from './Icon.astro'
 import Quiz from './Quiz.astro'
 interface Props {
   lang: Locale
-  topic: string
   label: string
   sheet: ReturnType<typeof loadSheet>
   toc: { id: string; title: string }[]
 }
-const { lang, topic, label, sheet, toc } = Astro.props
+const { lang, label, sheet, toc } = Astro.props
 const t = translations(lang)
 const { meta } = sheet
 ---
@@ -21,13 +20,12 @@ const { meta } = sheet
   <nav aria-label={t.common.breadcrumb} class="crumbs">
     <a href={href(lang)}>{t.home.title}</a>
     <span aria-hidden="true">/</span>
-    {topic.startsWith('blog/') ? <a href={href(lang, 'blog')}>{t.sidebar.categories.blog}</a> : <span aria-current="page">{label}</span>}
+    <span aria-current="page">{label}</span>
   </nav>
   <h1 class="display-title sheet-title">{sheet.heading}</h1>
-  {meta.date && <p class="post-meta">
+  {meta.date && <p class="mt-3 text-sm text-muted">
     <time datetime={new Date(meta.date).toISOString()}>{new Date(meta.date).toLocaleDateString(lang, { dateStyle: 'long' })}</time>
     {meta.updated && meta.updated !== meta.date && <span> · {new Date(meta.updated).toLocaleDateString(lang, { dateStyle: 'long' })}</span>}
-    {meta.tags && <span> · {meta.tags}</span>}
   </p>}
   <div class="article-tools">
     <Pdf {lang} />

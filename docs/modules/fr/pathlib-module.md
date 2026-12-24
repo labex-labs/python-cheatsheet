@@ -5,8 +5,6 @@ description: 'Le module pathlib, introduit dans Python 3.4, offre une approche o
 
 # Module Python Pathlib
 
-Pour une plongée approfondie dans les opérations pratiques du système de fichiers, consultez notre article de blog : [10 Opérations Essentielles du Système de Fichiers que Tout Développeur Devrait Connaître](/blog/python-pathlib-essentials).
-
 Le module `pathlib` a été ajouté en Python 3.4, offrant une manière orientée objet de gérer les chemins du système de fichiers.
 
 > **Pathlib vs Module OS**
@@ -15,6 +13,38 @@ Le module `pathlib` a été ajouté en Python 3.4, offrant une manière orienté
 >
 >
 > Pour un examen plus approfondi des deux, consultez la page [Chemins de Fichiers et de Répertoires](/cheatsheet/file-directory-path).
+
+## Path.rglob()
+
+Recherchez les fichiers Python dans les sous-dossiers. Excluez les répertoires et triez les chemins relatifs pour obtenir un ordre reproductible.
+
+```python
+from pathlib import Path
+
+root = Path("src")
+files = sorted(
+    p.relative_to(root)
+    for p in root.rglob("*.py")
+    if p.is_file()
+)
+for path in files:
+    print(path)
+```
+
+## Path.replace()
+
+Écrivez dans un fichier temporaire sur le même système de fichiers. Remplacez la destination après la réussite de l’écriture. Le fichier existant sera écrasé.
+
+```python
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+target = Path("report.txt")
+with TemporaryDirectory(dir=target.parent) as folder:
+    draft = Path(folder) / target.name
+    draft.write_text("Done\n", encoding="utf-8")
+    draft.replace(target)
+```
 
 ## Chemins Linux et Windows
 

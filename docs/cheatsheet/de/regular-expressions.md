@@ -613,5 +613,5 @@ Das Flag `re.VERBOSE` ermöglicht es Ihnen, Leerzeichen und Kommentare zu Ihrem 
 
 - [Strings bearbeiten](/cheatsheet/manipulating-strings)
 - [String-Formatierung](/cheatsheet/string-formatting)
-- [Blogbeitrag zu Python-Datentypen](/blog/python-data-types)
+- [Datentypen](/cheatsheet/basics#datentypen)
 - [compile()](/builtin/compile)

@@ -5,8 +5,6 @@ description: The pathlib module was added in Python 3.4, offering an object-orie
 
 # Python Pathlib Module
 
-For a deep dive into practical file system operations, check out our blog post: [10 Essential File System Operations Every Developer Should Know](/blog/python-pathlib-essentials).
-
 The `pathlib` module was added in Python 3.4, offering an object-oriented way to handle file system paths.
 
 > **Pathlib vs OS Module**
@@ -15,6 +13,38 @@ The `pathlib` module was added in Python 3.4, offering an object-oriented way to
 >
 >
 > For a more in-depth look at both, see the [File and directory Paths](/cheatsheet/file-directory-path) page.
+
+## Path.rglob()
+
+Search nested folders for Python files. Filter out directories and sort the relative paths for reproducible output.
+
+```python
+from pathlib import Path
+
+root = Path("src")
+files = sorted(
+    p.relative_to(root)
+    for p in root.rglob("*.py")
+    if p.is_file()
+)
+for path in files:
+    print(path)
+```
+
+## Path.replace()
+
+Write to a temporary file on the same filesystem. Replace the destination only after the write succeeds. This overwrites an existing file.
+
+```python
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+target = Path("report.txt")
+with TemporaryDirectory(dir=target.parent) as folder:
+    draft = Path(folder) / target.name
+    draft.write_text("Done\n", encoding="utf-8")
+    draft.replace(target)
+```
 
 ## Linux and Windows Paths
 

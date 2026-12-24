@@ -66,5 +66,5 @@ O idioma `if __name__ == "__main__":` permite que um arquivo Python funcione tan
 
 - [Funções](/cheatsheet/functions)
 - [Empacotamento](/cheatsheet/packaging)
-- [Projetos Python com Poetry e VSCode. Parte 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Poetry](/cheatsheet/virtual-environments#poetry)
 - [import()](/builtin/import)

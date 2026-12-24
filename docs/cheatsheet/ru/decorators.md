@@ -7,7 +7,7 @@ labUrl: 'https://labex.io/ru/labs/python-python-decorators-633654?course=python-
 # Декораторы Python
 
 Декоратор Python предоставляет лаконичный и многократно используемый способ расширения
-функции или класса. Прочтите сопутствующую статью [Декораторы Python: Простые шаблоны для улучшения вашего кода](/blog/python-decorators-for-beginners) для практических примеров и шаблонов.
+функции или класса.
 
 ## Базовый декоратор
 
@@ -228,10 +228,33 @@ Hi! My name is James
 >
 > Этот пример подсчета вдохновлен [видеоуроком Патрика Лобера на YouTube](https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV).
 
+## Измерение времени выполнения функции
+
+`wraps` сохраняет имя и строку документации. Блок `finally` фиксирует длительность даже при исключении.
+
+```python
+from functools import wraps
+from time import perf_counter
+
+def timed(fn):
+    @wraps(fn)
+    def wrapper(*args, **kwargs):
+        start = perf_counter()
+        try:
+            return fn(*args, **kwargs)
+        finally:
+            print(f"{fn.__name__}: {perf_counter() - start:.6f}s")
+    return wrapper
+
+@timed
+def total(values):
+    return sum(values)
+
+print(total([2, 3]))
+```
+
 ## Связанные ссылки
 
-- [Декораторы Python: Простые шаблоны для улучшения вашего кода](/blog/python-decorators-for-beginners)
-- [Python \*args и \*\*kwargs: Простое объяснение](/blog/python-easy-args-kwargs)
 - [Функции](/cheatsheet/functions)
 - [Args и Kwargs](/cheatsheet/args-and-kwargs)
 - [classmethod()](/builtin/classmethod)

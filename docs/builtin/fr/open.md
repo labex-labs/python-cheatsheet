@@ -45,6 +45,5 @@ Ma deuxième ligne
 - [Cheat Sheet : Lecture et écriture de fichiers](/cheatsheet/reading-and-writing-files)
 - [Cheat Sheet : Chemin de fichier et de répertoire](/cheatsheet/file-directory-path)
 - [Cheat Sheet : Gestionnaires de contexte (instruction with)](/cheatsheet/context-manager)
-- [Blog : Essentiels de Pathlib](/blog/python-pathlib-essentials)
 - [Module : os](/modules/os-module)
 - [Module : pathlib](/modules/pathlib-module)

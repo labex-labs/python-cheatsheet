@@ -4,8 +4,7 @@
     "categories": {
       "cheatsheet": "치트 시트",
       "modules": "표준 라이브러리",
-      "builtin": "내장 함수",
-      "blog": "블로그"
+      "builtin": "내장 함수"
     }
   },
   "navbar": {
@@ -98,7 +97,6 @@
     "challenges": "챌린지",
     "pythonLab": "온라인 Python",
     "gitLab": "온라인 Git",
-    "blog": "블로그",
     "teams": "팀",
     "pricing": "요금제",
     "terminal": "온라인 Linux 터미널",
@@ -138,15 +136,6 @@
     "copyLink": "링크 복사",
     "print": "인쇄",
     "output": "출력"
-  },
-  "blog": {
-    "previous": "이전",
-    "newerPosts": "최신 게시물",
-    "next": "다음",
-    "olderPosts": "이전 게시물",
-    "readArticle": "글 읽기",
-    "title": "블로그 - Python 치트 시트",
-    "description": "이 기사들은 Python 치트 시트의 내용을 더 깊이 살펴봅니다."
   },
   "navigation": {
     "basics": "기초",

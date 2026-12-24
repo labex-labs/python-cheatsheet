@@ -52,7 +52,7 @@ str()
 
 - [Cheat Sheet: 文字列の操作](/cheatsheet/manipulating-strings)
 - [Cheat Sheet: 文字列のフォーマット](/cheatsheet/string-formatting)
-- [Blog: Python データ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [repr()](/builtin/repr)
 - [ascii()](/builtin/ascii)
 - [bytes()](/builtin/bytes)

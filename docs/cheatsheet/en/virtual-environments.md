@@ -147,83 +147,24 @@ workon HelloWorld
 
 ## Poetry
 
-> **From [Poetry website](https://python-poetry.org/)**
->
-> Poetry is a tool for dependency management and packaging in Python. It allows you to declare the libraries your project depends on and it will manage (install/update) them for you.
-
-1. Install Poetry
+Create a project with [Poetry](https://python-poetry.org/docs/). Keep test tools in the development group. Commit `pyproject.toml` and `poetry.lock` so collaborators can run `poetry install`.
 
 ```bash
-pip install --user poetry
+poetry new demo
+cd demo
+poetry add requests
+poetry add --group dev pytest
+poetry run python -c "import requests"
 ```
 
-2. Create a new project
+### VS Code
+
+In the project folder, get the interpreter path. In VS Code, run `Python: Select Interpreter` and select that path. Run the last command once you have tests.
 
 ```bash
-poetry new my-project
+poetry env info --executable
+poetry run pytest
 ```
-
-This will create a my-project directory:
-
-```plaintext
-my-project
-├── pyproject.toml
-├── README.rst
-├── poetry_demo
-│   └── __init__.py
-└── tests
-    ├── __init__.py
-    └── test_poetry_demo.py
-```
-
-The pyproject.toml file will orchestrate your project and its dependencies:
-
-```toml
-[tool.poetry]
-name = "my-project"
-version = "0.1.0"
-description = ""
-authors = ["your name <your@mail.com>"]
-
-[tool.poetry.dependencies]
-python = "*"
-
-[tool.poetry.dev-dependencies]
-pytest = "^3.4"
-```
-
-3. Packages
-
-To add dependencies to your project, you can specify them in the tool.poetry.dependencies section:
-
-```toml
-[tool.poetry.dependencies]
-pendulum = "^1.4"
-```
-
-Also, instead of modifying the pyproject.toml file by hand, you can use the add command and it will automatically find a suitable version constraint.
-
-```bash
-poetry add pendulum
-```
-
-To install the dependencies listed in the pyproject.toml:
-
-```bash
-poetry install
-```
-
-To remove dependencies:
-
-```bash
-poetry remove pendulum
-```
-
-For more information, check the [documentation](https://poetry.eustace.io/docs/) or read here:
-
-- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 
 ## Pipenv
 
@@ -294,55 +235,36 @@ Anything installed now will be specific to the project HelloWorld
 conda deactivate
 ```
 
-## UV
+## uv
 
-> **From [UV Documentation](https://docs.astral.sh/uv/)**
->
-> UV is an extremely fast Python package installer and resolver, designed as a drop-in replacement for pip and pip-tools workflows. UV is 10-100x faster than pip and provides unified package management, virtual environment creation, and Python version management.
-
-1. Install UV
+[uv](https://docs.astral.sh/uv/guides/projects/) creates the project environment on demand. Use `uv add` for dependencies and `uv run` to run a command in that environment.
 
 ```bash
-# Using curl (Linux/macOS)
-curl -LsSf https://astral.sh/uv/install.sh | sh
-
-# Using pip or pipx
-pip install uv
-```
-
-2. Create a new project with virtual environment
-
-```bash
-uv init my-project
-cd my-project
-```
-
-3. Add dependencies
-
-```bash
+uv init demo
+cd demo
 uv add requests
+uv add --dev pytest
+uv run python -c "import requests"
 ```
 
-4. Run commands in project environment
+Commit `pyproject.toml` and `uv.lock`. After cloning, `uv sync --locked` restores the environment and fails if the lockfile needs an update.
 
 ```bash
-uv run python script.py
+uv sync --locked
+uv run --locked python -V
 ```
 
-5. Activate the virtual environment manually (optional)
+### uv run --script
+
+For a standalone script, store the Python version and dependencies in the file itself. Run these commands in an empty folder.
 
 ```bash
-source .venv/bin/activate  # Linux/macOS
-.venv\Scripts\activate     # Windows
+uv init --script report.py --python 3.12
+uv add --script report.py requests
+uv run --script report.py
 ```
-
-UV automatically manages virtual environments, Python versions, and dependencies with exceptional speed and convenience.
 
 ## Relevant links
 
 - [Packaging](/cheatsheet/packaging)
-- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
-- [UV: The Lightning-Fast Python Package Manager](/blog/python-uv-package-manager)
 - [import()](/builtin/import)

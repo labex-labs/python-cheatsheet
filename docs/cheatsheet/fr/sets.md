@@ -12,8 +12,6 @@ Python est équipé de plusieurs types de données intégrés pour nous aider à
 >
 > Un ensemble est une collection non ordonnée sans éléments dupliqués. Les utilisations de base comprennent le test d'appartenance et l'élimination des entrées dupliquées.
 
-Lisez [Python Sets: What, Why and How](/blog/python-sets-what-why-how) pour une référence plus approfondie.
-
 ## Initialisation d'un ensemble
 
 Il existe deux façons de créer des ensembles : en utilisant les accolades `{}` et la fonction intégrée `set()`
@@ -247,9 +245,22 @@ Que retourne `symmetric_difference()` pour deux ensembles ?
 La méthode `symmetric_difference()` retourne un ensemble contenant les éléments qui sont dans l'un ou l'autre ensemble, mais pas dans les deux ensembles.
 :::
 
+## Tester plusieurs fois l’appartenance
+
+Créez une seule fois l’ensemble de recherche. Filtrez la liste d’origine pour conserver l’ordre et les doublons.
+
+```python
+allowed = {"red", "blue"}
+colors = ["red", "green", "blue", "red"]
+print([c for c in colors if c in allowed])
+```
+
+```output
+['red', 'blue', 'red']
+```
+
 ## Liens pertinents
 
-- [Article de blog sur les types de données Python](/blog/python-data-types)
-- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
+- [Types de Données](/cheatsheet/basics#types-de-donnees)
 - [Dictionnaires Python](/cheatsheet/dictionaries)
 - [Listes et Tuples Python](/cheatsheet/lists-and-tuples)

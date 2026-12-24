@@ -52,7 +52,7 @@ str()
 
 - [速查表：字符串操作](/cheatsheet/manipulating-strings)
 - [速查表：字符串格式化](/cheatsheet/string-formatting)
-- [博客：Python 数据类型](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [repr()](/builtin/repr)
 - [ascii()](/builtin/ascii)
 - [bytes()](/builtin/bytes)

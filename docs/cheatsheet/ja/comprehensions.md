@@ -12,7 +12,32 @@ labUrl: 'https://labex.io/ja/labs/python-python-comprehensions-633649?course=pyt
 >
 > リスト内包表記は、リストを作成するための簡潔な方法を提供します。[...] または、特定の条件を満たすそれらの要素のサブシーケンスを作成します。
 
-より詳細な入門については、[Python 内包表記：ステップバイステップ入門](/blog/python-comprehensions-step-by-step)をお読みください。
+## ループをリスト内包表記に書き換える
+
+`for` 節はループの順に読みます。各行で変換前に値を絞り込みます。末尾の `if` は要素を絞り込み、先頭の `if ... else` は値を選びます。
+
+```python
+rows = [[1, -2], [0, 3]]
+squares = []
+for row in rows:
+    for n in row:
+        if n > 0:
+            squares.append(n ** 2)
+
+squares = [
+    n ** 2
+    for row in rows
+    for n in row
+    if n > 0
+]
+print(squares)  # [1, 9]
+```
+
+合計だけが必要なら、`sum` にジェネレータを渡すと中間リストを省けます。
+
+```python
+sum(n ** 2 for row in rows for n in row if n > 0)  # 10
+```
 
 ## リスト内包表記
 
@@ -185,9 +210,7 @@ c = {'name': 'Pooka', 'age': 5}
 
 ## 関連リンク
 
-- [Python 内包表記：ステップバイステップ入門](/blog/python-comprehensions-step-by-step)
 - [Python リストとタプル](/cheatsheet/lists-and-tuples)
 - [Python セット](/cheatsheet/sets)
 - [Python 辞書](/cheatsheet/dictionaries)
-- [Python セット：何、なぜ、どのように](/blog/python-sets-what-why-how)
-- [Python データ型ブログ記事](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)

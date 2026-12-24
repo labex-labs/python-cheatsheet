@@ -33,6 +33,6 @@ print(ord('a'))
 ## 관련 링크
 
 - [치트 시트: 문자열 조작](/cheatsheet/manipulating-strings)
-- [블로그: Python 데이터 유형](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [chr()](/builtin/chr)
 - [ascii()](/builtin/ascii)

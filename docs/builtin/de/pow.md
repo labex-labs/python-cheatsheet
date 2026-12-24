@@ -42,7 +42,7 @@ print(pow(2, 3, 5))  # da 2**3 gleich 8 ist und 8 % 5 gleich 3 ist
 
 ## Relevante Links
 
-- [Blog: Python Datentypen](/blog/python-data-types)
+- [Datentypen](/cheatsheet/basics#datentypen)
 - [divmod()](/builtin/divmod)
 - [abs()](/builtin/abs)
 - [int()](/builtin/int)

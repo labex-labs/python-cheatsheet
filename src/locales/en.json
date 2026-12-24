@@ -4,8 +4,7 @@
     "categories": {
       "cheatsheet": "Cheat Sheet",
       "modules": "Standard Library",
-      "builtin": "Built-in Functions",
-      "blog": "Blog"
+      "builtin": "Built-in Functions"
     }
   },
   "navbar": {
@@ -98,7 +97,6 @@
     "challenges": "Challenges",
     "pythonLab": "Online Python",
     "gitLab": "Online Git",
-    "blog": "Blog",
     "teams": "Teams",
     "pricing": "Pricing",
     "terminal": "Online Linux Terminal",
@@ -138,15 +136,6 @@
     "copyLink": "Copy link",
     "print": "Print",
     "output": "Output"
-  },
-  "blog": {
-    "previous": "Previous",
-    "newerPosts": "Newer posts",
-    "next": "Next",
-    "olderPosts": "Older posts",
-    "readArticle": "Read article",
-    "title": "Blog - Python Cheat Sheet",
-    "description": "Explore Python features, libraries and development tools with worked examples."
   },
   "navigation": {
     "basics": "Basics",

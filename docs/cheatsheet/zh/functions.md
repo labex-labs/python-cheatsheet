@@ -274,7 +274,6 @@ Lambda 闭包允许 lambda 函数捕获并使用其封闭作用域中的变量�
 
 ## 相关链接
 
-- [\*args 和 \*\*kwargs 解释](/blog/python-easy-args-kwargs)
 - [Args 和 Kwargs](/cheatsheet/args-and-kwargs)
 - [装饰器](/cheatsheet/decorators)
 - [控制流](/cheatsheet/control-flow)

@@ -50,7 +50,7 @@ bytearray(b'hello!')
 
 - [치트 시트: 파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
 - [치트 시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
-- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [bytes()](/builtin/bytes)
 - [str()](/builtin/str)
 - [memoryview()](/builtin/memoryview)

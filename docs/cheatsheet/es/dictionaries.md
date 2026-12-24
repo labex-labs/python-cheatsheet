@@ -386,11 +386,9 @@ Al fusionar diccionarios con el operador de desempaquetado `**`, si ambos diccio
 
 ## Enlaces relevantes
 
-- [Entrada de Blog Tipos de Datos de Python](/blog/python-data-types)
-- [Python \*args y \*\*kwargs Hechos Fáciles](/blog/python-easy-args-kwargs)
+- [Tipos de Datos](/cheatsheet/basics#tipos-de-datos)
 - [Comprensiones](/cheatsheet/comprehensions)
 - [Args y Kwargs](/cheatsheet/args-and-kwargs)
-- [Comprensiones de Python Paso a Paso](/blog/python-comprehensions-step-by-step)
 - [dict()](/builtin/dict)
 - [len()](/builtin/len)
 - [iter()](/builtin/iter)

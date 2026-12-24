@@ -6,8 +6,6 @@ labUrl: 'https://labex.io/ko/labs/python-python-file-and-directory-path-manipula
 
 # 파일 및 디렉터리 경로 처리
 
-실용적인 파일 시스템 작업에 대한 심층적인 내용은 블로그 게시물을 확인하세요: [모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업](/blog/python-pathlib-essentials).
-
 Python 에서 경로 조작을 다루는 두 가지 주요 모듈이 있습니다.
 하나는 [os.path](/modules/os-module) 모듈이고 다른 하나는 [pathlib](/modules/pathlib-module) 모듈입니다.
 
@@ -532,5 +530,5 @@ for i in p.rglob('*'):
 ## 관련 링크
 
 - [파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
-- [모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

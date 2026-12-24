@@ -56,7 +56,7 @@ a lista não está vazia!
 - [Cheat Sheet: Listas e Tuplas](/cheatsheet/lists-and-tuples)
 - [Cheat Sheet: Dicionários](/cheatsheet/dictionaries)
 - [Cheat Sheet: Conjuntos](/cheatsheet/sets)
-- [Blog: Tipos de Dados Python](/blog/python-data-types)
+- [Tipos de Dados](/cheatsheet/basics#tipos-de-dados)
 - [list()](/builtin/list)
 - [tuple()](/builtin/tuple)
 - [dict()](/builtin/dict)

@@ -6,8 +6,6 @@ labUrl: 'https://labex.io/de/labs/python-python-file-and-directory-path-manipula
 
 # Umgang mit Datei- und Verzeichnispfaden
 
-Für eine eingehende Beschäftigung mit praktischen Dateisystemoperationen lesen Sie unseren Blogbeitrag: [10 Essential File System Operations Every Developer Should Know](/blog/python-pathlib-essentials).
-
 In Python gibt es zwei Hauptmodule, die sich mit der Pfadmanipulation befassen.
 Eines ist das Modul [os.path](/modules/os-module) und das andere ist das Modul [pathlib](/modules/pathlib-module).
 
@@ -533,5 +531,5 @@ for i in p.rglob('*'):
 ## Relevante Links
 
 - [Lesen und Schreiben von Dateien](/cheatsheet/reading-and-writing-files)
-- [10 Essential File System Operations Every Developer Should Know](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

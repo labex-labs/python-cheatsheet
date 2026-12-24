@@ -55,5 +55,5 @@ False
 - [`issubclass()`](/builtin/issubclass)
 - [`type()`](/builtin/type)
 - [OOP の基礎](/cheatsheet/oop-basics)
-- [Python のデータ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [`callable()`](/builtin/callable)

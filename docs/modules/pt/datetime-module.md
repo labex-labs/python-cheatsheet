@@ -437,7 +437,7 @@ datetime.datetime(2022, 7, 13, 21, 59, 41, 100883)
 ## Links Relevantes
 
 - [Cheat Sheet: Formatação de Strings](/cheatsheet/string-formatting)
-- [Blog: Tipos de Dados Python](/blog/python-data-types)
+- [Tipos de Dados](/cheatsheet/basics#tipos-de-dados)
 - [str()](/builtin/str)
 - [format()](/builtin/format)
 - [print()](/builtin/print)

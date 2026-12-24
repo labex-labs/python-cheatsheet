@@ -45,6 +45,5 @@ Meine zweite Zeile
 - [Spickzettel: Dateien lesen und schreiben](/cheatsheet/reading-and-writing-files)
 - [Spickzettel: Datei- & Verzeichnispfad](/cheatsheet/file-directory-path)
 - [Spickzettel: Kontextmanager (with Anweisung)](/cheatsheet/context-manager)
-- [Blog: Pathlib Grundlagen](/blog/python-pathlib-essentials)
 - [Modul: os](/modules/os-module)
 - [Modul: pathlib](/modules/pathlib-module)

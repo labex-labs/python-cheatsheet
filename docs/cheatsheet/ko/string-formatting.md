@@ -242,7 +242,7 @@ t.substitute(name=name)
 ## 관련 링크
 
 - [문자열 조작](/cheatsheet/manipulating-strings)
-- [Python 데이터 유형 블로그 게시물](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [format()](/builtin/format)
 - [print()](/builtin/print)
 - [str()](/builtin/str)

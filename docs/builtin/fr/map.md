@@ -86,7 +86,6 @@ Remarquez comme la longueur de la liste résultante est égale à la longueur de
 
 - [Cheat Sheet : Fonctions (y compris Lambdas)](/cheatsheet/functions)
 - [Cheat Sheet : Compréhensions](/cheatsheet/comprehensions)
-- [Blog : Compréhensions Python Étape par Étape](/blog/python-comprehensions-step-by-step)
 - [Module : itertools](/modules/itertools-module)
 - [filter()](/builtin/filter)
 - [zip()](/builtin/zip)

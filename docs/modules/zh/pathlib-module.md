@@ -5,8 +5,6 @@ description: 'pathlib 模块于 Python 3.4 引入，提供面向对象的文件�
 
 # Python Pathlib 模块
 
-有关实用文件系统操作的深入探讨，请参阅我们的博客文章：[每位开发者都应知道的 10 个基本文件系统操作](/blog/python-pathlib-essentials)。
-
 `pathlib` 模块在 Python 3.4 中添加，提供了一种面向对象的方式来处理文件系统路径。
 
 > **Pathlib 与 OS 模块**
@@ -15,6 +13,38 @@ description: 'pathlib 模块于 Python 3.4 引入，提供面向对象的文件�
 >
 >
 > 要更深入地了解两者，请参阅[文件和目录路径](/cheatsheet/file-directory-path)页面。
+
+## Path.rglob()
+
+递归查找 Python 文件，排除目录并对相对路径排序，让每次输出的顺序保持一致。
+
+```python
+from pathlib import Path
+
+root = Path("src")
+files = sorted(
+    p.relative_to(root)
+    for p in root.rglob("*.py")
+    if p.is_file()
+)
+for path in files:
+    print(path)
+```
+
+## Path.replace()
+
+先将内容写到同一文件系统中的临时文件，写入成功后再替换目标文件。已有文件会被覆盖。
+
+```python
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+target = Path("report.txt")
+with TemporaryDirectory(dir=target.parent) as folder:
+    draft = Path(folder) / target.name
+    draft.write_text("Done\n", encoding="utf-8")
+    draft.replace(target)
+```
 
 ## Linux 和 Windows 路径
 

@@ -242,7 +242,7 @@ t.substitute(name=name)
 ## 相关链接
 
 - [操作字符串](/cheatsheet/manipulating-strings)
-- [Python 数据类型博客文章](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [format()](/builtin/format)
 - [print()](/builtin/print)
 - [str()](/builtin/str)

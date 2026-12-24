@@ -337,7 +337,6 @@ for folder_name, subfolders, filenames in os.walk('/tmp/delicious'):
 
 - [速查表：文件和目录路径](/cheatsheet/file-directory-path)
 - [速查表：读取和写入文件](/cheatsheet/reading-and-writing-files)
-- [博客：Pathlib 基础知识](/blog/python-pathlib-essentials)
 - [模块：pathlib](/modules/pathlib-module)
 - [open()](/builtin/open)
 - [str()](/builtin/str)

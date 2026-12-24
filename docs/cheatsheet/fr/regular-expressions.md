@@ -613,5 +613,5 @@ Le drapeau `re.VERBOSE` vous permet d'ajouter des espaces et des commentaires à
 
 - [Manipulation des Chaînes](/cheatsheet/manipulating-strings)
 - [Formatage des Chaînes](/cheatsheet/string-formatting)
-- [Article de Blog sur les Types de Données Python](/blog/python-data-types)
+- [Types de Données](/cheatsheet/basics#types-de-donnees)
 - [compile()](/builtin/compile)

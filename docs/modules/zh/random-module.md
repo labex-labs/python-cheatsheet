@@ -341,7 +341,7 @@ random.uniform(1, 5)
 ## 相关链接
 
 - [备忘单：列表和元组](/cheatsheet/lists-and-tuples)
-- [博客：Python 数据类型](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [list()](/builtin/list)
 - [set()](/builtin/set)
 - [int()](/builtin/int)

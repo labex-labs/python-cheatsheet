@@ -699,8 +699,7 @@ list('hello')
 
 ## Связанные ссылки
 
-- [Типы данных Python: Наглядное руководство для начинающих](/blog/python-data-types)
-- [Понимание Python шаг за шагом](/blog/python-comprehensions-step-by-step)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [Понимание Python](/cheatsheet/comprehensions)
 - [Модуль itertools](/modules/itertools-module)
 - [list()](/builtin/list)

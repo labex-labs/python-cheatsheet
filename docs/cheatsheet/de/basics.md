@@ -206,7 +206,7 @@ Der _Walrus Operator_, oder **Assignment Expression Operator**, wurde erstmals 2
 
 ## Datentypen
 
-Das Verständnis von Datentypen ist eine der wichtigsten Grundlagen in Python. Python verfügt über neun grundlegende eingebaute Datentypen, die fast alles abdecken, was Sie benötigen:
+Die Tabelle ordnet häufige eingebaute Typen nach der Art ihrer Daten.
 
 | Datentyp                                                   | Beispiele                                | Beschreibung                                |
 | ---------------------------------------------------------- | ---------------------------------------- | ------------------------------------------- |
@@ -250,7 +250,16 @@ coordinates = (10, 20)     # tuple
 unique_ids = {1, 2, 3}     # set
 ```
 
-Für einen umfassenden Leitfaden mit visuellen Beispielen und detaillierten Erklärungen, wann jeder Typ verwendet werden sollte, siehe: [Python Datentypen: Ein visueller Leitfaden für Anfänger](/blog/python-data-types).
+### Schlüssel für ein Dictionary wählen
+
+Schlüssel und Elemente einer Menge müssen hashbar sein. Bei einem Tupel gilt das für jedes einzelne Element. Wenn die Reihenfolge egal ist, eignet sich `frozenset`.
+
+```python
+scores = {("Ada", 1): 98}
+scores["Ada", 1]  # 98
+edges = {frozenset({"A", "B"}): 7}
+edges[frozenset({"B", "A"})]  # 7
+```
 
 ## Konkatenation und Replikation
 
@@ -574,8 +583,7 @@ Die Funktion `int()` konvertiert einen String in einen Integer. Daher gibt `int(
 
 ## Relevante Links
 
-- [Python Datentypen: Ein visueller Leitfaden für Anfänger](/blog/python-data-types)
-- [Python Comprehensions Schritt für Schritt](/blog/python-comprehensions-step-by-step)
+- [List-Comprehensions](/cheatsheet/comprehensions)
 - [Kontrollfluss](/cheatsheet/control-flow)
 - [Funktionen](/cheatsheet/functions)
 - [Listen und Tupel](/cheatsheet/lists-and-tuples)

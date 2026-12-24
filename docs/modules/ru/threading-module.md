@@ -13,6 +13,21 @@ import threading
 
 Потоки полезны, когда нужно ждать ввода-вывода, например сетевых запросов или операций с файлами. Обычно это не лучший способ ускорить Python-код, сильно нагружающий CPU.
 
+## CPython 3.14 & GIL
+
+В CPython 3.14 GIL по умолчанию включён. Начиная с версии 3.13 можно отдельно проверить сборку и состояние процесса. Загрузка нативного расширения может снова включить GIL.
+
+```python
+import sys
+import sysconfig
+
+free_threaded = sysconfig.get_config_var("Py_GIL_DISABLED") == 1
+print("Free-threaded build:", free_threaded)
+print("GIL enabled:", sys._is_gil_enabled())
+```
+
+Даже в сборке без GIL защищайте блокировкой связанные изменения общего состояния. [CPython](https://docs.python.org/3/howto/free-threading-python.html)
+
 ## Запуск потока
 
 ```python

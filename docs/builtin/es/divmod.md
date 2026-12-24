@@ -36,7 +36,7 @@ print(divmod(7, 2))
 ## Enlaces relevantes
 
 - [Listas y Tuplas](/cheatsheet/lists-and-tuples)
-- [Tipos de Datos de Python](/blog/python-data-types)
+- [Tipos de Datos](/cheatsheet/basics#tipos-de-datos)
 - [`int()`](/builtin/int)
 - [`float()`](/builtin/float)
 - [`tuple()`](/builtin/tuple)

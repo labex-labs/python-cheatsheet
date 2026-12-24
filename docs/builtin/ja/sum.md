@@ -41,7 +41,7 @@ print(sum(numbers, 10))  # 10 + 1 + 2 + 3
 
 - [チートシート：リストとタプル](/cheatsheet/lists-and-tuples)
 - [チートシート：内包表記](/cheatsheet/comprehensions)
-- [ブログ：Python データ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [モジュール：itertools](/modules/itertools-module)
 - [len()](/builtin/len)
 - [min()](/builtin/min)

@@ -274,7 +274,6 @@ plus_5(4)
 
 ## 관련 링크
 
-- [\*args 및 \*\*kwargs 설명](/blog/python-easy-args-kwargs)
 - [Args 및 Kwargs](/cheatsheet/args-and-kwargs)
 - [데코레이터](/cheatsheet/decorators)
 - [제어 흐름](/cheatsheet/control-flow)

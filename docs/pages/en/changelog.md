@@ -2,10 +2,14 @@
 title: 'Changelog - Python Cheat Sheet'
 description: See what is new, what got fixed, and what is coming.
 date: July 19, 2022
-updated: May 13, 2026
+updated: December 24, 2026
 ---
 
 # Changelog
+
+## 2026-12-24
+
+- Worked examples now appear in the corresponding chapters. Existing article links redirect to those chapters.
 
 ## 2026-05-13
 
@@ -40,18 +44,18 @@ What's the same: **open-source** & **free**, just like always.
 
 ## 2025-08-16
 
-- Added new blog post [Python Decorators: Simple Patterns to Level Up Your Code](/blog/python-decorators-for-beginners)
+- Added new blog post [Python Decorators: Simple Patterns to Level Up Your Code](/cheatsheet/decorators)
 - Cross-referenced the decorators cheatsheet with the new blog post for practical examples and inline guidance.
 
 ## 2025-08-03
 
-- Added new blog post [10 Essential File System Operations Every Developer Should Know](/blog/python-pathlib-essentials)
+- Added new blog post [Python filesystem operations](/modules/pathlib-module#pathrglob)
 - Improved navigation by adding cross-references to the [File and Directory Paths](/cheatsheet/file-directory-path) guide from related pages like the [os module](/modules/os-module), [pathlib module](/modules/pathlib-module), and [reading and writing files](/cheatsheet/reading-and-writing-files) cheatsheet.
 - Refactored the [File and Directory Paths](/cheatsheet/file-directory-path) cheatsheet to focus on the `pathlib` module, with links to the `os` module page for older methods.
 
 ## 2025-07-20
 
-- Added new blog post [Python Data Types Explained - A Visual Guide for Beginners](/blog/python-data-types)
+- Added new blog post [Python Data Types Explained - A Visual Guide for Beginners](/cheatsheet/basics#data-types)
 - Enhanced [Data Types section](/cheatsheet/basics#data-types) in the basics cheatsheet with comprehensive coverage of all 9 Python built-in data types including examples and descriptions
 - Added UV package manager section to [Virtual Environments cheatsheet](/cheatsheet/virtual-environments#uv) with installation and usage examples
 - Updated [Packaging cheatsheet](/cheatsheet/packaging) to mention UV as a modern alternative to traditional packaging tools
@@ -59,15 +63,15 @@ What's the same: **open-source** & **free**, just like always.
 
 ## 2025-07-08
 
-- Added new blog post [Breaking Free: Python 3.14 Shatters the GIL Ceiling](/blog/python-3-14-breaking-free-from-gil)
-- Updated [UV: The Lightning-Fast Python Package Manager](/blog/python-uv-package-manager) with internal links to the cheatsheet.
+- Added new blog post [Python 3.14 and the GIL](/modules/threading-module#cpython-314-gil)
+- Updated [UV: The Lightning-Fast Python Package Manager](/cheatsheet/virtual-environments#uv) with internal links to the cheatsheet.
 - Updated the contributors list and avatars.
 - Updated dependencies to the latest versions.
 
 ## 2025-06-20
 
 - Update dependencies to the latest versions.
-- Added new blog post [UV: The Lightning-Fast Python Package Manager](/blog/python-uv-package-manager)
+- Added new blog post [UV: The Lightning-Fast Python Package Manager](/cheatsheet/virtual-environments#uv)
 
 ## 2025-03-29
 

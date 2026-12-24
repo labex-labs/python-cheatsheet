@@ -43,6 +43,6 @@ bytearray(b'Hello world')
 
 ## 관련 링크
 
-- [블로그: Python 데이터 유형](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [bytes()](/builtin/bytes)
 - [bytearray()](/builtin/bytearray)

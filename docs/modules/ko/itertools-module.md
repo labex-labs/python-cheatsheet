@@ -568,7 +568,6 @@ for each in itertools.zip_longest(colors, data, fillvalue=None):
 - [치트시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
 - [치트시트: 컴프리헨션](/cheatsheet/comprehensions)
 - [치트시트: 함수 (제너레이터)](/cheatsheet/functions)
-- [블로그: Python 컴프리헨션 단계별 가이드](/blog/python-comprehensions-step-by-step)
 - [iter()](/builtin/iter)
 - [next()](/builtin/next)
 - [map()](/builtin/map)

@@ -206,7 +206,7 @@ Hello
 
 ## 数据类型
 
-理解数据类型是 Python 基础知识中最重要的部分之一。Python 有九种核心内置数据类型，几乎涵盖了你需要的所有内容：
+下表按用途列出常见的内置数据类型。
 
 | 数据类型                                                   | 示例                                     | 描述                 |
 | :--------------------------------------------------------- | :--------------------------------------- | :------------------- |
@@ -250,7 +250,16 @@ coordinates = (10, 20)     # tuple
 unique_ids = {1, 2, 3}     # set
 ```
 
-有关包含视觉示例和每种类型使用时机的详细说明的全面指南，请参阅：[Python 数据类型：初学者的视觉指南](/blog/python-data-types)。
+### 如何选择字典的键
+
+字典的键和集合的元素必须可哈希。元组只有在所有元素都可哈希时才能用作键。如果顺序无关紧要，可以用 `frozenset`。
+
+```python
+scores = {("Ada", 1): 98}
+scores["Ada", 1]  # 98
+edges = {frozenset({"A", "B"}): 7}
+edges[frozenset({"B", "A"})]  # 7
+```
 
 ## 拼接和复制
 
@@ -574,8 +583,7 @@ type(result)
 
 ## 相关链接
 
-- [Python 数据类型：初学者的视觉指南](/blog/python-data-types)
-- [Python 推导式分步指南](/blog/python-comprehensions-step-by-step)
+- [推导式](/cheatsheet/comprehensions)
 - [控制流](/cheatsheet/control-flow)
 - [函数](/cheatsheet/functions)
 - [列表和元组](/cheatsheet/lists-and-tuples)

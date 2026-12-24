@@ -101,5 +101,5 @@ test
 - [Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
 - [Обработка исключений](/cheatsheet/exception-handling)
 - [Декораторы](/cheatsheet/decorators)
-- [10 основных операций с файловой системой, которые должен знать каждый разработчик](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

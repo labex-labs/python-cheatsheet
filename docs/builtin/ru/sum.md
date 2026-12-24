@@ -41,7 +41,7 @@ print(sum(numbers, 10))  # 10 + 1 + 2 + 3
 
 - [Шпаргалка: Списки и кортежи](/cheatsheet/lists-and-tuples)
 - [Шпаргалка: Генераторы (Comprehensions)](/cheatsheet/comprehensions)
-- [Блог: Типы данных Python](/blog/python-data-types)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [Модуль: itertools](/modules/itertools-module)
 - [len()](/builtin/len)
 - [min()](/builtin/min)

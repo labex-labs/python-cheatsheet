@@ -21,7 +21,7 @@
 .index-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 14px; }
 .index-heading h2, .related h2 { font-size: 22px; font-weight: 600; letter-spacing: -.035em; }
 .mini-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.mini, .post-card, .directory-group { border: 1px solid var(--line); border-radius: 18px; background: var(--surface); overflow: hidden; }
+.mini, .directory-group { border: 1px solid var(--line); border-radius: 18px; background: var(--surface); overflow: hidden; }
 .mini h3 a, .directory-group h3 {
   display: flex; align-items: center; gap: 12px; padding: 17px 20px 14px; font-weight: 600; letter-spacing: -.02em; font-size: 18px;
 }
@@ -61,15 +61,6 @@
 .related h2 { margin-bottom: 14px; }
 .related h2 a:hover { color: var(--accent); }
 .project-links { margin-top: 22px; gap: 8px 26px; }
-.blog-index { padding-top: 38px; }
-.blog-index .mini-grid { margin-top: 26px; }
-.post-card img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; }
-.post-card > div { padding: 20px; }
-.post-card h2 { font: 500 27px/1.17 var(--serif); letter-spacing: -.03em; margin-block: 8px; }
-.post-card p { font-size: 15px; color: var(--body); }
-.post-card span { display: block; color: var(--accent); margin-top: 12px; font-size: 14px; font-weight: 600; }
-.post-card:hover { border-color: var(--accent); }
-.post-meta, .post-card time { color: var(--muted); font-size: 14px; margin-block: 12px; }
 .prose blockquote {
   background: var(--sage); border: none; border-radius: 14px; padding: 16px 20px; font-size: .95em;
   color: var(--body); font-weight: 400; font-style: normal; quotes: none;

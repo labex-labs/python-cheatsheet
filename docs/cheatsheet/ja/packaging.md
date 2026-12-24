@@ -6,18 +6,6 @@ labUrl: 'https://labex.io/ja/labs/python-python-setup-py-633666?course=python-ch
 
 # Python パッケージング
 
-> **「物議を醸す」意見**
->
-> Python パッケージをパッケージ化および配布するために`setup.py`を使用することは、時々非常に困難になることがあります。 [Poetry](https://python-poetry.org/)や[UV](https://docs.astral.sh/uv/)のような最新のツールは、パッケージングを**ずっと簡単に**するだけでなく、依存関係を非常に便利に管理するのにも役立ちます。特に UV は、従来のツールよりも 10〜100 倍高速である点で注目に値します。
-
-Poetry に関する詳細情報が必要な場合は、次の記事を読むことができます。
-
-- [Poetry と VSCode を使った Python プロジェクト。パート 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Poetry と VSCode を使った Python プロジェクト。パート 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Poetry と VSCode を使った Python プロジェクト。パート 3](/blog/python-projects-with-poetry-and-vscode-part-3)
-
-超高速 Python パッケージマネージャーである UV の包括的なガイドについては、[UV: 超高速 Python パッケージマネージャー](/blog/python-uv-package-manager)をお読みください。
-
 ## はじめに
 
 Python パッケージングとは、Python プロジェクトを配布およびインストールできるように準備するプロセスです。主なアプローチは 2 つあります。従来の`setup.py`メソッドと、PEP-517、PEP-518、および PEP-660 で定義されている最新の`pyproject.toml`アプローチです。
@@ -137,12 +125,18 @@ pip install -e .
 
 詳細については、[公式ドキュメント](http://docs.python.org/3.11/install/index.html)をご覧ください。
 
+## Poetry
+
+[Poetry プロジェクト](/cheatsheet/virtual-environments#poetry) でメタデータを確認し、ソース配布物と wheel をビルドします。`dist/` 内の両方を確認してください。最後のコマンドは模擬実行で、アップロードは行いません。
+
+```bash
+poetry check
+poetry build
+poetry publish --dry-run
+```
+
 ## 関連リンク
 
 - [仮想環境](/cheatsheet/virtual-environments)
 - [ファイルとディレクトリのパス](/cheatsheet/file-directory-path)
-- [UV: 超高速 Python パッケージマネージャー](/blog/python-uv-package-manager)
-- [Poetry と VSCode を使った Python プロジェクト。パート 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Poetry と VSCode を使った Python プロジェクト。パート 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Poetry と VSCode を使った Python プロジェクト。パート 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 - [import()](/builtin/import)

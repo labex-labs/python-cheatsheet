@@ -101,5 +101,5 @@ Um gerenciador de contexto baseado em classe deve implementar `__enter__` (chama
 - [Leitura e Escrita de Arquivos](/cheatsheet/reading-and-writing-files)
 - [Tratamento de Exceções](/cheatsheet/exception-handling)
 - [Decorators](/cheatsheet/decorators)
-- [10 Operações Essenciais do Sistema de Arquivos que Todo Desenvolvedor Deve Conhecer](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

@@ -699,8 +699,7 @@ list('hello')
 
 ## 관련 링크
 
-- [Python Data Types: A Visual Guide for Beginners](/blog/python-data-types)
-- [Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [Python Comprehensions](/cheatsheet/comprehensions)
 - [The itertools Module](/modules/itertools-module)
 - [list()](/builtin/list)

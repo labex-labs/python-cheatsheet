@@ -108,6 +108,6 @@ A biblioteca anyconfig abstrai o formato subjacente do arquivo de configuração
 - [Leitura e Escrita de Arquivos](/cheatsheet/reading-and-writing-files)
 - [Dicionários Python](/cheatsheet/dictionaries)
 - [O Módulo json](/modules/json-module)
-- [10 Operações Essenciais do Sistema de Arquivos que Todo Desenvolvedor Deve Conhecer](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [dict()](/builtin/dict)

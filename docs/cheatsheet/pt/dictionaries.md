@@ -386,11 +386,9 @@ Ao mesclar dicionários com o operador de desempacotamento `**`, se ambos os dic
 
 ## Links relevantes
 
-- [Post de Blog Tipos de Dados Python](/blog/python-data-types)
-- [Python \*args e \*\*kwargs Facilitados](/blog/python-easy-args-kwargs)
+- [Tipos de Dados](/cheatsheet/basics#tipos-de-dados)
 - [Comprehensions](/cheatsheet/comprehensions)
 - [Args e Kwargs](/cheatsheet/args-and-kwargs)
-- [Comprehensions Python Passo a Passo](/blog/python-comprehensions-step-by-step)
 - [dict()](/builtin/dict)
 - [len()](/builtin/len)
 - [iter()](/builtin/iter)

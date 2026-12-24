@@ -108,6 +108,6 @@ La librería anyconfig abstrae el formato subyacente del archivo de configuraci�
 - [Lectura y Escritura de Archivos](/cheatsheet/reading-and-writing-files)
 - [Diccionarios de Python](/cheatsheet/dictionaries)
 - [El Módulo json](/modules/json-module)
-- [10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [dict()](/builtin/dict)

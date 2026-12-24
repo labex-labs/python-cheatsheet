@@ -3,7 +3,7 @@ import anchor from 'markdown-it-anchor'
 import prism from 'markdown-it-prism'
 import Prism from 'prismjs'
 import string from 'string'
-import { SITE_PATH, type Locale } from '../../shared/site'
+import { type Locale } from '../../shared/site'
 import { href, translations } from './site'
 import { readPage } from './topics'
 
@@ -24,21 +24,13 @@ const escape = md.utils.escapeHtml
 md.renderer.rules.link_open = (tokens, i, options, env, renderer) => {
   const link = tokens[i]
   const url = link.attrGet('href') ?? ''
-  if (/^\/(cheatsheet|builtin|modules|blog|contributing|changelog)(\/|$)/.test(url)) {
+  if (/^\/(cheatsheet|builtin|modules|contributing|changelog)(\/|$)/.test(url)) {
     link.attrSet('href', href(env.lang, url.slice(1).replace(/\/(?=#|$)/, '')))
   } else if (/^https?:\/\//.test(url)) {
     link.attrSet('target', '_blank')
     link.attrSet('rel', 'noopener noreferrer')
   }
   return renderer.renderToken(tokens, i, options)
-}
-const image = md.renderer.rules.image!
-md.renderer.rules.image = (tokens, i, options, env, renderer) => {
-  const token = tokens[i]
-  const src = token.attrGet('src') ?? ''
-  if (src.startsWith('/blog/')) token.attrSet('src', SITE_PATH + src)
-  token.attrSet('loading', 'lazy')
-  return image(tokens, i, options, env, renderer)
 }
 
 md.renderer.rules.heading_close = (tokens, i, options, env, renderer) => {

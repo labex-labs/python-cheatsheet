@@ -699,8 +699,7 @@ Listen sind veränderlich, was bedeutet, dass Sie sie nach der Erstellung änder
 
 ## Relevante Links
 
-- [Python Data Types: A Visual Guide for Beginners](/blog/python-data-types)
-- [Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [Datentypen](/cheatsheet/basics#datentypen)
 - [Python Comprehensions](/cheatsheet/comprehensions)
 - [The itertools Module](/modules/itertools-module)
 - [list()](/builtin/list)

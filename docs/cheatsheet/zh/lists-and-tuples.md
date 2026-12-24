@@ -699,8 +699,7 @@ Python 中列表和元组的主要区别是什么？
 
 ## 相关链接
 
-- [Python 数据类型：初学者视觉指南](/blog/python-data-types)
-- [Python 推导式分步指南](/blog/python-comprehensions-step-by-step)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [Python 推导式](/cheatsheet/comprehensions)
 - [itertools 模块](/modules/itertools-module)
 - [list()](/builtin/list)

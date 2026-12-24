@@ -44,7 +44,7 @@ abs(0o20)  # Octal
 
 ## Links relevantes
 
-- [Blog: Tipos de Dados do Python](/blog/python-data-types)
+- [Tipos de Dados](/cheatsheet/basics#tipos-de-dados)
 - [pow()](/builtin/pow)
 - [round()](/builtin/round)
 - [int()](/builtin/int)

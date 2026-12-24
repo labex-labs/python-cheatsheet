@@ -13,6 +13,21 @@ import threading
 
 Los hilos son útiles cuando hay que esperar E/S, como peticiones de red u operaciones con archivos. Normalmente no son la mejor forma de acelerar código Python muy exigente para la CPU.
 
+## CPython 3.14 & GIL
+
+CPython 3.14 mantiene el GIL activo por defecto. Desde la versión 3.13 puedes comprobar tanto la compilación como el proceso en ejecución. Una extensión nativa puede reactivar el GIL.
+
+```python
+import sys
+import sysconfig
+
+free_threaded = sysconfig.get_config_var("Py_GIL_DISABLED") == 1
+print("Free-threaded build:", free_threaded)
+print("GIL enabled:", sys._is_gil_enabled())
+```
+
+Usa un bloqueo para agrupar cambios en el estado compartido, incluso en una compilación sin GIL. [CPython](https://docs.python.org/3/howto/free-threading-python.html)
+
 ## Iniciar un hilo
 
 ```python

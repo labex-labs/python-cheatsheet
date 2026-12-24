@@ -699,8 +699,7 @@ Python のリストとタプルの主な違いは何ですか？
 
 ## 関連リンク
 
-- [Python Data Types: A Visual Guide for Beginners](/blog/python-data-types)
-- [Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [データ型](/cheatsheet/basics#データ型)
 - [Python Comprehensions](/cheatsheet/comprehensions)
 - [The itertools Module](/modules/itertools-module)
 - [list()](/builtin/list)

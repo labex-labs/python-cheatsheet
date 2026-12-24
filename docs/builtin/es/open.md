@@ -45,6 +45,5 @@ Mi segunda línea
 - [Hoja de trucos: Lectura y Escritura de Archivos](/cheatsheet/reading-and-writing-files)
 - [Hoja de trucos: Ruta de Archivo y Directorio](/cheatsheet/file-directory-path)
 - [Hoja de trucos: Gestores de Contexto (declaración with)](/cheatsheet/context-manager)
-- [Blog: Fundamentos de Pathlib](/blog/python-pathlib-essentials)
 - [Módulo: os](/modules/os-module)
 - [Módulo: pathlib](/modules/pathlib-module)

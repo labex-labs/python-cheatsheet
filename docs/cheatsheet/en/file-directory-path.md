@@ -6,8 +6,6 @@ labUrl: https://labex.io/labs/python-python-file-and-directory-path-manipulation
 
 # Handling file and directory Paths
 
-For a deep dive into practical file system operations, check out our blog post: [10 Essential File System Operations Every Developer Should Know](/blog/python-pathlib-essentials).
-
 There are two main modules in Python that deal with path manipulation.
 One is the [os.path](/modules/os-module) module and the other is the [pathlib](/modules/pathlib-module) module.
 
@@ -540,5 +538,5 @@ for i in p.rglob('*'):
 ## Relevant links
 
 - [Reading and Writing Files](/cheatsheet/reading-and-writing-files)
-- [10 Essential File System Operations Every Developer Should Know](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

@@ -5,8 +5,6 @@ description: 'Модуль pathlib, добавленный в Python 3.4, пре
 
 # Модуль Python Pathlib
 
-Для глубокого погружения в практические операции с файловой системой ознакомьтесь с нашей статьей в блоге: [10 основных операций с файловой системой, которые должен знать каждый разработчик](/blog/python-pathlib-essentials).
-
 Модуль `pathlib` был добавлен в Python 3.4 и предлагает объектно-ориентированный способ работы с путями файловой системы.
 
 > **Pathlib против модуля OS**
@@ -15,6 +13,38 @@ description: 'Модуль pathlib, добавленный в Python 3.4, пре
 >
 >
 > Для более подробного рассмотрения обоих см. страницу [Пути к файлам и каталогам](/cheatsheet/file-directory-path).
+
+## Path.rglob()
+
+Найдите файлы Python во вложенных каталогах. Исключите каталоги и отсортируйте относительные пути, чтобы порядок вывода был стабильным.
+
+```python
+from pathlib import Path
+
+root = Path("src")
+files = sorted(
+    p.relative_to(root)
+    for p in root.rglob("*.py")
+    if p.is_file()
+)
+for path in files:
+    print(path)
+```
+
+## Path.replace()
+
+Сначала запишите данные во временный файл в той же файловой системе. После успешной записи замените целевой файл. Существующий файл будет перезаписан.
+
+```python
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+target = Path("report.txt")
+with TemporaryDirectory(dir=target.parent) as folder:
+    draft = Path(folder) / target.name
+    draft.write_text("Done\n", encoding="utf-8")
+    draft.replace(target)
+```
 
 ## Пути Linux и Windows
 

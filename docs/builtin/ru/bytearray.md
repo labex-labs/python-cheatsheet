@@ -50,7 +50,7 @@ bytearray(b'hello!')
 
 - [Cheat Sheet: Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
 - [Cheat Sheet: Списки и кортежи](/cheatsheet/lists-and-tuples)
-- [Blog: Типы данных Python](/blog/python-data-types)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [bytes()](/builtin/bytes)
 - [str()](/builtin/str)
 - [memoryview()](/builtin/memoryview)

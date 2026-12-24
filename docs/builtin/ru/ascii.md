@@ -39,7 +39,7 @@ ascii(['A', 'ë'])
 ## Связанные ссылки
 
 - [Шпаргалка: Манипулирование строками](/cheatsheet/manipulating-strings)
-- [Блог: Типы данных Python](/blog/python-data-types)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [repr()](/builtin/repr)
 - [str()](/builtin/str)
 - [bytes()](/builtin/bytes)

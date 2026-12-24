@@ -101,5 +101,5 @@ A class-based context manager must implement `__enter__` (called when entering t
 - [Reading and Writing Files](/cheatsheet/reading-and-writing-files)
 - [Exception Handling](/cheatsheet/exception-handling)
 - [Decorators](/cheatsheet/decorators)
-- [10 Essential File System Operations Every Developer Should Know](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

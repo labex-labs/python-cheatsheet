@@ -5,8 +5,6 @@ description: 'pathlib モジュールは Python 3.4 で導入され、ファイ�
 
 # Python Pathlib モジュール
 
-実用的なファイルシステム操作の詳細については、ブログ記事をご覧ください：[すべての開発者が知っておくべき 10 の必須ファイルシステム操作](/blog/python-pathlib-essentials)。
-
 `pathlib` モジュールは Python 3.4 で追加され、ファイルシステムパスを扱うためのオブジェクト指向的な方法を提供します。
 
 > **Pathlib 対 OS モジュール**
@@ -15,6 +13,38 @@ description: 'pathlib モジュールは Python 3.4 で導入され、ファイ�
 >
 >
 > 両者をより深く掘り下げるには、[ファイルとディレクトリのパス](/cheatsheet/file-directory-path) ページを参照してください。
+
+## Path.rglob()
+
+サブディレクトリから Python ファイルを再帰的に探します。ディレクトリを除外し、相対パスを並べ替えて出力順を一定にします。
+
+```python
+from pathlib import Path
+
+root = Path("src")
+files = sorted(
+    p.relative_to(root)
+    for p in root.rglob("*.py")
+    if p.is_file()
+)
+for path in files:
+    print(path)
+```
+
+## Path.replace()
+
+同じファイルシステムの一時ファイルに書き込み、成功してから目的のファイルを置き換えます。既存のファイルは上書きされます。
+
+```python
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+target = Path("report.txt")
+with TemporaryDirectory(dir=target.parent) as folder:
+    draft = Path(folder) / target.name
+    draft.write_text("Done\n", encoding="utf-8")
+    draft.replace(target)
+```
 
 ## Linux と Windows のパス
 

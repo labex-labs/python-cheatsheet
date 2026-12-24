@@ -8,7 +8,7 @@ description: "Erfahre, wie du Inhalte, Korrekturen und Verbesserungen zum Python
 Das Python Cheat Sheet ist ein Open-Source-Projekt. Beiträge zu Inhalten, Fehlerbehebungen, Übersetzungen und Verbesserungen der Website sind willkommen.
 
 - Erstelle ein Issue, wenn du einen Fehler melden oder eine Verbesserung vorschlagen möchtest.
-- Sende Pull Requests für Cheat Sheet-Seiten, Module, Blogartikel oder Website-Korrekturen.
+- Sende Pull Requests für Cheat Sheet-Seiten, Module oder Website-Korrekturen.
 - Halte Änderungen möglichst fokussiert und gut prüfbar und befolge die Richtlinien des Repositories.
 
 ## Erste Schritte

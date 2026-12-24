@@ -12,8 +12,6 @@ Python оснащен несколькими встроенными типами
 >
 > Множество — это неупорядоченная коллекция без повторяющихся элементов. Основные варианты использования включают проверку членства и устранение дублирующихся записей.
 
-Прочтите [Python Sets: What, Why and How](/blog/python-sets-what-why-how) для более глубокого справочного материала.
-
 ## Инициализация множества
 
 Существует два способа создания множеств: с использованием фигурных скобок `{}` и встроенной функции `set()`.
@@ -247,9 +245,22 @@ What does `symmetric_difference()` return for two sets?
 The `symmetric_difference()` method returns a set containing elements that are in either set, but not in both sets.
 :::
 
+## Многократная проверка принадлежности
+
+Создайте множество для поиска один раз. Фильтруйте исходный список, чтобы сохранить порядок и повторы.
+
+```python
+allowed = {"red", "blue"}
+colors = ["red", "green", "blue", "red"]
+print([c for c in colors if c in allowed])
+```
+
+```output
+['red', 'blue', 'red']
+```
+
 ## Связанные ссылки
 
-- [Python Data Types Blog Post](/blog/python-data-types)
-- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [Python Dictionaries](/cheatsheet/dictionaries)
 - [Python Lists and Tuples](/cheatsheet/lists-and-tuples)

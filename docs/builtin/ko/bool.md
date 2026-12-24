@@ -66,7 +66,7 @@ True
 ## 관련 링크
 
 - [치트 시트: 제어 흐름](/cheatsheet/control-flow)
-- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [all()](/builtin/all)
 - [any()](/builtin/any)
 - [int()](/builtin/int)

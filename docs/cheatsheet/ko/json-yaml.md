@@ -108,6 +108,6 @@ anyconfig 라이브러리는 기본 구성 파일 형식을 추상화하여 어�
 - [파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
 - [Python 딕셔너리](/cheatsheet/dictionaries)
 - [json 모듈](/modules/json-module)
-- [모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [dict()](/builtin/dict)

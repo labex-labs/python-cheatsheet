@@ -568,7 +568,6 @@ for each in itertools.zip_longest(colors, data, fillvalue=None):
 - [Шпаргалка: Списки и кортежи](/cheatsheet/lists-and-tuples)
 - [Шпаргалка: Генераторы (Comprehensions)](/cheatsheet/comprehensions)
 - [Шпаргалка: Функции (Генераторы)](/cheatsheet/functions)
-- [Блог: Генераторы Python по шагам](/blog/python-comprehensions-step-by-step)
 - [iter()](/builtin/iter)
 - [next()](/builtin/next)
 - [map()](/builtin/map)

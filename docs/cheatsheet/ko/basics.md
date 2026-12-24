@@ -206,7 +206,7 @@ _월러스 연산자_ 또는 **할당 표현식 연산자**는 [PEP 572](https:/
 
 ## 데이터 유형
 
-데이터 유형을 이해하는 것은 가장 중요한 Python 기본 사항 중 하나입니다. Python 에는 필요한 거의 모든 것을 다루는 아홉 가지 핵심 내장 데이터 유형이 있습니다.
+자주 쓰는 내장 타입을 데이터의 종류별로 정리했습니다.
 
 | 데이터 유형                                                | 예시                                     | 설명                                      |
 | :--------------------------------------------------------- | :--------------------------------------- | :---------------------------------------- |
@@ -250,7 +250,16 @@ coordinates = (10, 20)     # tuple
 unique_ids = {1, 2, 3}     # set
 ```
 
-각 유형을 언제 사용해야 하는지에 대한 시각적 예시와 자세한 설명이 포함된 포괄적인 가이드는 다음을 참조하십시오: [Python 데이터 유형: 초보자를 위한 시각적 가이드](/blog/python-data-types).
+### 딕셔너리 키 선택하기
+
+딕셔너리 키와 집합 원소는 해시 가능해야 합니다. 튜플은 모든 원소가 해시 가능할 때만 키로 쓸 수 있습니다. 순서가 중요하지 않으면 `frozenset`을 사용하세요.
+
+```python
+scores = {("Ada", 1): 98}
+scores["Ada", 1]  # 98
+edges = {frozenset({"A", "B"}): 7}
+edges[frozenset({"B", "A"})]  # 7
+```
 
 ## 연결 및 복제
 
@@ -574,8 +583,7 @@ type(result)
 
 ## 관련 링크
 
-- [Python 데이터 유형: 초보자를 위한 시각적 가이드](/blog/python-data-types)
-- [Python Comprehensions 단계별 가이드](/blog/python-comprehensions-step-by-step)
+- [컴프리헨션](/cheatsheet/comprehensions)
 - [제어 흐름](/cheatsheet/control-flow)
 - [함수](/cheatsheet/functions)
 - [리스트 및 튜플](/cheatsheet/lists-and-tuples)

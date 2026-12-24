@@ -147,83 +147,24 @@ workon HelloWorld
 
 ## Poetry
 
-> **[Poetry のウェブサイト](https://python-poetry.org/)より**
->
-> Poetry は、Python における依存関係管理とパッケージングのためのツールです。プロジェクトが依存するライブラリを宣言でき、Poetry がそれらを管理（インストール/更新）してくれます。
-
-1. Poetry のインストール
+[Poetry](https://python-poetry.org/docs/) でプロジェクトを作成し、テストツールを開発用グループに追加します。`pyproject.toml` と `poetry.lock` をコミットすると、チームで `poetry install` を使えます。
 
 ```bash
-pip install --user poetry
+poetry new demo
+cd demo
+poetry add requests
+poetry add --group dev pytest
+poetry run python -c "import requests"
 ```
 
-2. 新しいプロジェクトの作成
+### VS Code
+
+プロジェクトのフォルダでインタープリタのパスを調べ、VS Code の `Python: Select Interpreter` で選択します。テストを追加したら最後のコマンドで実行します。
 
 ```bash
-poetry new my-project
+poetry env info --executable
+poetry run pytest
 ```
-
-これにより、my-project ディレクトリが作成されます。
-
-```plaintext
-my-project
-├── pyproject.toml
-├── README.rst
-├── poetry_demo
-│   └── __init__.py
-└── tests
-    ├── __init__.py
-    └── test_poetry_demo.py
-```
-
-pyproject.toml ファイルがプロジェクトとその依存関係を調整します。
-
-```toml
-[tool.poetry]
-name = "my-project"
-version = "0.1.0"
-description = ""
-authors = ["your name <your@mail.com>"]
-
-[tool.poetry.dependencies]
-python = "*"
-
-[tool.poetry.dev-dependencies]
-pytest = "^3.4"
-```
-
-3. パッケージ
-
-プロジェクトに依存関係を追加するには、tool.poetry.dependencies セクションで指定できます。
-
-```toml
-[tool.poetry.dependencies]
-pendulum = "^1.4"
-```
-
-また、pyproject.toml ファイルを手動で変更する代わりに、add コマンドを使用すると、適切なバージョン制約が自動的に見つかります。
-
-```bash
-poetry add pendulum
-```
-
-pyproject.toml にリストされている依存関係をインストールするには：
-
-```bash
-poetry install
-```
-
-依存関係を削除するには：
-
-```bash
-poetry remove pendulum
-```
-
-詳細については、[ドキュメント](https://poetry.eustace.io/docs/)を確認するか、こちらをお読みください。
-
-- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 
 ## Pipenv
 
@@ -294,55 +235,36 @@ conda activate HelloWorld
 conda deactivate
 ```
 
-## UV
+## uv
 
-> **[UV ドキュメント](https://docs.astral.sh/uv/)より**
->
-> UV は、極めて高速な Python パッケージインストーラーおよびリゾルバーであり、pip および pip-tools ワークフローのドロップイン代替として設計されています。UV は pip よりも 10〜100 倍高速で、統合されたパッケージ管理、仮想環境作成、Python バージョン管理を提供します。
-
-1. UV のインストール
+[uv](https://docs.astral.sh/uv/guides/projects/) は必要に応じて環境を作成します。`uv add` で依存関係を追加し、`uv run` で環境内のコマンドを実行します。
 
 ```bash
-# curlを使用 (Linux/macOS)
-curl -LsSf https://astral.sh/uv/install.sh | sh
-
-# pipまたはpipxを使用
-pip install uv
-```
-
-2. 仮想環境を持つ新しいプロジェクトの作成
-
-```bash
-uv init my-project
-cd my-project
-```
-
-3. 依存関係の追加
-
-```bash
+uv init demo
+cd demo
 uv add requests
+uv add --dev pytest
+uv run python -c "import requests"
 ```
 
-4. プロジェクト環境でのコマンドの実行
+`pyproject.toml` と `uv.lock` をコミットします。クローン後に `uv sync --locked` で環境を復元できます。ロックファイルの更新が必要な場合はエラーになります。
 
 ```bash
-uv run python script.py
+uv sync --locked
+uv run --locked python -V
 ```
 
-5. 仮想環境の手動アクティベート (オプション)
+### uv run --script
+
+単独のスクリプトでは、Python のバージョンと依存関係をファイル内に記録できます。空のフォルダで次のコマンドを実行します。
 
 ```bash
-source .venv/bin/activate  # Linux/macOS
-.venv\Scripts\activate     # Windows
+uv init --script report.py --python 3.12
+uv add --script report.py requests
+uv run --script report.py
 ```
-
-UV は、卓越した速度と利便性で、仮想環境、Python バージョン、および依存関係を自動的に管理します。
 
 ## 関連リンク
 
 - [Packaging](/cheatsheet/packaging)
-- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
-- [UV: The Lightning-Fast Python Package Manager](/blog/python-uv-package-manager)
 - [import()](/builtin/import)

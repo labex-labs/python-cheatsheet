@@ -341,7 +341,7 @@ random.uniform(1, 5)
 ## 관련 링크
 
 - [치트 시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
-- [블로그: Python 데이터 유형](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [list()](/builtin/list)
 - [set()](/builtin/set)
 - [int()](/builtin/int)

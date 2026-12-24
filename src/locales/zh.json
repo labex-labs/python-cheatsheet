@@ -4,8 +4,7 @@
     "categories": {
       "cheatsheet": "速查表",
       "modules": "标准库",
-      "builtin": "内置函数",
-      "blog": "博客"
+      "builtin": "内置函数"
     }
   },
   "navbar": {
@@ -98,7 +97,6 @@
     "challenges": "挑战",
     "pythonLab": "在线 Python",
     "gitLab": "在线 Git",
-    "blog": "博客",
     "teams": "团队版",
     "pricing": "定价",
     "terminal": "在线 Linux 终端",
@@ -138,15 +136,6 @@
     "copyLink": "复制链接",
     "print": "打印",
     "output": "输出"
-  },
-  "blog": {
-    "previous": "上一页",
-    "newerPosts": "更新的文章",
-    "next": "下一页",
-    "olderPosts": "更早的文章",
-    "readArticle": "阅读文章",
-    "title": "博客 - Python 速查表",
-    "description": "这些文章深入探讨了 Python 速查表的内容。"
   },
   "navigation": {
     "basics": "基础",

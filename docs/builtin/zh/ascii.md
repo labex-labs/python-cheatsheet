@@ -39,7 +39,7 @@ ascii(['A', 'ë'])
 ## 相关链接
 
 - [备忘单：字符串操作](/cheatsheet/manipulating-strings)
-- [博客：Python 数据类型](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [repr()](/builtin/repr)
 - [str()](/builtin/str)
 - [bytes()](/builtin/bytes)

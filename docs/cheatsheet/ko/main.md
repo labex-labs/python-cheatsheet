@@ -66,5 +66,5 @@ if __name__ == "__main__":  # 파일이 직접 실행될 때만 실행됨, 가�
 
 - [Functions](/cheatsheet/functions)
 - [Packaging](/cheatsheet/packaging)
-- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Poetry](/cheatsheet/virtual-environments#poetry)
 - [import()](/builtin/import)

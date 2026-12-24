@@ -613,5 +613,5 @@ phone_regex = re.compile(r'''(
 
 - [文字列の操作](/cheatsheet/manipulating-strings)
 - [文字列のフォーマット](/cheatsheet/string-formatting)
-- [Python データ型ブログ記事](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [compile()](/builtin/compile)

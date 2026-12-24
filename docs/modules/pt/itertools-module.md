@@ -568,7 +568,6 @@ for each in itertools.zip_longest(colors, data, fillvalue=None):
 - [Cheat Sheet: Listas e Tuplas](/cheatsheet/lists-and-tuples)
 - [Cheat Sheet: Compreensões](/cheatsheet/comprehensions)
 - [Cheat Sheet: Funções (Geradores)](/cheatsheet/functions)
-- [Blog: Compreensões Python Passo a Passo](/blog/python-comprehensions-step-by-step)
 - [iter()](/builtin/iter)
 - [next()](/builtin/next)
 - [map()](/builtin/map)

@@ -386,11 +386,9 @@ dict_c
 
 ## 관련 링크
 
-- [Python 데이터 타입 블로그 게시물](/blog/python-data-types)
-- [Python \*args 및 \*\*kwargs 쉽게 사용하기](/blog/python-easy-args-kwargs)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [컴프리헨션](/cheatsheet/comprehensions)
 - [Args 및 Kwargs](/cheatsheet/args-and-kwargs)
-- [Python 컴프리헨션 단계별 가이드](/blog/python-comprehensions-step-by-step)
 - [dict()](/builtin/dict)
 - [len()](/builtin/len)
 - [iter()](/builtin/iter)

@@ -12,8 +12,6 @@ Python 配备了几种内置数据类型来帮助我们组织数据。这些结�
 >
 > 集合是无序的、不包含重复元素的集合。基本用途包括成员资格测试和消除重复条目。
 
-阅读 [Python 集合：是什么、为什么和如何使用](/blog/python-sets-what-why-how) 以获得更深入的参考。
-
 ## 初始化集合
 
 创建集合有两种方法：使用花括号 `{}` 和内置函数 `set()`
@@ -247,9 +245,22 @@ s1.symmetric_difference(s2)  # 或 's1 ^ s2' - 返回 {1, 4}
 `symmetric_difference()` 方法返回一个集合，其中包含存在于任一集合中，但不同时存在于两个集合中的元素。
 :::
 
+## 多次检查元素是否存在
+
+先创建一次用于查找的集合，再过滤原列表，这样能保留原有顺序和重复值。
+
+```python
+allowed = {"red", "blue"}
+colors = ["red", "green", "blue", "red"]
+print([c for c in colors if c in allowed])
+```
+
+```output
+['red', 'blue', 'red']
+```
+
 ## 相关链接
 
-- [Python 数据类型博客文章](/blog/python-data-types)
-- [Python 集合：是什么、为什么和如何使用](/blog/python-sets-what-why-how)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [Python 字典 (Dictionaries)](/cheatsheet/dictionaries)
 - [Python 列表和元组 (Lists and Tuples)](/cheatsheet/lists-and-tuples)

@@ -38,7 +38,7 @@ print(bin(1000))
 
 ## 相关链接
 
-- [博客：Python 数据类型](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [备忘单：字符串格式化](/cheatsheet/string-formatting)
 - [int()](/builtin/int)
 - [hex()](/builtin/hex)

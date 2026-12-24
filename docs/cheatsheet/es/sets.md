@@ -12,8 +12,6 @@ Python viene equipado con varios tipos de datos incorporados para ayudarnos a or
 >
 > Un conjunto es una colección desordenada sin elementos duplicados. Los usos básicos incluyen la prueba de pertenencia y la eliminación de entradas duplicadas.
 
-Lea [Python Sets: What, Why and How](/blog/python-sets-what-why-how) para una referencia más profunda.
-
 ## Inicialización de un conjunto
 
 Hay dos formas de crear conjuntos: usando llaves `{}` y la función incorporada `set()`
@@ -247,9 +245,22 @@ s1.symmetric_difference(s2)  # o 's1 ^ s2' - devuelve {1, 4}
 El método `symmetric_difference()` devuelve un conjunto que contiene elementos que están en cualquiera de los conjuntos, pero no en ambos conjuntos.
 :::
 
+## Comprobar la pertenencia varias veces
+
+Crea el conjunto de búsqueda una sola vez. Filtra la lista original para conservar el orden y los valores repetidos.
+
+```python
+allowed = {"red", "blue"}
+colors = ["red", "green", "blue", "red"]
+print([c for c in colors if c in allowed])
+```
+
+```output
+['red', 'blue', 'red']
+```
+
 ## Enlaces relevantes
 
-- [Publicación del Blog Tipos de Datos de Python](/blog/python-data-types)
-- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
+- [Tipos de Datos](/cheatsheet/basics#tipos-de-datos)
 - [Diccionarios de Python](/cheatsheet/dictionaries)
 - [Listas y Tuplas de Python](/cheatsheet/lists-and-tuples)

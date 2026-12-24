@@ -613,5 +613,5 @@ The `re.VERBOSE` flag allows you to add whitespace and comments to your regex pa
 
 - [Manipulating Strings](/cheatsheet/manipulating-strings)
 - [String Formatting](/cheatsheet/string-formatting)
-- [Python Data Types Blog Post](/blog/python-data-types)
+- [Data Types](/cheatsheet/basics#data-types)
 - [compile()](/builtin/compile)

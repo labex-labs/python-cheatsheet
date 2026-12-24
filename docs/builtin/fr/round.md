@@ -40,7 +40,7 @@ print(round(3.5))
 
 ## Liens pertinents
 
-- [Blog : Types de données Python](/blog/python-data-types)
+- [Types de Données](/cheatsheet/basics#types-de-donnees)
 - [Cheat Sheet : Formatage de chaînes](/cheatsheet/string-formatting)
 - [format()](/builtin/format)
 - [abs()](/builtin/abs)

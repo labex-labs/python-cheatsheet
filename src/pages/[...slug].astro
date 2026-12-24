@@ -2,15 +2,13 @@
 import type { Locale } from '../../shared/site'
 import { href, pages, route, translations, topicName } from '../lib/site'
 import { loadSheet } from '../lib/content'
-import { topics, readPage } from '../lib/topics'
+import { topics } from '../lib/topics'
 import Frame from '../components/Frame.astro'
 import Head from '../components/Head.astro'
 import Contents from '../components/Contents.astro'
 import Sidebar from '../components/Sidebar.astro'
 import Article from '../components/Article.astro'
-
 import Home from '../components/Home.astro'
-import Blog from '../components/Blog.astro'
 
 export function getStaticPaths() {
   return pages.map(props => ({ params: { slug: route(props.lang, props.topic) || undefined }, props }))
@@ -18,28 +16,27 @@ export function getStaticPaths() {
 
 interface Props { lang: Locale; topic: string }
 const { lang, topic } = Astro.props
-const sheet = topic && topic !== 'blog' ? loadSheet(lang, topic) : undefined
+const sheet = topic ? loadSheet(lang, topic) : undefined
 const t = translations(lang)
 const entries = [{ name: t.sidebar.all, slug: '' }, ...topics]
 const index = entries.findIndex(item => item.slug === topic)
-const label = sheet && topic.startsWith('blog/') ? sheet.heading : topicName(lang, entries[index])
+const label = topicName(lang, entries[index])
 const neighbors = [entries[index - 1], entries[index + 1]]
 const toc = sheet?.toc ?? []
-const meta = sheet?.meta ?? (topic === 'blog' ? t.blog : { ...t.home, title: t.home.metaTitle })
+const meta = sheet?.meta ?? { ...t.home, title: t.home.metaTitle }
 ---
 <Frame {lang} {topic}>
   <Head slot="head" {lang} {topic} {label} heading={sheet?.heading} {meta} />
   <div class:list={['site-width', sheet && 'sheet-layout']}>
     {sheet && <aside class="side-panel topic-panel"><Sidebar {lang} {topic} /></aside>}
     <main id="content" tabindex="-1">
-      {sheet ? <Article {lang} {topic} {label} {sheet} {toc} />
-        : topic === 'blog' ? <Blog {lang} /> : <Home {lang} />}
+      {sheet ? <Article {lang} {label} {sheet} {toc} /> : <Home {lang} />}
       {sheet && <div class="mt-8 grid grid-cols-1 gap-4 border-t border-line pt-6 sm:grid-cols-2">
         {neighbors.map((item, i) => item ?
           <a rel={i ? 'next' : 'prev'} href={href(lang, item.slug)}
             class:list={['grid rounded-2xl border border-line bg-surface p-5 transition hover:border-accent', i && 'text-end']}>
             <span class="text-sm text-muted">{i ? t.common.nextPage : t.common.previousPage}</span>
-            <span class="font-semibold text-accent">{item.slug.startsWith('blog/') ? readPage(lang, item.slug).heading : topicName(lang, item)}</span>
+            <span class="font-semibold text-accent">{topicName(lang, item)}</span>
           </a> : <div />)}
       </div>}
     </main>

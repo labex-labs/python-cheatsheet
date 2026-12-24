@@ -85,3 +85,22 @@ it('sends the former domain landing path to the canonical homepage permanently',
   expect(result.status).toBe(301)
   expect(result.headers.get('Location')).toBe('https://labex.io/pythoncheatsheet/?ref=old')
 })
+
+it('redirects retired articles directly to translated chapters, keeping queries before fragments', async () => {
+  const { request, assets } = fixture()
+  for (const suffix of ['', '/', '.html', '/index.html']) {
+    const response = await request('/zh/blog/python-data-types' + suffix + '?src=a%20b&x=1&x=2')
+    expect(response.status).toBe(301)
+    expect(response.headers.get('Location')).toBe(
+      'https://labex.io/pythoncheatsheet/zh/cheatsheet/basics?src=a%20b&x=1&x=2#' + encodeURIComponent('数据类型'))
+  }
+  const old = new Request('https://pythoncheatsheet.org/fr/blog/python-uv-package-manager/')
+  const response = await worker.fetch(old, {} as Env)
+  expect(response.status).toBe(301)
+  expect(response.headers.get('Location')).toBe('https://labex.io/pythoncheatsheet/fr/cheatsheet/virtual-environments#uv')
+  expect(assets).not.toHaveBeenCalled()
+  for (const unknown of ['/blog/missing', '/blog/constructor', '/blog/cover.png', '/it/blog', '/blogroll']) {
+    expect((await request(unknown)).status).toBe(200)
+  }
+  expect(assets).toHaveBeenCalledTimes(5)
+})

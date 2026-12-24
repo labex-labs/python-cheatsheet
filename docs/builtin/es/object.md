@@ -34,7 +34,7 @@ Nota: No tiene atributos que puedas establecer. `o.name = "test"` generaría un 
 ## Enlaces relevantes
 
 - [Cheat Sheet: Fundamentos de OOP](/cheatsheet/oop-basics)
-- [Blog: Tipos de Datos de Python](/blog/python-data-types)
+- [Tipos de Datos](/cheatsheet/basics#tipos-de-datos)
 - [isinstance()](/builtin/isinstance)
 - [issubclass()](/builtin/issubclass)
 - [dir()](/builtin/dir)

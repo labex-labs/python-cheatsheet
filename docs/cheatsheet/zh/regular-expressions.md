@@ -613,5 +613,5 @@ phone_regex = re.compile(r'''(
 
 - [字符串操作](/cheatsheet/manipulating-strings)
 - [字符串格式化](/cheatsheet/string-formatting)
-- [Python 数据类型博客文章](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [compile()](/builtin/compile)

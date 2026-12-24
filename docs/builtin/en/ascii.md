@@ -39,7 +39,7 @@ ascii(['A', 'ë'])
 ## Relevant links
 
 - [Cheat Sheet: Manipulating Strings](/cheatsheet/manipulating-strings)
-- [Blog: Python Data Types](/blog/python-data-types)
+- [Data Types](/cheatsheet/basics#data-types)
 - [repr()](/builtin/repr)
 - [str()](/builtin/str)
 - [bytes()](/builtin/bytes)

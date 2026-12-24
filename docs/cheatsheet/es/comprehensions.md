@@ -12,7 +12,32 @@ Las Comprensiones de Listas son un tipo especial de sintaxis que nos permite cre
 >
 > Las comprensiones de listas proporcionan una forma concisa de crear listas. [...] o para crear una subsecuencia de aquellos elementos que satisfacen una cierta condición.
 
-Lea [Comprensiones de Python: Una introducción paso a paso](/blog/python-comprehensions-step-by-step) para una introducción más profunda.
+## De un bucle a una lista por comprensión
+
+Lee las cláusulas `for` en el orden de los bucles. Filtra cada fila antes de convertirla. El `if` final descarta elementos y el `if ... else` inicial elige un valor.
+
+```python
+rows = [[1, -2], [0, 3]]
+squares = []
+for row in rows:
+    for n in row:
+        if n > 0:
+            squares.append(n ** 2)
+
+squares = [
+    n ** 2
+    for row in rows
+    for n in row
+    if n > 0
+]
+print(squares)  # [1, 9]
+```
+
+Para sumar, pasa un generador a `sum` y evita crear una lista intermedia.
+
+```python
+sum(n ** 2 for row in rows for n in row if n > 0)  # 10
+```
 
 ## Comprensión de listas
 
@@ -185,9 +210,7 @@ c = {'name': 'Pooka', 'age': 5}
 
 ## Enlaces relevantes
 
-- [Comprensiones de Python: Una introducción paso a paso](/blog/python-comprehensions-step-by-step)
 - [Listas y Tuplas de Python](/cheatsheet/lists-and-tuples)
 - [Conjuntos de Python](/cheatsheet/sets)
 - [Diccionarios de Python](/cheatsheet/dictionaries)
-- [Conjuntos de Python: Qué, Por qué y Cómo](/blog/python-sets-what-why-how)
-- [Publicación del Blog sobre Tipos de Datos de Python](/blog/python-data-types)
+- [Tipos de Datos](/cheatsheet/basics#tipos-de-datos)

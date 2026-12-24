@@ -6,18 +6,6 @@ labUrl: 'https://labex.io/zh/labs/python-python-setup-py-633666?course=python-ch
 
 # Python 打包
 
-> **一个“有争议的”观点**
->
-> 使用 `setup.py` 来打包和分发你的 Python 包有时会非常具有挑战性。像 [Poetry](https://python-poetry.org/) 和 [UV](https://docs.astral.sh/uv/) 这样的现代工具不仅使打包**容易得多**，而且还能以非常方便的方式帮助你管理依赖项。UV 特别值得注意，因为它比传统工具快 10-100 倍。
-
-如果你想了解更多关于 Poetry 的信息，可以阅读以下文章：
-
-- [使用 Poetry 和 VSCode 的 Python 项目。第 1 部分](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [使用 Poetry 和 VSCode 的 Python 项目。第 2 部分](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [使用 Poetry 和 VSCode 的 Python 项目。第 3 部分](/blog/python-projects-with-poetry-and-vscode-part-3)
-
-有关闪电般快速的 Python 包管理器 UV 的全面指南，请阅读：[UV：闪电般的 Python 包管理器](/blog/python-uv-package-manager)。
-
 ## 简介
 
 Python 打包是准备你的 Python 项目以供分发和安装的过程。主要有两种方法：传统的 `setup.py` 方法和现代的 `pyproject.toml` 方法（定义在 PEP-517、PEP-518 和 PEP-660 中）。
@@ -137,12 +125,18 @@ pip install -e .
 
 访问[官方文档](http://docs.python.org/3.11/install/index.html)了解更多信息。
 
+## Poetry
+
+在 [Poetry 项目](/cheatsheet/virtual-environments#poetry) 中检查元数据，构建源码包和 wheel 包。发布前检查 `dist/` 下的两个文件。最后一条命令只模拟发布，不会上传文件。
+
+```bash
+poetry check
+poetry build
+poetry publish --dry-run
+```
+
 ## 相关链接
 
 - [虚拟环境](/cheatsheet/virtual-environments)
 - [文件和目录路径](/cheatsheet/file-directory-path)
-- [UV：闪电般的 Python 包管理器](/blog/python-uv-package-manager)
-- [使用 Poetry 和 VSCode 的 Python 项目。第 1 部分](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [使用 Poetry 和 VSCode 的 Python 项目。第 2 部分](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [使用 Poetry 和 VSCode 的 Python 项目。第 3 部分](/blog/python-projects-with-poetry-and-vscode-part-3)
 - [import()](/builtin/import)

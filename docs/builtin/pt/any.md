@@ -36,7 +36,7 @@ False
 
 - [Cheat Sheet: Fluxo de Controle](/cheatsheet/control-flow)
 - [Cheat Sheet: Compreensões](/cheatsheet/comprehensions)
-- [Blog: Tipos de Dados Python](/blog/python-data-types)
+- [Tipos de Dados](/cheatsheet/basics#tipos-de-dados)
 - [all()](/builtin/all)
 - [bool()](/builtin/bool)
 - [list()](/builtin/list)

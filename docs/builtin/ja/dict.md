@@ -65,7 +65,7 @@ type(a)
 
 - [`iter()`](/builtin/iter)
 - [辞書 (Dictionaries)](/cheatsheet/dictionaries)
-- [Python データ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [`len()`](/builtin/len)
 - [`list()`](/builtin/list)
 - [`tuple()`](/builtin/tuple)

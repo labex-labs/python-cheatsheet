@@ -386,11 +386,9 @@ Beim Zusammenführen von Dictionaries mit dem Entpackungsoperator `**` überschr
 
 ## Relevante Links
 
-- [Python Datentypen Blogbeitrag](/blog/python-data-types)
-- [Python \*args und \*\*kwargs leicht gemacht](/blog/python-easy-args-kwargs)
+- [Datentypen](/cheatsheet/basics#datentypen)
 - [Comprehensions](/cheatsheet/comprehensions)
 - [Args und Kwargs](/cheatsheet/args-and-kwargs)
-- [Python Comprehensions Schritt für Schritt](/blog/python-comprehensions-step-by-step)
 - [dict()](/builtin/dict)
 - [len()](/builtin/len)
 - [iter()](/builtin/iter)

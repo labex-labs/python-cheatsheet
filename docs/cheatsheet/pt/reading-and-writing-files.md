@@ -119,6 +119,6 @@ O modo `'w'` abre o arquivo para escrita e sobrescreve qualquer conteúdo existe
 
 - [Caminhos de Arquivos e Diretórios](/cheatsheet/file-directory-path)
 - [JSON e YAML](/cheatsheet/json-yaml)
-- [10 Operações Essenciais do Sistema de Arquivos que Todo Desenvolvedor Deve Conhecer](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [print()](/builtin/print)

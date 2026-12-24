@@ -34,7 +34,7 @@ print(complex("2+3j"))
 
 ## Relevant links
 
-- [ブログ：Python データ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [int()](/builtin/int)
 - [float()](/builtin/float)
 - [abs()](/builtin/abs)

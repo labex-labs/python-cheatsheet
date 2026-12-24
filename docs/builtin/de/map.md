@@ -86,7 +86,6 @@ Beachten Sie, dass die Länge der resultierenden Liste gleich der Länge von lis
 
 - [Spickzettel: Funktionen (einschließlich Lambdas)](/cheatsheet/functions)
 - [Spickzettel: Comprehensions](/cheatsheet/comprehensions)
-- [Blog: Python Comprehensions Schritt für Schritt](/blog/python-comprehensions-step-by-step)
 - [Modul: itertools](/modules/itertools-module)
 - [filter()](/builtin/filter)
 - [zip()](/builtin/zip)

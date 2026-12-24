@@ -4,8 +4,7 @@
     "categories": {
       "cheatsheet": "Aide-mémoire",
       "modules": "Bibliothèque standard",
-      "builtin": "Fonctions intégrées",
-      "blog": "Blog"
+      "builtin": "Fonctions intégrées"
     }
   },
   "navbar": {
@@ -98,7 +97,6 @@
     "challenges": "Défis",
     "pythonLab": "Python en ligne",
     "gitLab": "Git en ligne",
-    "blog": "Blog",
     "teams": "Équipes",
     "pricing": "Tarifs",
     "terminal": "Terminal Linux en ligne",
@@ -138,15 +136,6 @@
     "copyLink": "Copier le lien",
     "print": "Imprimer",
     "output": "Résultat"
-  },
-  "blog": {
-    "previous": "Précédent",
-    "newerPosts": "Publications plus récentes",
-    "next": "Suivant",
-    "olderPosts": "Publications plus anciennes",
-    "readArticle": "Lire l'article",
-    "title": "Blog - Aide-mémoire Python",
-    "description": "Ces articles offrent un aperçu plus approfondi du contenu de l'Aide-mémoire Python."
   },
   "navigation": {
     "basics": "Bases",

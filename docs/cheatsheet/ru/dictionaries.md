@@ -386,11 +386,9 @@ dict_c
 
 ## Связанные ссылки
 
-- [Блог-пост о типах данных Python](/blog/python-data-types)
-- [Python \*args и \*\*kwargs: Простое объяснение](/blog/python-easy-args-kwargs)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [Генераторы (Comprehensions)](/cheatsheet/comprehensions)
 - [Args и Kwargs](/cheatsheet/args-and-kwargs)
-- [Генераторы Python по шагам](/blog/python-comprehensions-step-by-step)
 - [dict()](/builtin/dict)
 - [len()](/builtin/len)
 - [iter()](/builtin/iter)

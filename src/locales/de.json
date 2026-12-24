@@ -4,8 +4,7 @@
     "categories": {
       "cheatsheet": "Spickzettel",
       "modules": "Standardbibliothek",
-      "builtin": "Integrierte Funktionen",
-      "blog": "Blog"
+      "builtin": "Integrierte Funktionen"
     }
   },
   "navbar": {
@@ -98,7 +97,6 @@
     "challenges": "Challenges",
     "pythonLab": "Python online",
     "gitLab": "Git online",
-    "blog": "Blog",
     "teams": "Teams",
     "pricing": "Preise",
     "terminal": "Online-Linux-Terminal",
@@ -138,15 +136,6 @@
     "copyLink": "Link kopieren",
     "print": "Drucken",
     "output": "Ausgabe"
-  },
-  "blog": {
-    "previous": "Vorherige",
-    "newerPosts": "Neuere Beiträge",
-    "next": "Nächste",
-    "olderPosts": "Ältere Beiträge",
-    "readArticle": "Artikel lesen",
-    "title": "Blog - Python Spickzettel",
-    "description": "Diese Artikel bieten einen tieferen Einblick in die Inhalte des Python-Spickzettels."
   },
   "navigation": {
     "basics": "Grundlagen",

@@ -38,7 +38,7 @@ print(bin(1000))
 
 ## Liens pertinents
 
-- [Blog : Types de données Python](/blog/python-data-types)
+- [Types de Données](/cheatsheet/basics#types-de-donnees)
 - [Cheat Sheet : Formatage de chaînes](/cheatsheet/string-formatting)
 - [int()](/builtin/int)
 - [hex()](/builtin/hex)

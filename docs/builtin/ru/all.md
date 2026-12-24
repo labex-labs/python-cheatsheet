@@ -40,7 +40,7 @@ True
 
 - [Шпаргалка: Управление потоком](/cheatsheet/control-flow)
 - [Шпаргалка: Генераторы (Comprehensions)](/cheatsheet/comprehensions)
-- [Блог: Типы данных Python](/blog/python-data-types)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [any()](/builtin/any)
 - [bool()](/builtin/bool)
 - [list()](/builtin/list)

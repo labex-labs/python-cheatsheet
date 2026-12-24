@@ -41,7 +41,7 @@ print(sum(numbers, 10))  # 10 + 1 + 2 + 3
 
 - [치트시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
 - [치트시트: 컴프리헨션](/cheatsheet/comprehensions)
-- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [모듈: itertools](/modules/itertools-module)
 - [len()](/builtin/len)
 - [min()](/builtin/min)

@@ -386,11 +386,9 @@ dict_c
 
 ## 関連リンク
 
-- [Python データ型ブログ記事](/blog/python-data-types)
-- [Python \*args と \*\*kwargs の簡単な使い方](/blog/python-easy-args-kwargs)
+- [データ型](/cheatsheet/basics#データ型)
 - [内包表記](/cheatsheet/comprehensions)
 - [Args と Kwargs](/cheatsheet/args-and-kwargs)
-- [Python 内包表記 ステップバイステップ](/blog/python-comprehensions-step-by-step)
 - [dict()](/builtin/dict)
 - [len()](/builtin/len)
 - [iter()](/builtin/iter)

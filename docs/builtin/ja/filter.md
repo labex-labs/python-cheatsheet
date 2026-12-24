@@ -47,7 +47,6 @@ print(even_numbers)
 
 - [map()](/builtin/map): イテラブルのすべての項目に関数を適用し、結果のイテレータを返します。
 - [iter()](/builtin/iter): イテレータオブジェクトを返します。
-- [List Comprehensions](/blog/python-comprehensions-step-by-step): リストを作成するための簡潔な方法であり、`filter()` の代替としてよく使用されます。
 - [Comprehensions](/cheatsheet/comprehensions)
 - [Functions](/cheatsheet/functions)
 - [reduce()](/modules/functools-module#reduce)

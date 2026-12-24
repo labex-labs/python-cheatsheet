@@ -24,7 +24,6 @@ export function topicName(lang: Locale, item: { slug: string; name: string }) {
   const t = translations(lang)
   const [group, key] = item.slug.split('/')
   if (group === 'cheatsheet') return t.navigation[key as keyof typeof t.navigation] ?? item.name
-  if (group === 'blog') return t.sidebar.categories.blog
   if (group === 'contributing') return t.home.contribute
   if (group === 'changelog') return t.home.changelog
   return item.name

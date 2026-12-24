@@ -66,7 +66,7 @@ True
 ## Relevant links
 
 - [Шпаргалка: Управление потоком](/cheatsheet/control-flow)
-- [Блог: Типы данных Python](/blog/python-data-types)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [all()](/builtin/all)
 - [any()](/builtin/any)
 - [int()](/builtin/int)

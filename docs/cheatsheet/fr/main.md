@@ -66,5 +66,5 @@ L'idiome `if __name__ == "__main__":` permet à un fichier Python d'agir à la f
 
 - [Fonctions](/cheatsheet/functions)
 - [Packaging](/cheatsheet/packaging)
-- [Projets Python avec Poetry et VSCode. Partie 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Poetry](/cheatsheet/virtual-environments#poetry)
 - [import()](/builtin/import)

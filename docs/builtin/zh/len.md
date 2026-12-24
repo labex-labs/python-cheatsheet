@@ -56,7 +56,7 @@ the list is not empty!
 - [备忘单：列表和元组](/cheatsheet/lists-and-tuples)
 - [备忘单：字典](/cheatsheet/dictionaries)
 - [备忘单：集合](/cheatsheet/sets)
-- [博客：Python 数据类型](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [list()](/builtin/list)
 - [tuple()](/builtin/tuple)
 - [dict()](/builtin/dict)

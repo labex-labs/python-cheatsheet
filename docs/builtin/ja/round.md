@@ -40,7 +40,7 @@ print(round(3.5))
 
 ## Relevant links
 
-- [ブログ：Python データ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [チートシート：文字列のフォーマット](/cheatsheet/string-formatting)
 - [format()](/builtin/format)
 - [abs()](/builtin/abs)

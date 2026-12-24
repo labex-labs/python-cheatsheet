@@ -66,7 +66,7 @@ True
 ## 関連リンク
 
 - [チートシート：制御フロー](/cheatsheet/control-flow)
-- [ブログ：Python データ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [all()](/builtin/all)
 - [any()](/builtin/any)
 - [int()](/builtin/int)

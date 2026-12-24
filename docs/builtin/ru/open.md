@@ -45,6 +45,5 @@ My second line
 - [Шпаргалка: Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
 - [Шпаргалка: Путь к файлу и каталогу](/cheatsheet/file-directory-path)
 - [Шпаргалка: Менеджеры контекста (оператор with)](/cheatsheet/context-manager)
-- [Блог: Основы Pathlib](/blog/python-pathlib-essentials)
 - [Модуль: os](/modules/os-module)
 - [Модуль: pathlib](/modules/pathlib-module)

@@ -47,7 +47,6 @@ print(even_numbers)
 
 - [map()](/builtin/map): iterable 의 모든 항목에 함수를 적용하고 결과의 이터레이터를 반환합니다.
 - [iter()](/builtin/iter): 이터레이터 객체를 반환합니다.
-- [List Comprehensions](/blog/python-comprehensions-step-by-step): 리스트를 생성하는 간결한 방법으로, 종종 `filter()`의 대안으로 사용됩니다.
 - [Comprehensions](/cheatsheet/comprehensions)
 - [Functions](/cheatsheet/functions)
 - [reduce()](/modules/functools-module#reduce)

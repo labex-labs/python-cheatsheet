@@ -113,7 +113,7 @@ class WithoutExplicitTypes:
 
 - [Noções Básicas de OOP](/cheatsheet/oop-basics)
 - [Decoradores](/cheatsheet/decorators)
-- [Post do Blog Tipos de Dados Python](/blog/python-data-types)
+- [Tipos de Dados](/cheatsheet/basics#tipos-de-dados)
 - [object()](/builtin/object)
 - [repr()](/builtin/repr)
 - [type()](/builtin/type)

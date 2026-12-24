@@ -41,7 +41,7 @@ print(sum(numbers, 10))  # 10 + 1 + 2 + 3
 
 - [Cheat Sheet: Listas e Tuplas](/cheatsheet/lists-and-tuples)
 - [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
-- [Blog: Tipos de Dados do Python](/blog/python-data-types)
+- [Tipos de Dados](/cheatsheet/basics#tipos-de-dados)
 - [Módulo: itertools](/modules/itertools-module)
 - [len()](/builtin/len)
 - [min()](/builtin/min)

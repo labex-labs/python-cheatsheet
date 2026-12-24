@@ -119,6 +119,6 @@ Bacon is not a vegetable.
 
 - [파일 및 디렉터리 경로](/cheatsheet/file-directory-path)
 - [JSON 및 YAML](/cheatsheet/json-yaml)
-- [모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [print()](/builtin/print)

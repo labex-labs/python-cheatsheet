@@ -108,6 +108,6 @@ La bibliothèque anyconfig abstrait le format de fichier de configuration sous-j
 - [Lecture et Écriture de Fichiers](/cheatsheet/reading-and-writing-files)
 - [Dictionnaires Python](/cheatsheet/dictionaries)
 - [Le Module json](/modules/json-module)
-- [10 Opérations Essentielles sur le Système de Fichiers que Tout Développeur Devrait Connaître](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [dict()](/builtin/dict)

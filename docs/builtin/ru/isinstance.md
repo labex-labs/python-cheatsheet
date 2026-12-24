@@ -55,5 +55,5 @@ False
 - [`issubclass()`](/builtin/issubclass)
 - [`type()`](/builtin/type)
 - [Основы ООП](/cheatsheet/oop-basics)
-- [Типы данных Python](/blog/python-data-types)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [`callable()`](/builtin/callable)

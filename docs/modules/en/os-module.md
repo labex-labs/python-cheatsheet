@@ -341,7 +341,6 @@ FILE INSIDE /tmp/delicious/walnut/waffles: butter.txt
 
 - [Cheat Sheet: File & Directory Path](/cheatsheet/file-directory-path)
 - [Cheat Sheet: Reading and Writing Files](/cheatsheet/reading-and-writing-files)
-- [Blog: Pathlib Essentials](/blog/python-pathlib-essentials)
 - [Module: pathlib](/modules/pathlib-module)
 - [open()](/builtin/open)
 - [str()](/builtin/str)

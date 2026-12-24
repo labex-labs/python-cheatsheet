@@ -13,6 +13,21 @@ import threading
 
 线程适合等待 I/O，例如网络请求或文件操作。但它们通常不是加速 CPU 密集型 Python 代码的最佳方式。
 
+## CPython 3.14 & GIL
+
+CPython 3.14 默认仍启用 GIL。从 3.13 起，可以分别检查构建版本是否支持自由线程，以及当前进程是否启用了 GIL。加载原生扩展可能会重新启用 GIL。
+
+```python
+import sys
+import sysconfig
+
+free_threaded = sysconfig.get_config_var("Py_GIL_DISABLED") == 1
+print("Free-threaded build:", free_threaded)
+print("GIL enabled:", sys._is_gil_enabled())
+```
+
+即使使用自由线程版本，也要用锁保护需要一起完成的共享状态更新。 [CPython](https://docs.python.org/3/howto/free-threading-python.html)
+
 ## 启动线程
 
 ```python

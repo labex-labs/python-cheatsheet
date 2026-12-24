@@ -699,8 +699,7 @@ Las listas son mutables, lo que significa que puedes modificarlas después de la
 
 ## Enlaces relevantes
 
-- [Tipos de Datos de Python: Una Guía Visual para Principiantes](/blog/python-data-types)
-- [Comprensiones de Python Paso a Paso](/blog/python-comprehensions-step-by-step)
+- [Tipos de Datos](/cheatsheet/basics#tipos-de-datos)
 - [Comprensiones de Python](/cheatsheet/comprehensions)
 - [El Módulo itertools](/modules/itertools-module)
 - [list()](/builtin/list)

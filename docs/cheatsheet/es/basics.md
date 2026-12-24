@@ -206,7 +206,7 @@ El _Operador Walrus_, u **Operador de Expresión de Asignación**, fue introduci
 
 ## Tipos de Datos
 
-Comprender los tipos de datos es uno de los conceptos básicos más importantes de Python. Python tiene nueve tipos de datos integrados principales que cubren casi todo lo que necesitarás:
+La tabla agrupa los tipos integrados más comunes según los datos que almacenan.
 
 | Tipo de Dato                                               | Ejemplos                                 | Descripción                                  |
 | ---------------------------------------------------------- | ---------------------------------------- | -------------------------------------------- |
@@ -250,7 +250,16 @@ coordinates = (10, 20)     # tuple
 unique_ids = {1, 2, 3}     # set
 ```
 
-Para una guía completa con ejemplos visuales y explicaciones detalladas sobre cuándo usar cada tipo, consulte: [Tipos de Datos en Python: Una Guía Visual para Principiantes](/blog/python-data-types).
+### Elegir una clave de diccionario
+
+Las claves de un diccionario y los elementos de un conjunto deben ser hashables. Una tupla sirve si todos sus elementos lo son. Usa `frozenset` si el orden es irrelevante.
+
+```python
+scores = {("Ada", 1): 98}
+scores["Ada", 1]  # 98
+edges = {frozenset({"A", "B"}): 7}
+edges[frozenset({"B", "A"})]  # 7
+```
 
 ## Concatenación y Replicación
 
@@ -574,8 +583,7 @@ La función `int()` convierte una cadena a un entero. Por lo tanto, `int('42')` 
 
 ## Enlaces Relevantes
 
-- [Tipos de Datos en Python: Una Guía Visual para Principiantes](/blog/python-data-types)
-- [Comprensiones de Python Paso a Paso](/blog/python-comprehensions-step-by-step)
+- [Comprensiones](/cheatsheet/comprehensions)
 - [Flujo de Control](/cheatsheet/control-flow)
 - [Funciones](/cheatsheet/functions)
 - [Listas y Tuplas](/cheatsheet/lists-and-tuples)

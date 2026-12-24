@@ -147,83 +147,24 @@ workon HelloWorld
 
 ## Poetry
 
-> **[Poetry 웹사이트](https://python-poetry.org/)에서 발췌**
->
-> Poetry 는 Python 에서 종속성 관리 및 패키징을 위한 도구입니다. 프로젝트가 의존하는 라이브러리를 선언할 수 있게 해주며, 이를 관리 (설치/업데이트) 해 줍니다.
-
-1. Poetry 설치
+[Poetry](https://python-poetry.org/docs/)로 프로젝트를 만들고 테스트 도구를 개발 그룹에 추가하세요. `pyproject.toml`과 `poetry.lock`을 커밋하면 팀원이 `poetry install`로 의존성을 설치할 수 있습니다.
 
 ```bash
-pip install --user poetry
+poetry new demo
+cd demo
+poetry add requests
+poetry add --group dev pytest
+poetry run python -c "import requests"
 ```
 
-2. 새 프로젝트 생성
+### VS Code
+
+프로젝트 폴더에서 인터프리터 경로를 확인합니다. VS Code에서 `Python: Select Interpreter`를 실행해 해당 경로를 선택하세요. 테스트를 추가한 후 마지막 명령으로 실행합니다.
 
 ```bash
-poetry new my-project
+poetry env info --executable
+poetry run pytest
 ```
-
-이것은 my-project 디렉토리를 생성합니다:
-
-```plaintext
-my-project
-├── pyproject.toml
-├── README.rst
-├── poetry_demo
-│   └── __init__.py
-└── tests
-    ├── __init__.py
-    └── test_poetry_demo.py
-```
-
-pyproject.toml 파일이 프로젝트와 그 종속성을 조정합니다:
-
-```toml
-[tool.poetry]
-name = "my-project"
-version = "0.1.0"
-description = ""
-authors = ["your name <your@mail.com>"]
-
-[tool.poetry.dependencies]
-python = "*"
-
-[tool.poetry.dev-dependencies]
-pytest = "^3.4"
-```
-
-3. 패키지
-
-프로젝트에 종속성을 추가하려면 tool.poetry.dependencies 섹션에 지정할 수 있습니다:
-
-```toml
-[tool.poetry.dependencies]
-pendulum = "^1.4"
-```
-
-또한, pyproject.toml 파일을 수동으로 수정하는 대신, add 명령을 사용하여 적절한 버전 제약 조건을 자동으로 찾을 수 있습니다.
-
-```bash
-poetry add pendulum
-```
-
-pyproject.toml 에 나열된 종속성을 설치하려면:
-
-```bash
-poetry install
-```
-
-종속성을 제거하려면:
-
-```bash
-poetry remove pendulum
-```
-
-더 많은 정보를 원하시면 [문서](https://poetry.eustace.io/docs/)를 확인하거나 다음을 읽어보십시오:
-
-- [Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 
 ## Pipenv
 
@@ -294,55 +235,36 @@ conda activate HelloWorld
 conda deactivate
 ```
 
-## UV
+## uv
 
-> **[UV 문서](https://docs.astral.sh/uv/)에서 발췌**
->
-> UV 는 매우 빠른 Python 패키지 설치 및 해결 도구로, pip 및 pip-tools 워크플로우를 대체하기 위해 설계되었습니다. UV 는 pip 보다 10~100 배 빠르며 통합된 패키지 관리, 가상 환경 생성 및 Python 버전 관리를 제공합니다.
-
-1. UV 설치
+[uv](https://docs.astral.sh/uv/guides/projects/)는 필요할 때 프로젝트 환경을 만듭니다. `uv add`로 의존성을 추가하고 `uv run`으로 환경 안에서 명령을 실행하세요.
 
 ```bash
-# curl 사용 (Linux/macOS)
-curl -LsSf https://astral.sh/uv/install.sh | sh
-
-# pip 또는 pipx 사용
-pip install uv
-```
-
-2. 가상 환경을 사용하여 새 프로젝트 생성
-
-```bash
-uv init my-project
-cd my-project
-```
-
-3. 종속성 추가
-
-```bash
+uv init demo
+cd demo
 uv add requests
+uv add --dev pytest
+uv run python -c "import requests"
 ```
 
-4. 프로젝트 환경에서 명령어 실행
+`pyproject.toml`과 `uv.lock`을 커밋합니다. 복제 후 `uv sync --locked`로 환경을 복원합니다. 잠금 파일을 갱신해야 하면 오류가 발생합니다.
 
 ```bash
-uv run python script.py
+uv sync --locked
+uv run --locked python -V
 ```
 
-5. 가상 환경 수동 활성화 (선택 사항)
+### uv run --script
+
+단독 스크립트는 파일 자체에 Python 버전과 의존성을 기록할 수 있습니다. 빈 폴더에서 다음 명령을 실행하세요.
 
 ```bash
-source .venv/bin/activate  # Linux/macOS
-.venv\Scripts\activate     # Windows
+uv init --script report.py --python 3.12
+uv add --script report.py requests
+uv run --script report.py
 ```
-
-UV 는 탁월한 속도와 편의성으로 가상 환경, Python 버전 및 종속성을 자동으로 관리합니다.
 
 ## 관련 링크
 
 - [패키징](/cheatsheet/packaging)
-- [Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 3](/blog/python-projects-with-poetry-and-vscode-part-3)
-- [UV: 번개처럼 빠른 Python 패키지 관리자](/blog/python-uv-package-manager)
 - [import()](/builtin/import)

@@ -31,7 +31,7 @@ float(10)
 
 - [int()](/builtin/int/)
 - [complex()](/builtin/complex/)
-- [Типы данных Python](/blog/python-data-types/)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [str()](/builtin/str)
 - [round()](/builtin/round)
 - [Форматирование строк](/cheatsheet/string-formatting)

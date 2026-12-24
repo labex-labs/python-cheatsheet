@@ -6,18 +6,6 @@ labUrl: https://labex.io/labs/python-python-setup-py-633666?course=python-cheats
 
 # Python Packaging
 
-> **A 'controversial' opinion**
->
-> Using `setup.py` to pack and distribute your python packages can be quite challenging every so often. Modern tools like [Poetry](https://python-poetry.org/) and [UV](https://docs.astral.sh/uv/) make not only the packaging a **lot easier**, but also help you to manage your dependencies in a very convenient way. UV is particularly notable for being 10-100x faster than traditional tools.
-
-If you want more information about Poetry you can read the following articles:
-
-- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
-
-For a comprehensive guide to UV, the lightning-fast Python package manager, read: [UV: The Lightning-Fast Python Package Manager](/blog/python-uv-package-manager).
-
 ## Introduction
 
 Python packaging is the process of preparing your Python project for distribution and installation. There are two main approaches: the traditional `setup.py` method and the modern `pyproject.toml` approach (defined in PEP-517, PEP-518, and PEP-660).
@@ -137,12 +125,18 @@ The `pyproject.toml` approach is declarative (all metadata in one place), safer 
 
 Find more information visit the [official documentation](http://docs.python.org/3.11/install/index.html).
 
+## Poetry
+
+In a [Poetry project](/cheatsheet/virtual-environments#poetry), check the metadata and build the source distribution and wheel. Inspect both files in `dist/` before publishing. The dry run skips the upload.
+
+```bash
+poetry check
+poetry build
+poetry publish --dry-run
+```
+
 ## Relevant links
 
 - [Virtual Environments](/cheatsheet/virtual-environments)
 - [File and directory Paths](/cheatsheet/file-directory-path)
-- [UV: The Lightning-Fast Python Package Manager](/blog/python-uv-package-manager)
-- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 - [import()](/builtin/import)

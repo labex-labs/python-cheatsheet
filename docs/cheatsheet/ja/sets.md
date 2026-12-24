@@ -12,8 +12,6 @@ Python には、データを整理するためのいくつかの組み込みデ�
 >
 > セットは、重複する要素のない順序付けられていないコレクションです。基本的な用途には、メンバーシップのテストや重複エントリの削除があります。
 
-より詳細な参照については、[Python Sets: What, Why and How](/blog/python-sets-what-why-how) をお読みください。
-
 ## セットの初期化
 
 セットを作成するには、波括弧 `{}` を使用する方法と、組み込み関数 `set()` を使用する方法の 2 つがあります。
@@ -247,9 +245,22 @@ s1.symmetric_difference(s2)  # または 's1 ^ s2' - {1, 4} を返します
 `symmetric_difference()` メソッドは、いずれかのセットには存在するが、両方のセットには存在しない要素を含むセットを返します。
 :::
 
+## 要素の有無を繰り返し調べる
+
+検索用の集合を一度だけ作ります。元のリストを絞り込むと順序と重複が保たれます。
+
+```python
+allowed = {"red", "blue"}
+colors = ["red", "green", "blue", "red"]
+print([c for c in colors if c in allowed])
+```
+
+```output
+['red', 'blue', 'red']
+```
+
 ## 関連リンク
 
-- [Python データ型ブログ投稿](/blog/python-data-types)
-- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
+- [データ型](/cheatsheet/basics#データ型)
 - [Python Dictionaries](/cheatsheet/dictionaries)
 - [Python Lists and Tuples](/cheatsheet/lists-and-tuples)

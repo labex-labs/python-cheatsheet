@@ -66,7 +66,7 @@ True
 ## Liens pertinents
 
 - [Cheat Sheet : Flux de contrôle](/cheatsheet/control-flow)
-- [Blog : Types de données Python](/blog/python-data-types)
+- [Types de Données](/cheatsheet/basics#types-de-donnees)
 - [all()](/builtin/all)
 - [any()](/builtin/any)
 - [int()](/builtin/int)

@@ -613,5 +613,5 @@ La bandera `re.VERBOSE` le permite agregar espacios en blanco y comentarios a su
 
 - [Manipulación de Cadenas](/cheatsheet/manipulating-strings)
 - [Formato de Cadenas](/cheatsheet/string-formatting)
-- [Publicación del Blog sobre Tipos de Datos de Python](/blog/python-data-types)
+- [Tipos de Datos](/cheatsheet/basics#tipos-de-datos)
 - [compile()](/builtin/compile)

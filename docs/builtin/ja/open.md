@@ -45,6 +45,5 @@ My second line
 - [チートシート：ファイルの読み書き](/cheatsheet/reading-and-writing-files)
 - [チートシート：ファイルとディレクトリのパス](/cheatsheet/file-directory-path)
 - [チートシート：コンテキストマネージャ (with ステートメント)](/cheatsheet/context-manager)
-- [ブログ：Pathlib のエッセンス](/blog/python-pathlib-essentials)
 - [モジュール：os](/modules/os-module)
 - [モジュール：pathlib](/modules/pathlib-module)

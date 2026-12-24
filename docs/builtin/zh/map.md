@@ -86,7 +86,6 @@ print(result)
 
 - [备忘单：函数（包括 Lambdas）](/cheatsheet/functions)
 - [备忘单：推导式](/cheatsheet/comprehensions)
-- [博客：Python 推导式分步指南](/blog/python-comprehensions-step-by-step)
 - [模块：itertools](/modules/itertools-module)
 - [filter()](/builtin/filter)
 - [zip()](/builtin/zip)

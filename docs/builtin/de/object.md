@@ -34,7 +34,7 @@ Hinweis: Es hat keine Attribute, die Sie setzen können. `o.name = "test"` würd
 ## Relevante Links
 
 - [Cheat Sheet: OOP Grundlagen](/cheatsheet/oop-basics)
-- [Blog: Python Datentypen](/blog/python-data-types)
+- [Datentypen](/cheatsheet/basics#datentypen)
 - [isinstance()](/builtin/isinstance)
 - [issubclass()](/builtin/issubclass)
 - [dir()](/builtin/dir)

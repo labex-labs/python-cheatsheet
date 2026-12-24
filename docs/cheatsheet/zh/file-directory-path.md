@@ -6,8 +6,6 @@ labUrl: 'https://labex.io/zh/labs/python-python-file-and-directory-path-manipula
 
 # 处理文件和目录路径
 
-有关实用文件系统操作的深入探讨，请参阅我们的博客文章：[每位开发者都应知道的 10 个基本文件系统操作](/blog/python-pathlib-essentials)。
-
 Python 中有两个主要模块处理路径操作。
 一个是 [os.path](/modules/os-module) 模块，另一个是 [pathlib](/modules/pathlib-module) 模块。
 
@@ -532,5 +530,5 @@ for i in p.rglob('*'):
 ## 相关链接
 
 - [读取和写入文件](/cheatsheet/reading-and-writing-files)
-- [每位开发者都应知道的 10 个基本文件系统操作](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

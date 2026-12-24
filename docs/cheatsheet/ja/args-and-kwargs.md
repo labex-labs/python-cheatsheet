@@ -10,8 +10,6 @@ labUrl: 'https://labex.io/ja/labs/python-python-args-and-kwargs-633646?course=py
 >
 > `*args` と `**kwargs` は恐ろしく見えるかもしれませんが、実際には理解するのはそれほど難しくなく、関数に多くの柔軟性を与える力を持っています。
 
-より深く理解するには、記事 [Python \*args と \*\*kwargs を簡単に理解する](/blog/python-easy-args-kwargs) をお読みください。
-
 ## Args と Kwargs
 
 `*args` と `**kwargs` を使用すると、関数を呼び出す際に、未定義の数の引数とキーワード引数を渡すことができます。
@@ -94,11 +92,27 @@ keywords: {'key1': 'arg1', 'key2': 'arg2'} as <class 'dict'>
 `**kwargs` パラメータは、キーワード引数を辞書に収集します。これにより、関数は任意の数のキーワード引数を受け入れることができます。
 :::
 
+## 呼び出し時に引数を展開する
+
+`*` はイテラブルを位置引数に、`**` はマッピングをキーワード引数に展開します。同じ仮引数に二度値を渡すと `TypeError` が発生します。
+
+```python
+def label(name, count, *, unit):
+    return f"{name}: {count} {unit}"
+
+values = ("Tea", 2)
+options = {"unit": "cups"}
+print(label(*values, **options))
+```
+
+```output
+Tea: 2 cups
+```
+
 ## 関連リンク
 
 - [関数](/cheatsheet/functions)
 - [リストとタプル](/cheatsheet/lists-and-tuples)
 - [Python 辞書](/cheatsheet/dictionaries)
-- [Python \*args と \*\*kwargs を簡単に理解する](/blog/python-easy-args-kwargs)
 - [tuple()](/builtin/tuple)
 - [dict()](/builtin/dict)

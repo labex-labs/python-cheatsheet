@@ -12,8 +12,6 @@ Use `set(items)` to remove duplicates or `value in items` to check membership. C
 >
 > A set is an unordered collection with no duplicate elements. Basic uses include membership testing and eliminating duplicate entries.
 
-Read [Python Sets: What, Why and How](/blog/python-sets-what-why-how) for a more in-deep reference.
-
 ## Initializing a set
 
 There are two ways to create sets: using curly braces `{}` and the built-in function `set()`
@@ -247,9 +245,22 @@ What does `symmetric_difference()` return for two sets?
 The `symmetric_difference()` method returns a set containing elements that are in either set, but not in both sets.
 :::
 
+## Repeated membership tests
+
+Build the lookup set once. Filter the original list to keep its order and repeated values.
+
+```python
+allowed = {"red", "blue"}
+colors = ["red", "green", "blue", "red"]
+print([c for c in colors if c in allowed])
+```
+
+```output
+['red', 'blue', 'red']
+```
+
 ## Relevant links
 
-- [Python Data Types Blog Post](/blog/python-data-types)
-- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
+- [Data Types](/cheatsheet/basics#data-types)
 - [Python Dictionaries](/cheatsheet/dictionaries)
 - [Python Lists and Tuples](/cheatsheet/lists-and-tuples)

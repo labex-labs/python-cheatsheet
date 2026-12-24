@@ -437,7 +437,7 @@ datetime.datetime(2022, 7, 13, 21, 59, 41, 100883)
 ## 관련 링크
 
 - [치트시트: 문자열 포맷팅](/cheatsheet/string-formatting)
-- [블로그: Python 데이터 유형](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [str()](/builtin/str)
 - [format()](/builtin/format)
 - [print()](/builtin/print)

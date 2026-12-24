@@ -86,7 +86,6 @@ print(result)
 
 - [치트 시트: 함수 (람다 포함)](/cheatsheet/functions)
 - [치트 시트: 컴프리헨션](/cheatsheet/comprehensions)
-- [블로그: Python 컴프리헨션 단계별 가이드](/blog/python-comprehensions-step-by-step)
 - [모듈: itertools](/modules/itertools-module)
 - [filter()](/builtin/filter)
 - [zip()](/builtin/zip)

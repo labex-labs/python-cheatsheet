@@ -86,7 +86,6 @@ Notice how the length of the resultant list is equal to list1's length?
 
 - [Cheat Sheet: Functions (including Lambdas)](/cheatsheet/functions)
 - [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
-- [Blog: Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
 - [Module: itertools](/modules/itertools-module)
 - [filter()](/builtin/filter)
 - [zip()](/builtin/zip)

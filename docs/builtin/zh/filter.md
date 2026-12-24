@@ -47,7 +47,6 @@ print(even_numbers)
 
 - [map()](/builtin/map): 将函数应用于可迭代对象的每个项，并返回结果的迭代器。
 - [iter()](/builtin/iter): 返回一个迭代器对象。
-- [列表推导式 (List Comprehensions)](/blog/python-comprehensions-step-by-step): 创建列表的简洁方法，通常用作 `filter()` 的替代方案。
 - [推导式 (Comprehensions)](/cheatsheet/comprehensions)
 - [函数 (Functions)](/cheatsheet/functions)
 - [reduce()](/modules/functools-module#reduce)

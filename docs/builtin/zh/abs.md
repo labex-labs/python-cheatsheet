@@ -44,7 +44,7 @@ abs(0o20)  # 八进制
 
 ## 相关链接
 
-- [博客：Python 数据类型](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [pow()](/builtin/pow)
 - [round()](/builtin/round)
 - [int()](/builtin/int)

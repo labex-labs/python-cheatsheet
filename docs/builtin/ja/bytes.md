@@ -41,4 +41,4 @@ b'Hello, World!'
 - [bytearray()](/builtin/bytearray)
 - [memoryview()](/builtin/memoryview)
 - [ファイルの読み書き](/cheatsheet/reading-and-writing-files)
-- [Python データ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)

@@ -13,6 +13,21 @@ import threading
 
 スレッドは、ネットワークリクエストやファイル操作のような I/O 待ちに役立ちます。CPU を多く使う Python コードを速くする方法としては、通常あまり向いていません。
 
+## CPython 3.14 & GIL
+
+CPython 3.14 でも既定では GIL が有効です。3.13 以降ではビルドの設定と実行中のプロセスの状態を個別に確認できます。ネイティブ拡張の読み込みで GIL が再び有効になる場合があります。
+
+```python
+import sys
+import sysconfig
+
+free_threaded = sysconfig.get_config_var("Py_GIL_DISABLED") == 1
+print("Free-threaded build:", free_threaded)
+print("GIL enabled:", sys._is_gil_enabled())
+```
+
+フリースレッドビルドでも、共有状態に対する一連の更新はロックで保護します。 [CPython](https://docs.python.org/3/howto/free-threading-python.html)
+
 ## スレッドを開始する
 
 ```python

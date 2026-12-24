@@ -48,4 +48,4 @@ A função `chr()` pode ser útil ao trabalhar com dados de texto e caracteres, 
 - [ord()](/builtin/ord)
 - [ascii()](/builtin/ascii)
 - [Manipulação de Strings](/cheatsheet/manipulating-strings)
-- [Tipos de Dados do Python](/blog/python-data-types)
+- [Tipos de Dados](/cheatsheet/basics#tipos-de-dados)

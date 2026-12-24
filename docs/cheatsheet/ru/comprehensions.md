@@ -12,7 +12,32 @@ labUrl: 'https://labex.io/ru/labs/python-python-comprehensions-633649?course=pyt
 >
 > Генераторы списков предоставляют краткий способ создания списков. [...] или для создания подпоследовательности тех элементов, которые удовлетворяют определенному условию.
 
-Прочтите [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step) для более подробного введения.
+## От цикла к списковому включению
+
+Читайте части `for` в порядке вложенности циклов. Фильтруйте каждую строку до преобразования. Условие `if` в конце отбирает элементы, а `if ... else` в начале выбирает значение.
+
+```python
+rows = [[1, -2], [0, 3]]
+squares = []
+for row in rows:
+    for n in row:
+        if n > 0:
+            squares.append(n ** 2)
+
+squares = [
+    n ** 2
+    for row in rows
+    for n in row
+    if n > 0
+]
+print(squares)  # [1, 9]
+```
+
+Для подсчёта суммы передайте генератор в `sum`, чтобы не создавать промежуточный список.
+
+```python
+sum(n ** 2 for row in rows for n in row if n > 0)  # 10
+```
 
 ## Генератор списка (List comprehension)
 
@@ -185,9 +210,7 @@ c = {'name': 'Pooka', 'age': 5}
 
 ## Связанные ссылки
 
-- [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step)
 - [Python Lists and Tuples](/cheatsheet/lists-and-tuples)
 - [Python Sets](/cheatsheet/sets)
 - [Python Dictionaries](/cheatsheet/dictionaries)
-- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
-- [Python Data Types Blog Post](/blog/python-data-types)
+- [Типы данных](/cheatsheet/basics#Типы-данных)

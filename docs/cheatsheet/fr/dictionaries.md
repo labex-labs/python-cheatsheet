@@ -386,11 +386,9 @@ Lors de la fusion de dictionnaires avec l'opérateur de dépaquetage `**`, si le
 
 ## Liens pertinents
 
-- [Article de blog sur les types de données Python](/blog/python-data-types)
-- [Les \*args et \*\*kwargs Python expliqués simplement](/blog/python-easy-args-kwargs)
+- [Types de Données](/cheatsheet/basics#types-de-donnees)
 - [Compréhensions](/cheatsheet/comprehensions)
 - [Args et Kwargs](/cheatsheet/args-and-kwargs)
-- [Compréhensions Python étape par étape](/blog/python-comprehensions-step-by-step)
 - [dict()](/builtin/dict)
 - [len()](/builtin/len)
 - [iter()](/builtin/iter)

@@ -274,7 +274,6 @@ Fechamentos lambda permitem que funções lambda capturem e usem variáveis de s
 
 ## Links Relevantes
 
-- [\*args e \*\*kwargs explicados](/blog/python-easy-args-kwargs)
 - [Args e Kwargs](/cheatsheet/args-and-kwargs)
 - [Decorators](/cheatsheet/decorators)
 - [Fluxo de Controle](/cheatsheet/control-flow)

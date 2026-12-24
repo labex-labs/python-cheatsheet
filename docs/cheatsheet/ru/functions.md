@@ -274,7 +274,6 @@ Lambda closures allow lambda functions to capture and use variables from their e
 
 ## Соответствующие ссылки
 
-- [\*args и \*\*kwargs объяснены](/blog/python-easy-args-kwargs)
 - [Args и Kwargs](/cheatsheet/args-and-kwargs)
 - [Декораторы](/cheatsheet/decorators)
 - [Управление потоком](/cheatsheet/control-flow)

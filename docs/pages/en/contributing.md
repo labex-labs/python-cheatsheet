@@ -2,7 +2,7 @@
 title: 'Contributing - Python Cheat Sheet'
 description: The following is a set of guidelines for contributing to the Python cheatsheet. These are mostly guidelines, not rules. Use your best judgment, and feel free to propose changes to this document.
 date: June 09, 2018
-updated: August 03, 2025
+updated: December 24, 2026
 ---
 
 # Contributing
@@ -23,7 +23,7 @@ There are many ways to contribute, from writing code and documentation to submit
 
 - **Reporting Bugs:** If you find a bug, please open an [Issue](https://github.com/labex-labs/python-cheatsheet/issues) and provide as much information as possible.
 - **Suggesting Enhancements:** Have an idea for a new feature or an improvement to an existing one? Open an [Issue](https://github.com/labex-labs/python-cheatsheet/issues) to discuss it.
-- **Writing Content:** You can add new cheatsheet pages, blog posts, or improve existing content.
+- **Writing Content:** You can add new cheatsheet pages, or improve existing content.
 - **Pull Requests:** If you're ready to contribute code or content, we welcome your [Pull Requests](https://github.com/labex-labs/python-cheatsheet/pulls).
 
 ## Getting Started: Setting Up the Project Locally
@@ -98,10 +98,6 @@ Create a Markdown document in `docs/cheatsheet/en/` with a concise title, descri
 #### Adding a New Module Documentation
 
 Place a module in `docs/modules/en/` with the filename `name-module.md`. Use Python examples, separate output fences and a link to the official Python documentation.
-
-#### Adding a New Blog Post
-
-Start in `docs/blog/en/`. Include a publication date, tags and a cover image from `public/blog/` in the frontmatter. Add the same filename in each language.
 
 ### Running Linters and Type Checking
 

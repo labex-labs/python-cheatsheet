@@ -12,7 +12,32 @@ List Comprehensions are a special kind of syntax that let us create lists out of
 >
 > List comprehensions provide a concise way to create lists. [...] or to create a subsequence of those elements that satisfy a certain condition.
 
-Read [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step) for a more in-depth introduction.
+## From a loop to a list comprehension
+
+Read the `for` clauses in loop order. Filter each row before converting it. An `if` after the loop skips items, while `if ... else` before it chooses a value.
+
+```python
+rows = [[1, -2], [0, 3]]
+squares = []
+for row in rows:
+    for n in row:
+        if n > 0:
+            squares.append(n ** 2)
+
+squares = [
+    n ** 2
+    for row in rows
+    for n in row
+    if n > 0
+]
+print(squares)  # [1, 9]
+```
+
+For a sum, pass a generator to `sum` to avoid building the intermediate list.
+
+```python
+sum(n ** 2 for row in rows for n in row if n > 0)  # 10
+```
 
 ## List comprehension
 
@@ -185,9 +210,7 @@ c = {'name': 'Pooka', 'age': 5}
 
 ## Relevant links
 
-- [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step)
 - [Python Lists and Tuples](/cheatsheet/lists-and-tuples)
 - [Python Sets](/cheatsheet/sets)
 - [Python Dictionaries](/cheatsheet/dictionaries)
-- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
-- [Python Data Types Blog Post](/blog/python-data-types)
+- [Data Types](/cheatsheet/basics#data-types)

@@ -11,7 +11,11 @@ export default defineConfig({
       notFoundHandling: '404-page',
       runWorkerFirst: [
         SITE_PATH, API_PATH, `${API_PATH}/*`,
-        ...SUPPORTED_LOCALES.map(lang => `${SITE_PATH}${lang === 'en' ? '' : '/' + lang}/cheatsheet/setup-py*`),
+        ...SUPPORTED_LOCALES.flatMap(lang => {
+          const base = lang === 'en' ? SITE_PATH : `${SITE_PATH}/${lang}`
+          return [`${base}/cheatsheet/setup-py*`, `${base}/blog*`]
+        }),
+        `${SITE_PATH}/en/blog*`,
       ],
     },
     triggers: [

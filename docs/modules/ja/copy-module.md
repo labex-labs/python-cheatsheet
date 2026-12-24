@@ -84,7 +84,7 @@ b
 - [Cheat Sheet: OOP の基本](/cheatsheet/oop-basics)
 - [Cheat Sheet: リストとタプル](/cheatsheet/lists-and-tuples)
 - [Cheat Sheet: 辞書](/cheatsheet/dictionaries)
-- [Blog: Python のデータ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [object()](/builtin/object)
 - [list()](/builtin/list)
 - [dict()](/builtin/dict)

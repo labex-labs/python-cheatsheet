@@ -6,18 +6,6 @@ labUrl: 'https://labex.io/fr/labs/python-python-setup-py-633666?course=python-ch
 
 # Packaging Python
 
-> **Une opinion « controversée »**
->
-> L'utilisation de `setup.py` pour empaqueter et distribuer vos packages Python peut être assez difficile de temps en temps. Les outils modernes comme [Poetry](https://python-poetry.org/) et [UV](https://docs.astral.sh/uv/) rendent non seulement l'empaquetage **beaucoup plus facile**, mais vous aident également à gérer vos dépendances de manière très pratique. UV est particulièrement remarquable pour être 10 à 100 fois plus rapide que les outils traditionnels.
-
-Si vous souhaitez plus d'informations sur Poetry, vous pouvez lire les articles suivants :
-
-- [Projets Python avec Poetry et VSCode. Partie 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Projets Python avec Poetry et VSCode. Partie 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Projets Python avec Poetry et VSCode. Partie 3](/blog/python-projects-with-poetry-and-vscode-part-3)
-
-Pour un guide complet sur UV, le gestionnaire de packages Python ultra-rapide, lisez : [UV : Le gestionnaire de packages Python ultra-rapide](/blog/python-uv-package-manager).
-
 ## Introduction
 
 L'empaquetage Python (Python packaging) est le processus de préparation de votre projet Python pour la distribution et l'installation. Il existe deux approches principales : la méthode traditionnelle `setup.py` et l'approche moderne `pyproject.toml` (définie dans PEP-517, PEP-518 et PEP-660).
@@ -137,12 +125,18 @@ L'approche `pyproject.toml` est déclarative (toutes les métadonnées en un seu
 
 Trouvez plus d'informations en visitant la [documentation officielle](http://docs.python.org/3.11/install/index.html).
 
+## Poetry
+
+Dans un [projet Poetry](/cheatsheet/virtual-environments#poetry), vérifiez les métadonnées et créez la distribution source et le wheel. Vérifiez les deux fichiers dans `dist/`. La simulation ne téléverse rien.
+
+```bash
+poetry check
+poetry build
+poetry publish --dry-run
+```
+
 ## Liens pertinents
 
 - [Environnements Virtuels](/cheatsheet/virtual-environments)
 - [Chemins de fichiers et de répertoires](/cheatsheet/file-directory-path)
-- [UV : Le gestionnaire de packages Python ultra-rapide](/blog/python-uv-package-manager)
-- [Projets Python avec Poetry et VSCode. Partie 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Projets Python avec Poetry et VSCode. Partie 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Projets Python avec Poetry et VSCode. Partie 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 - [import()](/builtin/import)

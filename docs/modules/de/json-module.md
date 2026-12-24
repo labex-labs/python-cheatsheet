@@ -143,7 +143,7 @@ with open("filename.json", "w") as f:
 - [Cheat Sheet: JSON und YAML](/cheatsheet/json-yaml)
 - [Cheat Sheet: Dictionaries](/cheatsheet/dictionaries)
 - [Cheat Sheet: Dateien lesen und schreiben](/cheatsheet/reading-and-writing-files)
-- [Blog: Python-Datentypen](/blog/python-data-types)
+- [Datentypen](/cheatsheet/basics#datentypen)
 - [dict()](/builtin/dict)
 - [str()](/builtin/str)
 - [open()](/builtin/open)

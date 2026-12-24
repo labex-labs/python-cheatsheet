@@ -44,7 +44,7 @@ abs(0o20)  # 8 진수
 
 ## 관련 링크
 
-- [블로그: Python 데이터 유형](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [pow()](/builtin/pow)
 - [round()](/builtin/round)
 - [int()](/builtin/int)

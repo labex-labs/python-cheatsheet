@@ -41,7 +41,7 @@ print(sum(numbers, 10))  # 10 + 1 + 2 + 3
 
 - [速查表：列表和元组](/cheatsheet/lists-and-tuples)
 - [速查表：推导式](/cheatsheet/comprehensions)
-- [博客：Python 数据类型](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [模块：itertools](/modules/itertools-module)
 - [len()](/builtin/len)
 - [min()](/builtin/min)

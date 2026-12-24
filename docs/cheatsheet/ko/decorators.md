@@ -6,7 +6,7 @@ labUrl: 'https://labex.io/ko/labs/python-python-decorators-633654?course=python-
 
 # Python 데코레이터
 
-Python 데코레이터는 함수나 클래스를 확장하는 간결하고 재사용 가능한 방법을 제공합니다. 실용적인 예제와 패턴은 관련 아티클 [Python 데코레이터: 코드를 향상시키는 간단한 패턴](/blog/python-decorators-for-beginners)을 참조하십시오.
+Python 데코레이터는 함수나 클래스를 확장하는 간결하고 재사용 가능한 방법을 제공합니다.
 
 ## 기본 데코레이터
 
@@ -218,10 +218,33 @@ Hi! My name is James
 >
 > 이 카운트 예제는 Patrick Loeber 의 [YouTube 튜토리얼](https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV)에서 영감을 받았습니다.
 
+## 함수 실행 시간 측정하기
+
+`wraps`는 함수 이름과 독스트링을 유지합니다. 예외가 발생해도 `finally` 블록에서 경과 시간을 기록합니다.
+
+```python
+from functools import wraps
+from time import perf_counter
+
+def timed(fn):
+    @wraps(fn)
+    def wrapper(*args, **kwargs):
+        start = perf_counter()
+        try:
+            return fn(*args, **kwargs)
+        finally:
+            print(f"{fn.__name__}: {perf_counter() - start:.6f}s")
+    return wrapper
+
+@timed
+def total(values):
+    return sum(values)
+
+print(total([2, 3]))
+```
+
 ## 관련 링크
 
-- [Python 데코레이터: 코드를 향상시키는 간단한 패턴](/blog/python-decorators-for-beginners)
-- [Python \*args 및 \*\*kwargs 쉽게 이해하기](/blog/python-easy-args-kwargs)
 - [함수](/cheatsheet/functions)
 - [Args 및 Kwargs](/cheatsheet/args-and-kwargs)
 - [classmethod()](/builtin/classmethod)

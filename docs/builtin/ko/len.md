@@ -56,7 +56,7 @@ the list is not empty!
 - [치트 시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
 - [치트 시트: 딕셔너리](/cheatsheet/dictionaries)
 - [치트 시트: 집합](/cheatsheet/sets)
-- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [list()](/builtin/list)
 - [tuple()](/builtin/tuple)
 - [dict()](/builtin/dict)

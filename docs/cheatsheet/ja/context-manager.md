@@ -101,5 +101,5 @@ test
 - [ファイルの読み書き](/cheatsheet/reading-and-writing-files)
 - [例外処理](/cheatsheet/exception-handling)
 - [デコレータ](/cheatsheet/decorators)
-- [すべての開発者が知っておくべき 10 の必須ファイルシステム操作](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

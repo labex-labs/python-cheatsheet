@@ -86,7 +86,6 @@ print(result)
 
 - [チートシート：関数（ラムダを含む）](/cheatsheet/functions)
 - [チートシート：内包表記](/cheatsheet/comprehensions)
-- [ブログ：Python 内包表記 ステップバイステップ](/blog/python-comprehensions-step-by-step)
 - [モジュール：itertools](/modules/itertools-module)
 - [filter()](/builtin/filter)
 - [zip()](/builtin/zip)

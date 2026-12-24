@@ -43,6 +43,6 @@ bytearray(b'Hello world')
 
 ## Liens pertinents
 
-- [Blog : Types de données Python](/blog/python-data-types)
+- [Types de Données](/cheatsheet/basics#types-de-donnees)
 - [bytes()](/builtin/bytes)
 - [bytearray()](/builtin/bytearray)

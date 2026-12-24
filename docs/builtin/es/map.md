@@ -86,7 +86,6 @@ print(result)
 
 - [Hoja de trucos: Funciones (incluyendo Lambdas)](/cheatsheet/functions)
 - [Hoja de trucos: Comprensiones](/cheatsheet/comprehensions)
-- [Blog: Comprensiones de Python Paso a Paso](/blog/python-comprehensions-step-by-step)
 - [Módulo: itertools](/modules/itertools-module)
 - [filter()](/builtin/filter)
 - [zip()](/builtin/zip)

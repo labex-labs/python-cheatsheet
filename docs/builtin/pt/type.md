@@ -37,7 +37,7 @@ type({'a': 1, 'b': 2})
 
 ## Links relevantes
 
-- [Tipos de Dados Python](/blog/python-data-types/)
+- [Tipos de Dados](/cheatsheet/basics#tipos-de-dados)
 - [isinstance()](/builtin/isinstance/)
 - [issubclass()](/builtin/issubclass/)
 - [str()](/builtin/str/)

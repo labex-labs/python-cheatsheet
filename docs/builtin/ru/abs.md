@@ -44,7 +44,7 @@ abs(0o20)  # Восьмеричная
 
 ## Связанные ссылки
 
-- [Блог: Типы данных Python](/blog/python-data-types)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [pow()](/builtin/pow)
 - [round()](/builtin/round)
 - [int()](/builtin/int)

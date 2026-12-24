@@ -46,6 +46,6 @@ print(math_module.sqrt(4))
 
 - [importlib モジュール](https://docs.python.org/3/library/importlib.html)
 - [Packaging](/cheatsheet/packaging)
-- [Poetry と VS Code を使った Python プロジェクト（パート 1）](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Poetry](/cheatsheet/virtual-environments#poetry)
 - [globals()](/builtin/globals)
 - [locals()](/builtin/locals)

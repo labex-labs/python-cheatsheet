@@ -40,7 +40,7 @@ True
 
 - [Cheat Sheet: Control Flow](/cheatsheet/control-flow)
 - [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
-- [Blog: Python Data Types](/blog/python-data-types)
+- [Data Types](/cheatsheet/basics#data-types)
 - [any()](/builtin/any)
 - [bool()](/builtin/bool)
 - [list()](/builtin/list)

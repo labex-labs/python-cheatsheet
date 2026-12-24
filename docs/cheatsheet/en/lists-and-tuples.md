@@ -699,8 +699,7 @@ Lists are mutable, meaning you can modify them after creation. Tuples are immuta
 
 ## Relevant links
 
-- [Python Data Types: A Visual Guide for Beginners](/blog/python-data-types)
-- [Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [Data Types](/cheatsheet/basics#data-types)
 - [Python Comprehensions](/cheatsheet/comprehensions)
 - [The itertools Module](/modules/itertools-module)
 - [list()](/builtin/list)

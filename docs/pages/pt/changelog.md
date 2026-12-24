@@ -10,7 +10,7 @@ Esta página resume as atualizações recentes do Python Cheat Sheet. O históri
 ## Destaques recentes
 
 - O site agora inclui integração com LabEx, downloads em PDF e suporte multilíngue.
-- Novos posts de blog, referências de módulos e conteúdos sobre funções embutidas continuam sendo adicionados.
+- Os exemplos práticos agora estão nos capítulos correspondentes. Os links antigos redirecionam para esses capítulos.
 - Navegação, rastreamento de quizzes e qualidade do conteúdo recebem melhorias frequentes.
 
 [Abrir o changelog completo no GitHub.](https://github.com/labex-labs/python-cheatsheet/blob/master/docs/pages/en/changelog.md)

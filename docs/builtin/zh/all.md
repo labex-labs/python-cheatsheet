@@ -40,7 +40,7 @@ True
 
 - [备忘单：控制流](/cheatsheet/control-flow)
 - [备忘单：推导式](/cheatsheet/comprehensions)
-- [博客：Python 数据类型](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [any()](/builtin/any)
 - [bool()](/builtin/bool)
 - [list()](/builtin/list)

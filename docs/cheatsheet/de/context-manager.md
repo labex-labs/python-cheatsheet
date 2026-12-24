@@ -101,5 +101,5 @@ Ein klassenbasierter Kontextmanager muss `__enter__` (aufgerufen beim Betreten d
 - [Lesen und Schreiben von Dateien](/cheatsheet/reading-and-writing-files)
 - [Fehlerbehandlung](/cheatsheet/exception-handling)
 - [Decorators](/cheatsheet/decorators)
-- [10 wesentliche Dateisystemoperationen, die jeder Entwickler kennen sollte](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

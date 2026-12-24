@@ -86,7 +86,6 @@ Note como o comprimento da lista resultante é igual ao comprimento de list1?
 
 - [Cheat Sheet: Funções (incluindo Lambdas)](/cheatsheet/functions)
 - [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
-- [Blog: Python Comprehensions Passo a Passo](/blog/python-comprehensions-step-by-step)
 - [Módulo: itertools](/modules/itertools-module)
 - [filter()](/builtin/filter)
 - [zip()](/builtin/zip)

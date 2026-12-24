@@ -12,7 +12,32 @@ List Comprehensions sind eine spezielle Syntax, mit der wir Listen aus anderen L
 >
 > List comprehensions provide a concise way to create lists. [...] or to create a subsequence of those elements that satisfy a certain condition.
 
-Lesen Sie [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step) für eine eingehendere Einführung.
+## Von der Schleife zur List Comprehension
+
+Lies die `for`-Klauseln in der Reihenfolge der Schleifen. Filtere jede Zeile vor der Umwandlung. Ein abschließendes `if` filtert Elemente, ein vorangestelltes `if ... else` wählt einen Wert.
+
+```python
+rows = [[1, -2], [0, 3]]
+squares = []
+for row in rows:
+    for n in row:
+        if n > 0:
+            squares.append(n ** 2)
+
+squares = [
+    n ** 2
+    for row in rows
+    for n in row
+    if n > 0
+]
+print(squares)  # [1, 9]
+```
+
+Übergib für die Summe einen Generator an `sum`, um die Zwischenliste zu sparen.
+
+```python
+sum(n ** 2 for row in rows for n in row if n > 0)  # 10
+```
 
 ## List comprehension
 
@@ -185,9 +210,7 @@ c = {'name': 'Pooka', 'age': 5}
 
 ## Relevante Links
 
-- [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step)
 - [Python Lists and Tuples](/cheatsheet/lists-and-tuples)
 - [Python Sets](/cheatsheet/sets)
 - [Python Dictionaries](/cheatsheet/dictionaries)
-- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
-- [Python Data Types Blog Post](/blog/python-data-types)
+- [Datentypen](/cheatsheet/basics#datentypen)

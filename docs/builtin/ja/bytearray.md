@@ -50,7 +50,7 @@ bytearray(b'hello!')
 
 - [Cheat Sheet: ファイルの読み書き](/cheatsheet/reading-and-writing-files)
 - [Cheat Sheet: リストとタプル](/cheatsheet/lists-and-tuples)
-- [Blog: Python データ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [bytes()](/builtin/bytes)
 - [str()](/builtin/str)
 - [memoryview()](/builtin/memoryview)

@@ -86,7 +86,6 @@ print(result)
 
 - [Шпаргалка: Функции (включая лямбда-функции)](/cheatsheet/functions)
 - [Шпаргалка: Генераторы (Comprehensions)](/cheatsheet/comprehensions)
-- [Блог: Генераторы Python по шагам](/blog/python-comprehensions-step-by-step)
 - [Модуль: itertools](/modules/itertools-module)
 - [filter()](/builtin/filter)
 - [zip()](/builtin/zip)

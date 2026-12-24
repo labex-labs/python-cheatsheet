@@ -6,18 +6,6 @@ labUrl: 'https://labex.io/ru/labs/python-python-setup-py-633666?course=python-ch
 
 # Упаковка Python
 
-> **«Спорное» мнение**
->
-> Использование `setup.py` для упаковки и распространения ваших пакетов Python иногда может быть довольно сложным. Современные инструменты, такие как [Poetry](https://python-poetry.org/) и [UV](https://docs.astral.sh/uv/), не только делают упаковку **намного проще**, но и помогают очень удобно управлять зависимостями. UV особенно примечателен тем, что он в 10-100 раз быстрее традиционных инструментов.
-
-Если вы хотите получить больше информации о Poetry, вы можете прочитать следующие статьи:
-
-- [Проекты Python с Poetry и VSCode. Часть 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Проекты Python с Poetry и VSCode. Часть 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Проекты Python с Poetry и VSCode. Часть 3](/blog/python-projects-with-poetry-and-vscode-part-3)
-
-Для получения исчерпывающего руководства по UV, молниеносно быстрому менеджеру пакетов Python, прочтите: [UV: Молниеносно быстрый менеджер пакетов Python](/blog/python-uv-package-manager).
-
 ## Введение
 
 Упаковка Python — это процесс подготовки вашего проекта Python к распространению и установке. Существует два основных подхода: традиционный метод с использованием `setup.py` и современный подход с `pyproject.toml` (определенный в PEP-517, PEP-518 и PEP-660).
@@ -137,12 +125,18 @@ pip install -e .
 
 Больше информации можно найти в [официальной документации](http://docs.python.org/3.11/install/index.html).
 
+## Poetry
+
+В [проекте Poetry](/cheatsheet/virtual-environments#poetry) проверьте метаданные, соберите исходный архив и wheel. Проверьте оба файла в `dist/`. Пробный запуск не загружает файлы на сервер.
+
+```bash
+poetry check
+poetry build
+poetry publish --dry-run
+```
+
 ## Связанные ссылки
 
 - [Виртуальные окружения](/cheatsheet/virtual-environments)
 - [Пути к файлам и каталогам](/cheatsheet/file-directory-path)
-- [UV: Молниеносно быстрый менеджер пакетов Python](/blog/python-uv-package-manager)
-- [Проекты Python с Poetry и VSCode. Часть 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Проекты Python с Poetry и VSCode. Часть 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Проекты Python с Poetry и VSCode. Часть 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 - [import()](/builtin/import)

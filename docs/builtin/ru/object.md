@@ -34,7 +34,7 @@ print(type(o))
 ## Связанные ссылки
 
 - [Шпаргалка: Основы ООП](/cheatsheet/oop-basics)
-- [Блог: Типы данных Python](/blog/python-data-types)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [isinstance()](/builtin/isinstance)
 - [issubclass()](/builtin/issubclass)
 - [dir()](/builtin/dir)

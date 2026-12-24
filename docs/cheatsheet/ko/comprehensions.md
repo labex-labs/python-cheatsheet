@@ -12,7 +12,32 @@ List Comprehensions 는 다른 리스트로부터 리스트를 생성할 수 있
 >
 > List comprehensions provide a concise way to create lists. [...] or to create a subsequence of those elements that satisfy a certain condition.
 
-더 심층적인 소개를 원하시면 [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step)를 읽어보세요.
+## 반복문을 리스트 컴프리헨션으로 바꾸기
+
+반복문 순서대로 `for` 절을 읽습니다. 각 행에서 값을 먼저 걸러낸 뒤 변환합니다. 뒤의 `if`는 원소를 걸러내고 앞의 `if ... else`는 값을 선택합니다.
+
+```python
+rows = [[1, -2], [0, 3]]
+squares = []
+for row in rows:
+    for n in row:
+        if n > 0:
+            squares.append(n ** 2)
+
+squares = [
+    n ** 2
+    for row in rows
+    for n in row
+    if n > 0
+]
+print(squares)  # [1, 9]
+```
+
+합계만 필요하면 `sum`에 제너레이터를 전달해 중간 리스트를 생략하세요.
+
+```python
+sum(n ** 2 for row in rows for n in row if n > 0)  # 10
+```
 
 ## List comprehension
 
@@ -185,9 +210,7 @@ c = {'name': 'Pooka', 'age': 5}
 
 ## Relevant links
 
-- [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step)
 - [Python Lists and Tuples](/cheatsheet/lists-and-tuples)
 - [Python Sets](/cheatsheet/sets)
 - [Python Dictionaries](/cheatsheet/dictionaries)
-- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
-- [Python Data Types Blog Post](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)

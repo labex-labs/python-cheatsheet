@@ -206,7 +206,7 @@ Hello
 
 ## データ型
 
-データ型を理解することは、Python の最も重要な基本事項の 1 つです。Python には、必要なもののほぼすべてをカバーする 9 つのコア組み込みデータ型があります。
+次の表では、よく使う組み込み型をデータの種類ごとにまとめています。
 
 | データ型                                                   | 例                                       | 説明                                         |
 | :--------------------------------------------------------- | :--------------------------------------- | :------------------------------------------- |
@@ -250,7 +250,16 @@ coordinates = (10, 20)     # tuple
 unique_ids = {1, 2, 3}     # set
 ```
 
-視覚的な例と、各型を使用すべき場合の詳細な説明については、以下を参照してください：[Python データ型：初心者向けビジュアルガイド](/blog/python-data-types)。
+### 辞書のキーの選び方
+
+辞書のキーと集合の要素にはハッシュ可能な値を使います。タプルはすべての要素がハッシュ可能な場合に限りキーにできます。順序が不要なら `frozenset` が使えます。
+
+```python
+scores = {("Ada", 1): 98}
+scores["Ada", 1]  # 98
+edges = {frozenset({"A", "B"}): 7}
+edges[frozenset({"B", "A"})]  # 7
+```
 
 ## 連結と複製
 
@@ -573,8 +582,7 @@ type(result)
 
 ## 関連リンク
 
-- [Python データ型：初心者向けビジュアルガイド](/blog/python-data-types)
-- [Python 内包表記 ステップバイステップ](/blog/python-comprehensions-step-by-step)
+- [内包表記](/cheatsheet/comprehensions)
 - [制御フロー](/cheatsheet/control-flow)
 - [関数](/cheatsheet/functions)
 - [リストとタプル](/cheatsheet/lists-and-tuples)

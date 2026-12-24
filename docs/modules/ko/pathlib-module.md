@@ -5,8 +5,6 @@ description: 'pathlib 모듈은 Python 3.4 에 추가되었으며 파일 시스�
 
 # Python Pathlib 모듈
 
-실용적인 파일 시스템 작업에 대한 심층적인 내용은 블로그 게시물을 확인하세요: [모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업](/blog/python-pathlib-essentials).
-
 `pathlib` 모듈은 Python 3.4 에 추가되었으며 파일 시스템 경로를 처리하는 객체 지향적인 방법을 제공합니다.
 
 > **Pathlib 대 OS 모듈**
@@ -15,6 +13,38 @@ description: 'pathlib 모듈은 Python 3.4 에 추가되었으며 파일 시스�
 >
 >
 > 두 가지를 더 자세히 살펴보려면 [파일 및 디렉터리 경로](/cheatsheet/file-directory-path) 페이지를 참조하세요.
+
+## Path.rglob()
+
+하위 폴더에서 Python 파일을 찾습니다. 디렉터리를 제외하고 상대 경로를 정렬해 출력 순서를 일정하게 유지합니다.
+
+```python
+from pathlib import Path
+
+root = Path("src")
+files = sorted(
+    p.relative_to(root)
+    for p in root.rglob("*.py")
+    if p.is_file()
+)
+for path in files:
+    print(path)
+```
+
+## Path.replace()
+
+같은 파일 시스템의 임시 파일에 먼저 씁니다. 쓰기가 성공하면 대상 파일을 교체합니다. 기존 파일은 덮어씁니다.
+
+```python
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+target = Path("report.txt")
+with TemporaryDirectory(dir=target.parent) as folder:
+    draft = Path(folder) / target.name
+    draft.write_text("Done\n", encoding="utf-8")
+    draft.replace(target)
+```
 
 ## Linux 및 Windows 경로
 

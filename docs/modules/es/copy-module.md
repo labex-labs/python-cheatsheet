@@ -84,7 +84,7 @@ b
 - [Cheat Sheet: Conceptos Básicos de OOP](/cheatsheet/oop-basics)
 - [Cheat Sheet: Listas y Tuplas](/cheatsheet/lists-and-tuples)
 - [Cheat Sheet: Diccionarios](/cheatsheet/dictionaries)
-- [Blog: Tipos de Datos de Python](/blog/python-data-types)
+- [Tipos de Datos](/cheatsheet/basics#tipos-de-datos)
 - [object()](/builtin/object)
 - [list()](/builtin/list)
 - [dict()](/builtin/dict)

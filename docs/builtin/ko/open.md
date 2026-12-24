@@ -45,6 +45,5 @@ My second line
 - [치트 시트: 파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
 - [치트 시트: 파일 및 디렉터리 경로](/cheatsheet/file-directory-path)
 - [치트 시트: 컨텍스트 관리자 (with 문)](/cheatsheet/context-manager)
-- [블로그: Pathlib 필수 사항](/blog/python-pathlib-essentials)
 - [모듈: os](/modules/os-module)
 - [모듈: pathlib](/modules/pathlib-module)

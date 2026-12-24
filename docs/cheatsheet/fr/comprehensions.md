@@ -12,7 +12,32 @@ Les compréhensions de liste (List Comprehensions) sont un type de syntaxe spéc
 >
 > Les compréhensions de liste offrent un moyen concis de créer des listes. [...] ou pour créer une sous-séquence de ces éléments qui satisfont une certaine condition.
 
-Lisez [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step) pour une introduction plus approfondie.
+## Passer d’une boucle à une liste en compréhension
+
+Lisez les clauses `for` dans l’ordre des boucles. Filtrez chaque ligne avant la conversion. Le `if` final écarte des éléments et le `if ... else` initial choisit une valeur.
+
+```python
+rows = [[1, -2], [0, 3]]
+squares = []
+for row in rows:
+    for n in row:
+        if n > 0:
+            squares.append(n ** 2)
+
+squares = [
+    n ** 2
+    for row in rows
+    for n in row
+    if n > 0
+]
+print(squares)  # [1, 9]
+```
+
+Pour calculer une somme, passez un générateur à `sum` afin d’éviter la liste intermédiaire.
+
+```python
+sum(n ** 2 for row in rows for n in row if n > 0)  # 10
+```
 
 ## Compréhension de liste (List comprehension)
 
@@ -185,9 +210,7 @@ c = {'name': 'Pooka', 'age': 5}
 
 ## Liens pertinents (Relevant links)
 
-- [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step)
 - [Python Lists and Tuples](/cheatsheet/lists-and-tuples)
 - [Python Sets](/cheatsheet/sets)
 - [Python Dictionaries](/cheatsheet/dictionaries)
-- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
-- [Python Data Types Blog Post](/blog/python-data-types)
+- [Types de Données](/cheatsheet/basics#types-de-donnees)

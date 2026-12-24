@@ -4,8 +4,7 @@
     "categories": {
       "cheatsheet": "チートシート",
       "modules": "標準ライブラリ",
-      "builtin": "組み込み関数",
-      "blog": "ブログ"
+      "builtin": "組み込み関数"
     }
   },
   "navbar": {
@@ -98,7 +97,6 @@
     "challenges": "チャレンジ",
     "pythonLab": "オンライン Python",
     "gitLab": "オンライン Git",
-    "blog": "ブログ",
     "teams": "チーム向け",
     "pricing": "料金",
     "terminal": "オンライン Linux ターミナル",
@@ -138,15 +136,6 @@
     "copyLink": "リンクをコピー",
     "print": "印刷",
     "output": "出力"
-  },
-  "blog": {
-    "previous": "前へ",
-    "newerPosts": "新しい投稿",
-    "next": "次へ",
-    "olderPosts": "古い投稿",
-    "readArticle": "記事を読む",
-    "title": "ブログ - Python チートシート",
-    "description": "これらの記事は、Python チートシートの内容をより深く理解するためのものです。"
   },
   "navigation": {
     "basics": "基礎",

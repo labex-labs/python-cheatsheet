@@ -119,6 +119,6 @@ Bacon is not a vegetable.
 
 - [Пути к файлам и каталогам](/cheatsheet/file-directory-path)
 - [JSON и YAML](/cheatsheet/json-yaml)
-- [10 основных операций с файловой системой, которые должен знать каждый разработчик](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [print()](/builtin/print)

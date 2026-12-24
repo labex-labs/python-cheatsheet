@@ -242,7 +242,7 @@ t.substitute(name=name)
 ## 関連リンク
 
 - [文字列の操作](/cheatsheet/manipulating-strings)
-- [Python データ型ブログ投稿](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [format()](/builtin/format)
 - [print()](/builtin/print)
 - [str()](/builtin/str)

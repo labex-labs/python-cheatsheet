@@ -1,6 +1,6 @@
 ---
 import { SITE_PATH, SUPPORTED_LOCALES, type Locale } from '../../shared/site'
-import { groups, articles, readPage } from '../lib/topics'
+import { groups } from '../lib/topics'
 import { modifiedTime as lastEdit } from '../lib/modified'
 import { canonical, translations, topicName } from '../lib/site'
 
@@ -9,21 +9,20 @@ interface Props {
   topic: string
   label: string
   heading?: string
-  meta: { title: string; description: string; date?: string; socialImage?: string; updated?: string }
+  meta: { title: string; description: string; date?: string }
 }
 const { lang, topic, label, heading, meta } = Astro.props
 const { title, description } = meta
 const publishedTime = meta.date && new Date(meta.date).toISOString()
-const isArticle = topic && topic !== 'blog'
+const isArticle = Boolean(topic)
 const modifiedTime = lastEdit(lang, topic)
 const url = canonical(lang, topic)
-const image = canonical('en', meta.socialImage?.slice(1) ?? 'screenshots/light.png')
+const image = canonical('en', 'screenshots/light.png')
 const organization = { '@type': 'Organization', name: 'LabEx', url: 'https://labex.io' }
 const context = 'https://schema.org'
 const t = translations(lang)
 const category = groups.find(group => group.items.some(item => item.slug === topic))
-const items = isArticle ? [] : topic === 'blog' ? articles.map(({ slug }) => ({ slug, name: readPage(lang, slug).heading }))
-  : groups.flatMap(group => group.items).map(item => ({ ...item, name: topicName(lang, item) }))
+const items = isArticle ? [] : groups.flatMap(group => group.items).map(item => ({ ...item, name: topicName(lang, item) }))
 const data = [
   {
     '@context': context, '@type': isArticle ? 'WebPage' : 'CollectionPage', '@id': url, name: title, description, url, inLanguage: lang,
@@ -37,7 +36,7 @@ const data = [
     publisher: organization,
   },
   isArticle && {
-    '@context': context, '@type': topic.startsWith('blog/') ? 'BlogPosting' : 'TechArticle', '@id': url + '#article',
+    '@context': context, '@type': 'TechArticle', '@id': url + '#article',
     articleSection: category && t.sidebar.categories[category.id],
     headline: heading, description, url, inLanguage: lang,
     author: organization, datePublished: publishedTime, dateModified: modifiedTime,

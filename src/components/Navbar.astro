@@ -20,12 +20,11 @@ const { tools } = t
       <img class="brand" src={SITE_PATH + '/brand/labex-dark.svg'} width="98" height="30" alt="LabEx" />
       <span>{t.navbar.cheatsheets}</span>
     </a>
-    <a class="header-link" href={href(lang, 'blog')}>{t.sidebar.categories.blog}</a>
     <a class="header-link" href="https://labex.io/learn/python">{t.home.course}<Icon name="external" size={14}/></a>
     <button data-search class="nav-search" aria-label={tools.search} aria-haspopup="dialog" aria-keyshortcuts="/ Control+k Meta+k">
       <Icon name="search" /><span>{tools.search}</span><kbd>/</kbd>
     </button>
-    {topic && topic !== 'blog' && <button data-reader class="icon-button reader-toggle" aria-label={tools.reader} title={tools.reader}>
+    {topic && <button data-reader class="icon-button reader-toggle" aria-label={tools.reader} title={tools.reader}>
       <Icon name="reader" />
     </button>}
     <Theme label={tools.theme} />
@@ -60,7 +59,7 @@ const { tools } = t
   </form>
   <Sidebar {lang} {topic} />
 </dialog>
-{topic && topic !== 'blog' && (
+{topic && (
   <nav id="reader-bar" hidden aria-label={tools.reader}>
     <div class="site-width header-row">
       <button data-reader class="icon-button" aria-label={tools.exit} title={tools.exit}><Icon name="close" /></button>

@@ -66,5 +66,5 @@ if __name__ == "__main__":  # 仅在文件被执行时运行，而不是被导�
 
 - [函数](/cheatsheet/functions)
 - [打包](/cheatsheet/packaging)
-- [使用 Poetry 和 VSCode 的 Python 项目。第一部分](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Poetry](/cheatsheet/virtual-environments#poetry)
 - [import()](/builtin/import)

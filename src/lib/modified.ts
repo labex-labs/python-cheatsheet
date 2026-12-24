@@ -15,7 +15,6 @@ if (history.status === 0) {
 }
 
 export function modifiedTime(lang: Locale, topic: string) {
-  if (topic === 'blog') return undefined
   if (!topic) return [dates.get('src/components/Home.astro'), dates.get('src/lib/examples.ts')].sort().findLast(Boolean)
   return dates.get(sourceFile(lang, topic))
 }

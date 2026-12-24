@@ -337,7 +337,6 @@ DATEI IN /tmp/delicious/walnut/waffles: butter.txt
 
 - [Spickzettel: Datei- & Verzeichnispfad](/cheatsheet/file-directory-path)
 - [Spickzettel: Dateien lesen und schreiben](/cheatsheet/reading-and-writing-files)
-- [Blog: Pathlib Grundlagen](/blog/python-pathlib-essentials)
 - [Modul: pathlib](/modules/pathlib-module)
 - [open()](/builtin/open)
 - [str()](/builtin/str)

@@ -66,5 +66,5 @@ if __name__ == "__main__":  # Выполняется только при зап�
 
 - [Функции](/cheatsheet/functions)
 - [Упаковка](/cheatsheet/packaging)
-- [Проекты Python с Poetry и VSCode. Часть 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Poetry](/cheatsheet/virtual-environments#poetry)
 - [import()](/builtin/import)

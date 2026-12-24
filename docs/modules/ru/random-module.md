@@ -341,7 +341,7 @@ random.uniform(1, 5)
 ## Соответствующие ссылки
 
 - [Шпаргалка: Списки и кортежи](/cheatsheet/lists-and-tuples)
-- [Блог: Типы данных Python](/blog/python-data-types)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [list()](/builtin/list)
 - [set()](/builtin/set)
 - [int()](/builtin/int)

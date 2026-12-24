@@ -36,7 +36,7 @@ print(oct(1000))
 
 ## Relevant links
 
-- [Blog: Python Data Types](/blog/python-data-types)
+- [Data Types](/cheatsheet/basics#data-types)
 - [Cheat Sheet: String Formatting](/cheatsheet/string-formatting)
 - [bin()](/builtin/bin)
 - [hex()](/builtin/hex)

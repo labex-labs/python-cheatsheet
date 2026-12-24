@@ -45,6 +45,5 @@ My second line
 - [备忘单：读取和写入文件](/cheatsheet/reading-and-writing-files)
 - [备忘单：文件和目录路径](/cheatsheet/file-directory-path)
 - [备忘单：上下文管理器 (with 语句)](/cheatsheet/context-manager)
-- [博客：Pathlib 基础知识](/blog/python-pathlib-essentials)
 - [模块：os](/modules/os-module)
 - [模块：pathlib](/modules/pathlib-module)

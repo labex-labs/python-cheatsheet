@@ -10,10 +10,9 @@ export function getStaticPaths() {
 
 export function GET({ params }: { params: { lang: Locale } }) {
   const { lang } = params
-  const { home, blog } = translations(lang)
+  const { home } = translations(lang)
   const results = topics.map(({ name, slug }) => {
     const url = href(lang, slug)
-    if (slug === 'blog') return { name, url, title: blog.title, sections: [] }
     const sheet = loadSheet(lang, slug, true)
     return {
       name, url, title: sheet.heading,

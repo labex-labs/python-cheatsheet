@@ -12,7 +12,32 @@ As List Comprehensions (Compreensões de Lista) são um tipo especial de sintaxe
 >
 > List comprehensions provide a concise way to create lists. [...] or to create a subsequence of those elements that satisfy a certain condition.
 
-Leia [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step) para uma introdução mais aprofundada.
+## Do laço à compreensão de lista
+
+Leia as cláusulas `for` na ordem dos laços. Filtre cada linha antes da conversão. O `if` no fim descarta elementos e o `if ... else` no início escolhe um valor.
+
+```python
+rows = [[1, -2], [0, 3]]
+squares = []
+for row in rows:
+    for n in row:
+        if n > 0:
+            squares.append(n ** 2)
+
+squares = [
+    n ** 2
+    for row in rows
+    for n in row
+    if n > 0
+]
+print(squares)  # [1, 9]
+```
+
+Para calcular a soma, passe um gerador a `sum` e evite criar uma lista intermediária.
+
+```python
+sum(n ** 2 for row in rows for n in row if n > 0)  # 10
+```
 
 ## List comprehension
 
@@ -185,9 +210,7 @@ c = {'name': 'Pooka', 'age': 5}
 
 ## Relevant links
 
-- [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step)
 - [Python Lists and Tuples](/cheatsheet/lists-and-tuples)
 - [Python Sets](/cheatsheet/sets)
 - [Python Dictionaries](/cheatsheet/dictionaries)
-- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
-- [Python Data Types Blog Post](/blog/python-data-types)
+- [Tipos de Dados](/cheatsheet/basics#tipos-de-dados)

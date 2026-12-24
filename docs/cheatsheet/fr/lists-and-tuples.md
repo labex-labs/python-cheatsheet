@@ -699,8 +699,7 @@ Les listes sont mutables, ce qui signifie que vous pouvez les modifier après le
 
 ## Liens pertinents
 
-- [Python Data Types: A Visual Guide for Beginners](/blog/python-data-types)
-- [Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [Types de Données](/cheatsheet/basics#types-de-donnees)
 - [Python Comprehensions](/cheatsheet/comprehensions)
 - [The itertools Module](/modules/itertools-module)
 - [list()](/builtin/list)

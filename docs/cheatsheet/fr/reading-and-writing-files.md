@@ -119,6 +119,6 @@ Le mode `'w'` ouvre le fichier en écriture et écrase tout contenu existant. Le
 
 - [Chemins de Fichiers et de Répertoires](/cheatsheet/file-directory-path)
 - [JSON et YAML](/cheatsheet/json-yaml)
-- [10 Opérations Essentielles du Système de Fichiers que Tout Développeur Devrait Connaître](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [print()](/builtin/print)

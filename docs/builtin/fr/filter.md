@@ -47,7 +47,6 @@ Dans cet exemple, la fonction `is_even` est définie pour déterminer si un nomb
 
 - [map()](/builtin/map): Applique une fonction à chaque élément d'un itérable et renvoie un itérateur des résultats.
 - [iter()](/builtin/iter): Renvoie un objet itérateur.
-- [List Comprehensions](/blog/python-comprehensions-step-by-step): Une manière concise de créer des listes, souvent utilisée comme alternative à `filter()`.
 - [Comprehensions](/cheatsheet/comprehensions)
 - [Functions](/cheatsheet/functions)
 - [reduce()](/modules/functools-module#reduce)

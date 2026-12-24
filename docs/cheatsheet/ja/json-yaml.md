@@ -108,6 +108,6 @@ anyconfig ライブラリは基盤となる設定ファイル形式を抽象化�
 - [ファイルの読み書き](/cheatsheet/reading-and-writing-files)
 - [Python 辞書](/cheatsheet/dictionaries)
 - [json モジュール](/modules/json-module)
-- [すべての開発者が知っておくべき 10 の必須ファイルシステム操作](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [dict()](/builtin/dict)

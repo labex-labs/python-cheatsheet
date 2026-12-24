@@ -101,5 +101,5 @@ test
 - [파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
 - [예외 처리](/cheatsheet/exception-handling)
 - [데코레이터](/cheatsheet/decorators)
-- [모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

@@ -18,8 +18,6 @@ export interface Meta {
   labUrl?: string
   date?: string
   updated?: string
-  socialImage?: string
-  tags?: string
 }
 
 export function readPage(lang: Locale, topic: string) {
@@ -32,12 +30,6 @@ export function readPage(lang: Locale, topic: string) {
   return { meta, heading: parts[2].trim(), body: parts[3].trim(), file }
 }
 
-export const articles = slugs('blog').map(item => {
-  const slug = 'blog/' + item
-  const { meta } = readPage('en', slug)
-  return { name: meta.title, slug, date: Date.parse(meta.date!) }
-}).sort((a, b) => b.date - a.date)
-
 export const groups = [
   { id: 'cheatsheet', items: Object.entries(en.navigation).map(([key, name]) => ({ slug: 'cheatsheet/' + key, name })) },
   { id: 'builtin', items: slugs('builtin').map(key => ({ slug: 'builtin/' + key, name: (key === 'import' ? '__import__' : key) + '()' })) },
@@ -45,6 +37,6 @@ export const groups = [
 ] as const
 
 export const topics = [
-  ...groups.flatMap(group => group.items), { slug: 'blog', name: 'Blog' }, ...articles,
+  ...groups.flatMap(group => group.items),
   { slug: 'contributing', name: 'Contributing' }, { slug: 'changelog', name: 'Changelog' },
 ]

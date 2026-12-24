@@ -143,7 +143,7 @@ with open("filename.json", "w") as f:
 - [치트시트: JSON 및 YAML](/cheatsheet/json-yaml)
 - [치트시트: 딕셔너리](/cheatsheet/dictionaries)
 - [치트시트: 파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
-- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [dict()](/builtin/dict)
 - [str()](/builtin/str)
 - [open()](/builtin/open)

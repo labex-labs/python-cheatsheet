@@ -6,8 +6,6 @@ labUrl: 'https://labex.io/ru/labs/python-python-file-and-directory-path-manipula
 
 # Обработка путей к файлам и каталогам
 
-Для глубокого погружения в практические операции с файловой системой ознакомьтесь с нашей статьей в блоге: [10 основных операций с файловой системой, которые должен знать каждый разработчик](/blog/python-pathlib-essentials).
-
 В Python есть два основных модуля для работы с путями.
 Один — это модуль [os.path](/modules/os-module), а другой — модуль [pathlib](/modules/pathlib-module).
 
@@ -532,5 +530,5 @@ for i in p.rglob('*'):
 ## Связанные ссылки
 
 - [Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
-- [10 основных операций с файловой системой, которые должен знать каждый разработчик](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)

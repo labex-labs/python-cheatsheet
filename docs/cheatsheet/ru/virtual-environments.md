@@ -147,83 +147,24 @@ workon HelloWorld
 
 ## Poetry
 
-> **С [веб-сайта Poetry](https://python-poetry.org/)**
->
-> Poetry — это инструмент для управления зависимостями и упаковки в Python. Он позволяет объявить библиотеки, от которых зависит ваш проект, и будет управлять ими (устанавливать/обновлять) за вас.
-
-1. Установка Poetry
+Создайте проект с [Poetry](https://python-poetry.org/docs/). Добавьте инструменты тестирования в группу разработки. Сохраните `pyproject.toml` и `poetry.lock` в репозитории, чтобы коллеги могли выполнить `poetry install`.
 
 ```bash
-pip install --user poetry
+poetry new demo
+cd demo
+poetry add requests
+poetry add --group dev pytest
+poetry run python -c "import requests"
 ```
 
-2. Создание нового проекта
+### VS Code
+
+Узнайте путь к интерпретатору из каталога проекта. В VS Code выполните `Python: Select Interpreter` и выберите этот путь. После добавления тестов запустите их последней командой.
 
 ```bash
-poetry new my-project
+poetry env info --executable
+poetry run pytest
 ```
-
-Это создаст каталог my-project:
-
-```plaintext
-my-project
-├── pyproject.toml
-├── README.rst
-├── poetry_demo
-│   └── __init__.py
-└── tests
-    ├── __init__.py
-    └── test_poetry_demo.py
-```
-
-Файл pyproject.toml будет оркестровать ваш проект и его зависимости:
-
-```toml
-[tool.poetry]
-name = "my-project"
-version = "0.1.0"
-description = ""
-authors = ["your name <your@mail.com>"]
-
-[tool.poetry.dependencies]
-python = "*"
-
-[tool.poetry.dev-dependencies]
-pytest = "^3.4"
-```
-
-3. Пакеты
-
-Чтобы добавить зависимости в ваш проект, вы можете указать их в разделе tool.poetry.dependencies:
-
-```toml
-[tool.poetry.dependencies]
-pendulum = "^1.4"
-```
-
-Кроме того, вместо ручного изменения файла pyproject.toml вы можете использовать команду add, и она автоматически найдет подходящее ограничение версии.
-
-```bash
-poetry add pendulum
-```
-
-Чтобы установить зависимости, перечисленные в pyproject.toml:
-
-```bash
-poetry install
-```
-
-Чтобы удалить зависимости:
-
-```bash
-poetry remove pendulum
-```
-
-Для получения дополнительной информации ознакомьтесь с [документацией](https://poetry.eustace.io/docs/) или прочтите здесь:
-
-- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 
 ## Pipenv
 
@@ -294,55 +235,36 @@ conda activate HelloWorld
 conda deactivate
 ```
 
-## UV
+## uv
 
-> **Из [документации UV](https://docs.astral.sh/uv/)**
->
-> UV — это чрезвычайно быстрый установщик и решатель пакетов Python, разработанный как прямая замена рабочим процессам pip и pip-tools. UV в 10-100 раз быстрее, чем pip, и обеспечивает унифицированное управление пакетами, создание виртуальных окружений и управление версиями Python.
-
-1. Установка UV
+[uv](https://docs.astral.sh/uv/guides/projects/) создаёт окружение по мере необходимости. Добавляйте зависимости через `uv add` и запускайте команды в окружении через `uv run`.
 
 ```bash
-# Использование curl (Linux/macOS)
-curl -LsSf https://astral.sh/uv/install.sh | sh
-
-# Использование pip или pipx
-pip install uv
-```
-
-2. Создание нового проекта с виртуальным окружением
-
-```bash
-uv init my-project
-cd my-project
-```
-
-3. Добавление зависимостей
-
-```bash
+uv init demo
+cd demo
 uv add requests
+uv add --dev pytest
+uv run python -c "import requests"
 ```
 
-4. Запуск команд в окружении проекта
+Сохраните `pyproject.toml` и `uv.lock` в репозитории. После клонирования `uv sync --locked` восстановит окружение или сообщит об ошибке, если файл блокировки устарел.
 
 ```bash
-uv run python script.py
+uv sync --locked
+uv run --locked python -V
 ```
 
-5. Ручная активация виртуального окружения (необязательно)
+### uv run --script
+
+Для отдельного скрипта укажите версию Python и зависимости в самом файле. Выполните команды в пустой папке.
 
 ```bash
-source .venv/bin/activate  # Linux/macOS
-.venv\Scripts\activate     # Windows
+uv init --script report.py --python 3.12
+uv add --script report.py requests
+uv run --script report.py
 ```
-
-UV автоматически управляет виртуальными окружениями, версиями Python и зависимостями с исключительной скоростью и удобством.
 
 ## Соответствующие ссылки
 
 - [Упаковка](/cheatsheet/packaging)
-- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
-- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
-- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
-- [UV: The Lightning-Fast Python Package Manager](/blog/python-uv-package-manager)
 - [import()](/builtin/import)

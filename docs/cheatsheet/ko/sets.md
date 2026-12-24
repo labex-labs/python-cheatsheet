@@ -12,8 +12,6 @@ Python 은 데이터를 구성하는 데 도움이 되는 여러 내장 데이�
 >
 > 집합은 중복 요소가 없는 순서가 없는 컬렉션입니다. 기본 용도는 멤버십 테스트 및 중복 항목 제거입니다.
 
-더 깊이 있는 참조를 위해 [Python 집합: 무엇을, 왜, 어떻게](/blog/python-sets-what-why-how)를 읽어보세요.
-
 ## 집합 초기화
 
 집합을 생성하는 두 가지 방법이 있습니다. 중괄호 `{}`를 사용하거나 내장 함수 `set()`을 사용하는 것입니다.
@@ -247,9 +245,22 @@ s1.symmetric_difference(s2)  # 또는 's1 ^ s2' - {1, 4} 반환
 `symmetric_difference()` 메서드는 두 집합 모두에 포함되지 않고 어느 한쪽에만 포함된 요소를 포함하는 집합을 반환합니다.
 :::
 
+## 원소가 있는지 반복해서 확인하기
+
+검색용 집합을 한 번만 만듭니다. 원본 리스트를 필터링하면 순서와 중복 값이 유지됩니다.
+
+```python
+allowed = {"red", "blue"}
+colors = ["red", "green", "blue", "red"]
+print([c for c in colors if c in allowed])
+```
+
+```output
+['red', 'blue', 'red']
+```
+
 ## 관련 링크
 
-- [Python 데이터 유형 블로그 게시물](/blog/python-data-types)
-- [Python 집합: 무엇을, 왜, 어떻게](/blog/python-sets-what-why-how)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [Python 딕셔너리](/cheatsheet/dictionaries)
 - [Python 리스트 및 튜플](/cheatsheet/lists-and-tuples)

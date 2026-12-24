@@ -337,7 +337,6 @@ ARQUIVO DENTRO DE /tmp/delicious/walnut/waffles: butter.txt
 
 - [Folha de Cola: Caminho de Arquivo e Diretório](/cheatsheet/file-directory-path)
 - [Folha de Cola: Leitura e Escrita de Arquivos](/cheatsheet/reading-and-writing-files)
-- [Blog: Essenciais do Pathlib](/blog/python-pathlib-essentials)
 - [Módulo: pathlib](/modules/pathlib-module)
 - [open()](/builtin/open)
 - [str()](/builtin/str)

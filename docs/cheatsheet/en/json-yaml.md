@@ -109,6 +109,6 @@ The anyconfig library abstracts the underlying configuration file format, allowi
 - [Reading and Writing Files](/cheatsheet/reading-and-writing-files)
 - [Python Dictionaries](/cheatsheet/dictionaries)
 - [The json Module](/modules/json-module)
-- [10 Essential File System Operations Every Developer Should Know](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [dict()](/builtin/dict)

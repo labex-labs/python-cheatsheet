@@ -10,8 +10,6 @@ labUrl: 'https://labex.io/zh/labs/python-python-args-and-kwargs-633646?course=py
 >
 > `*args` 和 `**kwargs` 可能看起来令人畏惧，但事实是它们并不难理解，并且有能力为您的函数带来极大的灵活性。
 
-阅读文章 [Python \*args 和 \*\*kwargs 变得简单](/blog/python-easy-args-kwargs) 以获得更深入的介绍。
-
 ## Args 和 Kwargs
 
 `*args` 和 `**kwargs` 允许您在调用函数时传递不确定数量的位置参数和关键字参数。
@@ -94,11 +92,27 @@ keywords: {'key1': 'arg1', 'key2': 'arg2'} as <class 'dict'>
 `**kwargs` 参数将关键字参数收集到一个字典中。这允许函数接受任意数量的关键字参数。
 :::
 
+## 调用函数时解包参数
+
+`*` 将可迭代对象展开为位置参数，`**` 将映射展开为关键字参数。给同一参数重复传值会引发 `TypeError`。
+
+```python
+def label(name, count, *, unit):
+    return f"{name}: {count} {unit}"
+
+values = ("Tea", 2)
+options = {"unit": "cups"}
+print(label(*values, **options))
+```
+
+```output
+Tea: 2 cups
+```
+
 ## 相关链接
 
 - [函数 (Functions)](/cheatsheet/functions)
 - [列表和元组 (Lists and Tuples)](/cheatsheet/lists-and-tuples)
 - [Python 字典 (Python Dictionaries)](/cheatsheet/dictionaries)
-- [Python \*args 和 \*\*kwargs 变得简单 (Python \*args and \*\*kwargs Made Easy)](/blog/python-easy-args-kwargs)
 - [tuple()](/builtin/tuple)
 - [dict()](/builtin/dict)

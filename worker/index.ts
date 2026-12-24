@@ -1,4 +1,5 @@
 import { API_PATH, SITE_PATH } from '../shared/site'
+import { blogDestination } from './redirects'
 import { currentUser } from './auth'
 import { hasCompleted, parseQuiz, quizCount, recordQuiz } from './quiz'
 
@@ -63,6 +64,12 @@ export default {
     const legacy = ['pythoncheatsheet.org', 'www.pythoncheatsheet.org'].includes(url.hostname)
     const path = legacy ? SITE_PATH + url.pathname : url.pathname
     if (path === SITE_PATH) return Response.redirect(url.origin + SITE_PATH + '/' + url.search, 301)
+    const destination = blogDestination(path)
+    if (destination) {
+      const redirect = new URL(destination, legacy ? 'https://labex.io' : url.origin)
+      redirect.search = url.search
+      return Response.redirect(redirect.href, 301)
+    }
     const target = path.replace(/\/cheatsheet\/setup-py\/?$/, '/cheatsheet/packaging')
     if (legacy || target !== path) {
       const origin = legacy ? 'https://labex.io' : url.origin

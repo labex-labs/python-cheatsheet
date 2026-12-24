@@ -39,7 +39,7 @@ ascii(['A', 'ë'])
 ## Relevant links
 
 - [チートシート：文字列の操作](/cheatsheet/manipulating-strings)
-- [ブログ：Python のデータ型](/blog/python-data-types)
+- [データ型](/cheatsheet/basics#データ型)
 - [repr()](/builtin/repr)
 - [str()](/builtin/str)
 - [bytes()](/builtin/bytes)

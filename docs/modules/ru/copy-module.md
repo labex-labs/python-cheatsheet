@@ -84,7 +84,7 @@ b
 - [Шпаргалка: Основы ООП](/cheatsheet/oop-basics)
 - [Шпаргалка: Списки и Кортежи](/cheatsheet/lists-and-tuples)
 - [Шпаргалка: Словари](/cheatsheet/dictionaries)
-- [Блог: Типы данных Python](/blog/python-data-types)
+- [Типы данных](/cheatsheet/basics#Типы-данных)
 - [object()](/builtin/object)
 - [list()](/builtin/list)
 - [dict()](/builtin/dict)

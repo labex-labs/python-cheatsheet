@@ -108,6 +108,6 @@ anyconfig 库抽象了底层配置文件格式，允许您从 JSON、YAML、TOML
 - [读取和写入文件](/cheatsheet/reading-and-writing-files)
 - [Python 字典](/cheatsheet/dictionaries)
 - [json 模块](/modules/json-module)
-- [每位开发者都应知道的 10 个基本文件系统操作](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
 - [dict()](/builtin/dict)

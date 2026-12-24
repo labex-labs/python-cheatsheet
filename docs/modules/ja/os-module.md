@@ -337,7 +337,6 @@ for folder_name, subfolders, filenames in os.walk('/tmp/delicious'):
 
 - [チートシート：ファイルとディレクトリのパス](/cheatsheet/file-directory-path)
 - [チートシート：ファイルの読み書き](/cheatsheet/reading-and-writing-files)
-- [ブログ：Pathlib の基本](/blog/python-pathlib-essentials)
 - [モジュール：pathlib](/modules/pathlib-module)
 - [open()](/builtin/open)
 - [str()](/builtin/str)

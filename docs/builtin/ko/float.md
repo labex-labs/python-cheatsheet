@@ -31,7 +31,7 @@ float(10)
 
 - [int()](/builtin/int/)
 - [complex()](/builtin/complex/)
-- [Python 데이터 유형](/blog/python-data-types/)
+- [데이터 유형](/cheatsheet/basics#데이터-유형)
 - [str()](/builtin/str)
 - [round()](/builtin/round)
 - [문자열 포매팅](/cheatsheet/string-formatting)

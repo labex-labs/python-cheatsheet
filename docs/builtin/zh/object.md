@@ -34,7 +34,7 @@ print(type(o))
 ## 相关链接
 
 - [备忘单：OOP 基础](/cheatsheet/oop-basics)
-- [博客：Python 数据类型](/blog/python-data-types)
+- [数据类型](/cheatsheet/basics#数据类型)
 - [isinstance()](/builtin/isinstance)
 - [issubclass()](/builtin/issubclass)
 - [dir()](/builtin/dir)

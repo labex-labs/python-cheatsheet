@@ -6,8 +6,6 @@ labUrl: 'https://labex.io/pt/labs/python-python-file-and-directory-path-manipula
 
 # Manipulação de Caminhos de Arquivos e Diretórios
 
-Para um mergulho profundo em operações práticas do sistema de arquivos, confira nossa postagem no blog: [10 Operações Essenciais do Sistema de Arquivos que Todo Desenvolvedor Deve Conhecer](/blog/python-pathlib-essentials).
-
 Existem dois módulos principais em Python que lidam com a manipulação de caminhos.
 Um é o módulo [os.path](/modules/os-module) e o outro é o módulo [pathlib](/modules/pathlib-module).
 
@@ -536,5 +534,5 @@ for i in p.rglob('*'):
 ## Links relevantes
 
 - [Leitura e Escrita de Arquivos](/cheatsheet/reading-and-writing-files)
-- [10 Operações Essenciais do Sistema de Arquivos que Todo Desenvolvedor Deve Conhecer](/blog/python-pathlib-essentials)
+- [Path.rglob()](/modules/pathlib-module#pathrglob)
 - [open()](/builtin/open)
