@@ -5,23 +5,11 @@ date: 'Jul 20, 2025'
 updated: 'Jul 20, 2025'
 tags: 'python, beginner, data types'
 socialImage: '/blog/python-data-types.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Python 数据类型详解：面向初学者的可视化指南"
-    description: "本指南全面概述了 Python 的内置数据类型、其特性及应用场景。"
-    date: "Jul 20, 2025"
-    updated: "Jul 20, 2025"
-    tags: "python, beginner, data types"
-    socialImage: "/blog/python-data-types.jpg"
-</route>
+# Python数据类型详解：面向初学者的可视化指南
 
-<blog-title-header :frontmatter="frontmatter" title="Python数据类型详解：面向初学者的可视化指南" />
-
-Python 附带九种核心数据类型，几乎涵盖了您所需的一切。选择正确的类型可以让您的代码更清晰、更快、更安全。本指南展示了每种类型的工作方式、何时使用它以及需要注意的事项。如需快速概览，请参阅我们的 <router-link to="/cheatsheet/basics#data-types">基础指南</router-link>。
+Python 附带九种核心数据类型，几乎涵盖了您所需的一切。选择正确的类型可以让您的代码更清晰、更快、更安全。本指南展示了每种类型的工作方式、何时使用它以及需要注意的事项。如需快速概览，请参阅我们的 [基础指南](/cheatsheet/basics#数据类型)。
 
 Python 内置数据类型类别和可变性的图示。
 
@@ -48,9 +36,9 @@ z = 2 + 3j  # j 在 Python 中代表虚数单位
 
 | 类型                                                       | 典型字面值             | 关键特征                                                                   | 何时使用                 | 有用的方法/操作                      |
 | :--------------------------------------------------------- | :--------------------- | :------------------------------------------------------------------------- | :----------------------- | :----------------------------------- |
-| <router-link to='/builtin/int'>`int`</router-link>         | `42`, `0xFF`           | 可以大到内存允许的整数；支持二进制 `0b`、八进制 `0o`、十六进制 `0x` 字面值 | 计数、索引、存储整数数量 | `bit_length()`, `to_bytes()`         |
-| <router-link to='/builtin/float'>`float`</router-link>     | `3.14`, `1.2e3`        | 带小数点的数字；计算中可能存在小的舍入误差                                 | 测量、平均值、科学计算   | `.is_integer()`, `.hex()`, math 模块 |
-| <router-link to='/builtin/complex'>`complex`</router-link> | `2+3j`, `complex(a,b)` | 带有实部和虚部的数字（用于高级数学）；`.real`, `.imag`, `.conjugate()`     | 高级数学、工程、信号处理 | 所有算术运算，`abs()` 返回模长       |
+| [`int`](/builtin/int)         | `42`, `0xFF`           | 可以大到内存允许的整数；支持二进制 `0b`、八进制 `0o`、十六进制 `0x` 字面值 | 计数、索引、存储整数数量 | `bit_length()`, `to_bytes()`         |
+| [`float`](/builtin/float)     | `3.14`, `1.2e3`        | 带小数点的数字；计算中可能存在小的舍入误差                                 | 测量、平均值、科学计算   | `.is_integer()`, `.hex()`, math 模块 |
+| [`complex`](/builtin/complex) | `2+3j`, `complex(a,b)` | 带有实部和虚部的数字（用于高级数学）；`.real`, `.imag`, `.conjugate()`     | 高级数学、工程、信号处理 | 所有算术运算，`abs()` 返回模长       |
 
 ### 更多示例
 
@@ -73,7 +61,7 @@ magnitude = abs(z)    # 3.605...
 
 ## 2. 字符串 – `str`
 
-字符串包含文本，是您将使用的最重要类型之一。有关更详细的字符串操作，请参阅我们的 <router-link to="/cheatsheet/manipulating-strings">操作字符串指南</router-link>。
+字符串包含文本，是您将使用的最重要类型之一。有关更详细的字符串操作，请参阅我们的 [操作字符串指南](/cheatsheet/manipulating-strings)。
 
 ### 基本示例
 
@@ -120,7 +108,7 @@ formatted = f"I am {age} years old"  # "I am 25 years old"
 
 ## 3. 布尔值 – `bool`
 
-布尔值表示 True 或 False 值——对于在代码中做决策至关重要。了解有关 <router-link to="/builtin/bool">bool() 函数</router-link> 的更多信息。
+布尔值表示 True 或 False 值——对于在代码中做决策至关重要。了解有关 [bool() 函数](/builtin/bool) 的更多信息。
 
 ### 基本示例
 
@@ -206,7 +194,7 @@ if value == None:
 
 ## 5. 列表 – `list`
 
-列表按顺序存储多个项目，并且允许您在创建后更改它们。有关全面的列表操作，请参阅我们的 <router-link to="/cheatsheet/lists-and-tuples">列表和元组指南</router-link>。
+列表按顺序存储多个项目，并且允许您在创建后更改它们。有关全面的列表操作，请参阅我们的 [列表和元组指南](/cheatsheet/lists-and-tuples)。
 
 ### 基本示例
 
@@ -263,7 +251,7 @@ for item in todo_items:
 
 ## 6. 字典 – `dict`
 
-字典以键值对的形式存储数据，就像真正的字典一样，您查找单词（键）以找到定义（值）。有关全面的字典操作，请参阅我们的 <router-link to="/cheatsheet/dictionaries">字典指南</router-link>。
+字典以键值对的形式存储数据，就像真正的字典一样，您查找单词（键）以找到定义（值）。有关全面的字典操作，请参阅我们的 [字典指南](/cheatsheet/dictionaries)。
 
 ### 基本示例
 
@@ -328,7 +316,7 @@ for char in text:
 
 ## 7. 元组 – `tuple`
 
-元组类似于列表，但创建后不能更改。将它们视为“锁定”的列表。有关元组的更多信息，请参阅我们的 <router-link to="/cheatsheet/lists-and-tuples">列表和元组指南</router-link>。
+元组类似于列表，但创建后不能更改。将它们视为“锁定”的列表。有关元组的更多信息，请参阅我们的 [列表和元组指南](/cheatsheet/lists-and-tuples)。
 
 ### 基本示例
 
@@ -389,7 +377,7 @@ locations = {
 
 ## 8. 集合 – `set`
 
-集合存储唯一的项目，没有重复，也没有特定的顺序。非常适合成员资格测试和删除重复项。有关全面的集合操作，请参阅我们的 <router-link to="/cheatsheet/sets">集合指南</router-link>。
+集合存储唯一的项目，没有重复，也没有特定的顺序。非常适合成员资格测试和删除重复项。有关全面的集合操作，请参阅我们的 [集合指南](/cheatsheet/sets)。
 
 ### 基本示例
 
@@ -453,27 +441,27 @@ unique_items = list(set(items))  # ['apple', 'banana', 'orange']
 
 | 场景                       | 最佳类型                                                     | 原因                       |
 | :------------------------- | :----------------------------------------------------------- | :------------------------- |
-| 存储用户年龄               | <router-link to='/builtin/int'>`int`</router-link>           | 整数，不需要小数位         |
-| 产品价格                   | <router-link to='/builtin/float'>`float`</router-link>       | 需要小数位                 |
-| 用户登录状态               | <router-link to='/builtin/bool'>`bool`</router-link>         | 简单的真/假值              |
-| 用户的中间名（可能不存在） | <router-link to='/builtin/str'>`str`</router-link> 或 `None` | 可能是缺失的               |
-| 购物车中的商品             | <router-link to='/builtin/list'>`list`</router-link>         | 有序，可以添加/删除项目    |
-| 用户资料数据               | <router-link to='/builtin/dict'>`dict`</router-link>         | 键值对（姓名、电子邮件等） |
-| GPS 坐标                   | <router-link to='/builtin/tuple'>`tuple`</router-link>       | 固定对，不会改变           |
-| 唯一的产品类别             | <router-link to='/builtin/set'>`set`</router-link>           | 无重复项，查找速度快       |
+| 存储用户年龄               | [`int`](/builtin/int)           | 整数，不需要小数位         |
+| 产品价格                   | [`float`](/builtin/float)       | 需要小数位                 |
+| 用户登录状态               | [`bool`](/builtin/bool)         | 简单的真/假值              |
+| 用户的中间名（可能不存在） | [`str`](/builtin/str) 或 `None` | 可能是缺失的               |
+| 购物车中的商品             | [`list`](/builtin/list)         | 有序，可以添加/删除项目    |
+| 用户资料数据               | [`dict`](/builtin/dict)         | 键值对（姓名、电子邮件等） |
+| GPS 坐标                   | [`tuple`](/builtin/tuple)       | 固定对，不会改变           |
+| 唯一的产品类别             | [`set`](/builtin/set)           | 无重复项，查找速度快       |
 
 ## 可变性和可哈希性的速查表
 
 | 类型                                                                                                                                                                   | 可变？ | 可哈希？ | 可作为字典键？ |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----- | :------- | :------------- |
-| <router-link to='/builtin/int'>`int`</router-link>, <router-link to='/builtin/float'>`float`</router-link>, <router-link to='/builtin/complex'>`complex`</router-link> | 否     | 是       | ✔             |
-| <router-link to='/builtin/str'>`str`</router-link>                                                                                                                     | 否     | 是       | ✔             |
-| <router-link to='/builtin/bool'>`bool`</router-link>                                                                                                                   | 否     | 是       | ✔             |
+| [`int`](/builtin/int), [`float`](/builtin/float), [`complex`](/builtin/complex) | 否     | 是       | ✔             |
+| [`str`](/builtin/str)                                                                                                                     | 否     | 是       | ✔             |
+| [`bool`](/builtin/bool)                                                                                                                   | 否     | 是       | ✔             |
 | `None`                                                                                                                                                                 | 否     | 是       | ✔             |
-| <router-link to='/builtin/tuple'>`tuple`</router-link> (包含不可变项)                                                                                                  | 否     | 是       | ✔             |
-| <router-link to='/builtin/list'>`list`</router-link>                                                                                                                   | 是     | 否       | ✘              |
-| <router-link to='/builtin/dict'>`dict`</router-link>                                                                                                                   | 是     | 否       | ✘              |
-| <router-link to='/builtin/set'>`set`</router-link>                                                                                                                     | 是     | 否       | ✘              |
+| [`tuple`](/builtin/tuple) (包含不可变项)                                                                                                  | 否     | 是       | ✔             |
+| [`list`](/builtin/list)                                                                                                                   | 是     | 否       | ✘              |
+| [`dict`](/builtin/dict)                                                                                                                   | 是     | 否       | ✘              |
+| [`set`](/builtin/set)                                                                                                                     | 是     | 否       | ✘              |
 
 ## 给初学者的关键要点
 

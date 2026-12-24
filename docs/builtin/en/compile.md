@@ -3,22 +3,15 @@ title: Python compile() built-in function - Python Cheat Sheet
 description: Compile the source into a code or AST object. Code objects can be executed by exec() or eval(). source can either be a normal string, a byte string, or an AST object. Refer to the ast module documentation for information on how to work with AST objects.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python compile() built-in function
-</base-title>
+# Python compile() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#compile">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Compile the source into a code or AST object. Code objects can be executed by <router-link to="/builtin/exec">exec()</router-link> or <router-link to="/builtin/eval">eval()</router-link>. source can either be a normal string, a byte string, or an AST object. Refer to the ast module documentation for information on how to work with AST objects.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#compile)**
+>
+> Compile the source into a code or AST object. Code objects can be executed by [exec()](/builtin/exec) or [eval()](/builtin/eval). source can either be a normal string, a byte string, or an AST object. Refer to the ast module documentation for information on how to work with AST objects.
 
 ## Introduction
 
-The `compile()` function in Python is a built-in function that is used to convert a string or an Abstract Syntax Tree (AST) object into a code object. This code object can then be executed by functions like <router-link to="/builtin/exec">exec()</router-link> or <router-link to="/builtin/eval">eval()</router-link>.
+The `compile()` function in Python is a built-in function that is used to convert a string or an Abstract Syntax Tree (AST) object into a code object. This code object can then be executed by functions like [exec()](/builtin/exec) or [eval()](/builtin/eval).
 
 ## Example
 
@@ -48,7 +41,7 @@ Hello, world!
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Debugging</router-link>
-- <router-link to="/builtin/exec">exec()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/breakpoint">breakpoint()</router-link>
+- [Cheat Sheet: Debugging](/cheatsheet/debugging)
+- [exec()](/builtin/exec)
+- [eval()](/builtin/eval)
+- [breakpoint()](/builtin/breakpoint)

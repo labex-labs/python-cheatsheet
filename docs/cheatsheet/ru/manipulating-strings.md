@@ -4,11 +4,7 @@ description: "Символ экранирования создается вво�
 labUrl: 'https://labex.io/ru/labs/python-python-string-manipulation-633668?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Манипулирование строками
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Манипулирование строками
 
 ## Escape characters
 
@@ -50,19 +46,18 @@ print(r"Hello there!\nHow are you?\nI\'m doing fine.")  # \n printed literally
 Hello there!\nHow are you?\nI\'m doing fine.
 ```
 
-Сырые строки в основном используются для определения <router-link to="/cheatsheet/regular-expressions">регулярных выражений</router-link>.
+Сырые строки в основном используются для определения [регулярных выражений](/cheatsheet/regular-expressions).
 
-<BaseQuiz id="cheatsheet-manipulating-strings-1" correct="B">
-<template #question>
-Что делает сырая строка (с префиксом <code>r</code>) в Python?
-</template>
+:::quiz cheatsheet-manipulating-strings-1
+Что делает сырая строка (с префиксом `r`) в Python?
 
-<BaseQuizOption value="A">A. Преобразует все символы в верхний регистр</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Обрабатывает обратные косые черты как литеральные символы, игнорируя последовательности экранирования</BaseQuizOption>
-<BaseQuizOption value="C">C. Удаляет все пробелы</BaseQuizOption>
-<BaseQuizOption value="D">D. Меняет строку на обратную</BaseQuizOption>
-<BaseQuizAnswer>Сырые строки (с префиксом <code>r</code>) обрабатывают обратные косые черты как литеральные символы, поэтому последовательности экранирования, такие как <code>\n</code>, не интерпретируются.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Преобразует все символы в верхний регистр
+- [x] Обрабатывает обратные косые черты как литеральные символы, игнорируя последовательности экранирования
+- [ ] Удаляет все пробелы
+- [ ] Меняет строку на обратную
+
+Сырые строки (с префиксом `r`) обрабатывают обратные косые черты как литеральные символы, поэтому последовательности экранирования, такие как `\n`, не интерпретируются.
+:::
 
 ## Multiline Strings
 
@@ -175,17 +170,16 @@ spam[::-1]
 '!dlrow olleH'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-2" correct="C">
-<template #question>
-Что делает <code>spam[::-1]</code> со строкой?
-</template>
+:::quiz cheatsheet-manipulating-strings-2
+Что делает `spam[::-1]` со строкой?
 
-<BaseQuizOption value="A">A. Возвращает первый символ</BaseQuizOption>
-<BaseQuizOption value="B">B. Возвращает последний символ</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Меняет строку на обратную</BaseQuizOption>
-<BaseQuizOption value="D">D. Удаляет все символы</BaseQuizOption>
-<BaseQuizAnswer>Срез <code>[::-1]</code> меняет строку на обратную, проходя по всем символам в обратном порядке. Шаг <code>-1</code> означает "двигаться назад".</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Возвращает первый символ
+- [ ] Возвращает последний символ
+- [x] Меняет строку на обратную
+- [ ] Удаляет все символы
+
+Срез `[::-1]` меняет строку на обратную, проходя по всем символам в обратном порядке. Шаг `-1` означает "двигаться назад".
+:::
 
 ```python
 fizz = spam[0:5]
@@ -380,23 +374,22 @@ True
 True
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-3" correct="A">
-<template #question>
-Что возвращает <code>startswith()</code>?
-</template>
+:::quiz cheatsheet-manipulating-strings-3
+Что возвращает `startswith()`?
 
-<BaseQuizOption value="A" correct>A. <code>True</code>, если строка начинается с указанной подстроки, <code>False</code> в противном случае</BaseQuizOption>
-<BaseQuizOption value="B">B. Подстрока, соответствующая началу</BaseQuizOption>
-<BaseQuizOption value="C">C. Индекс, с которого начинается подстрока</BaseQuizOption>
-<BaseQuizOption value="D">D. Новая строка без префикса</BaseQuizOption>
-<BaseQuizAnswer>Метод <code>startswith()</code> возвращает булево значение: <code>True</code>, если строка начинается с указанной подстроки, <code>False</code> в противном случае.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `True`, если строка начинается с указанной подстроки, `False` в противном случае
+- [ ] Подстрока, соответствующая началу
+- [ ] Индекс, с которого начинается подстрока
+- [ ] Новая строка без префикса
+
+Метод `startswith()` возвращает булево значение: `True`, если строка начинается с указанной подстроки, `False` в противном случае.
+:::
 
 ## join() and split()
 
 ### join()
 
-Метод `join()` принимает все элементы итерируемого объекта, такого как <router-link to="/cheatsheet/lists-and-tuples">список</router-link>, <router-link to="/cheatsheet/dictionaries">словарь</router-link>, <router-link to="/cheatsheet/lists-and-tuples#the-tuple-data-type">кортеж</router-link> или <router-link to="/cheatsheet/sets">множество</router-link>, и объединяет их в строку. Вы также можете указать разделитель.
+Метод `join()` принимает все элементы итерируемого объекта, такого как [список](/cheatsheet/lists-and-tuples), [словарь](/cheatsheet/dictionaries), [кортеж](/cheatsheet/lists-and-tuples#tuple) или [множество](/cheatsheet/sets), и объединяет их в строку. Вы также можете указать разделитель.
 
 ```python
 ''.join(['My', 'name', 'is', 'Simon'])
@@ -474,17 +467,16 @@ True
 ['', 'My', '', 'name', 'is', '', 'Simon']
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-4" correct="B">
-<template #question>
-Что возвращает <code>split()</code> при вызове на строке?
-</template>
+:::quiz cheatsheet-manipulating-strings-4
+Что возвращает `split()` при вызове на строке?
 
-<BaseQuizOption value="A">A. Строку</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Список строк</BaseQuizOption>
-<BaseQuizOption value="C">C. Кортеж строк</BaseQuizOption>
-<BaseQuizOption value="D">D. Словарь</BaseQuizOption>
-<BaseQuizAnswer>Метод <code>split()</code> разделяет строку на список подстрок. По умолчанию он разделяет по пробелам, но вы можете указать другой разделитель.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Строку
+- [x] Список строк
+- [ ] Кортеж строк
+- [ ] Словарь
+
+Метод `split()` разделяет строку на список подстрок. По умолчанию он разделяет по пробелам, но вы можете указать другой разделитель.
+:::
 
 ## Justifying text with rjust(), ljust() and center()
 
@@ -659,24 +651,23 @@ sentence.replace("apples", "oranges")
 'I like oranges, Apples are my favorite fruit'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-5" correct="C">
-<template #question>
-Что возвращает метод <code>replace()</code>?
-</template>
+:::quiz cheatsheet-manipulating-strings-5
+Что возвращает метод `replace()`?
 
-<BaseQuizOption value="A">A. Изменяет исходную строку</BaseQuizOption>
-<BaseQuizOption value="B">B. Возвращает <code>None</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Возвращает новую строку с внесенными заменами</BaseQuizOption>
-<BaseQuizOption value="D">D. Возвращает список замененных строк</BaseQuizOption>
-<BaseQuizAnswer>Метод <code>replace()</code> возвращает новую строку со всеми заменами старой подстроки на новую. Исходная строка не изменяется.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Изменяет исходную строку
+- [ ] Возвращает `None`
+- [x] Возвращает новую строку с внесенными заменами
+- [ ] Возвращает список замененных строк
+
+Метод `replace()` возвращает новую строку со всеми заменами старой подстроки на новую. Исходная строка не изменяется.
+:::
 
 ## Relevant links
 
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/cheatsheet/string-formatting">Форматирование строк</router-link>
-- <router-link to="/cheatsheet/regular-expressions">Регулярные выражения</router-link>
+- [format()](/builtin/format)
+- [len()](/builtin/len)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [input()](/builtin/input)
+- [Форматирование строк](/cheatsheet/string-formatting)
+- [Регулярные выражения](/cheatsheet/regular-expressions)

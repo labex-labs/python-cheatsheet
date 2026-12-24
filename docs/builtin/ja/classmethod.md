@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 classmethod() - Python チートシート'
 description: 'メソッドをクラスメソッドに変換します。クラスメソッドは、インスタンスメソッドがインスタンスを暗黙の最初の引数として受け取るのと同じように、クラスを暗黙の最初の引数として受け取ります。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python classmethod() ビルトイン関数
-</base-title>
+# Python classmethod() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#classmethod">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   メソッドをクラスメソッドに変換します。クラスメソッドは、インスタンスメソッドがインスタンスを暗黙的な最初の引数として受け取るのと同様に、クラス自体を暗黙的な最初の引数として受け取ります。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#classmethod)より**
+>
+> メソッドをクラスメソッドに変換します。クラスメソッドは、インスタンスメソッドがインスタンスを暗黙的な最初の引数として受け取るのと同様に、クラス自体を暗黙的な最初の引数として受け取ります。
 
 ## Introduction
 
@@ -55,9 +48,9 @@ Name: John, Age: 30
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP Basics</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: Decorators</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Functions</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
+- [Cheat Sheet: OOP Basics](/cheatsheet/oop-basics)
+- [Cheat Sheet: Decorators](/cheatsheet/decorators)
+- [Cheat Sheet: Functions](/cheatsheet/functions)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [object()](/builtin/object)

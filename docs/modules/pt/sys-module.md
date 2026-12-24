@@ -3,9 +3,7 @@ title: "Módulo Sys do Python - Folha de Referência Python"
 description: "O módulo `sys` dá acesso a detalhes de runtime do Python, como argumentos de linha de comando, caminho de importação e versão atual do interpretador."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Sys do Python
-</base-title>
+# Módulo Sys do Python
 
 O módulo `sys` dá acesso a detalhes de runtime do Python, como argumentos de linha de comando, caminho de importação e versão atual do interpretador.
 
@@ -32,7 +30,7 @@ main.py
 ['--debug', 'app']
 ```
 
-Para aplicações reais de linha de comando, prefira <router-link to="/modules/argparse-module">argparse</router-link>. Ele parte da mesma ideia, mas oferece validação e mensagens de ajuda.
+Para aplicações reais de linha de comando, prefira [argparse](/modules/argparse-module). Ele parte da mesma ideia, mas oferece validação e mensagens de ajuda.
 
 ## Versão do Python
 
@@ -99,6 +97,6 @@ except SystemExit as exc:
 
 ## Links relacionados
 
-- <router-link to="/modules/argparse-module">Módulo: argparse</router-link>
-- <router-link to="/modules/subprocess-module">Módulo: subprocess</router-link>
-- <router-link to="/cheatsheet/main">Folha de Referência: Main: script de nível superior</router-link>
+- [Módulo: argparse](/modules/argparse-module)
+- [Módulo: subprocess](/modules/subprocess-module)
+- [Folha de Referência: Main: script de nível superior](/cheatsheet/main)

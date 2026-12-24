@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 id() - Python チートシート'
 description: 'オブジェクトの「同一性」を返します。これは、オブジェクトの生存期間中、一意で不変であることが保証される整数です。生存期間が重複しない 2 つのオブジェクトは、同じ id() 値を持つ場合があります。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 組み込み関数 id()
-</base-title>
+# Python 組み込み関数 id()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#id">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   オブジェクトの「アイデンティティ」を返します。これは、オブジェクトの存続期間中、一意であり定数であることが保証される整数です。存続期間が重複しない 2 つのオブジェクトは、同じ id() 値を持つことがあります。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#id)より**
+>
+> オブジェクトの「アイデンティティ」を返します。これは、オブジェクトの存続期間中、一意であり定数であることが保証される整数です。存続期間が重複しない 2 つのオブジェクトは、同じ id() 値を持つことがあります。
 
 ## はじめに
 
@@ -46,8 +39,8 @@ print(id([1, 2]))
 
 ## 関連リンク
 
-- <router-link :to="'/builtin/hash'">hash()</router-link>
-- <router-link :to="'/builtin/object'">object()</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP の基本</router-link>
-- <router-link :to="'/blog/python-data-types'">Python のデータ型</router-link>
-- <router-link :to="'/builtin/type'">type()</router-link>
+- [hash()](/builtin/hash)
+- [object()](/builtin/object)
+- [OOP の基本](/cheatsheet/oop-basics)
+- [Python のデータ型](/blog/python-data-types)
+- [type()](/builtin/type)

@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 iter() - Python チートシート'
 description: 'イテレータオブジェクトを返します。第 1 引数の解釈は、第 2 引数の有無によって大きく異なります。第 2 引数がない場合、オブジェクトはイテラブルプロトコルをサポートするコレクションオブジェクトであるか、シーケンスプロトコルをサポートしている必要があります。どちらのプロトコルもサポートしていない場合は、TypeError が発生します。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 組み込み関数 iter()
-</base-title>
+# Python 組み込み関数 iter()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#iter">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   イテレータオブジェクトを返します。最初の引数は、2 番目の引数の有無によって解釈が大きく異なります。2 番目の引数がない場合、object はイテラブルプロトコルをサポートするコレクションオブジェクトであるか、シーケンスプロトコルをサポートしている必要があります。どちらのプロトコルもサポートしていない場合は、TypeError が送出されます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#iter)より**
+>
+> イテレータオブジェクトを返します。最初の引数は、2 番目の引数の有無によって解釈が大きく異なります。2 番目の引数がない場合、object はイテラブルプロトコルをサポートするコレクションオブジェクトであるか、シーケンスプロトコルをサポートしている必要があります。どちらのプロトコルもサポートしていない場合は、TypeError が送出されます。
 
 ## 導入
 
@@ -58,10 +51,10 @@ print(i.__next__())
 
 ## 関連リンク
 
-- <router-link :to="'/builtin/next'">`next()`</router-link>
-- <router-link :to="'/cheatsheet/control-flow'">制御フロー</router-link>
-- <router-link :to="'/cheatsheet/lists-and-tuples'">リストとタプル</router-link>
-- <router-link :to="'/builtin/enumerate'">`enumerate()`</router-link>
-- <router-link :to="'/builtin/zip'">`zip()`</router-link>
-- <router-link :to="'/builtin/map'">`map()`</router-link>
-- <router-link :to="'/builtin/filter'">`filter()`</router-link>
+- [`next()`](/builtin/next)
+- [制御フロー](/cheatsheet/control-flow)
+- [リストとタプル](/cheatsheet/lists-and-tuples)
+- [`enumerate()`](/builtin/enumerate)
+- [`zip()`](/builtin/zip)
+- [`map()`](/builtin/map)
+- [`filter()`](/builtin/filter)

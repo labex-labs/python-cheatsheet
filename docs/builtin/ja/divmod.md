@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 divmod() - Python チートシート'
 description: '2 つの（非複素）数値を引数に取り、整数除算における商と余りからなるペアを返します。オペランドの型が混在する場合、二項演算子のルールが適用されます。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 組み込み関数 divmod()
-</base-title>
+# Python 組み込み関数 divmod()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#divmod">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   2 つの（複素数でない）数値を引数として受け取り、整数除算における商と剰余からなるペアを返します。オペランドの型が混在する場合、二項算術演算子のルールが適用されます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#divmod)より**
+>
+> 2 つの（複素数でない）数値を引数として受け取り、整数除算における商と剰余からなるペアを返します。オペランドの型が混在する場合、二項算術演算子のルールが適用されます。
 
 ## 導入
 
@@ -42,8 +35,8 @@ print(divmod(7, 2))
 
 ## 関連リンク
 
-- <router-link :to="'/cheatsheet/lists-and-tuples'">リストとタプル</router-link>
-- <router-link :to="'/blog/python-data-types'">Python のデータ型</router-link>
-- <router-link :to="'/builtin/int'">`int()`</router-link>
-- <router-link :to="'/builtin/float'">`float()`</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
+- [リストとタプル](/cheatsheet/lists-and-tuples)
+- [Python のデータ型](/blog/python-data-types)
+- [`int()`](/builtin/int)
+- [`float()`](/builtin/float)
+- [`tuple()`](/builtin/tuple)

@@ -3,9 +3,7 @@ title: 'Module Datetime Python - Aide-mémoire Python'
 description: 'Le module Datetime permet de manipuler les dates et heures grâce à trois types de données supplémentaires : date, time et datetime.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Python Datetime
-</base-title>
+# Module Python Datetime
 
 Le module Datetime nous permet de travailler avec des objets date et heure. Il fournit trois types de données supplémentaires : `date`, `time` et `datetime`.
 
@@ -438,8 +436,8 @@ datetime.datetime(2022, 7, 13, 21, 59, 41, 100883)
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet : Formatage de Chaînes</router-link>
-- <router-link to="/blog/python-data-types">Blog : Types de Données Python</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
+- [Cheat Sheet : Formatage de Chaînes](/cheatsheet/string-formatting)
+- [Blog : Types de Données Python](/blog/python-data-types)
+- [str()](/builtin/str)
+- [format()](/builtin/format)
+- [print()](/builtin/print)

@@ -3,18 +3,11 @@ title: 'Función incorporada hex() de Python - Hoja de trucos de Python'
 description: 'Convierte un número entero a una cadena hexadecimal en minúsculas con el prefijo “0x”. Si x no es un objeto int de Python, debe definir un método __index__() que devuelva un entero.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada hex() de Python
-</base-title>
+# Función incorporada hex() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#hex">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Convierte un número entero a una cadena hexadecimal en minúsculas con el prefijo “0x”. Si x no es un objeto `int` de Python, debe definir un método `__index__()` que devuelva un entero.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#hex)**
+>
+> Convierte un número entero a una cadena hexadecimal en minúsculas con el prefijo “0x”. Si x no es un objeto `int` de Python, debe definir un método `__index__()` que devuelva un entero.
 
 ## Introducción
 
@@ -38,9 +31,9 @@ hex(1000)
 
 ## Enlaces relevantes
 
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">Formato de Cadenas</router-link>
-- <router-link :to="'/blog/python-data-types'">Tipos de Datos de Python</router-link>
-- <router-link :to="'/builtin/format'">format()</router-link>
+- [bin()](/builtin/bin)
+- [int()](/builtin/int)
+- [oct()](/builtin/oct)
+- [Formato de Cadenas](/cheatsheet/string-formatting)
+- [Tipos de Datos de Python](/blog/python-data-types)
+- [format()](/builtin/format)

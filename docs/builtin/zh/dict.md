@@ -3,22 +3,15 @@ title: 'Python dict() 内置函数 - Python 速查表'
 description: '创建新字典。dict 对象是字典类。有关此类文档，请参阅 dict 和 Mapping Types — dict。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python dict() 内置函数
-</base-title>
+# Python dict() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/stdtypes.html#dict">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    创建一个新的字典。`dict` 对象是字典类。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/stdtypes.html#dict)**
+>
+> 创建一个新的字典。`dict` 对象是字典类。
 
 Python 中的 `dict()` 构造函数是创建字典的多功能方法。
 
-你可以创建一个空字典，或者根据关键字参数或键值对的可<router-link to="/builtin/iter">迭代器</router-link>来创建字典。
+你可以创建一个空字典，或者根据关键字参数或键值对的可[迭代器](/builtin/iter)来创建字典。
 
 ## 示例
 
@@ -70,9 +63,9 @@ type(a)
 
 ## 相关链接
 
-- <router-link :to="'/builtin/iter'">`iter()`</router-link>
-- <router-link :to="'/cheatsheet/dictionaries'">字典 (Dictionaries)</router-link>
-- <router-link :to="'/blog/python-data-types'">Python 数据类型</router-link>
-- <router-link :to="'/builtin/len'">`len()`</router-link>
-- <router-link :to="'/builtin/list'">`list()`</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
+- [`iter()`](/builtin/iter)
+- [字典 (Dictionaries)](/cheatsheet/dictionaries)
+- [Python 数据类型](/blog/python-data-types)
+- [`len()`](/builtin/len)
+- [`list()`](/builtin/list)
+- [`tuple()`](/builtin/tuple)

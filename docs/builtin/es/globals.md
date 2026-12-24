@@ -3,18 +3,11 @@ title: 'Función incorporada globals() de Python - Hoja de trucos de Python'
 description: 'Devuelve el diccionario que implementa el espacio de nombres del módulo actual. Para el código dentro de funciones, se establece cuando se define la función y permanece igual independientemente de dónde se llame.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada globals() de Python
-</base-title>
+# Función incorporada globals() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#globals">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Devuelve el diccionario que implementa el espacio de nombres del módulo actual. Para el código dentro de las funciones, esto se establece cuando se define la función y permanece igual independientemente de dónde se llame la función.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#globals)**
+>
+> Devuelve el diccionario que implementa el espacio de nombres del módulo actual. Para el código dentro de las funciones, esto se establece cuando se define la función y permanece igual independientemente de dónde se llame la función.
 
 ## Introducción
 
@@ -61,8 +54,8 @@ This was created dynamically
 
 ## Enlaces relevantes
 
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/eval'">`eval()`</router-link>
-- <router-link :to="'/cheatsheet/functions'">Funciones</router-link>
+- [`locals()`](/builtin/locals)
+- [`dir()`](/builtin/dir)
+- [`exec()`](/builtin/exec)
+- [`eval()`](/builtin/eval)
+- [Funciones](/cheatsheet/functions)

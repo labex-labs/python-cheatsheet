@@ -4,37 +4,23 @@ description: 'Python には、データを整理するための組み込みデ�
 labUrl: 'https://labex.io/ja/labs/python-python-sets-633665?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python セット
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python セット
 
 Python には、データを整理するためのいくつかの組み込みデータ型が用意されています。これらの構造には、リスト、辞書、タプル、そして **セット** が含まれます。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python 3 の <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#sets">ドキュメント</a> より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    セットは、重複する要素のない順序付けられていないコレクションです。基本的な用途には、メンバーシップのテストや重複エントリの削除があります。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python 3 の [ドキュメント](https://docs.python.org/3/tutorial/datastructures.html#sets) より**
+>
+> セットは、重複する要素のない順序付けられていないコレクションです。基本的な用途には、メンバーシップのテストや重複エントリの削除があります。
 
-より詳細な参照については、<router-link to="/blog/python-sets-what-why-how">Python Sets: What, Why and How</router-link> をお読みください。
+より詳細な参照については、[Python Sets: What, Why and How](/blog/python-sets-what-why-how) をお読みください。
 
 ## セットの初期化
 
 セットを作成するには、波括弧 `{}` を使用する方法と、組み込み関数 `set()` を使用する方法の 2 つがあります。
 
-<base-warning>
-  <base-warning-title>
-    空のセット
-  </base-warning-title>
-  <base-warning-content>
-    セットを作成する際は、空の波括弧 <code>{}</code> を使用しないように注意してください。そうしないと、代わりに空の辞書になってしまいます。
-  </base-warning-content>
-</base-warning>
+> **空のセット**
+>
+> セットを作成する際は、空の波括弧 `{}` を使用しないように注意してください。そうしないと、代わりに空の辞書になってしまいます。
 
 ```python
 # 波括弧または set() 関数を使用してセットを作成
@@ -64,17 +50,16 @@ s  # {1, 2, 3, 4} を返します
 {1, 2, 3, 4}
 ```
 
-<BaseQuiz id="cheatsheet-sets-1" correct="A">
-<template #question>
+:::quiz cheatsheet-sets-1
 重複する値を持つセットを作成するとどうなりますか？
-</template>
 
-<BaseQuizOption value="A" correct>A. 重複は自動的に削除されます</BaseQuizOption>
-<BaseQuizOption value="B">B. エラーが発生します</BaseQuizOption>
-<BaseQuizOption value="C">C. セットはすべての重複を保持します</BaseQuizOption>
-<BaseQuizOption value="D">D. 最初の出現のみが保持されます</BaseQuizOption>
-<BaseQuizAnswer>セットは重複する値を自動的に削除します。セットは、重複する要素のない順序付けられていないコレクションです。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 重複は自動的に削除されます
+- [ ] エラーが発生します
+- [ ] セットはすべての重複を保持します
+- [ ] 最初の出現のみが保持されます
+
+セットは重複する値を自動的に削除します。セットは、重複する要素のない順序付けられていないコレクションです。
+:::
 
 そして、順序付けられていないデータ型であるため、インデックス指定はできません。
 
@@ -159,17 +144,16 @@ s
 s.discard(3)
 ```
 
-<BaseQuiz id="cheatsheet-sets-2" correct="C">
-<template #question>
-セットの <code>remove()</code> メソッドと <code>discard()</code> メソッドの違いは何ですか？
-</template>
+:::quiz cheatsheet-sets-2
+セットの `remove()` メソッドと `discard()` メソッドの違いは何ですか？
 
-<BaseQuizOption value="A">A. <code>remove()</code> は 1 つの要素を削除し、<code>discard()</code> はすべてを削除します</BaseQuizOption>
-<BaseQuizOption value="B">B. 違いはありません</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>remove()</code> は要素が存在しない場合にエラーを発生させますが、<code>discard()</code> は発生させません</BaseQuizOption>
-<BaseQuizOption value="D">D. <code>remove()</code> の方が高速です</BaseQuizOption>
-<BaseQuizAnswer>どちらのメソッドもセットから要素を削除しますが、<code>remove()</code> は要素が存在しない場合に <code>KeyError</code> を発生させるのに対し、<code>discard()</code> は要素が欠落していても何もしません。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `remove()` は 1 つの要素を削除し、`discard()` はすべてを削除します
+- [ ] 違いはありません
+- [x] `remove()` は要素が存在しない場合にエラーを発生させますが、`discard()` は発生させません
+- [ ] `remove()` の方が高速です
+
+どちらのメソッドもセットから要素を削除しますが、`remove()` は要素が存在しない場合に `KeyError` を発生させるのに対し、`discard()` は要素が欠落していても何もしません。
+:::
 
 ## set union
 
@@ -202,17 +186,16 @@ s1.intersection(s2, s3)  # または 's1 & s2 & s3' - {3} を返します
 {3}
 ```
 
-<BaseQuiz id="cheatsheet-sets-3" correct="B">
-<template #question>
-セットに対して <code>intersection()</code> は何を返しますか？
-</template>
+:::quiz cheatsheet-sets-3
+セットに対して `intersection()` は何を返しますか？
 
-<BaseQuizOption value="A">A. すべてのセットからのすべての要素</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. すべてのセットに共通する要素のみ</BaseQuizOption>
-<BaseQuizOption value="C">C. 最初のセットには存在するが、他のセットには存在しない要素</BaseQuizOption>
-<BaseQuizOption value="D">D. いずれかのセットには存在するが、両方には存在しない要素</BaseQuizOption>
-<BaseQuizAnswer><code>intersection()</code> メソッドは、比較されているすべてのセットに存在する要素のみを含むセットを返します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] すべてのセットからのすべての要素
+- [x] すべてのセットに共通する要素のみ
+- [ ] 最初のセットには存在するが、他のセットには存在しない要素
+- [ ] いずれかのセットには存在するが、両方には存在しない要素
+
+`intersection()` メソッドは、比較されているすべてのセットに存在する要素のみを含むセットを返します。
+:::
 
 ## set difference
 
@@ -253,21 +236,20 @@ s1.symmetric_difference(s2)  # または 's1 ^ s2' - {1, 4} を返します
 {1, 4}
 ```
 
-<BaseQuiz id="cheatsheet-sets-4" correct="D">
-<template #question>
-2 つのセットに対して <code>symmetric_difference()</code> は何を返しますか？
-</template>
+:::quiz cheatsheet-sets-4
+2 つのセットに対して `symmetric_difference()` は何を返しますか？
 
-<BaseQuizOption value="A">A. 両方のセットからのすべての要素</BaseQuizOption>
-<BaseQuizOption value="B">B. 両方のセットに共通する要素のみ</BaseQuizOption>
-<BaseQuizOption value="C">C. 最初のセットには存在するが、2 番目のセットには存在しない要素</BaseQuizOption>
-<BaseQuizOption value="D" correct>D. いずれかのセットには存在するが、両方のセットには存在しない要素</BaseQuizOption>
-<BaseQuizAnswer><code>symmetric_difference()</code> メソッドは、いずれかのセットには存在するが、両方のセットには存在しない要素を含むセットを返します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 両方のセットからのすべての要素
+- [ ] 両方のセットに共通する要素のみ
+- [ ] 最初のセットには存在するが、2 番目のセットには存在しない要素
+- [x] いずれかのセットには存在するが、両方のセットには存在しない要素
+
+`symmetric_difference()` メソッドは、いずれかのセットには存在するが、両方のセットには存在しない要素を含むセットを返します。
+:::
 
 ## 関連リンク
 
-- <router-link to="/blog/python-data-types">Python データ型ブログ投稿</router-link>
-- <router-link to="/blog/python-sets-what-why-how">Python Sets: What, Why and How</router-link>
-- <router-link to="/cheatsheet/dictionaries">Python Dictionaries</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Python Lists and Tuples</router-link>
+- [Python データ型ブログ投稿](/blog/python-data-types)
+- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
+- [Python Dictionaries](/cheatsheet/dictionaries)
+- [Python Lists and Tuples](/cheatsheet/lists-and-tuples)

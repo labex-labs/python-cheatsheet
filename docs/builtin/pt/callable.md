@@ -3,18 +3,11 @@ title: 'Função Embutida callable() do Python - Folha de Dicas Python'
 description: 'Retorna Verdadeiro se o objeto argumento parecer invocável, Falso caso contrário. Se retornar Verdadeiro, ainda é possível que uma chamada falhe, mas se for Falso, chamar o objeto nunca terá sucesso. Note que classes são invocáveis (chamar uma classe retorna uma nova instância); instâncias são invocáveis se sua classe tiver um método __call__().'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in callable() do Python
-</base-title>
+# Função built-in callable() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#callable">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Retorna True se o argumento do objeto parecer invocável, False caso contrário. Se isso retornar True, ainda é possível que uma chamada falhe, mas se for False, chamar object nunca terá sucesso. Note que classes são invocáveis (chamar uma classe retorna uma nova instância); instâncias são invocáveis se sua classe tiver um método __call__().
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#callable)**
+>
+> Retorna True se o argumento do objeto parecer invocável, False caso contrário. Se isso retornar True, ainda é possível que uma chamada falhe, mas se for False, chamar object nunca terá sucesso. Note que classes são invocáveis (chamar uma classe retorna uma nova instância); instâncias são invocáveis se sua classe tiver um método __call__().
 
 ## Introdução
 
@@ -56,8 +49,8 @@ A função `callable()` pode ser útil em situações onde você precisa determi
 
 ## Links relevantes
 
-- <router-link :to="'/builtin/hasattr'">hasattr()</router-link>
-- <router-link :to="'/cheatsheet/functions'">Funções</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Noções Básicas de OOP</router-link>
-- <router-link :to="'/builtin/getattr'">getattr()</router-link>
-- <router-link :to="'/builtin/isinstance'">isinstance()</router-link>
+- [hasattr()](/builtin/hasattr)
+- [Funções](/cheatsheet/functions)
+- [Noções Básicas de OOP](/cheatsheet/oop-basics)
+- [getattr()](/builtin/getattr)
+- [isinstance()](/builtin/isinstance)

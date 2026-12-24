@@ -3,18 +3,11 @@ title: 'Función incorporada Python bool() - Hoja de trucos de Python'
 description: 'Devuelve un valor booleano, es decir, True o False. x se convierte utilizando el procedimiento estándar de prueba de verdad. Si x es falso u omitido, devuelve False; de lo contrario, devuelve True. La clase bool es una subclase de int. No se puede volver a especializar. Sus únicas instancias son False y True.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada Python bool()
-</base-title>
+# Función incorporada Python bool()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#bool">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Devuelve un valor booleano, True o False. x se convierte utilizando el procedimiento estándar de prueba de verdad. Si x es falso u omitido, esto devuelve False; de lo contrario, devuelve True. La clase bool es una subclase de int. No se puede especializar más. Sus únicas instancias son False y True.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#bool)**
+>
+> Devuelve un valor booleano, True o False. x se convierte utilizando el procedimiento estándar de prueba de verdad. Si x es falso u omitido, esto devuelve False; de lo contrario, devuelve True. La clase bool es una subclase de int. No se puede especializar más. Sus únicas instancias son False y True.
 
 ## Introducción
 
@@ -72,13 +65,13 @@ True
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Control de Flujo</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Datos de Python</router-link>
-- <router-link to="/builtin/all">all()</router-link>
-- <router-link to="/builtin/any">any()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Cheat Sheet: Control de Flujo](/cheatsheet/control-flow)
+- [Blog: Tipos de Datos de Python](/blog/python-data-types)
+- [all()](/builtin/all)
+- [any()](/builtin/any)
+- [int()](/builtin/int)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)
+- [str()](/builtin/str)

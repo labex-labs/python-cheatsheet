@@ -3,18 +3,11 @@ title: Python abs() built-in function - Python Cheat Sheet
 description: Return the absolute value of a number. The argument may be an integer, a floating point number, or an object implementing __abs__(). If the argument is a complex number, its magnitude is returned.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python abs() built-in function
-</base-title>
+# Python abs() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#abs">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Return the absolute value of a number. The argument may be an integer, a floating point number, or an object implementing <code>__abs__()</code>. If the argument is a complex number, its magnitude is returned.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#abs)**
+>
+> Return the absolute value of a number. The argument may be an integer, a floating point number, or an object implementing `__abs__()`. If the argument is a complex number, its magnitude is returned.
 
 ## Introduction
 
@@ -51,9 +44,9 @@ abs(0o20)  # Octal
 
 ## Relevant links
 
-- <router-link to="/blog/python-data-types">Blog: Python Data Types</router-link>
-- <router-link to="/builtin/pow">pow()</router-link>
-- <router-link to="/builtin/round">round()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/complex">complex()</router-link>
+- [Blog: Python Data Types](/blog/python-data-types)
+- [pow()](/builtin/pow)
+- [round()](/builtin/round)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [complex()](/builtin/complex)

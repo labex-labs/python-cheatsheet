@@ -4,20 +4,11 @@ description: 'Em Python, uma função é um bloco de código organizado usado pa
 labUrl: 'https://labex.io/pt/labs/python-python-functions-633658?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Funções Python
-</base-title>
+# Funções Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikiversity.org/wiki/Programming_Fundamentals/Functions">Programação de Funções</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Uma função é um bloco de código organizado que é usado para executar uma única tarefa. Elas fornecem melhor modularidade para sua aplicação e reutilização.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Programação de Funções](https://en.wikiversity.org/wiki/Programming_Fundamentals/Functions)**
+>
+> Uma função é um bloco de código organizado que é usado para executar uma única tarefa. Elas fornecem melhor modularidade para sua aplicação e reutilização.
 
 ## Argumentos de Função
 
@@ -80,17 +71,16 @@ say_hi(name='Anna', greeting='Hi')
 Hi Anna
 ```
 
-<BaseQuiz id="cheatsheet-functions-1" correct="C">
-<template #question>
+:::quiz cheatsheet-functions-1
 Qual é a principal vantagem de usar argumentos de palavra-chave em funções Python?
-</template>
 
-<BaseQuizOption value="A">A. Eles são executados mais rapidamente</BaseQuizOption>
-<BaseQuizOption value="B">B. Eles usam menos memória</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Eles melhoram a legibilidade do código e a ordem não importa</BaseQuizOption>
-<BaseQuizOption value="D">D. Eles previnem erros</BaseQuizOption>
-<BaseQuizAnswer>Argumentos de palavra-chave melhoram a legibilidade do código ao deixar claro o que cada argumento representa, e eles permitem que você passe argumentos em qualquer ordem.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Eles são executados mais rapidamente
+- [ ] Eles usam menos memória
+- [x] Eles melhoram a legibilidade do código e a ordem não importa
+- [ ] Eles previnem erros
+
+Argumentos de palavra-chave melhoram a legibilidade do código ao deixar claro o que cada argumento representa, e eles permitem que você passe argumentos em qualquer ordem.
+:::
 
 ## Valores de Retorno
 
@@ -114,17 +104,16 @@ print(result)
 15
 ```
 
-<BaseQuiz id="cheatsheet-functions-2" correct="A">
-<template #question>
+:::quiz cheatsheet-functions-2
 Qual palavra-chave é usada para retornar um valor de uma função em Python?
-</template>
 
-<BaseQuizOption value="A" correct>A. <code>return</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>output</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>yield</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>exit</code></BaseQuizOption>
-<BaseQuizAnswer>A palavra-chave <code>return</code> é usada para retornar um valor de uma função. Se nenhuma instrução return for usada, a função retorna <code>None</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `return`
+- [ ] `output`
+- [ ] `yield`
+- [ ] `exit`
+
+A palavra-chave `return` é usada para retornar um valor de uma função. Se nenhuma instrução return for usada, a função retorna `None`.
+:::
 
 ## Escopo Local e Global
 
@@ -175,17 +164,16 @@ print(eggs)  # Imprime 'spam', não 'global'
 spam
 ```
 
-<BaseQuiz id="cheatsheet-functions-3" correct="B">
-<template #question>
+:::quiz cheatsheet-functions-3
 Qual palavra-chave você deve usar dentro de uma função para modificar uma variável global?
-</template>
 
-<BaseQuizOption value="A">A. <code>nonlocal</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>global</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>extern</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Nenhuma palavra-chave necessária</BaseQuizOption>
-<BaseQuizAnswer>A palavra-chave <code>global</code> deve ser usada dentro de uma função para modificar uma variável global. Sem ela, o Python criará uma variável local em vez disso.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `nonlocal`
+- [x] `global`
+- [ ] `extern`
+- [ ] Nenhuma palavra-chave necessária
+
+A palavra-chave `global` deve ser usada dentro de uma função para modificar uma variável global. Sem ela, o Python criará uma variável local em vez disso.
+:::
 
 Existem quatro regras para saber se uma variável está em um escopo local ou global:
 
@@ -201,23 +189,13 @@ Existem quatro regras para saber se uma variável está em um escopo local ou gl
 
 Em Python, uma função lambda é uma função anônima de linha única, que pode ter qualquer número de argumentos, mas pode ter apenas uma expressão.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Do <a target="_blank" href="https://docs.python.org/3/library/ast.html?highlight=lambda#function-and-class-definitions">Tutorial do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    lambda é uma definição de função mínima que pode ser usada dentro de uma expressão. Diferente de FunctionDef, body contém um único nó.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Do [Tutorial do Python 3](https://docs.python.org/3/library/ast.html?highlight=lambda#function-and-class-definitions)**
+>
+> lambda é uma definição de função mínima que pode ser usada dentro de uma expressão. Diferente de FunctionDef, body contém um único nó.
 
-<base-warning>
-  <base-warning-title>
-    Expressão de linha única
-  </base-warning-title>
-  <base-warning-content>
-    Funções Lambda só podem avaliar uma expressão, como uma única linha de código.
-  </base-warning-content>
-</base-warning>
+> **Expressão de linha única**
+>
+> Funções Lambda só podem avaliar uma expressão, como uma única linha de código.
 
 Esta função:
 
@@ -246,17 +224,16 @@ add(5, 3)
 8
 ```
 
-<BaseQuiz id="cheatsheet-functions-4" correct="D">
-<template #question>
+:::quiz cheatsheet-functions-4
 O que é uma função lambda em Python?
-</template>
 
-<BaseQuizOption value="A">A. Uma função que só pode ser chamada uma vez</BaseQuizOption>
-<BaseQuizOption value="B">B. Uma função que não recebe argumentos</BaseQuizOption>
-<BaseQuizOption value="C">C. Uma função que retorna múltiplos valores</BaseQuizOption>
-<BaseQuizOption value="D" correct>D. Uma função anônima de linha única que pode ter qualquer número de argumentos, mas apenas uma expressão</BaseQuizOption>
-<BaseQuizAnswer>Uma função lambda é uma função anônima de linha única definida usando a palavra-chave <code>lambda</code>. Ela pode aceitar qualquer número de argumentos, mas pode conter apenas uma única expressão.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Uma função que só pode ser chamada uma vez
+- [ ] Uma função que não recebe argumentos
+- [ ] Uma função que retorna múltiplos valores
+- [x] Uma função anônima de linha única que pode ter qualquer número de argumentos, mas apenas uma expressão
+
+Uma função lambda é uma função anônima de linha única definida usando a palavra-chave `lambda`. Ela pode aceitar qualquer número de argumentos, mas pode conter apenas uma única expressão.
+:::
 
 Assim como as funções aninhadas regulares, as lambdas também funcionam como fechamentos lexicais (closures):
 
@@ -284,23 +261,22 @@ plus_5(4)
 9
 ```
 
-<BaseQuiz id="cheatsheet-functions-5" correct="A">
-<template #question>
+:::quiz cheatsheet-functions-5
 O que um fechamento lambda permite que você faça?
-</template>
 
-<BaseQuizOption value="A" correct>A. Capturar variáveis do escopo externo</BaseQuizOption>
-<BaseQuizOption value="B">B. Modificar variáveis globais sem a palavra-chave global</BaseQuizOption>
-<BaseQuizOption value="C">C. Retornar múltiplos valores</BaseQuizOption>
-<BaseQuizOption value="D">D. Executar código de forma assíncrona</BaseQuizOption>
-<BaseQuizAnswer>Fechamentos lambda permitem que funções lambda capturem e usem variáveis de seu escopo circundante, de forma semelhante às funções aninhadas regulares.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Capturar variáveis do escopo externo
+- [ ] Modificar variáveis globais sem a palavra-chave global
+- [ ] Retornar múltiplos valores
+- [ ] Executar código de forma assíncrona
+
+Fechamentos lambda permitem que funções lambda capturem e usem variáveis de seu escopo circundante, de forma semelhante às funções aninhadas regulares.
+:::
 
 ## Links Relevantes
 
-- <router-link to="/blog/python-easy-args-kwargs">\*args e \*\*kwargs explicados</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args e Kwargs</router-link>
-- <router-link to="/cheatsheet/decorators">Decorators</router-link>
-- <router-link to="/cheatsheet/control-flow">Fluxo de Controle</router-link>
-- <router-link to="/cheatsheet/basics">Noções Básicas</router-link>
-- <router-link to="/builtin">Funções Built-in</router-link>
+- [\*args e \*\*kwargs explicados](/blog/python-easy-args-kwargs)
+- [Args e Kwargs](/cheatsheet/args-and-kwargs)
+- [Decorators](/cheatsheet/decorators)
+- [Fluxo de Controle](/cheatsheet/control-flow)
+- [Noções Básicas](/cheatsheet/basics)
+- [Funções Built-in](/cheatsheet/built-in-functions)

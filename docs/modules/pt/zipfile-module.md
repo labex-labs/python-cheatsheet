@@ -3,18 +3,11 @@ title: 'Módulo Zipfile do Python - Folha de Dicas Python'
 description: 'Este módulo fornece ferramentas para criar, ler, escrever, anexar e listar um arquivo ZIP.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Zipfile do Python
-</base-title>
+# Módulo Zipfile do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/zipfile.html">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Este módulo fornece ferramentas para criar, ler, escrever, anexar e listar um arquivo ZIP.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/zipfile.html)**
+>
+> Este módulo fornece ferramentas para criar, ler, escrever, anexar e listar um arquivo ZIP.
 
 ## Lendo Arquivos ZIP
 
@@ -131,10 +124,10 @@ Uncompressed: 76 bytes
 
 ## Links Relevantes
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Leitura e Escrita de Arquivos</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Cheat Sheet: Caminho de Arquivo e Diretório</router-link>
-- <router-link to="/cheatsheet/context-manager">Cheat Sheet: Gerenciadores de Contexto</router-link>
-- <router-link to="/modules/os-module">Módulo: os</router-link>
-- <router-link to="/modules/pathlib-module">Módulo: pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
+- [Cheat Sheet: Leitura e Escrita de Arquivos](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: Caminho de Arquivo e Diretório](/cheatsheet/file-directory-path)
+- [Cheat Sheet: Gerenciadores de Contexto](/cheatsheet/context-manager)
+- [Módulo: os](/modules/os-module)
+- [Módulo: pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [bytes()](/builtin/bytes)

@@ -3,9 +3,7 @@ title: "Módulo Argparse do Python - Folha de Referência Python"
 description: "O módulo `argparse` ajuda você a construir interfaces de linha de comando com argumentos posicionais, opções, flags e mensagens de ajuda."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Argparse do Python
-</base-title>
+# Módulo Argparse do Python
 
 O módulo `argparse` ajuda você a construir interfaces de linha de comando com argumentos posicionais, opções, flags e mensagens de ajuda.
 
@@ -154,6 +152,6 @@ Hello Ada!
 
 ## Links relacionados
 
-- <router-link to="/modules/sys-module">Módulo: sys</router-link>
-- <router-link to="/cheatsheet/functions">Folha de Referência: Funções</router-link>
-- <router-link to="/cheatsheet/control-flow">Folha de Referência: Fluxo de controle</router-link>
+- [Módulo: sys](/modules/sys-module)
+- [Folha de Referência: Funções](/cheatsheet/functions)
+- [Folha de Referência: Fluxo de controle](/cheatsheet/control-flow)

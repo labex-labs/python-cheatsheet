@@ -3,22 +3,16 @@ title: 'Módulo CSV de Python - Hoja de Trucos de Python'
 description: 'Python incluye el módulo csv, que facilita el trabajo con archivos CSV.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Python CSV
-</base-title>
+# Módulo Python CSV
 
 El módulo `csv` proporciona herramientas para leer y escribir en archivos CSV, que se utilizan comúnmente para el intercambio de datos.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Módulo csv frente a Lectura-Escritura Manual de Archivos
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Aunque puedes leer y escribir archivos CSV utilizando operaciones básicas de archivos y métodos de cadena (como <code>open()</code> con <code>read</code> o <code>write</code> y <code>split()</code>), el módulo <code>csv</code> está diseñado para manejar casos extremos como campos entre comillas, delimitadores incrustados y diferentes terminaciones de línea. Asegura la compatibilidad con archivos CSV generados por otros programas (como Excel) y reduce el riesgo de errores de análisis. Para la mayoría de las tareas CSV, prefiere el módulo <code>csv</code> sobre el análisis manual.
-    <br>
-    Para obtener más información sobre los conceptos básicos del manejo de archivos, consulta la página de <router-link to="/cheatsheet/file-directory-path">Rutas de Archivos y Directorios</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Módulo csv frente a Lectura-Escritura Manual de Archivos**
+>
+> Aunque puedes leer y escribir archivos CSV utilizando operaciones básicas de archivos y métodos de cadena (como `open()` con `read` o `write` y `split()`), el módulo `csv` está diseñado para manejar casos extremos como campos entre comillas, delimitadores incrustados y diferentes terminaciones de línea. Asegura la compatibilidad con archivos CSV generados por otros programas (como Excel) y reduce el riesgo de errores de análisis. Para la mayoría de las tareas CSV, prefiere el módulo `csv` sobre el análisis manual.
+>
+>
+> Para obtener más información sobre los conceptos básicos del manejo de archivos, consulta la página de [Rutas de Archivos y Directorios](/cheatsheet/file-directory-path).
 
 Para empezar, importa el módulo:
 
@@ -44,7 +38,7 @@ with open(file_path, 'r', newline='') as csvfile:
     print(line)
 ```
 
-Esta función devuelve un objeto lector que se puede iterar fácilmente para obtener cada fila. Cada columna en las filas correspondientes se puede acceder mediante el índice, sin necesidad de utilizar la función incorporada [`split()`](https://labex.io/pythoncheatsheet/es/cheatsheet/manipulating-strings#split).
+Esta función devuelve un objeto lector que se puede iterar fácilmente para obtener cada fila. Cada columna en las filas correspondientes se puede acceder mediante el índice, sin necesidad de utilizar la función incorporada [`split()`](/cheatsheet/manipulating-strings#split).
 
 ## csv.writer()
 
@@ -164,4 +158,4 @@ Carácter utilizado para poner entre comillas los campos que contienen caractere
 reader = csv.reader(csvfile, quotechar="'")
 ```
 
-Para más detalles, consulta la <a href="https://docs.python.org/3/library/csv.html" target="_blank" rel="noopener">documentación oficial del módulo csv de Python</a>.
+Para más detalles, consulta la [documentación oficial del módulo csv de Python](https://docs.python.org/3/library/csv.html).

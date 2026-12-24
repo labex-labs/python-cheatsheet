@@ -1,6 +1,6 @@
 /*! @docsearch/css 3.1.0 | MIT License | © Algolia, Inc. and contributors | https://docsearch.algolia.com */
 :root {
-  --docsearch-primary-color: red;
+  --docsearch-primary-color: var(--accent);
   --docsearch-highlight-color: var(--docsearch-primary-color);
   --docsearch-muted-color: theme('colors.slate.500');
   --docsearch-emphasis-color: theme('colors.slate.900');
@@ -508,9 +508,9 @@ svg.DocSearch-Hit-Select-Icon {
 
 .DocSearch-Button {
   align-items: center;
-  background: #f3f4f6 !important;
+  background: var(--soft) !important;
   border: 1px solid transparent;
-  border-radius: 8px;
+  border-radius: 40px;
   color: var(--docsearch-muted-color);
   cursor: pointer;
   display: flex;
@@ -530,7 +530,7 @@ svg.DocSearch-Hit-Select-Icon {
   box-shadow: var(--docsearch-searchbox-shadow);
   color: #e2e8f0;
   outline: none;
-  border: 1px solid #2e7eee;
+  border: 1px solid var(--accent);
 }
 
 .DocSearch-Button:active,
@@ -540,7 +540,7 @@ svg.DocSearch-Hit-Select-Icon {
   box-shadow: var(--docsearch-searchbox-shadow);
   color: var(--docsearch-text-color);
   outline: none;
-  border: 1px solid #2e7eee;
+  border: 1px solid var(--accent);
 }
 .DocSearch-Button-Container {
   align-items: center;
@@ -590,7 +590,7 @@ svg.DocSearch-Hit-Select-Icon {
 
 @screen md {
   .dark .DocSearch-Button {
-    background: #1e293b !important;
+    background: var(--soft) !important;
   }
 }
 

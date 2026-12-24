@@ -4,20 +4,11 @@ description: 'Der Kontrollfluss bestimmt die Reihenfolge, in der Anweisungen, Be
 labUrl: 'https://labex.io/de/labs/python-python-control-flow-633651?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Kontrollfluss
-</base-title>
+# Python Kontrollfluss
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python Kontrollfluss
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  Der Kontrollfluss ist die Reihenfolge, in der einzelne Anweisungen, Befehle oder Funktionsaufrufe ausgeführt oder ausgewertet werden. Der Kontrollfluss eines Python-Programms wird durch bedingte Anweisungen, Schleifen und Funktionsaufrufe gesteuert.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python Kontrollfluss**
+>
+> Der Kontrollfluss ist die Reihenfolge, in der einzelne Anweisungen, Befehle oder Funktionsaufrufe ausgeführt oder ausgewertet werden. Der Kontrollfluss eines Python-Programms wird durch bedingte Anweisungen, Schleifen und Funktionsaufrufe gesteuert.
 
 ## Vergleichsoperatoren
 
@@ -90,17 +81,16 @@ True
 False
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-1" correct="B">
-<template #question>
-Was ergibt <code>'hello' == 'Hello'</code>?
-</template>
+:::quiz cheatsheet-control-flow-1
+Was ergibt `'hello' == 'Hello'`?
 
-<BaseQuizOption value="A">A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Löst einen Fehler aus</BaseQuizOption>
-<BaseQuizAnswer>Der String-Vergleich in Python ist case-sensitiv. <code>'hello'</code> und <code>'Hello'</code> sind unterschiedliche Strings, daher gibt der Vergleich <code>False</code> zurück.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `True`
+- [x] `False`
+- [ ] `None`
+- [ ] Löst einen Fehler aus
+
+Der String-Vergleich in Python ist case-sensitiv. `'hello'` und `'Hello'` sind unterschiedliche Strings, daher gibt der Vergleich `False` zurück.
+:::
 
 ## Boolesche Operatoren
 
@@ -230,17 +220,16 @@ else:  # Wird ausgeführt, wenn die if-Bedingung False ist
 You are not George
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-2" correct="B">
-<template #question>
-Wann wird der <code>else</code>-Block in einer if-else-Anweisung ausgeführt?
-</template>
+:::quiz cheatsheet-control-flow-2
+Wann wird der `else`-Block in einer if-else-Anweisung ausgeführt?
 
-<BaseQuizOption value="A">A. Immer</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Nur wenn die <code>if</code>-Bedingung (und alle <code>elif</code>-Bedingungen, falls vorhanden) <code>False</code> sind</BaseQuizOption>
-<BaseQuizOption value="C">C. Nur wenn die <code>if</code>-Bedingung <code>True</code> ist</BaseQuizOption>
-<BaseQuizOption value="D">D. Nie</BaseQuizOption>
-<BaseQuizAnswer>Der <code>else</code>-Block wird nur ausgeführt, wenn die <code>if</code>-Bedingung und alle <code>elif</code>-Bedingungen (falls vorhanden) zu <code>False</code> ausgewertet werden.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Immer
+- [x] Nur wenn die `if`-Bedingung (und alle `elif`-Bedingungen, falls vorhanden) `False` sind
+- [ ] Nur wenn die `if`-Bedingung `True` ist
+- [ ] Nie
+
+Der `else`-Block wird nur ausgeführt, wenn die `if`-Bedingung und alle `elif`-Bedingungen (falls vorhanden) zu `False` ausgewertet werden.
+:::
 
 Erst nachdem der Ausdruck der `if`-Anweisung `False` ist, wird die `elif`-Anweisung ausgewertet und ausgeführt:
 
@@ -339,25 +328,15 @@ teen
 
 ## Switch-Case-Anweisung
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Switch-Case-Anweisungen
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  In Programmiersprachen ist eine Switch-Anweisung eine Art von Auswahlsteuerungsmechanismus, der verwendet wird, um den Wert einer Variablen oder eines Ausdrucks durch Suche und Abbildung den Programmablauf zu ändern.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Switch-Case-Anweisungen**
+>
+> In Programmiersprachen ist eine Switch-Anweisung eine Art von Auswahlsteuerungsmechanismus, der verwendet wird, um den Wert einer Variablen oder eines Ausdrucks durch Suche und Abbildung den Programmablauf zu ändern.
 
 Die _Switch-Case-Anweisungen_ oder **Strukturelle Mustererkennung** (Structural Pattern Matching) wurden erstmals 2020 über [PEP 622](https://peps.python.org/pep-0622/) eingeführt und dann offiziell mit **Python 3.10** im September 2022 veröffentlicht.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Offizielles Tutorial
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  Die <a href="https://peps.python.org/pep-0636/" target="_blank">PEP 636</a> bietet ein offizielles Tutorial für die Python-Mustererkennung oder Switch-Case-Anweisungen.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Offizielles Tutorial**
+>
+> Die [PEP 636](https://peps.python.org/pep-0636/) bietet ein offizielles Tutorial für die Python-Mustererkennung oder Switch-Case-Anweisungen.
 
 ### Abgleich einzelner Werte
 
@@ -497,17 +476,16 @@ Hello, world.
 Hello, world.
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-3" correct="A">
-<template #question>
-Was macht eine <code>while</code>-Schleife?
-</template>
+:::quiz cheatsheet-control-flow-3
+Was macht eine `while`-Schleife?
 
-<BaseQuizOption value="A" correct>A. Wiederholt Code, solange die Bedingung <code>True</code> ist</BaseQuizOption>
-<BaseQuizOption value="B">B. Führt Code genau einmal aus</BaseQuizOption>
-<BaseQuizOption value="C">C. Führt Code eine festgelegte Anzahl von Malen aus</BaseQuizOption>
-<BaseQuizOption value="D">D. Überspringt die Codeausführung</BaseQuizOption>
-<BaseQuizAnswer>Eine <code>while</code>-Schleife führt einen Codeblock wiederholt aus, solange die Bedingung zu <code>True</code> ausgewertet wird. Wenn die Bedingung zu <code>False</code> wird, stoppt die Schleife.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Wiederholt Code, solange die Bedingung `True` ist
+- [ ] Führt Code genau einmal aus
+- [ ] Führt Code eine festgelegte Anzahl von Malen aus
+- [ ] Überspringt die Codeausführung
+
+Eine `while`-Schleife führt einen Codeblock wiederholt aus, solange die Bedingung zu `True` ausgewertet wird. Wenn die Bedingung zu `False` wird, stoppt die Schleife.
+:::
 
 ## break Anweisungen
 
@@ -570,17 +548,16 @@ Milo
 Loki
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-4" correct="C">
-<template #question>
-Worüber iteriert eine <code>for</code>-Schleife?
-</template>
+:::quiz cheatsheet-control-flow-4
+Worüber iteriert eine `for`-Schleife?
 
-<BaseQuizOption value="A">A. Nur Zahlen</BaseQuizOption>
-<BaseQuizOption value="B">B. Nur Strings</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Jede iterierbare Sequenz (Liste, Tupel, Dictionary, Set, String usw.)</BaseQuizOption>
-<BaseQuizOption value="D">D. Nur Listen</BaseQuizOption>
-<BaseQuizAnswer>Eine <code>for</code>-Schleife kann über jede iterierbare Sequenz iterieren, einschließlich Listen, Tupeln, Dictionaries, Sets, Strings und anderen iterierbaren Objekten.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Nur Zahlen
+- [ ] Nur Strings
+- [x] Jede iterierbare Sequenz (Liste, Tupel, Dictionary, Set, String usw.)
+- [ ] Nur Listen
+
+Eine `for`-Schleife kann über jede iterierbare Sequenz iterieren, einschließlich Listen, Tupeln, Dictionaries, Sets, Strings und anderen iterierbaren Objekten.
+:::
 
 ## Die range() Funktion
 
@@ -599,17 +576,16 @@ Will stop at 5! or 4? (3)
 Will stop at 5! or 4? (4)
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-5" correct="B">
-<template #question>
-Was erzeugt <code>range(5)</code>?
-</template>
+:::quiz cheatsheet-control-flow-5
+Was erzeugt `range(5)`?
 
-<BaseQuizOption value="A">A. Zahlen von 1 bis 5</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Zahlen von 0 bis 4</BaseQuizOption>
-<BaseQuizOption value="C">C. Zahlen von 0 bis 5</BaseQuizOption>
-<BaseQuizOption value="D">D. Fünf Zufallszahlen</BaseQuizOption>
-<BaseQuizAnswer>Die Funktion <code>range(5)</code> erzeugt Zahlen von 0 bis 4 (insgesamt 5 Zahlen). Der Stoppwert ist exklusiv, sodass sie stoppt, bevor sie 5 erreicht.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Zahlen von 1 bis 5
+- [x] Zahlen von 0 bis 4
+- [ ] Zahlen von 0 bis 5
+- [ ] Fünf Zufallszahlen
+
+Die Funktion `range(5)` erzeugt Zahlen von 0 bis 4 (insgesamt 5 Zahlen). Der Stoppwert ist exklusiv, sodass sie stoppt, bevor sie 5 erreicht.
+:::
 
 Die `range()`-Funktion kann auch ihre 3 Standardargumente modifizieren. Die ersten beiden sind die `start`- und `stop`-Werte, und der dritte ist das `step`-Argument. Der Schritt ist die Menge, um die die Variable nach jeder Iteration erhöht wird.
 
@@ -678,10 +654,10 @@ You typed exit.
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/basics">Grundlagen</router-link>
-- <router-link to="/cheatsheet/functions">Funktionen</router-link>
-- <router-link to="/cheatsheet/exception-handling">Fehlerbehandlung</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Listen und Tupel</router-link>
-- <router-link to="/cheatsheet/sets">Sets</router-link>
-- <router-link to="/cheatsheet/dictionaries">Dictionaries</router-link>
-- <router-link to="/cheatsheet/comprehensions">Comprehensions</router-link>
+- [Grundlagen](/cheatsheet/basics)
+- [Funktionen](/cheatsheet/functions)
+- [Fehlerbehandlung](/cheatsheet/exception-handling)
+- [Listen und Tupel](/cheatsheet/lists-and-tuples)
+- [Sets](/cheatsheet/sets)
+- [Dictionaries](/cheatsheet/dictionaries)
+- [Comprehensions](/cheatsheet/comprehensions)

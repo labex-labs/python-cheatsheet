@@ -3,18 +3,11 @@ title: 'Python chr() 内置函数 - Python 速查表'
 description: "返回表示 Unicode 码点为整数 i 的字符的字符串。例如，chr(97) 返回字符串 'a'，而 chr(8364) 返回字符串 '€'。它是 ord() 的逆操作。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python chr() 内置函数
-</base-title>
+# Python chr() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#chr">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   返回表示 Unicode 码点的整数 i 对应的字符的字符串。例如，chr(97) 返回字符串 'a'，而 chr(8364) 返回字符串 '€'。这是 ord() 的反函数。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#chr)**
+>
+> 返回表示 Unicode 码点的整数 i 对应的字符的字符串。例如，chr(97) 返回字符串 'a'，而 chr(8364) 返回字符串 '€'。这是 ord() 的反函数。
 
 ## 简介
 
@@ -52,7 +45,7 @@ print(ord('x'))
 
 ## 相关链接
 
-- <router-link :to="'/builtin/ord'">ord()</router-link>
-- <router-link :to="'/builtin/ascii'">ascii()</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">字符串操作</router-link>
-- <router-link :to="'/blog/python-data-types'">Python 数据类型</router-link>
+- [ord()](/builtin/ord)
+- [ascii()](/builtin/ascii)
+- [字符串操作](/cheatsheet/manipulating-strings)
+- [Python 数据类型](/blog/python-data-types)

@@ -3,9 +3,7 @@ title: "Módulo Tomllib do Python - Folha de Referência Python"
 description: "O módulo `tomllib` analisa arquivos de configuração TOML em Python."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Tomllib do Python
-</base-title>
+# Módulo Tomllib do Python
 
 O módulo `tomllib` analisa arquivos de configuração TOML em Python.
 
@@ -87,6 +85,6 @@ with open('pyproject.toml', 'rb') as file:
 
 ## Links relacionados
 
-- <router-link to="/modules/json-module">Módulo: json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Folha de Referência: Leitura e escrita de arquivos</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Módulo: json](/modules/json-module)
+- [Folha de Referência: Leitura e escrita de arquivos](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

@@ -3,9 +3,7 @@ title: "Módulo Statistics do Python - Folha de Referência Python"
 description: "O módulo `statistics` fornece ferramentas simples para calcular médias, medianas e outras estatísticas descritivas."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Statistics do Python
-</base-title>
+# Módulo Statistics do Python
 
 O módulo `statistics` fornece ferramentas simples para calcular médias, medianas e outras estatísticas descritivas.
 
@@ -114,6 +112,6 @@ StatisticsError
 
 ## Links relacionados
 
-- <router-link to="/modules/math-module">Módulo: math</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Folha de Referência: Listas e tuplas</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [Módulo: math](/modules/math-module)
+- [Folha de Referência: Listas e tuplas](/cheatsheet/lists-and-tuples)
+- [round()](/builtin/round)

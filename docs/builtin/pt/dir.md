@@ -3,18 +3,11 @@ title: 'Função Embutida dir() do Python - Guia Rápido Python'
 description: 'Sem argumentos, retorna a lista de nomes no escopo local atual. Com um argumento, tenta retornar uma lista de atributos válidos para esse objeto.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in dir() do Python
-</base-title>
+# Função built-in dir() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#dir">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Sem argumentos, retorna a lista de nomes no escopo local atual. Com um argumento, tenta retornar uma lista de atributos válidos para esse objeto.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#dir)**
+>
+> Sem argumentos, retorna a lista de nomes no escopo local atual. Com um argumento, tenta retornar uma lista de atributos válidos para esse objeto.
 
 ## Introdução
 
@@ -94,9 +87,9 @@ print([name for name in dir(math) if not name.startswith("__")])
 
 ## Links Relevantes
 
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/getattr'">`getattr()`</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Debugging</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Basics</router-link>
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [`hasattr()`](/builtin/hasattr)
+- [`getattr()`](/builtin/getattr)
+- [Debugging](/cheatsheet/debugging)
+- [OOP Basics](/cheatsheet/oop-basics)

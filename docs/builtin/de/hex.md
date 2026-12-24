@@ -3,18 +3,11 @@ title: 'Python hex()-Funktion – Python Spickzettel'
 description: 'Konvertiert eine Ganzzahl in einen hexadezimalen String in Kleinbuchstaben, vorangestellt mit „0x“. Wenn x kein Python-int-Objekt ist, muss es eine __index__()-Methode definieren, die eine Ganzzahl zurückgibt.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python eingebaute Funktion hex()
-</base-title>
+# Python eingebaute Funktion hex()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#hex">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Konvertiert eine Ganzzahl in eine klein geschriebene hexadezimale Zeichenkette, die mit „0x“ vorangestellt ist. Wenn x kein Python int Objekt ist, muss es eine __index__() Methode definieren, die eine Ganzzahl zurückgibt.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#hex)**
+>
+> Konvertiert eine Ganzzahl in eine klein geschriebene hexadezimale Zeichenkette, die mit „0x“ vorangestellt ist. Wenn x kein Python int Objekt ist, muss es eine __index__() Methode definieren, die eine Ganzzahl zurückgibt.
 
 ## Einführung
 
@@ -38,9 +31,9 @@ hex(1000)
 
 ## Relevante Links
 
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">String Formatierung</router-link>
-- <router-link :to="'/blog/python-data-types'">Python Datentypen</router-link>
-- <router-link :to="'/builtin/format'">format()</router-link>
+- [bin()](/builtin/bin)
+- [int()](/builtin/int)
+- [oct()](/builtin/oct)
+- [String Formatierung](/cheatsheet/string-formatting)
+- [Python Datentypen](/blog/python-data-types)
+- [format()](/builtin/format)

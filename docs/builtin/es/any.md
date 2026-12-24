@@ -3,18 +3,11 @@ title: 'Función incorporada any() de Python - Hoja de trucos de Python'
 description: 'Devuelve Verdadero si cualquier elemento del iterable es verdadero. Si el iterable está vacío, devuelve Falso.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada any() de Python
-</base-title>
+# Función incorporada any() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#any">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Devuelve True si cualquier elemento del iterable es verdadero. Si el iterable está vacío, devuelve False.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#any)**
+>
+> Devuelve True si cualquier elemento del iterable es verdadero. Si el iterable está vacío, devuelve False.
 
 ## Introducción
 
@@ -41,12 +34,12 @@ False
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Control Flow</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprehensions</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de datos de Python</router-link>
-- <router-link to="/builtin/all">all()</router-link>
-- <router-link to="/builtin/bool">bool()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Cheat Sheet: Control Flow](/cheatsheet/control-flow)
+- [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
+- [Blog: Tipos de datos de Python](/blog/python-data-types)
+- [all()](/builtin/all)
+- [bool()](/builtin/bool)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)

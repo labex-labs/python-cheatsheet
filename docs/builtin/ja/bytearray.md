@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 bytearray() - Python チートシート'
 description: '新しいバイト配列を返します。bytearray クラスは、範囲内の整数のミュータブル（変更可能）なシーケンスです。[...].ミュータブルシーケンス型に記載されている、ミュータブルシーケンスのほとんどの標準メソッドと、bytes 型が持つほとんどのメソッドを持っています。[...]'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python bytearray() ビルトイン関数
-</base-title>
+# Python bytearray() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#bytearray">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    新しいバイト配列を返します。bytearray クラスは、範囲 [... ] 内の整数のミュータブルなシーケンスです。ミュータブルシーケンス型で説明されている、ミュータブルシーケンスのほとんどの通常のメソッドと、bytes 型が持つほとんどのメソッドを備えています [...].
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#bytearray)**
+>
+> 新しいバイト配列を返します。bytearray クラスは、範囲 [... ] 内の整数のミュータブルなシーケンスです。ミュータブルシーケンス型で説明されている、ミュータブルシーケンスのほとんどの通常のメソッドと、bytes 型が持つほとんどのメソッドを備えています [...].
 
 ## Introduction
 
@@ -55,11 +48,11 @@ bytearray(b'hello!')
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: ファイルの読み書き</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: リストとタプル</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python データ型</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/memoryview">memoryview()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Cheat Sheet: ファイルの読み書き](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: リストとタプル](/cheatsheet/lists-and-tuples)
+- [Blog: Python データ型](/blog/python-data-types)
+- [bytes()](/builtin/bytes)
+- [str()](/builtin/str)
+- [memoryview()](/builtin/memoryview)
+- [open()](/builtin/open)
+- [int()](/builtin/int)

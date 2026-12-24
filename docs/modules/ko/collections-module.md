@@ -3,9 +3,7 @@ title: "Python Collections 모듈 - Python 치트시트"
 description: "`collections` 모듈은 `Counter`, `defaultdict`, `deque` 같은 특화된 컨테이너 자료형을 제공합니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Collections 모듈
-</base-title>
+# Python Collections 모듈
 
 `collections` 모듈은 `Counter`, `defaultdict`, `deque` 같은 특화된 컨테이너 자료형을 제공합니다.
 
@@ -122,7 +120,7 @@ deque(['docs', 'blog', 'contact'], maxlen=3)
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/lists-and-tuples">치트시트: 리스트와 튜플</router-link>
-- <router-link to="/cheatsheet/dictionaries">치트시트: 딕셔너리</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [치트시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
+- [치트시트: 딕셔너리](/cheatsheet/dictionaries)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)

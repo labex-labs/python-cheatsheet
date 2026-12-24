@@ -5,23 +5,11 @@ date: 'Jun 08, 2025'
 updated: 'Jun 08, 2025'
 tags: 'python, intermediate, packaging'
 socialImage: '/blog/python-uv-package-manager.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "UV：闪电般快速的 Python パッケージマネージャー"
-    description: "UV は Rust で書かれた Python パッケージマネージャーであり、開発者が Python 環境と依存関係を管理する方法を一変させます。"
-    date: "Jun 08, 2025"
-    updated: "Jun 08, 2025"
-    tags: "python, intermediate, packaging"
-    socialImage: "/blog/python-uv-package-manager.jpg"
-</route>
+# UV：闪电般快速的 Python パッケージマネージャー
 
-<blog-title-header :frontmatter="frontmatter" title="UV：闪电般快速的 Python パッケージマネージャー" />
-
-Python のエコシステムにおいて、パッケージ管理は長らく開発者にとっての課題でした。<router-link to="/cheatsheet/virtual-environments">pip</router-link>、<router-link to="/cheatsheet/virtual-environments#virtualenv">virtualenv</router-link>、pip-tools といった従来のツールは目的を達成しますが、多くの場合、煩わしいパフォーマンスの制限やワークフローの複雑さを伴います。ここで登場するのが、Rust で記述された革新的な Python パッケージマネージャーである UV（発音は「ユー・ブイ」）です。これは、開発者が Python 環境と依存関係を管理する方法を一変させています。
+Python のエコシステムにおいて、パッケージ管理は長らく開発者にとっての課題でした。[pip](/cheatsheet/virtual-environments)、[virtualenv](/cheatsheet/virtual-environments#virtualenv)、pip-tools といった従来のツールは目的を達成しますが、多くの場合、煩わしいパフォーマンスの制限やワークフローの複雑さを伴います。ここで登場するのが、Rust で記述された革新的な Python パッケージマネージャーである UV（発音は「ユー・ブイ」）です。これは、開発者が Python 環境と依存関係を管理する方法を一変させています。
 
 ## UV とは？
 
@@ -30,7 +18,7 @@ UV は、pip および pip-tools のワークフローのドロップイン代�
 UV は本質的に、複数の Python ツールの機能を組み合わせたオールインワンのソリューションです。
 
 - パッケージのインストールと依存関係の解決（pip の代替）
-- <router-link to="/cheatsheet/virtual-environments">仮想環境</router-link>の管理（<router-link to="/cheatsheet/virtual-environments#virtualenv">virtualenv</router-link>の代替）
+- [仮想環境](/cheatsheet/virtual-environments)の管理（[virtualenv](/cheatsheet/virtual-environments#virtualenv)の代替）
 - 依存関係のロック（pip-tools の代替）
 - Python バージョンの管理（pyenv の代替）
 - コマンドラインツールの分離（pipx の代替）
@@ -40,16 +28,14 @@ UV は本質的に、複数の Python ツールの機能を組み合わせたオ
 
 ## UV が際立つ理由：すべてを変えるパフォーマンス
 
-  <base-disclaimer>
-  <base-disclaimer-title> UV のパフォーマンス </base-disclaimer-title>
-  <base-disclaimer-content>
-  UV と従来の Python パッケージマネージャーとの最も即座に認識できる違いは速度です。ベンチマークによると、UV は次のとおりです。
-  <ul>
-  <li>キャッシュなしの場合、pip より 8〜10 倍高速</li>
-  <li>ウォームキャッシュの場合、80〜115 倍高速</li>
-  </ul>
-  </base-disclaimer-content>
-  </base-disclaimer>
+
+
+> **UV のパフォーマンス**
+>
+> UV と従来の Python パッケージマネージャーとの最も即座に認識できる違いは速度です。ベンチマークによると、UV は次のとおりです。
+>
+> - キャッシュなしの場合、pip より 8〜10 倍高速
+> - ウォームキャッシュの場合、80〜115 倍高速
 
 この劇的なパフォーマンス向上は、いくつかの主要なアーキテクチャ上の決定から生まれています。
 
@@ -162,7 +148,7 @@ $ uv run ruff check
 
 これらのコマンドを実行すると、UV は自動的に次のことを行います。
 
-1. <router-link to="/cheatsheet/virtual-environments">仮想環境</router-link>（.venv）を作成
+1. [仮想環境](/cheatsheet/virtual-environments)（.venv）を作成
 2. pyproject.toml ファイルを生成
 3. 依存関係をインストール
 4. 再現性のためのロックファイルを作成
@@ -182,13 +168,13 @@ $ uv add --script example.py requests
 $ uv run example.py
 ```
 
-このアプローチにより、単純なスクリプトのために個別の requirements ファイルや<router-link to="/cheatsheet/virtual-environments">仮想環境</router-link>を設定する必要がなくなります。
+このアプローチにより、単純なスクリプトのために個別の requirements ファイルや[仮想環境](/cheatsheet/virtual-environments)を設定する必要がなくなります。
 
 ## UV 対 従来の Python パッケージマネージャー
 
 ### UV 対 pip および virtualenv
 
-<router-link to="/cheatsheet/virtual-environments">pip</router-link>と<router-link to="/cheatsheet/virtual-environments#virtualenv">virtualenv</router-link>は Python パッケージ管理の従来のツールでしたが、UV はいくつかの説得力のある利点を提供します。
+[pip](/cheatsheet/virtual-environments)と[virtualenv](/cheatsheet/virtual-environments#virtualenv)は Python パッケージ管理の従来のツールでしたが、UV はいくつかの説得力のある利点を提供します。
 
 - **速度**: UV の Rust 実装により、パッケージのインストールと依存関係の解決において pip よりも大幅に高速です。
 - **統合された環境管理**: virtualenv は環境作成のみを処理し、pip はパッケージ管理のみを処理しますが、UV はこれら両方の機能を単一のツールに統合します。
@@ -198,14 +184,14 @@ $ uv run example.py
 
 ### UV 対 Poetry
 
-<router-link to="/cheatsheet/virtual-environments#poetry">Poetry</router-link>は包括的な Python プロジェクトマネージャーとして人気を集めていますが、UV にはいくつかの明確な利点があります。
+[Poetry](/cheatsheet/virtual-environments#poetry)は包括的な Python プロジェクトマネージャーとして人気を集めていますが、UV にはいくつかの明確な利点があります。
 
 - **インストールの簡素化**: UV は、Python や pipx を必要とせずに、スタンドアロンのバイナリとしてインストールできます。
-- **パフォーマンス**: UV の依存関係の解決とインストールは、<router-link to="/cheatsheet/virtual-environments#poetry">Poetry</router-link>のものよりも大幅に高速です。
+- **パフォーマンス**: UV の依存関係の解決とインストールは、[Poetry](/cheatsheet/virtual-environments#poetry)のものよりも大幅に高速です。
 - **Python バージョン管理**: UV は、pyenv のような別のツールを必要とせずに、プロジェクトの正しい Python バージョンを自動的にダウンロードして使用できます。
 - **ワークフローの簡素化**: UV の`run`コマンドは、依存関係が同期されていることを自動的に保証し、個別のインストールコマンドの必要性を排除します。
 
-ただし、<router-link to="/cheatsheet/virtual-environments#poetry">Poetry</router-link>は依存関係グループのサポートがより成熟しており、UV はバージョン 0.4.7 で最近サポートを追加したばかりです。
+ただし、[Poetry](/cheatsheet/virtual-environments#poetry)は依存関係グループのサポートがより成熟しており、UV はバージョン 0.4.7 で最近サポートを追加したばかりです。
 
 ## エンタープライズでの採用とベストプラクティス
 
@@ -241,7 +227,7 @@ UV は Python パッケージ管理における大きな飛躍を表しており
 
 - pip と比較して 10〜100 倍の速度向上を伴う超高速パフォーマンス
 - 既存の Python パッケージング標準とのシームレスな統合
-- <router-link to="/cheatsheet/virtual-environments">仮想環境</router-link>および Python バージョン管理の組み込み機能
+- [仮想環境](/cheatsheet/virtual-environments)および Python バージョン管理の組み込み機能
 - 効率的な依存関係解決とロックファイルサポート
 - 低いメモリフットプリントとリソース使用量
 

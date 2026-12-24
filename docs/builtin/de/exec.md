@@ -3,18 +3,11 @@ title: 'Python exec()-Funktion – Python Spickzettel'
 description: 'Diese Funktion unterstützt die dynamische Ausführung von Python-Code. Das Objekt muss entweder ein String oder ein Code-Objekt sein. Wenn es ein String ist, wird dieser als eine Reihe von Python-Anweisungen analysiert und dann ausgeführt (sofern kein Syntaxfehler auftritt) [...].'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python exec()-Funktion
-</base-title>
+# Python exec()-Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#exec">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Diese Funktion unterstützt die dynamische Ausführung von Python-Code. object muss entweder ein String oder ein Code-Objekt sein. Wenn es ein String ist, wird der String als eine Suite von Python-Anweisungen geparst, die dann ausgeführt wird (es sei denn, es tritt ein Syntaxfehler auf) [...].
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#exec)**
+>
+> Diese Funktion unterstützt die dynamische Ausführung von Python-Code. object muss entweder ein String oder ein Code-Objekt sein. Wenn es ein String ist, wird der String als eine Suite von Python-Anweisungen geparst, die dann ausgeführt wird (es sei denn, es tritt ein Syntaxfehler auf) [...].
 
 ## Einführung
 
@@ -41,7 +34,7 @@ exec(code_to_execute)
 Hallo, exec()!
 ```
 
-Die `exec()`-Funktion kann auch zusammen mit der <router-link to="/builtin/print">print()</router-link>-Funktion verwendet werden, um Ausgaben auf der Konsole anzuzeigen.
+Die `exec()`-Funktion kann auch zusammen mit der [print()](/builtin/print)-Funktion verwendet werden, um Ausgaben auf der Konsole anzuzeigen.
 
 ## Ausführen mehrerer Anweisungen
 
@@ -61,7 +54,7 @@ exec(code)
 4
 ```
 
-In diesem Beispiel wird die `exec()`-Funktion verwendet, um eine for-Schleife auszuführen, die über einen <router-link to="/builtin/range">Bereich</router-link> von Zahlen iteriert und jede Zahl auf der Konsole <router-link to="/builtin/print">ausgibt</router-link>.
+In diesem Beispiel wird die `exec()`-Funktion verwendet, um eine for-Schleife auszuführen, die über einen [Bereich](/builtin/range) von Zahlen iteriert und jede Zahl auf der Konsole [ausgibt](/builtin/print).
 
 ## Variablen modifizieren
 
@@ -111,7 +104,7 @@ print(result)
 10
 ```
 
-In diesem Beispiel wird die `exec()`-Funktion verwendet, um eine dynamische Funktion zu erstellen, die eine Liste von Argumenten entgegennimmt und deren <router-link to="/builtin/sum">Summe</router-link> zurückgibt.
+In diesem Beispiel wird die `exec()`-Funktion verwendet, um eine dynamische Funktion zu erstellen, die eine Liste von Argumenten entgegennimmt und deren [Summe](/builtin/sum) zurückgibt.
 
 ## Fehlerbehandlung
 
@@ -138,9 +131,9 @@ exec(user_input)  # Achtung: Dies kann ein Sicherheitsrisiko darstellen, wenn es
 
 ## Relevante Links
 
-- <router-link :to="'/builtin/compile'">`compile()`</router-link>
-- <router-link :to="'/builtin/eval'">`eval()`</router-link>
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/cheatsheet/exception-handling'">Exception Handling</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Debugging</router-link>
+- [`compile()`](/builtin/compile)
+- [`eval()`](/builtin/eval)
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [Exception Handling](/cheatsheet/exception-handling)
+- [Debugging](/cheatsheet/debugging)

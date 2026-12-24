@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 zip() - Python チートシート'
 description: '複数のイテラブルを並行して反復処理し、それぞれから要素を含むタプルを生成します。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python zip() ビルトイン関数
-</base-title>
+# Python zip() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#zip">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    複数のイテラブルを並行して反復処理し、それぞれのイテラブルから要素を取り出してタプルを生成します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#zip)より**
+>
+> 複数のイテラブルを並行して反復処理し、それぞれのイテラブルから要素を取り出してタプルを生成します。
 
 ## Introduction
 
@@ -123,12 +116,12 @@ print(summed)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples/">リストとタプル</router-link>
-- <router-link to="/cheatsheet/comprehensions/">内包表記</router-link>
-- <router-link to="/builtin/slice/">slice()</router-link>
-- <router-link to="/builtin/sorted/">sorted()</router-link>
-- <router-link to="/builtin/sum/">sum()</router-link>
-- <router-link to="/builtin/map/">map()</router-link>
-- <router-link to="/builtin/filter/">filter()</router-link>
-- <router-link to="/builtin/enumerate/">enumerate()</router-link>
-- <router-link to="/modules/itertools-module/">Itertools モジュール</router-link>
+- [リストとタプル](/cheatsheet/lists-and-tuples/)
+- [内包表記](/cheatsheet/comprehensions/)
+- [slice()](/builtin/slice/)
+- [sorted()](/builtin/sorted/)
+- [sum()](/builtin/sum/)
+- [map()](/builtin/map/)
+- [filter()](/builtin/filter/)
+- [enumerate()](/builtin/enumerate/)
+- [Itertools モジュール](/modules/itertools-module/)

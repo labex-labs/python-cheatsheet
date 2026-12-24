@@ -1,25 +1,16 @@
 ---
 title: Python Dictionaries - Python Cheat Sheet
-description: In Python, a dictionary is an insertion-ordered (from Python > 3.7) collection of key, value pairs.
+description: "Create a Python dictionary, look up a key with get(), update values and iterate over keys, values or pairs. Compare common dictionary operations."
 labUrl: https://labex.io/labs/python-python-dictionaries-633655?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Dictionaries
-</base-title>
+# Python Dictionaries
 
-<base-lab-url :url="frontmatter.labUrl" />
+A dictionary maps unique keys to values. Python 3.7 and later guarantee that iterating over a dictionary visits keys in insertion order.
 
-In Python, a dictionary is an _ordered_ (from Python > 3.7) collection of `key`: `value` pairs.
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the Python 3 <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#dictionaries">documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    The main operations on a dictionary are storing a value with some key and extracting the value given the key. It is also possible to delete a key:value pair with <code>del</code>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the Python 3 [documentation](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)**
+>
+> The main operations on a dictionary are storing a value with some key and extracting the value given the key. It is also possible to delete a key:value pair with `del`.
 
 Example Dictionary:
 
@@ -51,7 +42,7 @@ print(my_cat)
 
 ## Get value using subscript operator `[]`
 
-In case the key is not present in dictionary <a target="_blank" href="https://docs.python.org/3/library/exceptions.html#KeyError">`KeyError`</a> is raised.
+In case the key is not present in dictionary [`KeyError`](https://docs.python.org/3/library/exceptions.html#KeyError) is raised.
 
 ```python
 my_cat = {
@@ -124,7 +115,7 @@ age
 
 ## items()
 
-The `items()` method gets the **items** of a dictionary and returns them as a <router-link to=/cheatsheet/lists-and-tuples#the-tuple-data-type>Tuple</router-link>:
+The `items()` method gets the **items** of a dictionary and returns them as a [Tuple](/cheatsheet/lists-and-tuples#the-tuple-data-type):
 
 ```python
 pet = {'color': 'red', 'age': 42}
@@ -239,17 +230,16 @@ wife
 {'name': 'Rose', 'hair': 'brown'}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-1" correct="B">
-<template #question>
-What does <code>pop()</code> do when called on a dictionary?
-</template>
+:::quiz cheatsheet-dictionaries-1
+What does `pop()` do when called on a dictionary?
 
-<BaseQuizOption value="A">A. Only removes the key-value pair</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Removes and returns the value for the specified key</BaseQuizOption>
-<BaseQuizOption value="C">C. Only returns the value without removing it</BaseQuizOption>
-<BaseQuizOption value="D">D. Removes all items from the dictionary</BaseQuizOption>
-<BaseQuizAnswer>The <code>pop()</code> method removes the key-value pair for the specified key and returns the value. If the key doesn't exist, it raises a <code>KeyError</code> (unless you provide a default value).</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Only removes the key-value pair
+- [x] Removes and returns the value for the specified key
+- [ ] Only returns the value without removing it
+- [ ] Removes all items from the dictionary
+
+The `pop()` method removes the key-value pair for the specified key and returns the value. If the key doesn't exist, it raises a `KeyError` (unless you provide a default value).
+:::
 
 ### popitem()
 
@@ -383,26 +373,25 @@ dict_c
 {'b': 2, 'c': 4, 'a': 1}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-2" correct="B">
-<template #question>
-When merging two dictionaries using <code>{**dict_b, **dict_a}</code>, what happens if both dictionaries have the same key?
-</template>
+:::quiz cheatsheet-dictionaries-2
+When merging two dictionaries using `{**dict_b, **dict_a}`, what happens if both dictionaries have the same key?
 
-<BaseQuizOption value="A">A. The value from <code>dict_b</code> overwrites the value from <code>dict_a</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. The value from <code>dict_a</code> overwrites the value from <code>dict_b</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Both values are kept in a list</BaseQuizOption>
-<BaseQuizOption value="D">D. An error is raised</BaseQuizOption>
-<BaseQuizAnswer>When merging dictionaries with the <code>\*\*</code> unpacking operator, if both dictionaries have the same key, the value from the dictionary that comes later (in this case <code>dict_a</code>) overwrites the value from the earlier dictionary.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] The value from `dict_b` overwrites the value from `dict_a`
+- [x] The value from `dict_a` overwrites the value from `dict_b`
+- [ ] Both values are kept in a list
+- [ ] An error is raised
+
+When merging dictionaries with the `**` unpacking operator, if both dictionaries have the same key, the value from the dictionary that comes later (in this case `dict_a`) overwrites the value from the earlier dictionary.
+:::
 
 ## Relevant links
 
-- <router-link to="/blog/python-data-types">Python Data Types Blog Post</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args and \*\*kwargs Made Easy</router-link>
-- <router-link to="/cheatsheet/comprehensions">Comprehensions</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args and Kwargs</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python Comprehensions Step-by-Step</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
+- [Python Data Types Blog Post](/blog/python-data-types)
+- [Python \*args and \*\*kwargs Made Easy](/blog/python-easy-args-kwargs)
+- [Comprehensions](/cheatsheet/comprehensions)
+- [Args and Kwargs](/cheatsheet/args-and-kwargs)
+- [Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)
+- [iter()](/builtin/iter)
+- [zip()](/builtin/zip)

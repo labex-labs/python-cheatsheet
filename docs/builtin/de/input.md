@@ -3,18 +3,11 @@ title: 'Python input()-Funktion – Python Spickzettel'
 description: "Wenn das Argument 'prompt' vorhanden ist, wird es ohne abschließenden Zeilenumbruch auf die Standardausgabe geschrieben. Die Funktion liest dann eine Zeile von der Eingabe, konvertiert sie in einen String (entfernt den abschließenden Zeilenumbruch) und gibt diesen zurück. Bei EOF wird ein EOFError ausgelöst."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python input() eingebaute Funktion
-</base-title>
+# Python input() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#input">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Wenn das Argument `prompt` vorhanden ist, wird es ohne abschließenden Zeilenumbruch auf die Standardausgabe geschrieben. Die Funktion liest dann eine Zeile von der Eingabe, wandelt sie in einen String um (wobei ein abschließender Zeilenumbruch entfernt wird) und gibt diesen zurück. Wenn EOF gelesen wird, wird EOFError ausgelöst.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#input)**
+>
+> Wenn das Argument `prompt` vorhanden ist, wird es ohne abschließenden Zeilenumbruch auf die Standardausgabe geschrieben. Die Funktion liest dann eine Zeile von der Eingabe, wandelt sie in einen String um (wobei ein abschließender Zeilenumbruch entfernt wird) und gibt diesen zurück. Wenn EOF gelesen wird, wird EOFError ausgelöst.
 
 ## Einführung
 
@@ -52,9 +45,9 @@ Hi, Martha
 
 ## Relevante Links
 
-- <router-link :to="'/builtin/print'">print()</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/float'">float()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">String-Formatierung</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">Strings bearbeiten</router-link>
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [String-Formatierung](/cheatsheet/string-formatting)
+- [Strings bearbeiten](/cheatsheet/manipulating-strings)

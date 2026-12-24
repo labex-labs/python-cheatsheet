@@ -3,18 +3,11 @@ title: 'Python round() 내장 함수 - Python 치트 시트'
 description: '소수점 이하 ndigits 자릿수로 반올림된 숫자를 반환합니다. ndigits 를 생략하거나 None 으로 지정하면 입력값에 가장 가까운 정수를 반환합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python round() 내장 함수
-</base-title>
+# Python round() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#round">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   소수점 이하 ndigits 자릿수로 숫자를 반올림합니다. ndigits 가 생략되거나 None 이면 입력값에 가장 가까운 정수를 반환합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#round)에서 발췌**
+>
+> 소수점 이하 ndigits 자릿수로 숫자를 반올림합니다. ndigits 가 생략되거나 None 이면 입력값에 가장 가까운 정수를 반환합니다.
 
 ## 소개
 
@@ -47,9 +40,9 @@ print(round(3.5))
 
 ## 관련 링크
 
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 타입</router-link>
-- <router-link to="/cheatsheet/string-formatting">치트 시트: 문자열 포매팅</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/abs">abs()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [치트 시트: 문자열 포매팅](/cheatsheet/string-formatting)
+- [format()](/builtin/format)
+- [abs()](/builtin/abs)
+- [float()](/builtin/float)
+- [int()](/builtin/int)

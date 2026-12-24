@@ -3,18 +3,11 @@ title: 'Встроенная функция Python getattr() - Шпаргалк�
 description: 'Возвращает значение именованного атрибута объекта. Имя должно быть строкой. Если строка является именем одного из атрибутов объекта, результатом будет значение этого атрибута.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python getattr()
-</base-title>
+# Встроенная функция Python getattr()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#getattr">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает значение именованного атрибута объекта. name должна быть строкой. Если строка является именем одного из атрибутов объекта, результатом будет значение этого атрибута.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#getattr)**
+>
+> Возвращает значение именованного атрибута объекта. name должна быть строкой. Если строка является именем одного из атрибутов объекта, результатом будет значение этого атрибута.
 
 ## Introduction
 
@@ -61,8 +54,8 @@ Note: If the 'attribute' does not exist then 'Nothing found' will be printed.
 
 ## Relevant links
 
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/delattr'">`delattr()`</router-link>
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Basics</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
+- [`hasattr()`](/builtin/hasattr)
+- [`delattr()`](/builtin/delattr)
+- [`setattr()`](/builtin/setattr)
+- [OOP Basics](/cheatsheet/oop-basics)
+- [`dir()`](/builtin/dir)

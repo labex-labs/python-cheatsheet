@@ -3,9 +3,7 @@ title: "Python Logging モジュール - Python チートシート"
 description: "`logging` モジュールを使うと、debug、info、warning、error、exception のメッセージを一貫した方法で記録できます。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Logging モジュール
-</base-title>
+# Python Logging モジュール
 
 `logging` モジュールを使うと、debug、info、warning、error、exception のメッセージを一貫した方法で記録できます。
 
@@ -107,6 +105,6 @@ ZeroDivisionError: division by zero
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/debugging">チートシート: デバッグ</router-link>
-- <router-link to="/cheatsheet/exception-handling">チートシート: 例外処理</router-link>
-- <router-link to="/modules/sys-module">モジュール: sys</router-link>
+- [チートシート: デバッグ](/cheatsheet/debugging)
+- [チートシート: 例外処理](/cheatsheet/exception-handling)
+- [モジュール: sys](/modules/sys-module)

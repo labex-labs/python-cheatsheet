@@ -3,9 +3,7 @@ title: "Módulo Collections do Python - Folha de Referência Python"
 description: "O módulo `collections` fornece tipos de contêiner especializados como `Counter`, `defaultdict` e `deque`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Collections do Python
-</base-title>
+# Módulo Collections do Python
 
 O módulo `collections` fornece tipos de contêiner especializados como `Counter`, `defaultdict` e `deque`.
 
@@ -122,7 +120,7 @@ deque(['docs', 'blog', 'contact'], maxlen=3)
 
 ## Links relacionados
 
-- <router-link to="/cheatsheet/lists-and-tuples">Folha de Referência: Listas e tuplas</router-link>
-- <router-link to="/cheatsheet/dictionaries">Folha de Referência: Dicionários</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Folha de Referência: Listas e tuplas](/cheatsheet/lists-and-tuples)
+- [Folha de Referência: Dicionários](/cheatsheet/dictionaries)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)

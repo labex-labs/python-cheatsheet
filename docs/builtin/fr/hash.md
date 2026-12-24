@@ -3,18 +3,11 @@ title: 'Fonction intégrée hash() de Python - Aide-mémoire Python'
 description: "Retourne la valeur de hachage de l'objet (s'il en a une). Les valeurs de hachage sont des entiers. Elles sont utilisées pour comparer rapidement les clés de dictionnaire lors d'une recherche. Les valeurs numériques égales ont la même valeur de hachage (même si elles sont de types différents, comme 1 et 1.0)."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-La fonction intégrée Python hash()
-</base-title>
+# La fonction intégrée Python hash()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Extrait de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#hash">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retourne la valeur de hachage de l'objet (s'il en a une). Les valeurs de hachage sont des entiers. Elles sont utilisées pour comparer rapidement les clés de dictionnaire lors d'une recherche dans un dictionnaire. Les valeurs numériques qui se comparent de manière égale ont la même valeur de hachage (même si elles sont de types différents, comme c'est le cas pour 1 et 1.0).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Extrait de la [documentation Python 3](https://docs.python.org/3/library/functions.html#hash)**
+>
+> Retourne la valeur de hachage de l'objet (s'il en a une). Les valeurs de hachage sont des entiers. Elles sont utilisées pour comparer rapidement les clés de dictionnaire lors d'une recherche dans un dictionnaire. Les valeurs numériques qui se comparent de manière égale ont la même valeur de hachage (même si elles sont de types différents, comme c'est le cas pour 1 et 1.0).
 
 ## Introduction
 
@@ -52,9 +45,9 @@ unhashable type: 'list'
 
 ## Liens pertinents
 
-- <router-link :to="'/cheatsheet/dictionaries'">Dictionnaires</router-link>
-- <router-link :to="'/builtin/id'">id()</router-link>
-- <router-link :to="'/cheatsheet/sets'">Ensembles (Sets)</router-link>
-- <router-link :to="'/blog/python-sets-what-why-how'">Ensembles Python : Quoi, Pourquoi et Comment</router-link>
-- <router-link :to="'/builtin/frozenset'">frozenset()</router-link>
-- <router-link :to="'/builtin/object'">object()</router-link>
+- [Dictionnaires](/cheatsheet/dictionaries)
+- [id()](/builtin/id)
+- [Ensembles (Sets)](/cheatsheet/sets)
+- [Ensembles Python : Quoi, Pourquoi et Comment](/blog/python-sets-what-why-how)
+- [frozenset()](/builtin/frozenset)
+- [object()](/builtin/object)

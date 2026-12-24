@@ -3,28 +3,21 @@ title: 'Python range()-Funktion – Python Spickzettel'
 description: 'range ist keine Funktion, sondern ein unveränderlicher Sequenztyp, wie in Bereiche und Sequenztypen – list, tuple, range dokumentiert.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python range() eingebaute Funktion
-</base-title>
+# Python range() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#range">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Anstatt eine Funktion zu sein, ist range tatsächlich ein unveränderlicher Sequenztyp, wie in Ranges and Sequence Types — list, tuple, range dokumentiert.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#range)**
+>
+> Anstatt eine Funktion zu sein, ist range tatsächlich ein unveränderlicher Sequenztyp, wie in Ranges and Sequence Types — list, tuple, range dokumentiert.
 
 ## Einführung
 
-Der `range`-Typ wird üblicherweise in `for`-Schleifen verwendet, um eine bestimmte Anzahl von Malen zu iterieren. `range` nimmt drei Parameter entgegen: `start`, `stop` und `step`. Jeder Parameter muss eine Ganzzahl sein (entweder die eingebaute <router-link to="/builtin/int">int</router-link> oder ein beliebiges Objekt, das die spezielle Methode **index**() implementiert).
+Der `range`-Typ wird üblicherweise in `for`-Schleifen verwendet, um eine bestimmte Anzahl von Malen zu iterieren. `range` nimmt drei Parameter entgegen: `start`, `stop` und `step`. Jeder Parameter muss eine Ganzzahl sein (entweder die eingebaute [int](/builtin/int) oder ein beliebiges Objekt, das die spezielle Methode **index**() implementiert).
 
 Wenn nur ein Parameter angegeben wird, repräsentiert dieser den `stop`-Parameter. Wenn der `step`-Parameter ganz weggelassen wird, ist der Standardwert `1`. Wenn der `start`-Parameter weggelassen wird, ist der Standardwert `0`.
 
 Ranges unterstützen negative Indizes, diese werden jedoch als Indizierung vom Ende der durch die positiven Indizes bestimmten Sequenz interpretiert.
 
-\*\*\*Der Vorteil des range-Typs gegenüber einer regulären <router-link to="/builtin/list">list</router-link> oder <router-link to="/builtin/tuple">tuple</router-link> besteht darin, dass ein range-Objekt unabhängig von der Größe des dargestellten Bereichs immer denselben (kleinen) Speicherplatz benötigt.
+\*\*\*Der Vorteil des range-Typs gegenüber einer regulären [list](/builtin/list) oder [tuple](/builtin/tuple) besteht darin, dass ein range-Objekt unabhängig von der Größe des dargestellten Bereichs immer denselben (kleinen) Speicherplatz benötigt.
 
 ## Eingabeparameter
 
@@ -149,13 +142,13 @@ for i in range(1, 0):
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Kontrollfluss (for-Schleifen)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listen und Tupel</router-link>
-- <router-link to="/modules/itertools-module">Modul: itertools</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Cheat Sheet: Kontrollfluss (for-Schleifen)](/cheatsheet/control-flow)
+- [Cheat Sheet: Listen und Tupel](/cheatsheet/lists-and-tuples)
+- [Modul: itertools](/modules/itertools-module)
+- [len()](/builtin/len)
+- [reversed()](/builtin/reversed)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [int()](/builtin/int)

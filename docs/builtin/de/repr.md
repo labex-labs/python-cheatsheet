@@ -3,24 +3,17 @@ title: 'Python repr()-Funktion – Python Spickzettel'
 description: 'Gibt eine Zeichenkette zurück, die eine druckbare Darstellung eines Objekts enthält. Bei vielen Typen versucht diese Funktion, eine Zeichenkette zurückzugeben, die beim Übergeben an eval() ein Objekt mit demselben Wert ergibt; andernfalls ist die Darstellung eine in spitze Klammern eingeschlossene Zeichenkette, die den Typnamen des Objekts zusammen mit zusätzlichen Informationen enthält, oft einschließlich des Namens und der Adresse des Objekts. Eine Klasse kann steuern, was diese Funktion für ihre Instanzen zurückgibt, indem sie eine __repr__()-Methode definiert.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python repr() eingebaute Funktion
-</base-title>
+# Python repr() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#repr">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt eine Zeichenkette zurück, die eine druckbare Darstellung eines Objekts enthält. Für viele Typen versucht diese Funktion, eine Zeichenkette zurückzugeben, die bei Übergabe an eval() ein Objekt mit demselben Wert ergibt; andernfalls ist die Darstellung eine in spitze Klammern eingeschlossene Zeichenkette, die den Typ des Objekts zusammen mit zusätzlichen Informationen enthält, oft einschließlich des Namens und der Adresse des Objekts. Eine Klasse kann steuern, was diese Funktion für ihre Instanzen zurückgibt, indem sie eine __repr__() Methode definiert.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#repr)**
+>
+> Gibt eine Zeichenkette zurück, die eine druckbare Darstellung eines Objekts enthält. Für viele Typen versucht diese Funktion, eine Zeichenkette zurückzugeben, die bei Übergabe an eval() ein Objekt mit demselben Wert ergibt; andernfalls ist die Darstellung eine in spitze Klammern eingeschlossene Zeichenkette, die den Typ des Objekts zusammen mit zusätzlichen Informationen enthält, oft einschließlich des Namens und der Adresse des Objekts. Eine Klasse kann steuern, was diese Funktion für ihre Instanzen zurückgibt, indem sie eine __repr__() Methode definiert.
 
 ## Einführung
 
-Die `repr()` Funktion gibt eine Zeichenkette zurück, die eine druckbare Darstellung eines Objekts enthält. Das Ziel von `repr()` ist es, eindeutig zu sein. Für viele Typen gibt `repr()` eine Zeichenkette zurück, die von <router-link to="/builtin/eval">eval()</router-link> ausgeführt werden kann, um ein identisches Objekt zu erstellen.
+Die `repr()` Funktion gibt eine Zeichenkette zurück, die eine druckbare Darstellung eines Objekts enthält. Das Ziel von `repr()` ist es, eindeutig zu sein. Für viele Typen gibt `repr()` eine Zeichenkette zurück, die von [eval()](/builtin/eval) ausgeführt werden kann, um ein identisches Objekt zu erstellen.
 
-Dies unterscheidet sich von <router-link to="/builtin/str">str()</router-link>, das für die menschliche Lesbarkeit gedacht ist.
+Dies unterscheidet sich von [str()](/builtin/str), das für die menschliche Lesbarkeit gedacht ist.
 
 ### Beispiel
 
@@ -54,10 +47,10 @@ Person(name='John')
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP Grundlagen</router-link>
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Debugging</router-link>
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: String-Formatierung</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
+- [Cheat Sheet: OOP Grundlagen](/cheatsheet/oop-basics)
+- [Cheat Sheet: Debugging](/cheatsheet/debugging)
+- [Cheat Sheet: String-Formatierung](/cheatsheet/string-formatting)
+- [str()](/builtin/str)
+- [ascii()](/builtin/ascii)
+- [eval()](/builtin/eval)
+- [format()](/builtin/format)

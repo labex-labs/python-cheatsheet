@@ -1,14 +1,10 @@
 ---
 title: Python Dataclasses - Python Cheat Sheet
-description: Dataclasses are python classes, but are suited for storing data objects. This module provides a decorator and functions for automatically adding generated special methods such as __init__() and __repr__() to user-defined classes.
+description: "Define Python data classes with @dataclass. Use type hints and default values to describe the fields of a data object."
 labUrl: https://labex.io/labs/python-python-dataclasses-633652?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Dataclasses
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python Dataclasses
 
 `Dataclasses` are python classes, but are suited for storing data objects.
 This module provides a decorator and functions for automatically adding generated special methods such as `__init__()` and `__repr__()` to user-defined classes.
@@ -88,17 +84,16 @@ obj.price
 0.0
 ```
 
-<BaseQuiz id="cheatsheet-dataclasses-1" correct="B">
-<template #question>
+:::quiz cheatsheet-dataclasses-1
 In a dataclass, where must fields with default values be placed?
-</template>
 
-<BaseQuizOption value="A">A. Before fields without default values</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. After fields without default values</BaseQuizOption>
-<BaseQuizOption value="C">C. It doesn't matter</BaseQuizOption>
-<BaseQuizOption value="D">D. In a separate section</BaseQuizOption>
-<BaseQuizAnswer>In dataclasses, fields with default values must come after fields without default values. This is because Python needs to know the order of required vs optional parameters for the generated <code>**init**</code> method.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Before fields without default values
+- [x] After fields without default values
+- [ ] It doesn't matter
+- [ ] In a separate section
+
+In dataclasses, fields with default values must come after fields without default values. This is because Python needs to know the order of required vs optional parameters for the generated `__init__` method.
+:::
 
 ## Type hints
 
@@ -116,9 +111,9 @@ class WithoutExplicitTypes:
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/oop-basics">OOP Basics</router-link>
-- <router-link to="/cheatsheet/decorators">Decorators</router-link>
-- <router-link to="/blog/python-data-types">Python Data Types Blog Post</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/type">type()</router-link>
+- [OOP Basics](/cheatsheet/oop-basics)
+- [Decorators](/cheatsheet/decorators)
+- [Python Data Types Blog Post](/blog/python-data-types)
+- [object()](/builtin/object)
+- [repr()](/builtin/repr)
+- [type()](/builtin/type)

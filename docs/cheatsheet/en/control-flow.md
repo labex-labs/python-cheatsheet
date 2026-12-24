@@ -1,23 +1,14 @@
 ---
 title: Python Control Flow - Python Cheat Sheet
-description: Control flow is the order in which individual statements, instructions or function calls are executed or evaluated. The control flow of a Python program is regulated by conditional statements, loops, and function calls.
+description: "Compare values, branch with if and else, and loop over sequences in Python. See when to use range(), break, continue and a loop’s else clause."
 labUrl: https://labex.io/labs/python-python-control-flow-633651?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Control Flow
-</base-title>
+# Python Control Flow
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python control flow
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  Control flow is the order in which individual statements, instructions, or function calls are executed or evaluated. The control flow of a Python program is regulated by conditional statements, loops, and function calls.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python control flow**
+>
+> Control flow is the order in which individual statements, instructions, or function calls are executed or evaluated. The control flow of a Python program is regulated by conditional statements, loops, and function calls.
 
 ## Comparison Operators
 
@@ -90,17 +81,16 @@ True
 False
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-1" correct="B">
-<template #question>
-What does <code>'hello' == 'Hello'</code> evaluate to?
-</template>
+:::quiz cheatsheet-control-flow-1
+What does `'hello' == 'Hello'` evaluate to?
 
-<BaseQuizOption value="A">A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Raises an error</BaseQuizOption>
-<BaseQuizAnswer>String comparison in Python is case-sensitive. <code>'hello'</code> and <code>'Hello'</code> are different strings, so the comparison returns <code>False</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `True`
+- [x] `False`
+- [ ] `None`
+- [ ] Raises an error
+
+String comparison in Python is case-sensitive. `'hello'` and `'Hello'` are different strings, so the comparison returns `False`.
+:::
 
 ## Boolean Operators
 
@@ -230,17 +220,16 @@ else:  # Execute if if condition is False
 You are not George
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-2" correct="B">
-<template #question>
-When does the <code>else</code> block execute in an if-else statement?
-</template>
+:::quiz cheatsheet-control-flow-2
+When does the `else` block execute in an if-else statement?
 
-<BaseQuizOption value="A">A. Always</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Only when the <code>if</code> condition (and all <code>elif</code> conditions if present) are <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Only when the <code>if</code> condition is <code>True</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Never</BaseQuizOption>
-<BaseQuizAnswer>The <code>else</code> block executes only when the <code>if</code> condition and all <code>elif</code> conditions (if any) evaluate to <code>False</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Always
+- [x] Only when the `if` condition (and all `elif` conditions if present) are `False`
+- [ ] Only when the `if` condition is `True`
+- [ ] Never
+
+The `else` block executes only when the `if` condition and all `elif` conditions (if any) evaluate to `False`.
+:::
 
 Only after the `if` statement expression is `False`, the `elif` statement is evaluated and executed:
 
@@ -339,25 +328,15 @@ teen
 
 ## Switch-Case Statement
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Switch-Case statements
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  In computer programming languages, a switch statement is a type of selection control mechanism used to allow the value of a variable or expression to change the control flow of program execution via search and map.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Switch-Case statements**
+>
+> In computer programming languages, a switch statement is a type of selection control mechanism used to allow the value of a variable or expression to change the control flow of program execution via search and map.
 
 The _Switch-Case statements_, or **Structural Pattern Matching**, was firstly introduced in 2020 via [PEP 622](https://peps.python.org/pep-0622/), and then officially released with **Python 3.10** in September 2022.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Official Tutorial
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  The <a href="https://peps.python.org/pep-0636/" target="_blank">PEP 636</a> provides an official tutorial for the Python Pattern matching or Switch-Case statements.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Official Tutorial**
+>
+> The [PEP 636](https://peps.python.org/pep-0636/) provides an official tutorial for the Python Pattern matching or Switch-Case statements.
 
 ### Matching single values
 
@@ -497,17 +476,16 @@ Hello, world.
 Hello, world.
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-3" correct="A">
-<template #question>
-What does a <code>while</code> loop do?
-</template>
+:::quiz cheatsheet-control-flow-3
+What does a `while` loop do?
 
-<BaseQuizOption value="A" correct>A. Repeats code as long as the condition is <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B">B. Executes code exactly once</BaseQuizOption>
-<BaseQuizOption value="C">C. Executes code a fixed number of times</BaseQuizOption>
-<BaseQuizOption value="D">D. Skips code execution</BaseQuizOption>
-<BaseQuizAnswer>A <code>while</code> loop repeatedly executes a block of code as long as the condition evaluates to <code>True</code>. When the condition becomes <code>False</code>, the loop stops.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Repeats code as long as the condition is `True`
+- [ ] Executes code exactly once
+- [ ] Executes code a fixed number of times
+- [ ] Skips code execution
+
+A `while` loop repeatedly executes a block of code as long as the condition evaluates to `True`. When the condition becomes `False`, the loop stops.
+:::
 
 ## break Statements
 
@@ -570,17 +548,16 @@ Milo
 Loki
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-4" correct="C">
-<template #question>
-What does a <code>for</code> loop iterate over?
-</template>
+:::quiz cheatsheet-control-flow-4
+What does a `for` loop iterate over?
 
-<BaseQuizOption value="A">A. Only numbers</BaseQuizOption>
-<BaseQuizOption value="B">B. Only strings</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Any iterable sequence (list, tuple, dictionary, set, string, etc.)</BaseQuizOption>
-<BaseQuizOption value="D">D. Only lists</BaseQuizOption>
-<BaseQuizAnswer>A <code>for</code> loop can iterate over any iterable sequence, including lists, tuples, dictionaries, sets, strings, and other iterable objects.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Only numbers
+- [ ] Only strings
+- [x] Any iterable sequence (list, tuple, dictionary, set, string, etc.)
+- [ ] Only lists
+
+A `for` loop can iterate over any iterable sequence, including lists, tuples, dictionaries, sets, strings, and other iterable objects.
+:::
 
 ## The range() function
 
@@ -599,17 +576,16 @@ Will stop at 5! or 4? (3)
 Will stop at 5! or 4? (4)
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-5" correct="B">
-<template #question>
-What does <code>range(5)</code> generate?
-</template>
+:::quiz cheatsheet-control-flow-5
+What does `range(5)` generate?
 
-<BaseQuizOption value="A">A. Numbers from 1 to 5</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Numbers from 0 to 4</BaseQuizOption>
-<BaseQuizOption value="C">C. Numbers from 0 to 5</BaseQuizOption>
-<BaseQuizOption value="D">D. Five random numbers</BaseQuizOption>
-<BaseQuizAnswer>The <code>range(5)</code> function generates numbers from 0 to 4 (5 numbers total). The stop value is exclusive, so it stops before reaching 5.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Numbers from 1 to 5
+- [x] Numbers from 0 to 4
+- [ ] Numbers from 0 to 5
+- [ ] Five random numbers
+
+The `range(5)` function generates numbers from 0 to 4 (5 numbers total). The stop value is exclusive, so it stops before reaching 5.
+:::
 
 The `range()` function can also modify its 3 defaults arguments. The first two will be the `start` and `stop` values, and the third will be the `step` argument. The step is the amount that the variable is increased by after each iteration.
 
@@ -679,10 +655,10 @@ You typed exit.
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/basics">Basics</router-link>
-- <router-link to="/cheatsheet/functions">Functions</router-link>
-- <router-link to="/cheatsheet/exception-handling">Exception Handling</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Lists and Tuples</router-link>
-- <router-link to="/cheatsheet/sets">Sets</router-link>
-- <router-link to="/cheatsheet/dictionaries">Dictionaries</router-link>
-- <router-link to="/cheatsheet/comprehensions">Comprehensions</router-link>
+- [Basics](/cheatsheet/basics)
+- [Functions](/cheatsheet/functions)
+- [Exception Handling](/cheatsheet/exception-handling)
+- [Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [Sets](/cheatsheet/sets)
+- [Dictionaries](/cheatsheet/dictionaries)
+- [Comprehensions](/cheatsheet/comprehensions)

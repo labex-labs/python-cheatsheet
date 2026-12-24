@@ -1,0 +1,16 @@
+{
+  "name": "python-cheatsheet-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "cf workers types && tsc --noEmit",
+    "dev": "cf dev",
+    "build": "cf build",
+    "dry-run": "cf deploy --dry-run",
+    "deploy": "cf deploy"
+  },
+  "devDependencies": {
+    "cf": "1.4.0",
+    "wrangler": "4.177.0"
+  }
+}

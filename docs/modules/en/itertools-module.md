@@ -3,21 +3,14 @@ title: Python Itertools Module - Python Cheat Sheet
 description: The itertools module is a collection of tools intended to be fast and use memory efficiently when handling iterators (like lists or dictionaries).
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Itertools Module
-</base-title>
+# Python Itertools Module
 
-The _itertools_ module is a collection of tools intended to be fast and use memory efficiently when handling iterators (like <router-link to="/cheatsheet/lists-and-tuples">lists</router-link> or <router-link to="/cheatsheet/dictionaries">dictionaries</router-link>).
+The _itertools_ module is a collection of tools intended to be fast and use memory efficiently when handling iterators (like [lists](/cheatsheet/lists-and-tuples) or [dictionaries](/cheatsheet/dictionaries)).
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a href="https://docs.python.org/3/library/itertools.html">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    The module standardizes a core set of fast, memory efficient tools that are useful by themselves or in combination.
-    Together, they form an “iterator algebra” making it possible to construct specialized tools succinctly and efficiently in pure Python.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/itertools.html)**
+>
+> The module standardizes a core set of fast, memory efficient tools that are useful by themselves or in combination.
+> Together, they form an “iterator algebra” making it possible to construct specialized tools succinctly and efficiently in pure Python.
 
 The _itertools_ module comes in the standard library and must be imported. Some examples also use the `operator` module.
 
@@ -571,15 +564,15 @@ for each in itertools.zip_longest(colors, data, fillvalue=None):
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Control Flow (for loops)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Lists and Tuples</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprehensions</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Functions (Generators)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Blog: Python Comprehensions Step-by-Step</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/range">range()</router-link>
+- [Cheat Sheet: Control Flow (for loops)](/cheatsheet/control-flow)
+- [Cheat Sheet: Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
+- [Cheat Sheet: Functions (Generators)](/cheatsheet/functions)
+- [Blog: Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)
+- [enumerate()](/builtin/enumerate)
+- [range()](/builtin/range)

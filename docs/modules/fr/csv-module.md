@@ -3,22 +3,16 @@ title: 'Module CSV Python - Aide-mémoire Python'
 description: "Python dispose d'un module csv, permettant de travailler facilement avec les fichiers CSV."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module CSV Python
-</base-title>
+# Module CSV Python
 
 Le module `csv` fournit des outils pour lire et écrire dans des fichiers CSV, couramment utilisés pour l'échange de données.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Module csv vs Lecture-Écriture Manuelle de Fichiers
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Bien que vous puissiez lire et écrire des fichiers CSV en utilisant des opérations de fichier de base et des méthodes de chaîne (comme <code>open()</code> avec <code>read</code> ou <code>write</code> et <code>split()</code>), le module <code>csv</code> est conçu pour gérer les cas limites tels que les champs entre guillemets, les délimiteurs intégrés et les différentes fins de ligne. Il assure la compatibilité avec les fichiers CSV générés par d'autres programmes (comme Excel) et réduit le risque d'erreurs d'analyse. Pour la plupart des tâches CSV, préférez le module <code>csv</code> à l'analyse manuelle.
-    <br>
-    Pour en savoir plus sur les bases de la gestion des fichiers, consultez la page <router-link to="/cheatsheet/file-directory-path">Fichiers et Chemins de Répertoire</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Module csv vs Lecture-Écriture Manuelle de Fichiers**
+>
+> Bien que vous puissiez lire et écrire des fichiers CSV en utilisant des opérations de fichier de base et des méthodes de chaîne (comme `open()` avec `read` ou `write` et `split()`), le module `csv` est conçu pour gérer les cas limites tels que les champs entre guillemets, les délimiteurs intégrés et les différentes fins de ligne. Il assure la compatibilité avec les fichiers CSV générés par d'autres programmes (comme Excel) et réduit le risque d'erreurs d'analyse. Pour la plupart des tâches CSV, préférez le module `csv` à l'analyse manuelle.
+>
+>
+> Pour en savoir plus sur les bases de la gestion des fichiers, consultez la page [Fichiers et Chemins de Répertoire](/cheatsheet/file-directory-path).
 
 Pour commencer, importez le module :
 
@@ -44,7 +38,7 @@ with open(file_path, 'r', newline='') as csvfile:
     print(line)
 ```
 
-Cette fonction retourne un objet lecteur qui peut être facilement parcouru pour obtenir chaque ligne. Chaque colonne des lignes correspondantes peut être accédée par son index, sans avoir besoin d'utiliser la fonction intégrée [`split()`](https://labex.io/pythoncheatsheet/fr/cheatsheet/manipulating-strings#split).
+Cette fonction retourne un objet lecteur qui peut être facilement parcouru pour obtenir chaque ligne. Chaque colonne des lignes correspondantes peut être accédée par son index, sans avoir besoin d'utiliser la fonction intégrée [`split()`](/cheatsheet/manipulating-strings#split).
 
 ## csv.writer()
 
@@ -164,4 +158,4 @@ Caractère utilisé pour mettre entre guillemets les champs contenant des caract
 reader = csv.reader(csvfile, quotechar="'")
 ```
 
-Pour plus de détails, consultez la <a href="https://docs.python.org/3/library/csv.html" target="_blank" rel="noopener">documentation officielle du module csv de Python</a>.
+Pour plus de détails, consultez la [documentation officielle du module csv de Python](https://docs.python.org/3/library/csv.html).

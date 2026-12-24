@@ -5,32 +5,15 @@ date: 'July 27, 2018'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/sets.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Conjuntos Python: O Quê, Porquê e Como - Guia Rápido Python"
-    description: "Ao escrever código, pode fazê-lo de mais de uma maneira. Algumas são consideradas más, outras claras, concisas e manteníveis. Ou seja, 'pythónicas'. Neste artigo, vamos explorar como os Conjuntos Python podem ajudar-nos não só na legibilidade, mas também a acelerar o tempo de execução dos nossos programas."
-    date: "July 27, 2018"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/sets.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Conjuntos Python: O Quê, Porquê e Como - Guia Rápido Python" />
+# Conjuntos Python: O Quê, Porquê e Como
 
 Python vem equipado com vários tipos de dados nativos para nos ajudar a organizar nossos dados. Essas estruturas incluem `lists`, `dictionaries`, `tuples` e `sets`.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da documentação do <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#sets">Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Um <code>set</code> é uma <b>coleção não ordenada</b> sem <b>elementos duplicados</b>. Os usos básicos incluem <b>teste de pertinência</b> e <b>eliminação de entradas duplicadas</b>. Os objetos Set também suportam operações matemáticas como <b>união</b>, <b>interseção</b>, <b>diferença</b> e <b>diferença simétrica</b>
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da documentação do [Python 3](https://docs.python.org/3/tutorial/datastructures.html#sets)**
+>
+> Um `set` é uma **coleção não ordenada** sem **elementos duplicados**. Os usos básicos incluem **teste de pertinência** e **eliminação de entradas duplicadas**. Os objetos Set também suportam operações matemáticas como **união**, **interseção**, **diferença** e **diferença simétrica**
 
 Neste artigo, vamos revisar cada um dos elementos listados na definição acima. Vamos começar imediatamente e ver como podemos criá-los.
 
@@ -59,14 +42,9 @@ Existem duas maneiras de criar um conjunto: uma é usar a função nativa `set()
 >>>
 ```
 
-<base-warning>
-  <base-warning-title>
-    Conjuntos Vazios
-  </base-warning-title>
-  <base-warning-content>
-    Ao criar um conjunto, certifique-se de não usar chaves vazias <code>{}</code> ou você obterá um dicionário vazio em vez disso.
-  </base-warning-content>
-</base-warning>
+> **Conjuntos Vazios**
+>
+> Ao criar um conjunto, certifique-se de não usar chaves vazias `{}` ou você obterá um dicionário vazio em vez disso.
 
 ```python
 >>> s = {}
@@ -89,14 +67,9 @@ Agora que você sabe como criar um conjunto e que tipo de elementos ele pode con
 
 Podemos escrever código de mais de uma maneira. Algumas são consideradas muito ruins, e outras, _claras, concisas e manteníveis_. Ou "[_pythonicas_](http://docs.python-guide.org/en/latest/writing/style/)".
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De <a target="_blank" href="http://docs.python-guide.org/en/latest/">The Hitchhiker’s Guide to Python</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Quando um desenvolvedor Python experiente (um Pythonista) chama partes do código de não "Pythonicas", geralmente quer dizer que essas linhas de código não seguem as diretrizes comuns e falham em expressar sua intenção da maneira considerada a melhor (ouça: mais legível).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De [The Hitchhiker’s Guide to Python](http://docs.python-guide.org/en/latest/)**
+>
+> Quando um desenvolvedor Python experiente (um Pythonista) chama partes do código de não "Pythonicas", geralmente quer dizer que essas linhas de código não seguem as diretrizes comuns e falham em expressar sua intenção da maneira considerada a melhor (ouça: mais legível).
 
 Vamos começar a explorar a maneira como os conjuntos Python podem nos ajudar não apenas com a legibilidade, mas também com o tempo de execução do nosso programa.
 
@@ -191,20 +164,18 @@ Agora vamos usar o módulo _timeit_ e ver o tempo de execução de listas e conj
 
 Não só escrevemos _menos linhas de código_ com conjuntos do que com compreensões de lista, como também obtemos um código mais _legível_ e _performático_.
 
-<base-warning>
-  <base-warning-title>
-    lembre-se que conjuntos não são ordenados
-  </base-warning-title>
-  <base-warning-content>
-    Não há garantia de que, ao convertê-los de volta para uma lista, a ordem dos elementos será preservada.
-  </base-warning-content>
-</base-warning>
+> **lembre-se que conjuntos não são ordenados**
+>
+> Não há garantia de que, ao convertê-los de volta para uma lista, a ordem dos elementos será preservada.
 
 Do [Zen of Python](https://www.python.org/dev/peps/pep-0020/):
 
-> Bonito é melhor que feio. <br>
-> Explícito é melhor que implícito.<br>
-> Simples é melhor que complexo.<br>
+> Bonito é melhor que feio.
+
+> Explícito é melhor que implícito.
+
+> Simples é melhor que complexo.
+
 > Plano é melhor que aninhado.
 
 Os conjuntos não são Bonitos, Explícitos, Simples e Planos?

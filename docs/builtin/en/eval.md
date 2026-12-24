@@ -3,18 +3,11 @@ title: Python eval() built-in function - Python Cheat Sheet
 description: The arguments are a string and optional globals and locals. If provided, globals must be a dictionary. If provided, locals can be any mapping object.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python eval() built-in function
-</base-title>
+# Python eval() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#eval">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   The arguments are a string and optional globals and locals. If provided, globals must be a dictionary. If provided, locals can be any mapping object.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#eval)**
+>
+> The arguments are a string and optional globals and locals. If provided, globals must be a dictionary. If provided, locals can be any mapping object.
 
 ## Introduction
 
@@ -47,12 +40,12 @@ eval('x == 10')
 True
 ```
 
-The `eval()` function can also be used with the <router-link to="/builtin/print">print()</router-link> function to display output to the console.
+The `eval()` function can also be used with the [print()](/builtin/print) function to display output to the console.
 
 ## Relevant links
 
-- <router-link :to="'/builtin/compile'">`compile()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Debugging</router-link>
+- [`compile()`](/builtin/compile)
+- [`exec()`](/builtin/exec)
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [Debugging](/cheatsheet/debugging)

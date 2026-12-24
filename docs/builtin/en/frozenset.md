@@ -3,18 +3,11 @@ title: Python frozenset() built-in function - Python Cheat Sheet
 description: Return a new frozenset object, optionally with elements taken from iterable. frozenset is a built-in class. See frozenset and Set Types — set, frozenset for documentation about this class.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python frozenset() built-in function
-</base-title>
+# Python frozenset() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#frozenset">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Return a new frozenset object, optionally with elements taken from iterable. <router-link to="/builtin/frozenset">frozenset</router-link> is a built-in class. See <router-link to="/builtin/frozenset">frozenset</router-link> and Set Types — <router-link to="/builtin/set">set</router-link>, <router-link to="/builtin/frozenset">frozenset</router-link> for documentation about this class.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#frozenset)**
+>
+> Return a new frozenset object, optionally with elements taken from iterable. [frozenset](/builtin/frozenset) is a built-in class. See [frozenset](/builtin/frozenset) and Set Types — [set](/builtin/set), [frozenset](/builtin/frozenset) for documentation about this class.
 
 ## Introduction
 
@@ -36,8 +29,8 @@ frozenset({1, 2, 3})
 
 ## Relevant links
 
-- <router-link :to="'/builtin/set'">`set()`</router-link>
-- <router-link :to="'/cheatsheet/sets'">Sets</router-link>
-- <router-link :to="'/blog/python-sets-what-why-how'">Python Sets: What, Why, and How</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
-- <router-link :to="'/builtin/hash'">`hash()`</router-link>
+- [`set()`](/builtin/set)
+- [Sets](/cheatsheet/sets)
+- [Python Sets: What, Why, and How](/blog/python-sets-what-why-how)
+- [`tuple()`](/builtin/tuple)
+- [`hash()`](/builtin/hash)

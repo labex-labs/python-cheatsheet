@@ -3,22 +3,16 @@ title: 'Python CSV 모듈 - Python 치트 시트'
 description: 'Python 에는 CSV 파일을 쉽게 다룰 수 있게 해주는 csv 모듈이 있습니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python CSV 모듈
-</base-title>
+# Python CSV 모듈
 
 csv 모듈은 데이터 교환에 흔히 사용되는 CSV 파일로부터 읽고 쓰는 도구를 제공합니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    csv 모듈 대 수동 파일 읽기 - 쓰기
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    기본 파일 작업과 문자열 메서드 (예: <code>read</code> 또는 <code>write</code> 및 <code>split()</code>이 포함된 <code>open()</code>) 를 사용하여 CSV 파일을 읽고 쓸 수는 있지만, <code>csv</code> 모듈은 따옴표로 묶인 필드, 내장된 구분 기호, 다른 줄 바꿈과 같은 엣지 케이스를 처리하도록 설계되었습니다. 이는 다른 프로그램 (예: Excel) 에서 생성된 CSV 파일과의 호환성을 보장하고 구문 분석 오류의 위험을 줄여줍니다. 대부분의 CSV 작업에는 수동 구문 분석보다 <code>csv</code> 모듈을 선호해야 합니다.
-    <br>
-    파일 처리 기본 사항에 대한 자세한 내용은 <router-link to="/cheatsheet/file-directory-path">파일 및 디렉터리 경로</router-link> 페이지를 참조하십시오.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **csv 모듈 대 수동 파일 읽기 - 쓰기**
+>
+> 기본 파일 작업과 문자열 메서드 (예: `read` 또는 `write` 및 `split()`이 포함된 `open()`) 를 사용하여 CSV 파일을 읽고 쓸 수는 있지만, `csv` 모듈은 따옴표로 묶인 필드, 내장된 구분 기호, 다른 줄 바꿈과 같은 엣지 케이스를 처리하도록 설계되었습니다. 이는 다른 프로그램 (예: Excel) 에서 생성된 CSV 파일과의 호환성을 보장하고 구문 분석 오류의 위험을 줄여줍니다. 대부분의 CSV 작업에는 수동 구문 분석보다 `csv` 모듈을 선호해야 합니다.
+>
+>
+> 파일 처리 기본 사항에 대한 자세한 내용은 [파일 및 디렉터리 경로](/cheatsheet/file-directory-path) 페이지를 참조하십시오.
 
 시작하려면 모듈을 가져옵니다:
 
@@ -44,7 +38,7 @@ with open(file_path, 'r', newline='') as csvfile:
     print(line)
 ```
 
-이 함수는 리더 객체를 반환하며, 이를 쉽게 반복하여 각 행을 얻을 수 있습니다. 해당 행의 각 열은 내장 함수 [`split()`](https://labex.io/pythoncheatsheet/ko/cheatsheet/manipulating-strings#split)을 사용할 필요 없이 인덱스로 접근할 수 있습니다.
+이 함수는 리더 객체를 반환하며, 이를 쉽게 반복하여 각 행을 얻을 수 있습니다. 해당 행의 각 열은 내장 함수 [`split()`](/cheatsheet/manipulating-strings#split)을 사용할 필요 없이 인덱스로 접근할 수 있습니다.
 
 ## csv.writer()
 
@@ -164,4 +158,4 @@ with open('data_semicolon.csv', newline='') as csvfile:
 reader = csv.reader(csvfile, quotechar="'")
 ```
 
-더 자세한 내용은 <a href="https://docs.python.org/3/library/csv.html" target="_blank" rel="noopener">공식 Python csv 모듈 설명서</a>를 참조하십시오.
+더 자세한 내용은 [공식 Python csv 모듈 설명서](https://docs.python.org/3/library/csv.html)를 참조하십시오.

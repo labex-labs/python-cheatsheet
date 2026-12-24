@@ -4,38 +4,29 @@ description: "Apprenez à packager des projets Python avec setup.py et pyproject
 labUrl: 'https://labex.io/fr/labs/python-python-setup-py-633666?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Packaging Python
-</base-title>
+# Packaging Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-warning>
-  <base-warning-title>
-    Une opinion « controversée »
-  </base-warning-title>
-  <base-warning-content>
-    L'utilisation de <code>setup.py</code> pour empaqueter et distribuer vos packages Python peut être assez difficile de temps en temps. Les outils modernes comme <a target="_blank" href="https://python-poetry.org/">Poetry</a> et <a target="_blank" href="https://docs.astral.sh/uv/">UV</a> rendent non seulement l'empaquetage <b>beaucoup plus facile</b>, mais vous aident également à gérer vos dépendances de manière très pratique. UV est particulièrement remarquable pour être 10 à 100 fois plus rapide que les outils traditionnels.
-  </base-warning-content>
-</base-warning>
+> **Une opinion « controversée »**
+>
+> L'utilisation de `setup.py` pour empaqueter et distribuer vos packages Python peut être assez difficile de temps en temps. Les outils modernes comme [Poetry](https://python-poetry.org/) et [UV](https://docs.astral.sh/uv/) rendent non seulement l'empaquetage **beaucoup plus facile**, mais vous aident également à gérer vos dépendances de manière très pratique. UV est particulièrement remarquable pour être 10 à 100 fois plus rapide que les outils traditionnels.
 
 Si vous souhaitez plus d'informations sur Poetry, vous pouvez lire les articles suivants :
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Projets Python avec Poetry et VSCode. Partie 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Projets Python avec Poetry et VSCode. Partie 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Projets Python avec Poetry et VSCode. Partie 3</router-link>
+- [Projets Python avec Poetry et VSCode. Partie 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Projets Python avec Poetry et VSCode. Partie 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Projets Python avec Poetry et VSCode. Partie 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 
-Pour un guide complet sur UV, le gestionnaire de packages Python ultra-rapide, lisez : <router-link to="/blog/python-uv-package-manager">UV : Le gestionnaire de packages Python ultra-rapide</router-link>.
+Pour un guide complet sur UV, le gestionnaire de packages Python ultra-rapide, lisez : [UV : Le gestionnaire de packages Python ultra-rapide](/blog/python-uv-package-manager).
 
 ## Introduction
 
-L'empaquetage Python (Python packaging) est le processus de préparation de votre projet Python pour la distribution et l'installation. Il existe deux approches principales : la méthode traditionnelle <code>setup.py</code> et l'approche moderne <code>pyproject.toml</code> (définie dans PEP-517, PEP-518 et PEP-660).
+L'empaquetage Python (Python packaging) est le processus de préparation de votre projet Python pour la distribution et l'installation. Il existe deux approches principales : la méthode traditionnelle `setup.py` et l'approche moderne `pyproject.toml` (définie dans PEP-517, PEP-518 et PEP-660).
 
-Pour un guide complet sur la gestion des chemins de fichiers et de répertoires, essentiel pour gérer les structures de projet, consultez la page <router-link to="/cheatsheet/file-directory-path">Chemins de fichiers et de répertoires</router-link>.
+Pour un guide complet sur la gestion des chemins de fichiers et de répertoires, essentiel pour gérer les structures de projet, consultez la page [Chemins de fichiers et de répertoires](/cheatsheet/file-directory-path).
 
 ## Approche Traditionnelle : setup.py
 
-Le fichier <code>setup.py</code> est au cœur d'un projet Python traditionnel. Il décrit toutes les métadonnées de votre projet. Il existe un certain nombre de champs que vous pouvez ajouter à un projet pour lui donner un ensemble riche de métadonnées décrivant le projet. Cependant, seuls trois champs sont obligatoires : <code>name</code>, <code>version</code> et <code>packages</code>. Le champ <code>name</code> doit être unique si vous souhaitez publier votre package sur l'Index des Packages Python (PyPI). Le champ <code>version</code> suit les différentes versions du projet. Le champ <code>packages</code> décrit où vous avez placé le code source Python au sein de votre projet.
+Le fichier `setup.py` est au cœur d'un projet Python traditionnel. Il décrit toutes les métadonnées de votre projet. Il existe un certain nombre de champs que vous pouvez ajouter à un projet pour lui donner un ensemble riche de métadonnées décrivant le projet. Cependant, seuls trois champs sont obligatoires : `name`, `version` et `packages`. Le champ `name` doit être unique si vous souhaitez publier votre package sur l'Index des Packages Python (PyPI). Le champ `version` suit les différentes versions du projet. Le champ `packages` décrit où vous avez placé le code source Python au sein de votre projet.
 
 Cela vous permet d'installer facilement des packages Python. Souvent, il suffit d'écrire :
 
@@ -47,7 +38,7 @@ et le module s'installera lui-même.
 
 ### Exemple : setup.py
 
-Notre <code>setup.py</code> initial inclura également des informations sur la licence et réutilisera le fichier README.txt pour le champ <code>long_description</code>. Cela ressemblera à ceci :
+Notre `setup.py` initial inclura également des informations sur la licence et réutilisera le fichier README.txt pour le champ `long_description`. Cela ressemblera à ceci :
 
 ```python
 # setup.py: define package metadata for distribution
@@ -61,21 +52,20 @@ setup(
 )
 ```
 
-<BaseQuiz id="cheatsheet-packaging-1" correct="C">
-<template #question>
-Quels sont les trois champs obligatoires dans un fichier <code>setup.py</code> ?
-</template>
+:::quiz cheatsheet-packaging-1
+Quels sont les trois champs obligatoires dans un fichier `setup.py` ?
 
-<BaseQuizOption value="A">A. name, author, license</BaseQuizOption>
-<BaseQuizOption value="B">B. name, description, packages</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. name, version, packages</BaseQuizOption>
-<BaseQuizOption value="D">D. name, version, license</BaseQuizOption>
-<BaseQuizAnswer>Les trois champs obligatoires dans <code>setup.py</code> sont <code>name</code> (nom du package, doit être unique sur PyPI), <code>version</code> (suit les versions) et <code>packages</code> (décrit où se trouve le code source Python).</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] name, author, license
+- [ ] name, description, packages
+- [x] name, version, packages
+- [ ] name, version, license
+
+Les trois champs obligatoires dans `setup.py` sont `name` (nom du package, doit être unique sur PyPI), `version` (suit les versions) et `packages` (décrit où se trouve le code source Python).
+:::
 
 ## Approche Moderne : pyproject.toml
 
-Le fichier <code>pyproject.toml</code> est la norme moderne pour la configuration des projets Python (PEP-517, PEP-518, PEP-660). Il fournit une manière unifiée de spécifier les exigences du système de construction (build system) et les métadonnées du projet dans un format de fichier unique et déclaratif.
+Le fichier `pyproject.toml` est la norme moderne pour la configuration des projets Python (PEP-517, PEP-518, PEP-660). Il fournit une manière unifiée de spécifier les exigences du système de construction (build system) et les métadonnées du projet dans un format de fichier unique et déclaratif.
 
 ### Avantages de pyproject.toml
 
@@ -86,7 +76,7 @@ Le fichier <code>pyproject.toml</code> est la norme moderne pour la configuratio
 
 ### Exemple : pyproject.toml
 
-Voici un exemple de base de <code>pyproject.toml</code> utilisant setuptools :
+Voici un exemple de base de `pyproject.toml` utilisant setuptools :
 
 ```toml
 [build-system]
@@ -117,7 +107,7 @@ dev = [
 
 ### Installation à partir de pyproject.toml
 
-Avec <code>pyproject.toml</code>, vous pouvez installer votre package en utilisant pip :
+Avec `pyproject.toml`, vous pouvez installer votre package en utilisant pip :
 
 ```bash
 pip install .
@@ -129,31 +119,30 @@ Ou en mode éditable :
 pip install -e .
 ```
 
-<BaseQuiz id="cheatsheet-packaging-2" correct="B">
-<template #question>
-Quel est l'avantage principal de <code>pyproject.toml</code> par rapport à <code>setup.py</code> ?
-</template>
+:::quiz cheatsheet-packaging-2
+Quel est l'avantage principal de `pyproject.toml` par rapport à `setup.py` ?
 
-<BaseQuizOption value="A">A. Il est plus rapide à exécuter</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Il est déclaratif, plus sûr (pas d'exécution de code) et suit les normes PEP</BaseQuizOption>
-<BaseQuizOption value="C">C. Il nécessite moins de configuration</BaseQuizOption>
-<BaseQuizOption value="D">D. Il ne fonctionne qu'avec Python 3.10+</BaseQuizOption>
-<BaseQuizAnswer>L'approche <code>pyproject.toml</code> est déclarative (toutes les métadonnées en un seul endroit), plus sûre car elle n'exécute pas de code comme le fait <code>setup.py</code>, et suit les normes PEP (PEP-517, PEP-518, PEP-660) pour un meilleur support des outils.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Il est plus rapide à exécuter
+- [x] Il est déclaratif, plus sûr (pas d'exécution de code) et suit les normes PEP
+- [ ] Il nécessite moins de configuration
+- [ ] Il ne fonctionne qu'avec Python 3.10+
+
+L'approche `pyproject.toml` est déclarative (toutes les métadonnées en un seul endroit), plus sûre car elle n'exécute pas de code comme le fait `setup.py`, et suit les normes PEP (PEP-517, PEP-518, PEP-660) pour un meilleur support des outils.
+:::
 
 ## Choisir la bonne approche
 
-- **Utiliser <code>setup.py</code>** : Si vous travaillez avec des projets hérités (legacy) ou si vous avez besoin d'un contrôle granulaire
-- **Utiliser <code>pyproject.toml</code>** : Pour les nouveaux projets (recommandé), car c'est la norme moderne et offre un meilleur support des outils
+- **Utiliser `setup.py`** : Si vous travaillez avec des projets hérités (legacy) ou si vous avez besoin d'un contrôle granulaire
+- **Utiliser `pyproject.toml`** : Pour les nouveaux projets (recommandé), car c'est la norme moderne et offre un meilleur support des outils
 
 Trouvez plus d'informations en visitant la [documentation officielle](http://docs.python.org/3.11/install/index.html).
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/virtual-environments">Environnements Virtuels</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Chemins de fichiers et de répertoires</router-link>
-- <router-link to="/blog/python-uv-package-manager">UV : Le gestionnaire de packages Python ultra-rapide</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Projets Python avec Poetry et VSCode. Partie 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Projets Python avec Poetry et VSCode. Partie 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Projets Python avec Poetry et VSCode. Partie 3</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [Environnements Virtuels](/cheatsheet/virtual-environments)
+- [Chemins de fichiers et de répertoires](/cheatsheet/file-directory-path)
+- [UV : Le gestionnaire de packages Python ultra-rapide](/blog/python-uv-package-manager)
+- [Projets Python avec Poetry et VSCode. Partie 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Projets Python avec Poetry et VSCode. Partie 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Projets Python avec Poetry et VSCode. Partie 3](/blog/python-projects-with-poetry-and-vscode-part-3)
+- [import()](/builtin/import)

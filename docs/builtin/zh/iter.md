@@ -3,18 +3,11 @@ title: 'Python iter() 内置函数 - Python 速查表'
 description: '返回一个迭代器对象。第一个参数的解释方式取决于第二个参数是否存在。如果没有第二个参数，object 必须是一个支持可迭代协议的集合对象，或者必须支持序列协议。如果它不支持任一协议，则引发 TypeError。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python iter() 内置函数
-</base-title>
+# Python iter() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#iter">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   返回一个迭代器对象。第一个参数的解释方式很大程度上取决于第二个参数是否存在。如果没有第二个参数，object 必须是一个支持可迭代协议的集合对象，或者它必须支持序列协议。如果它不支持这两种协议中的任何一种，则引发 TypeError。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#iter)**
+>
+> 返回一个迭代器对象。第一个参数的解释方式很大程度上取决于第二个参数是否存在。如果没有第二个参数，object 必须是一个支持可迭代协议的集合对象，或者它必须支持序列协议。如果它不支持这两种协议中的任何一种，则引发 TypeError。
 
 ## 简介
 
@@ -58,10 +51,10 @@ print(i.__next__())
 
 ## 相关链接
 
-- <router-link :to="'/builtin/next'">`next()`</router-link>
-- <router-link :to="'/cheatsheet/control-flow'">控制流</router-link>
-- <router-link :to="'/cheatsheet/lists-and-tuples'">列表和元组</router-link>
-- <router-link :to="'/builtin/enumerate'">`enumerate()`</router-link>
-- <router-link :to="'/builtin/zip'">`zip()`</router-link>
-- <router-link :to="'/builtin/map'">`map()`</router-link>
-- <router-link :to="'/builtin/filter'">`filter()`</router-link>
+- [`next()`](/builtin/next)
+- [控制流](/cheatsheet/control-flow)
+- [列表和元组](/cheatsheet/lists-and-tuples)
+- [`enumerate()`](/builtin/enumerate)
+- [`zip()`](/builtin/zip)
+- [`map()`](/builtin/map)
+- [`filter()`](/builtin/filter)

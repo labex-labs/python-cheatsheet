@@ -3,18 +3,11 @@ title: 'Python eval() 내장 함수 - Python 치트 시트'
 description: '인수는 문자열과 선택적 전역 (globals) 및 지역 (locals) 변수입니다. 제공되는 경우, 전역 변수는 딕셔너리여야 합니다. 제공되는 경우, 지역 변수는 모든 매핑 객체일 수 있습니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python eval() 내장 함수
-</base-title>
+# Python eval() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#eval">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   인수는 문자열과 선택적 globals 및 locals 입니다. 제공되는 경우 globals 는 딕셔너리여야 합니다. 제공되는 경우 locals 는 모든 매핑 객체일 수 있습니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#eval)에서 발췌**
+>
+> 인수는 문자열과 선택적 globals 및 locals 입니다. 제공되는 경우 globals 는 딕셔너리여야 합니다. 제공되는 경우 locals 는 모든 매핑 객체일 수 있습니다.
 
 ## 소개
 
@@ -47,12 +40,12 @@ eval('x == 10')
 True
 ```
 
-`eval()` 함수는 <router-link to="/builtin/print">print()</router-link> 함수와 함께 사용하여 콘솔에 출력을 표시할 수도 있습니다.
+`eval()` 함수는 [print()](/builtin/print) 함수와 함께 사용하여 콘솔에 출력을 표시할 수도 있습니다.
 
 ## 관련 링크
 
-- <router-link :to="'/builtin/compile'">`compile()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/cheatsheet/debugging'">디버깅</router-link>
+- [`compile()`](/builtin/compile)
+- [`exec()`](/builtin/exec)
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [디버깅](/cheatsheet/debugging)

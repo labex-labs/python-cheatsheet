@@ -3,22 +3,15 @@ title: 'Fonction intégrée compile() de Python - Aide-mémoire Python'
 description: "Compile la source en un objet code ou AST. Les objets code peuvent être exécutés par exec() ou eval(). La source peut être une chaîne normale, une chaîne d'octets ou un objet AST. Consultez la documentation du module ast pour savoir comment travailler avec les objets AST."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python compile()
-</base-title>
+# Fonction intégrée Python compile()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#compile">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Compile la source en un objet code ou AST. Les objets code peuvent être exécutés par <router-link to="/builtin/exec">exec()</router-link> ou <router-link to="/builtin/eval">eval()</router-link>. source peut être soit une chaîne normale, une chaîne d'octets, soit un objet AST. Consultez la documentation du module ast pour savoir comment travailler avec les objets AST.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#compile)**
+>
+> Compile la source en un objet code ou AST. Les objets code peuvent être exécutés par [exec()](/builtin/exec) ou [eval()](/builtin/eval). source peut être soit une chaîne normale, une chaîne d'octets, soit un objet AST. Consultez la documentation du module ast pour savoir comment travailler avec les objets AST.
 
 ## Introduction
 
-La fonction `compile()` en Python est une fonction intégrée utilisée pour convertir une chaîne de caractères ou un objet Abstract Syntax Tree (AST) en un objet code. Cet objet code peut ensuite être exécuté par des fonctions telles que <router-link to="/builtin/exec">exec()</router-link> ou <router-link to="/builtin/eval">eval()</router-link>.
+La fonction `compile()` en Python est une fonction intégrée utilisée pour convertir une chaîne de caractères ou un objet Abstract Syntax Tree (AST) en un objet code. Cet objet code peut ensuite être exécuté par des fonctions telles que [exec()](/builtin/exec) ou [eval()](/builtin/eval).
 
 ## Exemple
 
@@ -48,7 +41,7 @@ Hello, world!
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/debugging">Cheat Sheet : Débogage</router-link>
-- <router-link to="/builtin/exec">exec()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/breakpoint">breakpoint()</router-link>
+- [Cheat Sheet : Débogage](/cheatsheet/debugging)
+- [exec()](/builtin/exec)
+- [eval()](/builtin/eval)
+- [breakpoint()](/builtin/breakpoint)

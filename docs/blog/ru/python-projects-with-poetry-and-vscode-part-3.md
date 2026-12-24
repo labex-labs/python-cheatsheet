@@ -5,23 +5,11 @@ date: 'May 21, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-3.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Проекты на Python с Poetry и VSCode Часть 3 - Справочник по Python"
-    description: "Наконец, в этой третьей части мы напишем пример библиотеки, создадим наш проект с помощью *Poetry* и опубликуем его на PyPI."
-    date: "May 21, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-3.jpg"
-</route>
+# Проекты на Python с Poetry и VSCode Часть 3
 
-<blog-title-header :frontmatter="frontmatter" title="Проекты на Python с Poetry и VSCode Часть 3 - Справочник по Python" />
-
-В <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">первой статье</router-link> мы начали новый проект, создали виртуальное окружение и управляли зависимостями. Во <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">второй части</router-link> мы добавили наше виртуальное окружение в [VSCode](https://code.visualstudio.com/) и интегрировали зависимости для разработки.
+В [первой статье](/blog/python-projects-with-poetry-and-vscode-part-1) мы начали новый проект, создали виртуальное окружение и управляли зависимостями. Во [второй части](/blog/python-projects-with-poetry-and-vscode-part-2) мы добавили наше виртуальное окружение в [VSCode](https://code.visualstudio.com/) и интегрировали зависимости для разработки.
 
 И, наконец, в этой третьей и последней части мы:
 
@@ -173,7 +161,7 @@ def test_wrap():
 Execution Time: 705 ms.
 ```
 
-[Запустите тесты](https://labex.io/pythoncheatsheet/ru/blog/python-projects-with-poetry-and-vscode-part-2#Pytest), и если все в порядке, двигайтесь дальше.
+[Запустите тесты](/blog/python-projects-with-poetry-and-vscode-part-2#pytest), и если все в порядке, двигайтесь дальше.
 
 ## Сборка и Публикация
 

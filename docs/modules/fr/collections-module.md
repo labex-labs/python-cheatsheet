@@ -3,9 +3,7 @@ title: "Module Collections Python - Aide-mémoire Python"
 description: "Le module `collections` fournit des types de conteneurs spécialisés comme `Counter`, `defaultdict` et `deque`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Collections Python
-</base-title>
+# Module Collections Python
 
 Le module `collections` fournit des types de conteneurs spécialisés comme `Counter`, `defaultdict` et `deque`.
 
@@ -122,7 +120,7 @@ deque(['docs', 'blog', 'contact'], maxlen=3)
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/lists-and-tuples">Aide-mémoire : Listes et tuples</router-link>
-- <router-link to="/cheatsheet/dictionaries">Aide-mémoire : Dictionnaires</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Aide-mémoire : Listes et tuples](/cheatsheet/lists-and-tuples)
+- [Aide-mémoire : Dictionnaires](/cheatsheet/dictionaries)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)

@@ -4,13 +4,9 @@ description: 'Python 에서 파일을 읽거나 쓰려면 with 문을 사용해�
 labUrl: 'https://labex.io/ko/labs/python-python-reading-and-writing-files-633663?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-파일 읽기 및 쓰기
-</base-title>
+# 파일 읽기 및 쓰기
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-파일 및 디렉터리 경로 조작에 대한 자세한 내용은 <router-link to="/cheatsheet/file-directory-path">파일 및 디렉터리 경로</router-link> 페이지를 참조하십시오.
+파일 및 디렉터리 경로 조작에 대한 자세한 내용은 [파일 및 디렉터리 경로](/cheatsheet/file-directory-path) 페이지를 참조하십시오.
 
 ## 파일 읽기/쓰기 프로세스
 
@@ -32,17 +28,16 @@ hello_content
 'Hello World!'
 ```
 
-<BaseQuiz id="cheatsheet-reading-and-writing-files-1" correct="A">
-<template #question>
-파일을 열 때 <code>with</code> 문을 사용하는 주된 이점은 무엇입니까?
-</template>
+:::quiz cheatsheet-reading-and-writing-files-1
+파일을 열 때 `with` 문을 사용하는 주된 이점은 무엇입니까?
 
-<BaseQuizOption value="A" correct>A. 오류가 발생하더라도 작업이 완료되면 파일이 자동으로 닫힙니다</BaseQuizOption>
-<BaseQuizOption value="B">B. 파일 열기가 더 빠릅니다</BaseQuizOption>
-<BaseQuizOption value="C">C. 파일을 읽기 및 쓰기 모드로 동시에 열 수 있습니다</BaseQuizOption>
-<BaseQuizOption value="D">D. 파일이 자동으로 압축됩니다</BaseQuizOption>
-<BaseQuizAnswer><code>with</code> 문은 예외가 발생하더라도 블록을 벗어날 때 파일이 자동으로 닫히도록 보장합니다. 이는 리소스를 적절하게 관리하는 데 도움이 됩니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 오류가 발생하더라도 작업이 완료되면 파일이 자동으로 닫힙니다
+- [ ] 파일 열기가 더 빠릅니다
+- [ ] 파일을 읽기 및 쓰기 모드로 동시에 열 수 있습니다
+- [ ] 파일이 자동으로 압축됩니다
+
+`with` 문은 예외가 발생하더라도 블록을 벗어날 때 파일이 자동으로 닫히도록 보장합니다. 이는 리소스를 적절하게 관리하는 데 도움이 됩니다.
+:::
 
 또는 _readlines()_ 메서드를 사용하여 파일에서 문자열 값 목록을 가져올 수 있으며, 텍스트의 각 줄에 대해 하나의 문자열이 포함됩니다.
 
@@ -109,22 +104,21 @@ Hello world!
 Bacon is not a vegetable.
 ```
 
-<BaseQuiz id="cheatsheet-reading-and-writing-files-2" correct="B">
-<template #question>
-<code>'w'</code> 모드로 파일을 여는 것과 <code>'a'</code> 모드로 파일을 여는 것의 차이점은 무엇입니까?
-</template>
+:::quiz cheatsheet-reading-and-writing-files-2
+`'w'` 모드로 파일을 여는 것과 `'a'` 모드로 파일을 여는 것의 차이점은 무엇입니까?
 
-<BaseQuizOption value="A">A. <code>'w'</code>는 읽기용이고, <code>'a'</code>는 쓰기용입니다</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>'w'</code>는 파일을 덮어쓰고, <code>'a'</code>는 파일에 추가합니다</BaseQuizOption>
-<BaseQuizOption value="C">C. <code>'w'</code>는 Windows 용이고, <code>'a'</code>는 Apple 용입니다</BaseQuizOption>
-<BaseQuizOption value="D">D. 차이점이 없습니다</BaseQuizOption>
-<BaseQuizAnswer><code>'w'</code> 모드는 파일을 쓰기용으로 열고 기존 내용을 덮어씁니다. <code>'a'</code> 모드는 파일을 추가용으로 열고 새 내용을 파일 끝에 추가합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'w'`는 읽기용이고, `'a'`는 쓰기용입니다
+- [x] `'w'`는 파일을 덮어쓰고, `'a'`는 파일에 추가합니다
+- [ ] `'w'`는 Windows 용이고, `'a'`는 Apple 용입니다
+- [ ] 차이점이 없습니다
+
+`'w'` 모드는 파일을 쓰기용으로 열고 기존 내용을 덮어씁니다. `'a'` 모드는 파일을 추가용으로 열고 새 내용을 파일 끝에 추가합니다.
+:::
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/file-directory-path">파일 및 디렉터리 경로</router-link>
-- <router-link to="/cheatsheet/json-yaml">JSON 및 YAML</router-link>
-- <router-link to="/blog/python-pathlib-essentials">모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
+- [파일 및 디렉터리 경로](/cheatsheet/file-directory-path)
+- [JSON 및 YAML](/cheatsheet/json-yaml)
+- [모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)
+- [print()](/builtin/print)

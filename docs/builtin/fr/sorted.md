@@ -3,18 +3,11 @@ title: 'Fonction intégrée sorted() de Python - Aide-mémoire Python'
 description: "Retourne une nouvelle liste triée à partir des éléments de l'itérable."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python sorted()
-</base-title>
+# Fonction intégrée Python sorted()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    À partir de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#sorted">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retourne une nouvelle liste triée à partir des éléments d'un itérable.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **À partir de la [documentation Python 3](https://docs.python.org/3/library/functions.html#sorted)**
+>
+> Retourne une nouvelle liste triée à partir des éléments d'un itérable.
 
 ## Introduction
 
@@ -62,10 +55,10 @@ print(sorted_numbers_desc)
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet : Listes et Tuples</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet : Dictionnaires</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet : Fonctions (pour l'argument key)</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/max">max()</router-link>
+- [Cheat Sheet : Listes et Tuples](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet : Dictionnaires](/cheatsheet/dictionaries)
+- [Cheat Sheet : Fonctions (pour l'argument key)](/cheatsheet/functions)
+- [list()](/builtin/list)
+- [reversed()](/builtin/reversed)
+- [min()](/builtin/min)
+- [max()](/builtin/max)

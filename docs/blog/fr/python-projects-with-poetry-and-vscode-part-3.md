@@ -5,23 +5,11 @@ date: 'May 21, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-3.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Projets Python avec Poetry et VSCode Partie 3 - Aide-mémoire Python"
-    description: "Enfin, dans cette troisième partie, nous écrirons une bibliothèque d'exemple, construirons notre projet avec *Poetry* et le publierons sur Pypi."
-    date: "May 21, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-3.jpg"
-</route>
+# Projets Python avec Poetry et VSCode Partie 3
 
-<blog-title-header :frontmatter="frontmatter" title="Projets Python avec Poetry et VSCode Partie 3 - Aide-mémoire Python" />
-
-Dans le <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">premier article</router-link>, nous avons démarré un nouveau projet, créé un Environnement Virtuel et géré les dépendances. Dans la <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">deuxième partie</router-link>, nous avons ajouté notre Environnement Virtuel à [VSCode](https://code.visualstudio.com/) et intégré nos dépendances de développement.
+Dans le [premier article](/blog/python-projects-with-poetry-and-vscode-part-1), nous avons démarré un nouveau projet, créé un Environnement Virtuel et géré les dépendances. Dans la [deuxième partie](/blog/python-projects-with-poetry-and-vscode-part-2), nous avons ajouté notre Environnement Virtuel à [VSCode](https://code.visualstudio.com/) et intégré nos dépendances de développement.
 
 Et enfin, dans cette troisième et dernière partie, nous allons :
 
@@ -173,7 +161,7 @@ Vous pouvez maintenant utiliser `poetry install` dans votre terminal pour instal
 Execution Time: 705 ms.
 ```
 
-[Exécutez les tests](https://labex.io/pythoncheatsheet/fr/blog/python-projects-with-poetry-and-vscode-part-2#Pytest) et si tout va bien, passez à la suite.
+[Exécutez les tests](/blog/python-projects-with-poetry-and-vscode-part-2#pytest) et si tout va bien, passez à la suite.
 
 ## Construction et Publication
 

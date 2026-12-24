@@ -1,25 +1,16 @@
 ---
 title: 'Python 字典 - Python 速查表'
-description: '在 Python 中，字典是键值对的有序集合（Python > 3.7 版本中保持插入顺序）。'
+description: '在 Python 中，字典是键值对的有序集合（Python 3.7 版本中保持插入顺序）。'
 labUrl: 'https://labex.io/zh/labs/python-python-dictionaries-633655?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 字典
-</base-title>
+# Python 字典
 
-<base-lab-url :url="frontmatter.labUrl" />
+在 Python 中，字典是 `key`: `value` 对的*有序*（Python 3.7 起）集合。
 
-在 Python 中，字典是 `key`: `value` 对的*有序*（Python > 3.7 起）集合。
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 Python 3 <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#dictionaries">文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    字典的主要操作是使用某个键存储一个值，以及给定一个键来提取该值。也可以使用 <code>del</code> 删除一个键：值对。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 Python 3 [文档](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)**
+>
+> 字典的主要操作是使用某个键存储一个值，以及给定一个键来提取该值。也可以使用 `del` 删除一个键：值对。
 
 示例字典：
 
@@ -51,7 +42,7 @@ print(my_cat)
 
 ## 使用下标运算符 `[]` 获取值
 
-如果字典中不存在该键，则会引发 <a target="_blank" href="https://docs.python.org/3/library/exceptions.html#KeyError">`KeyError`</a>。
+如果字典中不存在该键，则会引发 [`KeyError`](https://docs.python.org/3/library/exceptions.html#KeyError)。
 
 ```python
 my_cat = {
@@ -124,7 +115,7 @@ age
 
 ## items()
 
-`items()` 方法获取字典的**项**，并将它们作为 <router-link to=/cheatsheet/lists-and-tuples#the-tuple-data-type>元组 (Tuple)</router-link> 返回：
+`items()` 方法获取字典的**项**，并将它们作为 [元组 (Tuple)](/cheatsheet/lists-and-tuples#tuple) 返回：
 
 ```python
 pet = {'color': 'red', 'age': 42}
@@ -239,17 +230,16 @@ wife
 {'name': 'Rose', 'hair': 'brown'}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-1" correct="B">
-<template #question>
-当在字典上调用 <code>pop()</code> 时，它会做什么？
-</template>
+:::quiz cheatsheet-dictionaries-1
+当在字典上调用 `pop()` 时，它会做什么？
 
-<BaseQuizOption value="A">A. 只移除键值对</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 移除并返回指定键的值</BaseQuizOption>
-<BaseQuizOption value="C">C. 只返回值而不移除它</BaseQuizOption>
-<BaseQuizOption value="D">D. 移除字典中的所有项</BaseQuizOption>
-<BaseQuizAnswer><code>pop()</code> 方法会移除指定键的键值对并返回该值。如果键不存在，它会引发 <code>KeyError</code>（除非您提供一个默认值）。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 只移除键值对
+- [x] 移除并返回指定键的值
+- [ ] 只返回值而不移除它
+- [ ] 移除字典中的所有项
+
+`pop()` 方法会移除指定键的键值对并返回该值。如果键不存在，它会引发 `KeyError`（除非您提供一个默认值）。
+:::
 
 ### popitem()
 
@@ -383,26 +373,25 @@ dict_c
 {'b': 2, 'c': 4, 'a': 1}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-2" correct="B">
-<template #question>
-当使用 <code>{**dict_b, **dict_a}</code> 合并两个字典时，如果两个字典具有相同的键，会发生什么？
-</template>
+:::quiz cheatsheet-dictionaries-2
+当使用 `{**dict_b, **dict_a}` 合并两个字典时，如果两个字典具有相同的键，会发生什么？
 
-<BaseQuizOption value="A">A. <code>dict_b</code> 中的值会覆盖 <code>dict_a</code> 中的值</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>dict_a</code> 中的值会覆盖 <code>dict_b</code> 中的值</BaseQuizOption>
-<BaseQuizOption value="C">C. 两个值都会被保留在一个列表中</BaseQuizOption>
-<BaseQuizOption value="D">D. 引发错误</BaseQuizOption>
-<BaseQuizAnswer>当使用 <code>\*\*</code> 解包运算符合并字典时，如果两个字典具有相同的键，后出现的字典（在本例中为 <code>dict_a</code>）中的值会覆盖先出现的字典中的值。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `dict_b` 中的值会覆盖 `dict_a` 中的值
+- [x] `dict_a` 中的值会覆盖 `dict_b` 中的值
+- [ ] 两个值都会被保留在一个列表中
+- [ ] 引发错误
+
+当使用 `**` 解包运算符合并字典时，如果两个字典具有相同的键，后出现的字典（在本例中为 `dict_a`）中的值会覆盖先出现的字典中的值。
+:::
 
 ## 相关链接
 
-- <router-link to="/blog/python-data-types">Python 数据类型博客文章</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args 和 \*\*kwargs 变得简单</router-link>
-- <router-link to="/cheatsheet/comprehensions">推导式 (Comprehensions)</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args 和 Kwargs</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python 推导式分步指南</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
+- [Python 数据类型博客文章](/blog/python-data-types)
+- [Python \*args 和 \*\*kwargs 变得简单](/blog/python-easy-args-kwargs)
+- [推导式 (Comprehensions)](/cheatsheet/comprehensions)
+- [Args 和 Kwargs](/cheatsheet/args-and-kwargs)
+- [Python 推导式分步指南](/blog/python-comprehensions-step-by-step)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)
+- [iter()](/builtin/iter)
+- [zip()](/builtin/zip)

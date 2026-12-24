@@ -3,18 +3,11 @@ title: 'Función incorporada input() de Python - Hoja de trucos de Python'
 description: "Si el argumento 'prompt' está presente, se escribe en la salida estándar sin una nueva línea final. Luego, la función lee una línea de la entrada, la convierte a una cadena (eliminando la nueva línea final) y la devuelve. Cuando se lee EOF, se genera EOFError."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada input() de Python
-</base-title>
+# Función incorporada input() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#input">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Si el argumento prompt está presente, se escribe en la salida estándar sin un salto de línea final. Luego, la función lee una línea de la entrada, la convierte en una cadena (eliminando un salto de línea final) y la devuelve. Cuando se lee EOF, se genera EOFError.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#input)**
+>
+> Si el argumento prompt está presente, se escribe en la salida estándar sin un salto de línea final. Luego, la función lee una línea de la entrada, la convierte en una cadena (eliminando un salto de línea final) y la devuelve. Cuando se lee EOF, se genera EOFError.
 
 ## Introducción
 
@@ -52,9 +45,9 @@ Hi, Martha
 
 ## Enlaces relevantes
 
-- <router-link :to="'/builtin/print'">print()</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/float'">float()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">Formato de Cadenas (String Formatting)</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">Manipulación de Cadenas (Manipulating Strings)</router-link>
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [Formato de Cadenas (String Formatting)](/cheatsheet/string-formatting)
+- [Manipulación de Cadenas (Manipulating Strings)](/cheatsheet/manipulating-strings)

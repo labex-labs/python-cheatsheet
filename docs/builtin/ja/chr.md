@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 chr() - Python チートシート'
 description: "整数 i に対応する Unicode コードポイントを持つ文字を表す文字列を返します。例えば、chr(97) は文字列'a'を返し、chr(8364) は文字列'€'を返します。これは ord() の逆関数です。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python chr() ビルトイン関数
-</base-title>
+# Python chr() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#chr">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   整数 i に対応する文字を表す文字列を返します。例えば、chr(97) は文字列 'a' を返し、chr(8364) は文字列 '€' を返します。これは ord() の逆の操作です。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#chr)より**
+>
+> 整数 i に対応する文字を表す文字列を返します。例えば、chr(97) は文字列 'a' を返し、chr(8364) は文字列 '€' を返します。これは ord() の逆の操作です。
 
 ## 導入
 
@@ -52,7 +45,7 @@ print(ord('x'))
 
 ## 関連リンク
 
-- <router-link :to="'/builtin/ord'">ord()</router-link>
-- <router-link :to="'/builtin/ascii'">ascii()</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">文字列の操作</router-link>
-- <router-link :to="'/blog/python-data-types'">Python データ型</router-link>
+- [ord()](/builtin/ord)
+- [ascii()](/builtin/ascii)
+- [文字列の操作](/cheatsheet/manipulating-strings)
+- [Python データ型](/blog/python-data-types)

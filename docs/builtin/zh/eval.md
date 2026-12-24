@@ -3,18 +3,11 @@ title: 'Python eval() 内置函数 - Python 速查表'
 description: '参数包括一个字符串以及可选的 globals 和 locals。如果提供了 globals，它必须是一个字典。如果提供了 locals，它可以是任何映射对象。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python eval() 内置函数
-</base-title>
+# Python eval() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#eval">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   参数是一个字符串以及可选的 globals 和 locals。如果提供了 globals，它必须是一个字典。如果提供了 locals，它可以是任何映射对象。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#eval)**
+>
+> 参数是一个字符串以及可选的 globals 和 locals。如果提供了 globals，它必须是一个字典。如果提供了 locals，它可以是任何映射对象。
 
 ## 简介
 
@@ -47,12 +40,12 @@ eval('x == 10')
 True
 ```
 
-`eval()` 函数也可以与 <router-link to="/builtin/print">print()</router-link> 函数一起使用，将输出显示到控制台。
+`eval()` 函数也可以与 [print()](/builtin/print) 函数一起使用，将输出显示到控制台。
 
 ## 相关链接
 
-- <router-link :to="'/builtin/compile'">`compile()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/cheatsheet/debugging'">调试 (Debugging)</router-link>
+- [`compile()`](/builtin/compile)
+- [`exec()`](/builtin/exec)
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [调试 (Debugging)](/cheatsheet/debugging)

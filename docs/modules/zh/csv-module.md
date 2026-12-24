@@ -3,22 +3,16 @@ title: 'Python CSV 模块 - Python 速查表'
 description: 'Python 内置 csv 模块，可轻松处理 CSV 文件。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python CSV 模块
-</base-title>
+# Python CSV 模块
 
 `csv` 模块提供了用于读取和写入 CSV 文件（常用于数据交换）的工具。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    csv 模块 vs 手动文件读写
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    虽然您可以使用基本的文件操作和字符串方法（如使用 <code>read</code> 或 <code>write</code> 和 <code>split()</code> 的 <code>open()</code>）来读写 CSV 文件，但 <code>csv</code> 模块旨在处理边缘情况，例如带引号的字段、嵌入的分隔符和不同的行尾。它确保了与由其他程序（如 Excel）生成的 CSV 文件的兼容性，并降低了解析错误的风险。对于大多数 CSV 任务，请优先使用 <code>csv</code> 模块而不是手动解析。
-    <br>
-    有关文件处理基础知识的更多信息，请参阅 <router-link to="/cheatsheet/file-directory-path">文件和目录路径</router-link> 页面。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **csv 模块 vs 手动文件读写**
+>
+> 虽然您可以使用基本的文件操作和字符串方法（如使用 `read` 或 `write` 和 `split()` 的 `open()`）来读写 CSV 文件，但 `csv` 模块旨在处理边缘情况，例如带引号的字段、嵌入的分隔符和不同的行尾。它确保了与由其他程序（如 Excel）生成的 CSV 文件的兼容性，并降低了解析错误的风险。对于大多数 CSV 任务，请优先使用 `csv` 模块而不是手动解析。
+>
+>
+> 有关文件处理基础知识的更多信息，请参阅 [文件和目录路径](/cheatsheet/file-directory-path) 页面。
 
 要开始使用，请导入该模块：
 
@@ -44,7 +38,7 @@ with open(file_path, 'r', newline='') as csvfile:
     print(line)
 ```
 
-此函数返回一个 reader 对象，可以轻松地对其进行迭代以获取每一行。相应行中的每个列都可以通过索引访问，而无需使用内置函数 [`split()`](https://labex.io/pythoncheatsheet/zh/cheatsheet/manipulating-strings#split)。
+此函数返回一个 reader 对象，可以轻松地对其进行迭代以获取每一行。相应行中的每个列都可以通过索引访问，而无需使用内置函数 [`split()`](/cheatsheet/manipulating-strings#split)。
 
 ## csv.writer()
 
@@ -164,4 +158,4 @@ with open('data_semicolon.csv', newline='') as csvfile:
 reader = csv.reader(csvfile, quotechar="'")
 ```
 
-有关更多详细信息，请参阅<a href="https://docs.python.org/3/library/csv.html" target="_blank" rel="noopener">官方 Python csv 模块文档</a>。
+有关更多详细信息，请参阅[官方 Python csv 模块文档](https://docs.python.org/3/library/csv.html)。

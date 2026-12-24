@@ -3,9 +3,7 @@ title: 'Python JSON モジュール - Python チートシート'
 description: 'Python には、JSON（JavaScript Object Notation）データを扱うための組み込みモジュール json があります。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python JSON モジュール
-</base-title>
+# Python JSON モジュール
 
 JSON は JavaScript Object Notation の略で、データを保存および転送するための軽量な形式です。JSON は、データがサーバーから Web ページに送信される際によく使用されます。
 
@@ -142,10 +140,10 @@ with open("filename.json", "w") as f:
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/json-yaml">チートシート：JSON と YAML</router-link>
-- <router-link to="/cheatsheet/dictionaries">チートシート：辞書</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">チートシート：ファイルの読み書き</router-link>
-- <router-link to="/blog/python-data-types">ブログ：Python データ型</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [チートシート：JSON と YAML](/cheatsheet/json-yaml)
+- [チートシート：辞書](/cheatsheet/dictionaries)
+- [チートシート：ファイルの読み書き](/cheatsheet/reading-and-writing-files)
+- [ブログ：Python データ型](/blog/python-data-types)
+- [dict()](/builtin/dict)
+- [str()](/builtin/str)
+- [open()](/builtin/open)

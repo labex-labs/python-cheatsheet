@@ -4,20 +4,11 @@ description: 'В Python обработка исключений — это пр�
 labUrl: 'https://labex.io/ru/labs/python-python-exception-handling-633656?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Обработка исключений в Python
-</base-title>
+# Обработка исключений в Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Exception_handling">Обработка исключений</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    В вычислениях и компьютерном программировании обработка исключений — это процесс реагирования на возникновение исключений — аномальных или исключительных условий, требующих специальной обработки.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Обработка исключений](https://en.wikipedia.org/wiki/Exception_handling)**
+>
+> В вычислениях и компьютерном программировании обработка исключений — это процесс реагирования на возникновение исключений — аномальных или исключительных условий, требующих специальной обработки.
 
 В Python есть много [встроенных исключений](https://docs.python.org/3/library/exceptions.html), которые вызываются, когда программа сталкивается с ошибкой, и большинство внешних библиотек, таких как популярная [Requests](https://requests.readthedocs.io/en/latest), включают свои [пользовательские исключения](https://requests.readthedocs.io/en/latest/user/quickstart/#errors-and-exceptions), с которыми нам придется иметь дело.
 
@@ -71,17 +62,16 @@ divide(dividend=10, divisor=0)
 You can not divide by 0
 ```
 
-<BaseQuiz id="cheatsheet-exception-handling-1" correct="A">
-<template #question>
+:::quiz cheatsheet-exception-handling-1
 Какие ключевые слова используются для обработки исключений в Python?
-</template>
 
-<BaseQuizOption value="A" correct>A. <code>try</code> и <code>except</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>catch</code> и <code>handle</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>error</code> и <code>rescue</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>if</code> и <code>else</code></BaseQuizOption>
-<BaseQuizAnswer>Python использует <code>try</code> для обозначения кода, который может вызвать исключение, и <code>except</code> для обработки конкретных возникающих исключений.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `try` и `except`
+- [ ] `catch` и `handle`
+- [ ] `error` и `rescue`
+- [ ] `if` и `else`
+
+Python использует `try` для обозначения кода, который может вызвать исключение, и `except` для обработки конкретных возникающих исключений.
+:::
 
 ## Обработка нескольких исключений с помощью одного блока исключений
 
@@ -121,17 +111,16 @@ divide(dividend=10, divisor=0)
 division by zero
 ```
 
-<BaseQuiz id="cheatsheet-exception-handling-2" correct="B">
-<template #question>
-Можно ли обрабатывать несколько типов исключений в одном блоке <code>except</code>?
-</template>
+:::quiz cheatsheet-exception-handling-2
+Можно ли обрабатывать несколько типов исключений в одном блоке `except`?
 
-<BaseQuizOption value="A">A. Нет, для каждого типа исключения необходимо использовать отдельные блоки <code>except</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Да, поместив их в кортеж, например <code>except (Exception1, Exception2)</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Да, но только если они связаны</BaseQuizOption>
-<BaseQuizOption value="D">D. Нет, Python этого не поддерживает</BaseQuizOption>
-<BaseQuizAnswer>Вы можете обрабатывать несколько типов исключений в одном блоке <code>except</code>, поместив их в кортеж: <code>except (ZeroDivisionError, TypeError) as error:</code></BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Нет, для каждого типа исключения необходимо использовать отдельные блоки `except`
+- [x] Да, поместив их в кортеж, например `except (Exception1, Exception2)`
+- [ ] Да, но только если они связаны
+- [ ] Нет, Python этого не поддерживает
+
+Вы можете обрабатывать несколько типов исключений в одном блоке `except`, поместив их в кортеж: `except (ZeroDivisionError, TypeError) as error:`
+:::
 
 ## Код finally при обработке исключений
 
@@ -164,17 +153,16 @@ You can not divide by 0
 Execution finished
 ```
 
-<BaseQuiz id="cheatsheet-exception-handling-3" correct="C">
-<template #question>
-Когда выполняется блок <code>finally</code>?
-</template>
+:::quiz cheatsheet-exception-handling-3
+Когда выполняется блок `finally`?
 
-<BaseQuizOption value="A">A. Только когда возникает исключение</BaseQuizOption>
-<BaseQuizOption value="B">B. Только когда исключение не возникает</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Всегда, независимо от того, произошло исключение или нет</BaseQuizOption>
-<BaseQuizOption value="D">D. Никогда</BaseQuizOption>
-<BaseQuizAnswer>Блок <code>finally</code> выполняется всегда, независимо от того, произошло исключение или нет. Он полезен для кода очистки, который должен быть выполнен независимо от результата.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Только когда возникает исключение
+- [ ] Только когда исключение не возникает
+- [x] Всегда, независимо от того, произошло исключение или нет
+- [ ] Никогда
+
+Блок `finally` выполняется всегда, независимо от того, произошло исключение или нет. Он полезен для кода очистки, который должен быть выполнен независимо от результата.
+:::
 
 ## Пользовательские исключения
 
@@ -222,21 +210,20 @@ except MyCustomException:
 My custom exception was raised
 ```
 
-<BaseQuiz id="cheatsheet-exception-handling-4" correct="A">
-<template #question>
+:::quiz cheatsheet-exception-handling-4
 Как создать пользовательское исключение в Python?
-</template>
 
-<BaseQuizOption value="A" correct>A. Создать класс, который наследуется от класса <code>Exception</code></BaseQuizOption>
-<BaseQuizOption value="B">B. Использовать декоратор <code>@exception</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Вызвать <code>Exception.create()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Импортировать его из специального модуля</BaseQuizOption>
-<BaseQuizAnswer>Пользовательские исключения создаются путем определения класса, который наследуется от базового класса <code>Exception</code>. Затем их можно вызывать и обрабатывать так же, как и встроенные исключения.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Создать класс, который наследуется от класса `Exception`
+- [ ] Использовать декоратор `@exception`
+- [ ] Вызвать `Exception.create()`
+- [ ] Импортировать его из специального модуля
+
+Пользовательские исключения создаются путем определения класса, который наследуется от базового класса `Exception`. Затем их можно вызывать и обрабатывать так же, как и встроенные исключения.
+:::
 
 ## Соответствующие ссылки
 
-- <router-link to="/cheatsheet/control-flow">Control Flow</router-link>
-- <router-link to="/builtin/breakpoint">breakpoint()</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
+- [Control Flow](/cheatsheet/control-flow)
+- [breakpoint()](/builtin/breakpoint)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)

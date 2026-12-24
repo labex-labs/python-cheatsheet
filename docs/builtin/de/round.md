@@ -3,18 +3,11 @@ title: 'Python round()-Funktion – Python Spickzettel'
 description: 'Gibt die auf ndigits Nachkommastellen gerundete Zahl zurück. Wenn ndigits weggelassen wird oder None ist, wird die nächste ganze Zahl zum Eingabewert zurückgegeben.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python round() eingebaute Funktion
-</base-title>
+# Python round() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#round">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt die Zahl auf die angegebene Anzahl von Dezimalstellen gerundet zurück. Wenn ndigits weggelassen wird oder None ist, gibt sie die ganze Zahl zurück, die der Eingabe am nächsten liegt.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#round)**
+>
+> Gibt die Zahl auf die angegebene Anzahl von Dezimalstellen gerundet zurück. Wenn ndigits weggelassen wird oder None ist, gibt sie die ganze Zahl zurück, die der Eingabe am nächsten liegt.
 
 ## Einführung
 
@@ -47,9 +40,9 @@ print(round(3.5))
 
 ## Relevante Links
 
-- <router-link to="/blog/python-data-types">Blog: Python Datentypen</router-link>
-- <router-link to="/cheatsheet/string-formatting">Spickzettel: String-Formatierung</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/abs">abs()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Blog: Python Datentypen](/blog/python-data-types)
+- [Spickzettel: String-Formatierung](/cheatsheet/string-formatting)
+- [format()](/builtin/format)
+- [abs()](/builtin/abs)
+- [float()](/builtin/float)
+- [int()](/builtin/int)

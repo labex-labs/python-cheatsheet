@@ -3,9 +3,7 @@ title: "Python Logging Modul - Python Spickzettel"
 description: "Das `logging`-Modul ermöglicht es dir, debug-, info-, warning-, error- und exception-Meldungen konsistent aufzuzeichnen."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Logging Modul
-</base-title>
+# Python Logging Modul
 
 Das `logging`-Modul ermöglicht es dir, debug-, info-, warning-, error- und exception-Meldungen konsistent aufzuzeichnen.
 
@@ -107,6 +105,6 @@ ZeroDivisionError: division by zero
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/debugging">Spickzettel: Debugging</router-link>
-- <router-link to="/cheatsheet/exception-handling">Spickzettel: Fehlerbehandlung</router-link>
-- <router-link to="/modules/sys-module">Modul: sys</router-link>
+- [Spickzettel: Debugging](/cheatsheet/debugging)
+- [Spickzettel: Fehlerbehandlung](/cheatsheet/exception-handling)
+- [Modul: sys](/modules/sys-module)

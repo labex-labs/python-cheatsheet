@@ -3,18 +3,11 @@ title: 'Python classmethod() 내장 함수 - Python 치트 시트'
 description: '메서드를 클래스 메서드로 변환합니다. 클래스 메서드는 인스턴스 메서드가 인스턴스를 암묵적인 첫 번째 인수로 받는 것과 같이 클래스를 암묵적인 첫 번째 인수로 받습니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python classmethod() 내장 함수
-</base-title>
+# Python classmethod() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#classmethod">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   메서드를 클래스 메서드로 변환합니다. 클래스 메서드는 인스턴스 메서드가 인스턴스를 암시적인 첫 번째 인수로 받는 것과 마찬가지로 클래스 자체를 암시적인 첫 번째 인수로 받습니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#classmethod)에서 발췌**
+>
+> 메서드를 클래스 메서드로 변환합니다. 클래스 메서드는 인스턴스 메서드가 인스턴스를 암시적인 첫 번째 인수로 받는 것과 마찬가지로 클래스 자체를 암시적인 첫 번째 인수로 받습니다.
 
 ## 소개
 
@@ -55,9 +48,9 @@ Name: John, Age: 30
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/oop-basics">치트 시트: OOP 기본 사항</router-link>
-- <router-link to="/cheatsheet/decorators">치트 시트: 데코레이터</router-link>
-- <router-link to="/cheatsheet/functions">치트 시트: 함수</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
+- [치트 시트: OOP 기본 사항](/cheatsheet/oop-basics)
+- [치트 시트: 데코레이터](/cheatsheet/decorators)
+- [치트 시트: 함수](/cheatsheet/functions)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [object()](/builtin/object)

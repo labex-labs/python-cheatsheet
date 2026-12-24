@@ -3,9 +3,7 @@ title: "Python Logging 모듈 - Python 치트시트"
 description: "`logging` 모듈은 debug, info, warning, error, exception 메시지를 일관된 방식으로 기록할 수 있게 해줍니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Logging 모듈
-</base-title>
+# Python Logging 모듈
 
 `logging` 모듈은 debug, info, warning, error, exception 메시지를 일관된 방식으로 기록할 수 있게 해줍니다.
 
@@ -107,6 +105,6 @@ ZeroDivisionError: division by zero
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/debugging">치트시트: 디버깅</router-link>
-- <router-link to="/cheatsheet/exception-handling">치트시트: 예외 처리</router-link>
-- <router-link to="/modules/sys-module">모듈: sys</router-link>
+- [치트시트: 디버깅](/cheatsheet/debugging)
+- [치트시트: 예외 처리](/cheatsheet/exception-handling)
+- [모듈: sys](/modules/sys-module)

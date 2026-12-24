@@ -3,18 +3,11 @@ title: 'Встроенная функция Python callable() - Шпаргалк
 description: 'Возвращает True, если объект является вызываемым, и False в противном случае. Если возвращается True, вызов все еще может завершиться ошибкой, но если возвращается False, вызов объекта никогда не будет успешным. Обратите внимание, что классы вызываемы (вызов класса возвращает новый экземпляр); экземпляры вызываемы, если их класс имеет метод __call__().'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python callable()
-</base-title>
+# Встроенная функция Python callable()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#callable">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Возвращает True, если аргумент object кажется вызываемым, и False в противном случае. Если возвращается True, вызов все еще может завершиться ошибкой, но если возвращается False, вызов object никогда не будет успешным. Обратите внимание, что классы вызываемы (вызов класса возвращает новый экземпляр); экземпляры вызываемы, если их класс имеет метод __call__().
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#callable)**
+>
+> Возвращает True, если аргумент object кажется вызываемым, и False в противном случае. Если возвращается True, вызов все еще может завершиться ошибкой, но если возвращается False, вызов object никогда не будет успешным. Обратите внимание, что классы вызываемы (вызов класса возвращает новый экземпляр); экземпляры вызываемы, если их класс имеет метод __call__().
 
 ## Introduction
 
@@ -56,8 +49,8 @@ True
 
 ## Relevant links
 
-- <router-link :to="'/builtin/hasattr'">hasattr()</router-link>
-- <router-link :to="'/cheatsheet/functions'">Functions</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Basics</router-link>
-- <router-link :to="'/builtin/getattr'">getattr()</router-link>
-- <router-link :to="'/builtin/isinstance'">isinstance()</router-link>
+- [hasattr()](/builtin/hasattr)
+- [Functions](/cheatsheet/functions)
+- [OOP Basics](/cheatsheet/oop-basics)
+- [getattr()](/builtin/getattr)
+- [isinstance()](/builtin/isinstance)

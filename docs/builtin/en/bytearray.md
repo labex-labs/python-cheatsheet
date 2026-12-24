@@ -3,18 +3,11 @@ title: Python bytearray() built-in function - Python Cheat Sheet
 description: Return a new array of bytes. The bytearray class is a mutable sequence of integers in the range [...]. It has most of the usual methods of mutable sequences, described in Mutable Sequence Types, as well as most methods that the bytes type has [...]
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python bytearray() built-in function
-</base-title>
+# Python bytearray() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#bytearray">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Return a new array of bytes. The bytearray class is a mutable sequence of integers in the range [...]. It has most of the usual methods of mutable sequences, described in Mutable Sequence Types, as well as most methods that the bytes type has [...].
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#bytearray)**
+>
+> Return a new array of bytes. The bytearray class is a mutable sequence of integers in the range [...]. It has most of the usual methods of mutable sequences, described in Mutable Sequence Types, as well as most methods that the bytes type has [...].
 
 ## Introduction
 
@@ -55,11 +48,11 @@ bytearray(b'hello!')
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Reading and Writing Files</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Lists and Tuples</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Data Types</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/memoryview">memoryview()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Cheat Sheet: Reading and Writing Files](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [Blog: Python Data Types](/blog/python-data-types)
+- [bytes()](/builtin/bytes)
+- [str()](/builtin/str)
+- [memoryview()](/builtin/memoryview)
+- [open()](/builtin/open)
+- [int()](/builtin/int)

@@ -3,18 +3,11 @@ title: 'Función len() de Python - Hoja de trucos de Python'
 description: 'Devuelve la longitud (el número de elementos) de un objeto. El argumento puede ser una secuencia (como cadena, bytes, tupla, lista o rango) o una colección (como diccionario, conjunto o conjunto inmutable).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada len() de Python
-</base-title>
+# Función incorporada len() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#len">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Devuelve la longitud (el número de elementos) de un objeto. El argumento puede ser una secuencia (como una cadena, bytes, <router-link to="/builtin/tuple">tupla</router-link>, <router-link to="/builtin/list">lista</router-link> o <router-link to="/builtin/range">rango</router-link>) o una colección (como un <router-link to="/builtin/dict">diccionario</router-link>, <router-link to="/builtin/set">conjunto</router-link> o <router-link to="/builtin/frozenset">conjunto inmutable</router-link>).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#len)**
+>
+> Devuelve la longitud (el número de elementos) de un objeto. El argumento puede ser una secuencia (como una cadena, bytes, [tupla](/builtin/tuple), [lista](/builtin/list) o [rango](/builtin/range)) o una colección (como un [diccionario](/builtin/dict), [conjunto](/builtin/set) o [conjunto inmutable](/builtin/frozenset)).
 
 ## Introducción
 
@@ -36,13 +29,10 @@ len(['cat', 3, 'dog'])
 
 ## Prueba de vaciedad
 
-<base-warning>
-  <base-warning-title>Prueba de vaciedad</base-warning-title>
-    <base-warning-content>
-      La prueba de vaciedad de cadenas, listas, diccionarios, etc., no debe usar
-    <code>len</code>, sino preferir la evaluación booleana directa.
-  </base-warning-content>
-</base-warning>
+> **Prueba de vaciedad**
+>
+> La prueba de vaciedad de cadenas, listas, diccionarios, etc., no debe usar
+> `len`, sino preferir la evaluación booleana directa.
 
 ```python
 a = [1, 2, 3]
@@ -63,11 +53,11 @@ the list is not empty!
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas y Tuplas</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Diccionarios</router-link>
-- <router-link to="/cheatsheet/sets">Cheat Sheet: Conjuntos</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Datos de Python</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
+- [Cheat Sheet: Listas y Tuplas](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Diccionarios](/cheatsheet/dictionaries)
+- [Cheat Sheet: Conjuntos](/cheatsheet/sets)
+- [Blog: Tipos de Datos de Python](/blog/python-data-types)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [dict()](/builtin/dict)
+- [set()](/builtin/set)

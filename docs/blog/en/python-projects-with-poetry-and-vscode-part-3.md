@@ -7,20 +7,9 @@ tags: python, intermediate, vscode, packaging
 socialImage: /blog/poetry-3.jpg
 ---
 
-<route lang="yaml">
-meta:
-    layout: article
-    title: 'Python projects with Poetry and VSCode Part 3'
-    description: Finally, in this third part, we'll write a sample library, build our project with *Poetry* and publish it on Pypi.
-    date: May 21, 2019
-    updated: July 3, 2022
-    tags: python, intermediate, vscode, packaging
-    socialImage: /blog/poetry-3.jpg
-</route>
+# Python projects with Poetry and VSCode Part 3
 
-<blog-title-header :frontmatter="frontmatter" title="Python projects with Poetry and VSCode Part 3" />
-
-In the <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">first article</router-link> we started a new project, created a Virtual Environment and managed dependencies. In the <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">second part</router-link>, added our virtual Environment to [VSCode](https://code.visualstudio.com/) and integrated our dev dependencies.
+In the [first article](/blog/python-projects-with-poetry-and-vscode-part-1) we started a new project, created a Virtual Environment and managed dependencies. In the [second part](/blog/python-projects-with-poetry-and-vscode-part-2), added our virtual Environment to [VSCode](https://code.visualstudio.com/) and integrated our dev dependencies.
 
 And finally, in this third and last part we'll:
 
@@ -172,7 +161,7 @@ You can now use `poetry install` on your terminal to install and prove your pack
 Execution Time: 705 ms.
 ```
 
-[Run the tests](https://labex.io/pythoncheatsheet/blog/python-projects-with-poetry-and-vscode-part-2#Pytest) and if everything is fine, move on.
+[Run the tests](/blog/python-projects-with-poetry-and-vscode-part-2#pytest) and if everything is fine, move on.
 
 ## Building and Publishing
 

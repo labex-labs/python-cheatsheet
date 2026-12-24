@@ -3,18 +3,11 @@ title: 'Встроенная функция staticmethod() Python - Шпарга
 description: 'Преобразование метода в статический метод.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python staticmethod()
-</base-title>
+# Встроенная функция Python staticmethod()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#staticmethod">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Преобразует метод в статический метод.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#staticmethod)**
+>
+> Преобразует метод в статический метод.
 
 ## Введение
 
@@ -51,8 +44,8 @@ print(result2)
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/oop-basics">Шпаргалка: Основы ООП</router-link>
-- <router-link to="/cheatsheet/decorators">Шпаргалка: Декораторы</router-link>
-- <router-link to="/cheatsheet/functions">Шпаргалка: Функции</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
+- [Шпаргалка: Основы ООП](/cheatsheet/oop-basics)
+- [Шпаргалка: Декораторы](/cheatsheet/decorators)
+- [Шпаргалка: Функции](/cheatsheet/functions)
+- [classmethod()](/builtin/classmethod)
+- [property()](/builtin/property)

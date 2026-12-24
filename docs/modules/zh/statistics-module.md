@@ -3,9 +3,7 @@ title: "Python Statistics 模块 - Python 速查表"
 description: "`statistics` 模块提供了用于计算平均数、中位数和其他描述性统计量的简单工具。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Statistics 模块
-</base-title>
+# Python Statistics 模块
 
 `statistics` 模块提供了用于计算平均数、中位数和其他描述性统计量的简单工具。
 
@@ -114,6 +112,6 @@ StatisticsError
 
 ## 相关链接
 
-- <router-link to="/modules/math-module">模块：math</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">速查表：列表和元组</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [模块：math](/modules/math-module)
+- [速查表：列表和元组](/cheatsheet/lists-and-tuples)
+- [round()](/builtin/round)

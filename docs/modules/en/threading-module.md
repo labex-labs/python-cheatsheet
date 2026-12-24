@@ -3,9 +3,7 @@ title: Python Threading Module - Python Cheat Sheet
 description: The threading module lets you run multiple threads in the same process and coordinate them with locks.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Threading Module
-</base-title>
+# Python Threading Module
 
 The `threading` module lets you run multiple threads in the same process and coordinate them with locks.
 
@@ -105,6 +103,6 @@ The actual completion order may vary because threads run concurrently, so this e
 
 ## Relevant links
 
-- <router-link to="/modules/subprocess-module">Module: subprocess</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Functions</router-link>
-- <router-link to="/cheatsheet/context-manager">Cheat Sheet: Context Manager</router-link>
+- [Module: subprocess](/modules/subprocess-module)
+- [Cheat Sheet: Functions](/cheatsheet/functions)
+- [Cheat Sheet: Context Manager](/cheatsheet/context-manager)

@@ -5,32 +5,15 @@ date: 'April 12, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-1.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Projetos Python com Poetry e VSCode Parte 1 - Folha de Dicas Python"
-    description: "Usaremos o Poetry para iniciar um projeto simples, gerenciar dependências e publicá-lo no PyPI. Também integraremos Pytest, Black e Flake8 no VSCode diretamente de um Ambiente Virtual."
-    date: "April 12, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-1.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Projetos Python com Poetry e VSCode Parte 1 - Folha de Dicas Python" />
+# Projetos Python com Poetry e VSCode Parte 1
 
 Um Ambiente Virtual é uma instalação Python isolada, projetada para evitar preencher nossa instalação base com bibliotecas que poderemos usar para apenas um projeto. Também nos permite gerenciar múltiplas versões do mesmo pacote em diferentes projetos. Poderíamos, por exemplo, precisar do Django 4.1 para um e 1.9 para o outro.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python Poetry
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Poetry é uma ferramenta para lidar com a instalação de dependências, bem como a construção e empacotamento de pacotes Python. Ele só precisa de um arquivo para fazer tudo isso: o novo, <a target="_blank" href="https://www.python.org/dev/peps/pep-0518/">padronizado</a> <code>pyproject.toml</code>`. Em outras palavras, poetry usa <code>pyproject.toml</code> para substituir <code>setup.py</code>, <code>requirements.txt</code>, <code>setup.cfg</code>, <code>MANIFEST.in</code> e o recém-adicionado <code>Pipfile</code>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python Poetry**
+>
+> Poetry é uma ferramenta para lidar com a instalação de dependências, bem como a construção e empacotamento de pacotes Python. Ele só precisa de um arquivo para fazer tudo isso: o novo, [padronizado](https://www.python.org/dev/peps/pep-0518/) `pyproject.toml``. Em outras palavras, poetry usa `pyproject.toml` para substituir `setup.py`, `requirements.txt`, `setup.cfg`, `MANIFEST.in` e o recém-adicionado `Pipfile`.
 
 Nesta série de artigos, usaremos o [Poetry](https://poetry.eustace.io/) para gerenciar nossas dependências, construir um projeto simples e, com um único comando, publicá-lo no [PyPI](https://pypi.org/).
 
@@ -40,7 +23,7 @@ Nesta primeira parte, nós iremos:
 - Criar um Ambiente Virtual.
 - Gerenciar dependências.
 
-No <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">segundo artigo</router-link>, nós iremos:
+No [segundo artigo](/blog/python-projects-with-poetry-and-vscode-part-2), nós iremos:
 
 - Adicionar nosso Ambiente Virtual ao [VSCode](https://code.visualstudio.com/).
 - Integrar nossas dependências de desenvolvimento:
@@ -48,7 +31,7 @@ No <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">segundo
   - _Black_
   - _Pytest_
 
-E finalmente, em um <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">terceiro artigo</router-link> nós iremos:
+E finalmente, em um [terceiro artigo](/blog/python-projects-with-poetry-and-vscode-part-3) nós iremos:
 
 - Escrever uma biblioteca de exemplo.
 - Construir nosso projeto com _Poetry_.
@@ -93,7 +76,7 @@ how-long
     └── test_how_long.py
 ```
 
-Para um guia abrangente sobre como lidar com caminhos de arquivos e diretórios, o que é essencial para gerenciar estruturas de projetos, consulte a página <router-link to="/cheatsheet/file-directory-path">File and directory Paths</router-link>.
+Para um guia abrangente sobre como lidar com caminhos de arquivos e diretórios, o que é essencial para gerenciar estruturas de projetos, consulte a página [File and directory Paths](/cheatsheet/file-directory-path).
 
 > Nota: Para poder publicar seu projeto, você precisa de um nome disponível. Use a pesquisa do [PyPI](https://pypi.org/) para isso.
 
@@ -225,6 +208,6 @@ Nesta primeira parte, iniciamos um novo projeto, criamos um Ambiente Virtual e a
 | `poetry remove -D [nome-do-pacote]` | Remover um pacote de desenvolvimento de um Ambiente Virtual.  |
 | `poetry self:update`                | Atualizar o poetry para a versão estável mais recente.        |
 
-Em um <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">segundo artigo</router-link>, veremos mais comandos do _Poetry_, adicionaremos nosso Ambiente Virtual ao _VSCode_ e usaremos os pacotes de desenvolvimento que instalamos para fazer lint (Flake8), formatar (Black) e testar (Pytest) nosso código dentro do editor. Finalmente, em um terceiro, escreveremos e publicaremos uma biblioteca de exemplo no _PyPI_.
+Em um [segundo artigo](/blog/python-projects-with-poetry-and-vscode-part-2), veremos mais comandos do _Poetry_, adicionaremos nosso Ambiente Virtual ao _VSCode_ e usaremos os pacotes de desenvolvimento que instalamos para fazer lint (Flake8), formatar (Black) e testar (Pytest) nosso código dentro do editor. Finalmente, em um terceiro, escreveremos e publicaremos uma biblioteca de exemplo no _PyPI_.
 
 Alguma dúvida ou sugestão? Por favor, deixe um comentário.

@@ -4,20 +4,11 @@ description: 'Объектно-ориентированное программи
 labUrl: 'https://labex.io/ru/labs/python-python-oop-basics-633662?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Основы ООП на Python
-</base-title>
+# Основы ООП на Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://en.wikipedia.org/wiki/Object-oriented_programming">Объектно-ориентированное программирование</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Объектно-ориентированное программирование (ООП) — это парадигма программирования, основанная на концепции «объектов», которые могут содержать данные и код. Данные принимают форму полей (часто известных как атрибуты или свойства), а код — форму процедур (часто известных как методы).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Объектно-ориентированное программирование](https://en.wikipedia.org/wiki/Object-oriented_programming)**
+>
+> Объектно-ориентированное программирование (ООП) — это парадигма программирования, основанная на концепции «объектов», которые могут содержать данные и код. Данные принимают форму полей (часто известных как атрибуты или свойства), а код — форму процедур (часто известных как методы).
 
 ## Инкапсуляция
 
@@ -61,17 +52,16 @@ print(obj.__private_var)    # AttributeError: 'MyClass' object has no attribute 
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-1" correct="B">
-<template #question>
+:::quiz cheatsheet-oop-basics-1
 Как обозначается защищенная переменная в Python?
-</template>
 
-<BaseQuizOption value="A">A. Префикс из двух подчеркиваний: <code>**variable</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Префикс из одного подчеркивания: <code>_variable</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Подчеркивание не требуется</BaseQuizOption>
-<BaseQuizOption value="D">D. Префикс из трех подчеркиваний: <code>_**variable</code></BaseQuizOption>
-<BaseQuizAnswer>В Python префикс из одного подчеркивания (<code>\_variable</code>) указывает на защищенную переменную, что является соглашением, означающим, что ее следует использовать внутри класса или его подклассов. Два подчеркивания (<code>\_\_variable</code>) указывают на приватную переменную.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Префикс из двух подчеркиваний: `**variable`
+- [x] Префикс из одного подчеркивания: `_variable`
+- [ ] Подчеркивание не требуется
+- [ ] Префикс из трех подчеркиваний: `_**variable`
+
+В Python префикс из одного подчеркивания (`_variable`) указывает на защищенную переменную, что является соглашением, означающим, что ее следует использовать внутри класса или его подклассов. Два подчеркивания (`__variable`) указывают на приватную переменную.
+:::
 
 ## Наследование
 
@@ -128,17 +118,16 @@ cat.speak()   # вывод: Meow!
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-2" correct="A">
-<template #question>
+:::quiz cheatsheet-oop-basics-2
 Что такое наследование в ООП на Python?
-</template>
 
-<BaseQuizOption value="A" correct>A. Механизм, посредством которого класс может наследовать атрибуты и методы от другого класса</BaseQuizOption>
-<BaseQuizOption value="B">B. Способ копирования объектов</BaseQuizOption>
-<BaseQuizOption value="C">C. Метод для удаления классов</BaseQuizOption>
-<BaseQuizOption value="D">D. Встроенная функция</BaseQuizOption>
-<BaseQuizAnswer>Наследование позволяет классу (дочернему/подклассу) наследовать атрибуты и методы от другого класса (родительского/базового класса). Это способствует повторному использованию кода и позволяет создавать иерархию классов.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Механизм, посредством которого класс может наследовать атрибуты и методы от другого класса
+- [ ] Способ копирования объектов
+- [ ] Метод для удаления классов
+- [ ] Встроенная функция
+
+Наследование позволяет классу (дочернему/подклассу) наследовать атрибуты и методы от другого класса (родительского/базового класса). Это способствует повторному использованию кода и позволяет создавать иерархию классов.
+:::
 
 ## Полиморфизм
 
@@ -189,17 +178,16 @@ for shape in shapes:
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-3" correct="C">
-<template #question>
+:::quiz cheatsheet-oop-basics-3
 Что такое полиморфизм в ООП на Python?
-</template>
 
-<BaseQuizOption value="A">A. Создание нескольких классов с одинаковым именем</BaseQuizOption>
-<BaseQuizOption value="B">B. Скрытие деталей реализации</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Способность использовать объекты разных классов единообразным образом через общий интерфейс</BaseQuizOption>
-<BaseQuizOption value="D">D. Копирование объектов</BaseQuizOption>
-<BaseQuizAnswer>Полиморфизм позволяет писать код, который может работать с объектами разных классов единообразным образом. Разные классы могут реализовывать одно и то же имя метода, и Python вызовет соответствующую реализацию в зависимости от типа объекта.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Создание нескольких классов с одинаковым именем
+- [ ] Скрытие деталей реализации
+- [x] Способность использовать объекты разных классов единообразным образом через общий интерфейс
+- [ ] Копирование объектов
+
+Полиморфизм позволяет писать код, который может работать с объектами разных классов единообразным образом. Разные классы могут реализовывать одно и то же имя метода, и Python вызовет соответствующую реализацию в зависимости от типа объекта.
+:::
 
 ## Абстракция
 
@@ -255,14 +243,14 @@ for shape in shapes:
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/functions">Функции</router-link>
-- <router-link to="/cheatsheet/decorators">Декораторы</router-link>
-- <router-link to="/cheatsheet/exception-handling">Обработка исключений</router-link>
-- <router-link to="/cheatsheet/dataclasses">Классы данных (Dataclasses)</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/super">super()</router-link>
+- [Функции](/cheatsheet/functions)
+- [Декораторы](/cheatsheet/decorators)
+- [Обработка исключений](/cheatsheet/exception-handling)
+- [Классы данных (Dataclasses)](/cheatsheet/dataclasses)
+- [object()](/builtin/object)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [super()](/builtin/super)

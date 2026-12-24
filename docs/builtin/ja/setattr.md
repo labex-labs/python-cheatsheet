@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 setattr() - Python チートシート'
 description: "これは getattr() の対となる関数です。引数はオブジェクト、文字列、任意の値を指定します。文字列は既存の属性名または新しい属性名を指定でき、オブジェクトが許可する場合、その属性に値を代入します。例：setattr(x, 'foobar', 123) は x.foobar = 123 と同等です。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python の組み込み関数 `setattr()`
-</base-title>
+# Python の組み込み関数 `setattr()`
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#setattr">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   これは<router-link to="/builtin/getattr">getattr()</router-link>の対になる関数です。引数は、オブジェクト、文字列、および任意の値を指定します。文字列には既存の属性名または新しい属性名を指定できます。オブジェクトが許可する場合、関数はその属性に値を割り当てます。例えば、`setattr(x, 'foobar', 123)` は `x.foobar = 123` と同等です。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#setattr)より**
+>
+> これは[getattr()](/builtin/getattr)の対になる関数です。引数は、オブジェクト、文字列、および任意の値を指定します。文字列には既存の属性名または新しい属性名を指定できます。オブジェクトが許可する場合、関数はその属性に値を割り当てます。例えば、`setattr(x, 'foobar', 123)` は `x.foobar = 123` と同等です。
 
 ## Introduction
 
@@ -49,9 +42,9 @@ Jane
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP Basics</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/getattr">getattr()</router-link>
-- <router-link to="/builtin/hasattr">hasattr()</router-link>
-- <router-link to="/builtin/delattr">delattr()</router-link>
+- [Cheat Sheet: OOP Basics](/cheatsheet/oop-basics)
+- [object()](/builtin/object)
+- [dir()](/builtin/dir)
+- [getattr()](/builtin/getattr)
+- [hasattr()](/builtin/hasattr)
+- [delattr()](/builtin/delattr)

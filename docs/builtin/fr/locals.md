@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python locals() - Aide-mémoire Python'
 description: "Met à jour et renvoie un dictionnaire représentant la table des symboles locaux actuelle. Les variables libres sont renvoyées par locals() lorsqu'elle est appelée dans des blocs de fonction, mais pas dans des blocs de classe. Notez qu'au niveau du module, locals() et globals() sont le même dictionnaire."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-La fonction intégrée locals() de Python
-</base-title>
+# La fonction intégrée locals() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#locals">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Met à jour et retourne un dictionnaire représentant la table des symboles locale actuelle. Les variables libres sont retournées par locals() lorsqu'elle est appelée dans des blocs de fonction, mais pas dans des blocs de classe. Notez qu'au niveau du module, locals() et <router-link to="/builtin/globals">globals()</router-link> sont le même dictionnaire.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#locals)**
+>
+> Met à jour et retourne un dictionnaire représentant la table des symboles locale actuelle. Les variables libres sont retournées par locals() lorsqu'elle est appelée dans des blocs de fonction, mais pas dans des blocs de classe. Notez qu'au niveau du module, locals() et [globals()](/builtin/globals) sont le même dictionnaire.
 
 ## Introduction
 
@@ -38,8 +31,8 @@ my_function("hello", "world")
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/debugging">Cheat Sheet : Débogage</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet : Fonctions</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet : Dictionnaires</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
+- [Cheat Sheet : Débogage](/cheatsheet/debugging)
+- [Cheat Sheet : Fonctions](/cheatsheet/functions)
+- [Cheat Sheet : Dictionnaires](/cheatsheet/dictionaries)
+- [globals()](/builtin/globals)
+- [dir()](/builtin/dir)

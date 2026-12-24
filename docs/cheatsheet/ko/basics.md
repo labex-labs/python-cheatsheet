@@ -4,44 +4,34 @@ description: '연산자, 데이터 유형, 변수, 함수 등을 다루는 포�
 labUrl: 'https://labex.io/ko/labs/python-python-basics-633647?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 기본
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python 기본
 
 우리 모두 어딘가에서 시작해야 하므로, 여기서 시작하는 것은 어떨까요. 이 가이드는 연산자, 데이터 유형, 변수 및 핵심 함수를 포함한 기본적인 Python 기초를 다룹니다.
 
-<base-disclaimer>
-<base-disclaimer-title>
-Python 기본 개요
-</base-disclaimer-title>
-<base-disclaimer-content>
-모든 초보자가 알아야 할 핵심 Python 기본 사항:
-
-- 변수 및 기본 유형
-- 연산자 및 표현식
-- 문자열 및 일반적인 메서드
-- 리스트, 튜플 및 딕셔너리
-- 기본 제어 흐름 (if, for, while)
-- 간단한 함수
-
-</base-disclaimer-content>
-</base-disclaimer>
+> **Python 기본 개요**
+>
+> 모든 초보자가 알아야 할 핵심 Python 기본 사항:
+>
+> - 변수 및 기본 유형
+> - 연산자 및 표현식
+> - 문자열 및 일반적인 메서드
+> - 리스트, 튜플 및 딕셔너리
+> - 기본 제어 흐름 (if, for, while)
+> - 간단한 함수
 
 ## 수학 연산자
 
-**가장 높음**에서 **가장 낮음** 우선순위 순:
+거듭제곱을 먼저 계산하고 곱셈, 나눗셈, 내림 나눗셈, 나머지 연산을 거쳐 마지막으로 덧셈과 뺄셈을 계산합니다. 괄호로 순서를 바꿀 수 있습니다.
 
 | 연산자 | 연산        | 예시            |
 | ------ | ----------- | --------------- |
-| \*\*   | 거듭제곱    | `2 ** 3 = 8`    |
-| %      | 나머지      | `22 % 8 = 6`    |
-| //     | 정수 나누기 | `22 // 8 = 2`   |
-| /      | 나누기      | `22 / 8 = 2.75` |
-| \*     | 곱셈        | `3 * 3 = 9`     |
-| -      | 뺄셈        | `5 - 2 = 3`     |
-| +      | 덧셈        | `2 + 2 = 4`     |
+| \*\*   | 거듭제곱    | `2 ** 3 → 8`    |
+| %      | 나머지      | `22 % 8 → 6`    |
+| //     | 정수 나누기 | `-7 // 2 → -4`   |
+| /      | 나누기      | `22 / 8 → 2.75` |
+| \*     | 곱셈        | `3 * 3 → 9`     |
+| -      | 뺄셈        | `5 - 2 → 3`     |
+| +      | 덧셈        | `2 + 2 → 4`     |
 
 표현식 예시:
 
@@ -97,22 +87,20 @@ Python 기본 개요
 16.0
 ```
 
-<BaseQuiz id="cheatsheet-basics-1" correct="A">
-<template #question>
+:::quiz cheatsheet-basics-1
 다음 Python 표현식의 결과는 무엇입니까?
 
 ```python
 4 + 2 * 3
 ```
 
-</template>
+- [x] 10
+- [ ] 18
+- [ ] 12
+- [ ] 20
 
-<BaseQuizOption value="A" correct>A. 10</BaseQuizOption>
-<BaseQuizOption value="B">B. 18</BaseQuizOption>
-<BaseQuizOption value="C">C. 12</BaseQuizOption>
-<BaseQuizOption value="D">D. 20</BaseQuizOption>
-<BaseQuizAnswer>곱셈이 덧셈보다 우선순위가 높으므로, 이는 다음과 같이 평가됩니다: 4 + (2 \* 3) = 4 + 6 = 10</BaseQuizAnswer>
-</BaseQuiz>
+곱셈이 덧셈보다 우선순위가 높으므로, 이는 다음과 같이 평가됩니다: 4 + (2 \* 3) = 4 + 6 = 10
+:::
 
 ## 증감 할당 연산자
 
@@ -161,23 +149,21 @@ my_list
 ['item', 'item', 'item']
 ```
 
-<BaseQuiz id="cheatsheet-basics-2" correct="B">
-<template #question>
-이 코드를 실행한 후 <code>x</code>의 값은 얼마입니까?
+:::quiz cheatsheet-basics-2
+이 코드를 실행한 후 `x`의 값은 얼마입니까?
 
 ```python
 x = 5
 x += 3
 ```
 
-</template>
+- [ ] 3
+- [x] 8
+- [ ] 5
+- [ ] 15
 
-<BaseQuizOption value="A">A. 3</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 8</BaseQuizOption>
-<BaseQuizOption value="C">C. 5</BaseQuizOption>
-<BaseQuizOption value="D">D. 15</BaseQuizOption>
-<BaseQuizAnswer>증감 할당 연산자 <code>+=</code>는 <code>x = x + 3</code>과 동일합니다. 따라서 <code>x</code>는 5 로 시작하여 5 + 3 = 8 이 됩니다.</BaseQuizAnswer>
-</BaseQuiz>
+증감 할당 연산자 `+=`는 `x = x + 3`과 동일합니다. 따라서 `x`는 5 로 시작하여 5 + 3 = 8 이 됩니다.
+:::
 
 ## 월러스 연산자 (Walrus Operator)
 
@@ -214,14 +200,9 @@ Hello
 
 _월러스 연산자_ 또는 **할당 표현식 연산자**는 [PEP 572](https://peps.python.org/pep-0572/)를 통해 2018 년에 처음 도입되었으며, 2019 년 10 월 **Python 3.8**과 함께 공식적으로 출시되었습니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    구문 의미론 및 예시
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  <a href="https://peps.python.org/pep-0572/" target="_blank">PEP 572</a>는 월러스 연산자에 대한 구문, 의미론 및 예시를 제공합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **구문 의미론 및 예시**
+>
+> [PEP 572](https://peps.python.org/pep-0572/)는 월러스 연산자에 대한 구문, 의미론 및 예시를 제공합니다.
 
 ## 데이터 유형
 
@@ -230,20 +211,20 @@ _월러스 연산자_ 또는 **할당 표현식 연산자**는 [PEP 572](https:/
 | 데이터 유형                                                | 예시                                     | 설명                                      |
 | :--------------------------------------------------------- | :--------------------------------------- | :---------------------------------------- |
 | **숫자**                                                   |                                          |                                           |
-| <router-link to='/builtin/int'>`int`</router-link>         | `-2, -1, 0, 1, 2, 3, 4, 5`               | 정수 (whole numbers)                      |
-| <router-link to='/builtin/float'>`float`</router-link>     | `-1.25, -1.0, -0.5, 0.0, 0.5, 1.0, 1.25` | 소수점이 있는 숫자                        |
-| <router-link to='/builtin/complex'>`complex`</router-link> | `2+3j, complex(1, 4)`                    | 실수부와 허수부를 가진 숫자               |
+| [`int`](/builtin/int)         | `-2, -1, 0, 1, 2, 3, 4, 5`               | 정수 (whole numbers)                      |
+| [`float`](/builtin/float)     | `-1.25, -1.0, -0.5, 0.0, 0.5, 1.0, 1.25` | 소수점이 있는 숫자                        |
+| [`complex`](/builtin/complex) | `2+3j, complex(1, 4)`                    | 실수부와 허수부를 가진 숫자               |
 | **텍스트**                                                 |                                          |                                           |
-| <router-link to='/builtin/str'>`str`</router-link>         | `'a', 'Hello!', "Python"`                | 텍스트 및 문자                            |
+| [`str`](/builtin/str)         | `'a', 'Hello!', "Python"`                | 텍스트 및 문자                            |
 | **불리언**                                                 |                                          |                                           |
-| <router-link to='/builtin/bool'>`bool`</router-link>       | `True, False`                            | 참 또는 거짓 값                           |
+| [`bool`](/builtin/bool)       | `True, False`                            | 참 또는 거짓 값                           |
 | **None**                                                   |                                          |                                           |
 | `NoneType`                                                 | `None`                                   | "값이 없음" 또는 "아무것도 없음"을 나타냄 |
 | **컬렉션**                                                 |                                          |                                           |
-| <router-link to='/builtin/list'>`list`</router-link>       | `[1, 2, 3], ['a', 'b', 'c']`             | 순서가 있고 변경 가능한 컬렉션            |
-| <router-link to='/builtin/dict'>`dict`</router-link>       | `{'name': 'Alice', 'age': 30}`           | 키 - 값 쌍                                |
-| <router-link to='/builtin/tuple'>`tuple`</router-link>     | `(1, 2, 3), ('a', 'b')`                  | 순서가 있고 변경 불가능한 컬렉션          |
-| <router-link to='/builtin/set'>`set`</router-link>         | `{1, 2, 3}, {'a', 'b', 'c'}`             | 순서가 없고 고유한 항목의 컬렉션          |
+| [`list`](/builtin/list)       | `[1, 2, 3], ['a', 'b', 'c']`             | 순서가 있고 변경 가능한 컬렉션            |
+| [`dict`](/builtin/dict)       | `{'name': 'Alice', 'age': 30}`           | 키 - 값 쌍                                |
+| [`tuple`](/builtin/tuple)     | `(1, 2, 3), ('a', 'b')`                  | 순서가 있고 변경 불가능한 컬렉션          |
+| [`set`](/builtin/set)         | `{1, 2, 3}, {'a', 'b', 'c'}`             | 순서가 없고 고유한 항목의 컬렉션          |
 
 ### 간단한 예시
 
@@ -269,7 +250,7 @@ coordinates = (10, 20)     # tuple
 unique_ids = {1, 2, 3}     # set
 ```
 
-각 유형을 언제 사용해야 하는지에 대한 시각적 예시와 자세한 설명이 포함된 포괄적인 가이드는 다음을 참조하십시오: <router-link to="/blog/python-data-types">Python 데이터 유형: 초보자를 위한 시각적 가이드</router-link>.
+각 유형을 언제 사용해야 하는지에 대한 시각적 예시와 자세한 설명이 포함된 포괄적인 가이드는 다음을 참조하십시오: [Python 데이터 유형: 초보자를 위한 시각적 가이드](/blog/python-data-types).
 
 ## 연결 및 복제
 
@@ -336,17 +317,16 @@ my_var_2 = 'Hello'
 _spam = 'Hello'
 ```
 
-<BaseQuiz id="cheatsheet-basics-3" correct="C">
-<template #question>
+:::quiz cheatsheet-basics-3
 Python 기본 사항에서 다음 중 유효한 변수 이름은 무엇입니까?
-</template>
 
-<BaseQuizOption value="A">A. <code>3value</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>user-name</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>user_name</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>for</code></BaseQuizOption>
-<BaseQuizAnswer><code>user_name</code>은 문자, 숫자 및 밑줄만 사용하고 숫자로 시작하지 않으므로 유효한 변수 이름입니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `3value`
+- [ ] `user-name`
+- [x] `user_name`
+- [ ] `for`
+
+`user_name`은 문자, 숫자 및 밑줄만 사용하고 숫자로 시작하지 않으므로 유효한 변수 이름입니다.
+:::
 
 ## 주석
 
@@ -473,17 +453,16 @@ What is your name? Martha
 Hi, Martha
 ```
 
-<BaseQuiz id="cheatsheet-basics-4" correct="B">
-<template #question>
+:::quiz cheatsheet-basics-4
 Python 기본 사항에서 `input()` 은 어떤 유형을 반환합니까?
-</template>
 
-<BaseQuizOption value="A">A. int</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. str</BaseQuizOption>
-<BaseQuizOption value="C">C. float</BaseQuizOption>
-<BaseQuizOption value="D">D. 사용자 입력에 따라 다름</BaseQuizOption>
-<BaseQuizAnswer><code>input()</code> 함수는 사용자가 입력하는 내용에 관계없이 항상 문자열을 반환합니다. 필요한 경우 다른 유형으로 변환해야 합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] int
+- [x] str
+- [ ] float
+- [ ] 사용자 입력에 따라 다름
+
+`input()` 함수는 사용자가 입력하는 내용에 관계없이 항상 문자열을 반환합니다. 필요한 경우 다른 유형으로 변환해야 합니다.
+:::
 
 ## len() 함수
 
@@ -507,13 +486,10 @@ len(['cat', 3, 'dog'])  # 3 반환 (세 항목)
 3
 ```
 
-<base-warning>
-  <base-warning-title>비어 있음 테스트</base-warning-title>
-  <base-warning-content>
-    문자열, 리스트, 딕셔너리 등의 비어 있음 테스트는
-    <code>len</code>을 사용하는 대신 직접적인 불리언 평가를 선호해야 합니다.
-  </base-warning-content>
-</base-warning>
+> **비어 있음 테스트**
+>
+> 문자열, 리스트, 딕셔너리 등의 비어 있음 테스트는
+> `len`을 사용하는 대신 직접적인 불리언 평가를 선호해야 합니다.
 
 비어 있음 테스트 예시:
 
@@ -580,8 +556,7 @@ float('3.14')  # 3.14 반환
 3.14
 ```
 
-<BaseQuiz id="cheatsheet-basics-5" correct="C">
-<template #question>
+:::quiz cheatsheet-basics-5
 다음 Python 코드의 결과는 무엇입니까?
 
 ```python
@@ -589,22 +564,21 @@ result = int('42')
 type(result)
 ```
 
-</template>
+- [ ] `str`
+- [ ] `float`
+- [x] `int`
+- [ ] `NoneType`
 
-<BaseQuizOption value="A">A. <code>str</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>float</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>int</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>NoneType</code></BaseQuizOption>
-<BaseQuizAnswer><code>int()</code> 함수는 문자열을 정수로 변환합니다. 따라서 <code>int('42')</code>는 정수 <code>42</code>를 반환하고 <code>type(42)</code>는 <code>int</code>를 반환합니다.</BaseQuizAnswer>
-</BaseQuiz>
+`int()` 함수는 문자열을 정수로 변환합니다. 따라서 `int('42')`는 정수 `42`를 반환하고 `type(42)`는 `int`를 반환합니다.
+:::
 
 ## 관련 링크
 
-- <router-link to="/blog/python-data-types">Python 데이터 유형: 초보자를 위한 시각적 가이드</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python Comprehensions 단계별 가이드</router-link>
-- <router-link to="/cheatsheet/control-flow">제어 흐름</router-link>
-- <router-link to="/cheatsheet/functions">함수</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">리스트 및 튜플</router-link>
-- <router-link to="/cheatsheet/dictionaries">딕셔너리</router-link>
-- <router-link to="/cheatsheet/sets">집합 (Sets)</router-link>
-- <router-link to="/cheatsheet/string-formatting">문자열 서식 지정</router-link>
+- [Python 데이터 유형: 초보자를 위한 시각적 가이드](/blog/python-data-types)
+- [Python Comprehensions 단계별 가이드](/blog/python-comprehensions-step-by-step)
+- [제어 흐름](/cheatsheet/control-flow)
+- [함수](/cheatsheet/functions)
+- [리스트 및 튜플](/cheatsheet/lists-and-tuples)
+- [딕셔너리](/cheatsheet/dictionaries)
+- [집합 (Sets)](/cheatsheet/sets)
+- [문자열 서식 지정](/cheatsheet/string-formatting)

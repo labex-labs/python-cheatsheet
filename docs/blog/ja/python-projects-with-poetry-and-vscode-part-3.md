@@ -5,23 +5,11 @@ date: 'May 21, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-3.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Poetry と VSCode を使った Python プロジェクト 第 3 部 - Python チートシート"
-    description: "最終回となる第 3 部では、サンプルライブラリを作成し、*Poetry*でプロジェクトをビルドして PyPI に公開します。"
-    date: "May 21, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-3.jpg"
-</route>
+# Poetry と VSCode を使った Python プロジェクト 第 3 部
 
-<blog-title-header :frontmatter="frontmatter" title="Poetry と VSCode を使った Python プロジェクト 第 3 部 - Python チートシート" />
-
-<router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">最初の記事</router-link>では、新しいプロジェクトを開始し、Virtual Environment を作成し、依存関係を管理しました。 <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">2 番目の記事</router-link>では、Virtual Environment を[VSCode](https://code.visualstudio.com/)に追加し、開発依存関係を統合しました。
+[最初の記事](/blog/python-projects-with-poetry-and-vscode-part-1)では、新しいプロジェクトを開始し、Virtual Environment を作成し、依存関係を管理しました。 [2 番目の記事](/blog/python-projects-with-poetry-and-vscode-part-2)では、Virtual Environment を[VSCode](https://code.visualstudio.com/)に追加し、開発依存関係を統合しました。
 
 そして最後に、この 3 番目で最後の記事では、以下のことを行います。
 
@@ -173,7 +161,7 @@ def test_wrap():
 Execution Time: 705 ms.
 ```
 
-[テストを実行](https://labex.io/pythoncheatsheet/ja/blog/python-projects-with-poetry-and-vscode-part-2#Pytest)し、すべて問題なければ次に進みます。
+[テストを実行](/blog/python-projects-with-poetry-and-vscode-part-2#pytest)し、すべて問題なければ次に進みます。
 
 ## ビルドと公開
 

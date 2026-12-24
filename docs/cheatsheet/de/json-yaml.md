@@ -4,11 +4,7 @@ description: 'JSON (JavaScript Object Notation) ist ein leichtgewichtiges Format
 labUrl: 'https://labex.io/de/labs/python-python-json-and-yaml-633659?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-JSON und YAML
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# JSON und YAML
 
 ## JSON
 
@@ -32,17 +28,16 @@ with open("filename.json", "w") as f:  # Open file in write mode
     json.dump(content, f, indent=2)  # Write JSON with 2-space indentation
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-1" correct="B">
-<template #question>
+:::quiz cheatsheet-json-yaml-1
 Welche Funktion wird verwendet, um ein Python-Wörterbuch in eine JSON-Datei zu schreiben?
-</template>
 
-<BaseQuizOption value="A">A. <code>json.write()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>json.dump()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>json.save()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>json.export()</code></BaseQuizOption>
-<BaseQuizAnswer>Die Funktion <code>json.dump()</code> schreibt ein Python-Objekt (wie ein Wörterbuch) in eine JSON-Datei. <code>json.load()</code> wird zum Lesen von JSON-Dateien verwendet.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `json.write()`
+- [x] `json.dump()`
+- [ ] `json.save()`
+- [ ] `json.export()`
+
+Die Funktion `json.dump()` schreibt ein Python-Objekt (wie ein Wörterbuch) in eine JSON-Datei. `json.load()` wird zum Lesen von JSON-Dateien verwendet.
+:::
 
 ## YAML
 
@@ -68,17 +63,16 @@ with open("filename.yaml") as f:
     yaml.load(f)  # Parse YAML and return Python dict/list
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-2" correct="C">
-<template #question>
+:::quiz cheatsheet-json-yaml-2
 Was ist ein Vorteil von YAML gegenüber JSON?
-</template>
 
-<BaseQuizOption value="A">A. YAML-Dateien sind kleiner</BaseQuizOption>
-<BaseQuizOption value="B">B. YAML wird schneller geparst</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. YAML erlaubt Kommentare und ist besser lesbar für Menschen</BaseQuizOption>
-<BaseQuizOption value="D">D. YAML ist in Python integriert</BaseQuizOption>
-<BaseQuizAnswer>YAML erlaubt Kommentare und ist besser lesbar für Menschen als JSON, was es zu einer bequemen Wahl für Konfigurationsdateien macht, die von Menschen bearbeitet werden müssen.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] YAML-Dateien sind kleiner
+- [ ] YAML wird schneller geparst
+- [x] YAML erlaubt Kommentare und ist besser lesbar für Menschen
+- [ ] YAML ist in Python integriert
+
+YAML erlaubt Kommentare und ist besser lesbar für Menschen als JSON, was es zu einer bequemen Wahl für Konfigurationsdateien macht, die von Menschen bearbeitet werden müssen.
+:::
 
 ## Anyconfig
 
@@ -98,23 +92,22 @@ import anyconfig
 conf1 = anyconfig.load("/path/to/foo/conf.d/a.yml")  # Auto-detects format
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-3" correct="A">
-<template #question>
+:::quiz cheatsheet-json-yaml-3
 Was ermöglicht Ihnen die anyconfig-Bibliothek?
-</template>
 
-<BaseQuizOption value="A" correct>A. Konfigurationsdateien in verschiedenen Formaten (JSON, YAML, TOML) zu laden, ohne das Format angeben zu müssen</BaseQuizOption>
-<BaseQuizOption value="B">B. Zwischen verschiedenen Konfigurationsformaten zu konvertieren</BaseQuizOption>
-<BaseQuizOption value="C">C. Die Syntax von Konfigurationsdateien zu validieren</BaseQuizOption>
-<BaseQuizOption value="D">D. Konfigurationsdateien zu verschlüsseln</BaseQuizOption>
-<BaseQuizAnswer>Die anyconfig-Bibliothek abstrahiert das zugrunde liegende Konfigurationsdateiformat und ermöglicht es Ihnen, Python-Wörterbücher aus JSON, YAML, TOML und anderen Formaten zu laden, ohne wissen zu müssen, welches Format verwendet wird.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Konfigurationsdateien in verschiedenen Formaten (JSON, YAML, TOML) zu laden, ohne das Format angeben zu müssen
+- [ ] Zwischen verschiedenen Konfigurationsformaten zu konvertieren
+- [ ] Die Syntax von Konfigurationsdateien zu validieren
+- [ ] Konfigurationsdateien zu verschlüsseln
+
+Die anyconfig-Bibliothek abstrahiert das zugrunde liegende Konfigurationsdateiformat und ermöglicht es Ihnen, Python-Wörterbücher aus JSON, YAML, TOML und anderen Formaten zu laden, ohne wissen zu müssen, welches Format verwendet wird.
+:::
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Dateien lesen und schreiben</router-link>
-- <router-link to="/cheatsheet/dictionaries">Python-Wörterbücher</router-link>
-- <router-link to="/modules/json-module">Das json-Modul</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 wesentliche Dateioperationen, die jeder Entwickler kennen sollte</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Dateien lesen und schreiben](/cheatsheet/reading-and-writing-files)
+- [Python-Wörterbücher](/cheatsheet/dictionaries)
+- [Das json-Modul](/modules/json-module)
+- [10 wesentliche Dateioperationen, die jeder Entwickler kennen sollte](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)
+- [dict()](/builtin/dict)

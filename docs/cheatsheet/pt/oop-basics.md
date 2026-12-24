@@ -4,20 +4,11 @@ description: 'Programação Orientada a Objetos (POO) é um paradigma que gira e
 labUrl: 'https://labex.io/pt/labs/python-python-oop-basics-633662?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Básico de OOP em Python
-</base-title>
+# Básico de OOP em Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://en.wikipedia.org/wiki/Object-oriented_programming">Programação Orientada a Objetos</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Programação Orientada a Objetos (OOP) é um paradigma de programação baseado no conceito de "objetos", que podem conter dados e código. Os dados estão na forma de campos (frequentemente conhecidos como atributos ou propriedades), e o código está na forma de procedimentos (frequentemente conhecidos como métodos).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Programação Orientada a Objetos](https://en.wikipedia.org/wiki/Object-oriented_programming)**
+>
+> Programação Orientada a Objetos (OOP) é um paradigma de programação baseado no conceito de "objetos", que podem conter dados e código. Os dados estão na forma de campos (frequentemente conhecidos como atributos ou propriedades), e o código está na forma de procedimentos (frequentemente conhecidos como métodos).
 
 ## Encapsulamento
 
@@ -61,17 +52,16 @@ print(obj.__private_var)    # AttributeError: 'MyClass' object has no attribute 
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-1" correct="B">
-<template #question>
+:::quiz cheatsheet-oop-basics-1
 Como você indica uma variável protegida em Python?
-</template>
 
-<BaseQuizOption value="A">A. Prefixo de dois sublinhados: <code>**variable</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Prefixo de sublinhado único: <code>_variable</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Nenhum sublinhado necessário</BaseQuizOption>
-<BaseQuizOption value="D">D. Prefixo de três sublinhados: <code>_**variable</code></BaseQuizOption>
-<BaseQuizAnswer>Em Python, um prefixo de sublinhado único (<code>\_variable</code>) indica uma variável protegida, que é uma convenção que significa que deve ser usada dentro da classe ou suas subclasses. Dois sublinhados (<code>\_\_variable</code>) indicam uma variável privada.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Prefixo de dois sublinhados: `**variable`
+- [x] Prefixo de sublinhado único: `_variable`
+- [ ] Nenhum sublinhado necessário
+- [ ] Prefixo de três sublinhados: `_**variable`
+
+Em Python, um prefixo de sublinhado único (`_variable`) indica uma variável protegida, que é uma convenção que significa que deve ser usada dentro da classe ou suas subclasses. Dois sublinhados (`__variable`) indicam uma variável privada.
+:::
 
 ## Herança
 
@@ -128,17 +118,16 @@ cat.speak()   # output: Meow!
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-2" correct="A">
-<template #question>
+:::quiz cheatsheet-oop-basics-2
 O que é herança em Python OOP?
-</template>
 
-<BaseQuizOption value="A" correct>A. Um mecanismo onde uma classe pode herdar atributos e métodos de outra classe</BaseQuizOption>
-<BaseQuizOption value="B">B. Uma maneira de copiar objetos</BaseQuizOption>
-<BaseQuizOption value="C">C. Um método para deletar classes</BaseQuizOption>
-<BaseQuizOption value="D">D. Uma função embutida</BaseQuizOption>
-<BaseQuizAnswer>A herança permite que uma classe (filha/subclasse) herde atributos e métodos de outra classe (pai/base). Isso promove a reutilização de código e permite criar uma hierarquia de classes.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Um mecanismo onde uma classe pode herdar atributos e métodos de outra classe
+- [ ] Uma maneira de copiar objetos
+- [ ] Um método para deletar classes
+- [ ] Uma função embutida
+
+A herança permite que uma classe (filha/subclasse) herde atributos e métodos de outra classe (pai/base). Isso promove a reutilização de código e permite criar uma hierarquia de classes.
+:::
 
 ## Polimorfismo
 
@@ -189,17 +178,16 @@ for shape in shapes:
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-3" correct="C">
-<template #question>
+:::quiz cheatsheet-oop-basics-3
 O que é polimorfismo em Python OOP?
-</template>
 
-<BaseQuizOption value="A">A. Criação de múltiplas classes com o mesmo nome</BaseQuizOption>
-<BaseQuizOption value="B">B. Ocultação de detalhes de implementação</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. A capacidade de usar objetos de diferentes classes de maneira uniforme através de uma interface comum</BaseQuizOption>
-<BaseQuizOption value="D">D. Cópia de objetos</BaseQuizOption>
-<BaseQuizAnswer>O polimorfismo permite que você escreva código que pode funcionar com objetos de diferentes classes de maneira uniforme. Classes diferentes podem implementar o mesmo nome de método, e Python chamará a implementação apropriada com base no tipo do objeto.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Criação de múltiplas classes com o mesmo nome
+- [ ] Ocultação de detalhes de implementação
+- [x] A capacidade de usar objetos de diferentes classes de maneira uniforme através de uma interface comum
+- [ ] Cópia de objetos
+
+O polimorfismo permite que você escreva código que pode funcionar com objetos de diferentes classes de maneira uniforme. Classes diferentes podem implementar o mesmo nome de método, e Python chamará a implementação apropriada com base no tipo do objeto.
+:::
 
 ## Abstração
 
@@ -255,14 +243,14 @@ Estes são alguns dos princípios básicos de OOP em Python. Esta página está 
 
 ## Links Relevantes
 
-- <router-link to="/cheatsheet/functions">Funções</router-link>
-- <router-link to="/cheatsheet/decorators">Decorators</router-link>
-- <router-link to="/cheatsheet/exception-handling">Tratamento de Exceções</router-link>
-- <router-link to="/cheatsheet/dataclasses">Dataclasses</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/super">super()</router-link>
+- [Funções](/cheatsheet/functions)
+- [Decorators](/cheatsheet/decorators)
+- [Tratamento de Exceções](/cheatsheet/exception-handling)
+- [Dataclasses](/cheatsheet/dataclasses)
+- [object()](/builtin/object)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [super()](/builtin/super)

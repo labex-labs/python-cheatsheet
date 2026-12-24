@@ -3,18 +3,11 @@ title: Python str() built-in function - Python Cheat Sheet
 description: Return a string version of object. If object is not provided, returns the empty string. Otherwise, the behavior of str() depends on whether encoding or errors is given.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python str() built-in function
-</base-title>
+# Python str() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#func-str">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Return a string version of object. If object is not provided, returns the empty string. Otherwise, the behavior of str() depends on whether encoding or errors is given.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#func-str)**
+>
+> Return a string version of object. If object is not provided, returns the empty string. Otherwise, the behavior of str() depends on whether encoding or errors is given.
 
 ## Introduction
 
@@ -57,16 +50,16 @@ str()
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: Manipulating Strings</router-link>
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: String Formatting</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Data Types</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
+- [Cheat Sheet: Manipulating Strings](/cheatsheet/manipulating-strings)
+- [Cheat Sheet: String Formatting](/cheatsheet/string-formatting)
+- [Blog: Python Data Types](/blog/python-data-types)
+- [repr()](/builtin/repr)
+- [ascii()](/builtin/ascii)
+- [bytes()](/builtin/bytes)
+- [format()](/builtin/format)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [dict()](/builtin/dict)
+- [set()](/builtin/set)

@@ -3,22 +3,15 @@ title: Python filter() built-in function - Python Cheat Sheet
 description: Construct an iterator from those elements of iterable for which function returns true. iterable may be either a sequence, a container which supports iteration, or an iterator. If function is None, the identity function is assumed, that is, all elements of iterable that are false are removed.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python filter() built-in function
-</base-title>
+# Python filter() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#filter">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Construct an <router-link to="/builtin/iter">iterator</router-link> from those elements of iterable for which function returns true. iterable may be either a sequence, a container which supports iteration, or an <router-link to="/builtin/iter">iterator</router-link>. If function is None, the identity function is assumed, that is, all elements of iterable that are false are removed.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#filter)**
+>
+> Construct an [iterator](/builtin/iter) from those elements of iterable for which function returns true. iterable may be either a sequence, a container which supports iteration, or an [iterator](/builtin/iter). If function is None, the identity function is assumed, that is, all elements of iterable that are false are removed.
 
 ## Introduction
 
-The `filter()` function in Python is a built-in function that allows you to process an iterable and extract those items that satisfy a certain condition. It returns an <router-link to="/builtin/iter">iterator</router-link> with the elements that meet the criteria.
+The `filter()` function in Python is a built-in function that allows you to process an iterable and extract those items that satisfy a certain condition. It returns an [iterator](/builtin/iter) with the elements that meet the criteria.
 
 ## Syntax
 
@@ -48,13 +41,13 @@ print(even_numbers)
 [2, 4, 6]
 ```
 
-In this example, the `is_even` function is defined to determine whether a number is even or not. The filter method takes `two arguments`: the `first argument` is the function to apply to each element of the list, and the `second argument` is the list to be filtered. The filter method returns an <router-link to="/builtin/iter">iterator</router-link>, which is then converted to a list and stored in the even_numbers variable. The final output is the list of even numbers from the original list.
+In this example, the `is_even` function is defined to determine whether a number is even or not. The filter method takes `two arguments`: the `first argument` is the function to apply to each element of the list, and the `second argument` is the list to be filtered. The filter method returns an [iterator](/builtin/iter), which is then converted to a list and stored in the even_numbers variable. The final output is the list of even numbers from the original list.
 
 ## Relevant links
 
-- <router-link :to="'/builtin/map'">map()</router-link>: Apply a function to every item of an iterable and return an iterator of the results.
-- <router-link :to="'/builtin/iter'">iter()</router-link>: Return an iterator object.
-- <router-link :to="'/blog/python-comprehensions-step-by-step'">List Comprehensions</router-link>: A concise way to create lists, often used as an alternative to `filter()`.
-- <router-link :to="'/cheatsheet/comprehensions'">Comprehensions</router-link>
-- <router-link :to="'/cheatsheet/functions'">Functions</router-link>
-- <router-link :to="'/builtin/reduce'">reduce()</router-link>
+- [map()](/builtin/map): Apply a function to every item of an iterable and return an iterator of the results.
+- [iter()](/builtin/iter): Return an iterator object.
+- [List Comprehensions](/blog/python-comprehensions-step-by-step): A concise way to create lists, often used as an alternative to `filter()`.
+- [Comprehensions](/cheatsheet/comprehensions)
+- [Functions](/cheatsheet/functions)
+- [reduce()](/modules/functools-module#reduce)

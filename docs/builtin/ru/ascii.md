@@ -3,18 +3,11 @@ title: 'Встроенная функция Python ascii() - Шпаргалка 
 description: "Как и repr(), возвращает строку, содержащую печатное представление объекта, но экранирует не-ASCII символы в строке, возвращаемой repr(), используя экранирование \\x, \\u или \\U."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python ascii()
-</base-title>
+# Встроенная функция Python ascii()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#ascii">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Как и <code>repr()</code>, возвращает строку, содержащую печатное представление объекта, но экранирует не-ASCII символы в строке, возвращаемой <code>repr()</code>, используя экранирование <code>\x</code>, <code>\u</code> или <code>\U</code>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#ascii)**
+>
+> Как и `repr()`, возвращает строку, содержащую печатное представление объекта, но экранирует не-ASCII символы в строке, возвращаемой `repr()`, используя экранирование `\x`, `\u` или `\U`.
 
 ## Введение
 
@@ -45,10 +38,10 @@ ascii(['A', 'ë'])
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/manipulating-strings">Шпаргалка: Манипулирование строками</router-link>
-- <router-link to="/blog/python-data-types">Блог: Типы данных Python</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/chr">chr()</router-link>
-- <router-link to="/builtin/ord">ord()</router-link>
+- [Шпаргалка: Манипулирование строками](/cheatsheet/manipulating-strings)
+- [Блог: Типы данных Python](/blog/python-data-types)
+- [repr()](/builtin/repr)
+- [str()](/builtin/str)
+- [bytes()](/builtin/bytes)
+- [chr()](/builtin/chr)
+- [ord()](/builtin/ord)

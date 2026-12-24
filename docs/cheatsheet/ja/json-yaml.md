@@ -4,11 +4,7 @@ description: 'JSON（JavaScript Object Notation）は、データの保存と転
 labUrl: 'https://labex.io/ja/labs/python-python-json-and-yaml-633659?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-JSON と YAML
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# JSON と YAML
 
 ## JSON
 
@@ -32,17 +28,16 @@ with open("filename.json", "w") as f:  # ファイルを書き込みモードで
     json.dump(content, f, indent=2)  # 2 スペースのインデントで JSON を書き出す
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-1" correct="B">
-<template #question>
+:::quiz cheatsheet-json-yaml-1
 Python の辞書を JSON ファイルに書き込むために使用される関数はどれですか？
-</template>
 
-<BaseQuizOption value="A">A. <code>json.write()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>json.dump()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>json.save()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>json.export()</code></BaseQuizOption>
-<BaseQuizAnswer><code>json.dump()</code>関数は、Python オブジェクト（辞書など）を JSON ファイルに書き込みます。<code>json.load()</code>は JSON ファイルを読み取るために使用されます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `json.write()`
+- [x] `json.dump()`
+- [ ] `json.save()`
+- [ ] `json.export()`
+
+`json.dump()`関数は、Python オブジェクト（辞書など）を JSON ファイルに書き込みます。`json.load()`は JSON ファイルを読み取るために使用されます。
+:::
 
 ## YAML
 
@@ -68,17 +63,16 @@ with open("filename.yaml") as f:
     yaml.load(f)  # YAML を解析し、Python の dict/list を返す
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-2" correct="C">
-<template #question>
+:::quiz cheatsheet-json-yaml-2
 JSON に対する YAML の利点は何ですか？
-</template>
 
-<BaseQuizOption value="A">A. YAML ファイルはより小さい</BaseQuizOption>
-<BaseQuizOption value="B">B. YAML は解析が速い</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. YAML はコメントを許可し、人間にとってより読みやすい</BaseQuizOption>
-<BaseQuizOption value="D">D. YAML は Python に組み込まれている</BaseQuizOption>
-<BaseQuizAnswer>YAML はコメントを許可し、JSON よりも人間にとって読みやすいため、人間が編集する必要のある設定ファイルにとって便利な選択肢となります。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] YAML ファイルはより小さい
+- [ ] YAML は解析が速い
+- [x] YAML はコメントを許可し、人間にとってより読みやすい
+- [ ] YAML は Python に組み込まれている
+
+YAML はコメントを許可し、JSON よりも人間にとって読みやすいため、人間が編集する必要のある設定ファイルにとって便利な選択肢となります。
+:::
 
 ## Anyconfig
 
@@ -98,23 +92,22 @@ import anyconfig
 conf1 = anyconfig.load("/path/to/foo/conf.d/a.yml")  # 形式を自動検出
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-3" correct="A">
-<template #question>
+:::quiz cheatsheet-json-yaml-3
 anyconfig ライブラリは何を可能にしますか？
-</template>
 
-<BaseQuizOption value="A" correct>A. 形式を指定せずに様々な形式（JSON、YAML、TOML）の設定ファイルをロードすること</BaseQuizOption>
-<BaseQuizOption value="B">B. 異なる設定形式間で変換すること</BaseQuizOption>
-<BaseQuizOption value="C">C. 設定ファイルの構文を検証すること</BaseQuizOption>
-<BaseQuizOption value="D">D. 設定ファイルを暗号化すること</BaseQuizOption>
-<BaseQuizAnswer>anyconfig ライブラリは基盤となる設定ファイル形式を抽象化し、どの形式が使用されているかを知る必要なく、JSON、YAML、TOML などから Python 辞書をロードできるようにします。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 形式を指定せずに様々な形式（JSON、YAML、TOML）の設定ファイルをロードすること
+- [ ] 異なる設定形式間で変換すること
+- [ ] 設定ファイルの構文を検証すること
+- [ ] 設定ファイルを暗号化すること
+
+anyconfig ライブラリは基盤となる設定ファイル形式を抽象化し、どの形式が使用されているかを知る必要なく、JSON、YAML、TOML などから Python 辞書をロードできるようにします。
+:::
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/reading-and-writing-files">ファイルの読み書き</router-link>
-- <router-link to="/cheatsheet/dictionaries">Python 辞書</router-link>
-- <router-link to="/modules/json-module">json モジュール</router-link>
-- <router-link to="/blog/python-pathlib-essentials">すべての開発者が知っておくべき 10 の必須ファイルシステム操作</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [ファイルの読み書き](/cheatsheet/reading-and-writing-files)
+- [Python 辞書](/cheatsheet/dictionaries)
+- [json モジュール](/modules/json-module)
+- [すべての開発者が知っておくべき 10 の必須ファイルシステム操作](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)
+- [dict()](/builtin/dict)

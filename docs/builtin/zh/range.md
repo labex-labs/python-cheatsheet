@@ -3,28 +3,21 @@ title: 'Python range() 内置函数 - Python 速查表'
 description: 'range() 并非函数，而是一个不可变序列类型，如“Ranges and Sequence Types — list, tuple, range”文档所述。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python range() 内置函数
-</base-title>
+# Python range() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#range">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   range 实际上不是一个函数，而是一个不可变序列类型，如 Ranges and Sequence Types — list, tuple, range 中所述。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#range)**
+>
+> range 实际上不是一个函数，而是一个不可变序列类型，如 Ranges and Sequence Types — list, tuple, range 中所述。
 
 ## 简介
 
-`range` 类型通常用于 `for` 循环中以循环特定的次数。`range` 接受三个参数：`start`、`stop` 和 `step`。每个参数必须是整数（内置的 <router-link to="/builtin/int">int</router-link> 或任何实现了 **index**() 特殊方法的对象）。
+`range` 类型通常用于 `for` 循环中以循环特定的次数。`range` 接受三个参数：`start`、`stop` 和 `step`。每个参数必须是整数（内置的 [int](/builtin/int) 或任何实现了 **index**() 特殊方法的对象）。
 
 如果只有一个参数，它代表 `stop` 参数。如果完全省略了 `step` 参数，它将默认为 `1`。如果省略了 `start` 参数，它将默认为 `0`。
 
 Range 支持负数索引，但这被解释为从由正数索引确定的序列末尾开始索引。
 
-\*\*\*与常规的 <router-link to="/builtin/list">list</router-link> 或 <router-link to="/builtin/tuple">tuple</router-link> 相比，range 类型的优势在于，无论它表示的范围有多大，range 对象始终占用相同的（较小的）内存量。
+\*\*\*与常规的 [list](/builtin/list) 或 [tuple](/builtin/tuple) 相比，range 类型的优势在于，无论它表示的范围有多大，range 对象始终占用相同的（较小的）内存量。
 
 ## 输入参数
 
@@ -149,13 +142,13 @@ for i in range(1, 0):
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/control-flow">备忘单：控制流 (for 循环)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">备忘单：列表和元组</router-link>
-- <router-link to="/modules/itertools-module">模块：itertools</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [备忘单：控制流 (for 循环)](/cheatsheet/control-flow)
+- [备忘单：列表和元组](/cheatsheet/lists-and-tuples)
+- [模块：itertools](/modules/itertools-module)
+- [len()](/builtin/len)
+- [reversed()](/builtin/reversed)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [int()](/builtin/int)

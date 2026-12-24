@@ -3,20 +3,14 @@ title: 'Python 内置函数 breakpoint() - Python 速查表'
 description: '此函数在调用点进入调试器。它会调用 sys.breakpointhook()，并直接传递参数。默认情况下，sys.breakpointhook() 调用 pdb.set_trace()。它是一个便捷函数，无需显式导入 pdb 或输入更多代码即可进入调试器。然而，sys.breakpointhook() 可以设置为其他函数，breakpoint() 将自动调用该函数，允许您进入首选的调试器。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python breakpoint() 内置函数
-</base-title>
+# Python breakpoint() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#breakpoint">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    此函数会在调用点将您置于调试器中 [...].
-    <br/>
-    Python breakpoint() 在给定行调用 Python 调试器
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#breakpoint)**
+>
+> 此函数会在调用点将您置于调试器中 [...].
+>
+>
+> Python breakpoint() 在给定行调用 Python 调试器
 
 ## 简介
 
@@ -49,11 +43,11 @@ print(final_sum)
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/debugging">备忘单：调试 (Debugging)</router-link>
-- <router-link to="/cheatsheet/control-flow">备忘单：控制流 (Control Flow)</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/exec">exec()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [备忘单：调试 (Debugging)](/cheatsheet/debugging)
+- [备忘单：控制流 (Control Flow)](/cheatsheet/control-flow)
+- [print()](/builtin/print)
+- [input()](/builtin/input)
+- [eval()](/builtin/eval)
+- [exec()](/builtin/exec)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

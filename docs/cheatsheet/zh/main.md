@@ -4,11 +4,7 @@ description: '是顶级代码执行范围的名称。当从标准输入、脚本
 labUrl: 'https://labex.io/zh/labs/python-python-main-function-633661?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-主顶层脚本环境
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# 主顶层脚本环境
 
 ## 是什么
 
@@ -37,17 +33,16 @@ if __name__ == "__main__":  # 仅在文件被执行时运行，而不是被导�
     add(3, 5)
 ```
 
-<BaseQuiz id="cheatsheet-main-1" correct="B">
-<template #question>
-当一个 Python 文件作为脚本直接运行时，<code>__name__</code> 的值是多少？
-</template>
+:::quiz cheatsheet-main-1
+当一个 Python 文件作为脚本直接运行时，`__name__` 的值是多少？
 
-<BaseQuizOption value="A">A. 文件名</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>"**main**"</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>True</code></BaseQuizOption>
-<BaseQuizAnswer>当一个 Python 文件作为脚本直接运行时，<code>**name**</code> 被设置为 <code>"**main**"</code>。当文件被导入为一个模块时，<code>**name**</code> 被设置为模块的名称。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 文件名
+- [x] `"__main__"`
+- [ ] `None`
+- [ ] `True`
+
+当一个 Python 文件作为脚本直接运行时，`__name__` 被设置为 `"__main__"`。当文件被导入为一个模块时，`__name__` 被设置为模块的名称。
+:::
 
 ## 优点
 
@@ -56,21 +51,20 @@ if __name__ == "__main__":  # 仅在文件被执行时运行，而不是被导�
 3. Python 文件可以充当可重用的模块，也可以充当独立程序。
 4. `if __name__ == "__main__":` 用于仅在文件被直接运行时执行某些代码，而不是在被导入时执行。
 
-<BaseQuiz id="cheatsheet-main-2" correct="A">
-<template #question>
-使用 <code>if __name__ == "__main__":</code> 的主要目的是什么？
-</template>
+:::quiz cheatsheet-main-2
+使用 `if __name__ == "__main__":` 的主要目的是什么？
 
-<BaseQuizOption value="A" correct>A. 仅在文件被直接运行时执行代码，而不是在被导入时执行</BaseQuizOption>
-<BaseQuizOption value="B">B. 防止文件被导入</BaseQuizOption>
-<BaseQuizOption value="C">C. 使文件执行速度更快</BaseQuizOption>
-<BaseQuizOption value="D">D. 向其他模块隐藏代码</BaseQuizOption>
-<BaseQuizAnswer><code>if **name** == "**main**":</code> 惯用法允许 Python 文件同时充当可重用的模块和独立程序。只有当文件被直接执行而不是被导入时，该代码块内的代码才会运行。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 仅在文件被直接运行时执行代码，而不是在被导入时执行
+- [ ] 防止文件被导入
+- [ ] 使文件执行速度更快
+- [ ] 向其他模块隐藏代码
+
+`if __name__ == "__main__":` 惯用法允许 Python 文件同时充当可重用的模块和独立程序。只有当文件被直接执行而不是被导入时，该代码块内的代码才会运行。
+:::
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/functions">函数</router-link>
-- <router-link to="/cheatsheet/packaging">打包</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">使用 Poetry 和 VSCode 的 Python 项目。第一部分</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [函数](/cheatsheet/functions)
+- [打包](/cheatsheet/packaging)
+- [使用 Poetry 和 VSCode 的 Python 项目。第一部分](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [import()](/builtin/import)

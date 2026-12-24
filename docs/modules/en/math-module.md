@@ -3,9 +3,7 @@ title: Python Math Module - Python Cheat Sheet
 description: The math module provides mathematical functions such as sqrt, ceil, floor, pi, and isclose.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Math Module
-</base-title>
+# Python Math Module
 
 The `math` module provides mathematical functions such as `sqrt`, `ceil`, `floor`, `pi`, and `isclose`.
 
@@ -13,7 +11,7 @@ The `math` module provides mathematical functions such as `sqrt`, `ceil`, `floor
 import math
 ```
 
-The functions in `math` work with regular numbers and return `int` or `float` values. For lists of numbers, see the <router-link to="/modules/statistics-module">statistics</router-link> module.
+The functions in `math` work with regular numbers and return `int` or `float` values. For lists of numbers, see the [statistics](/modules/statistics-module) module.
 
 ## Basic functions
 
@@ -95,6 +93,6 @@ print(math.gcd(12, 18))
 
 ## Relevant links
 
-- <router-link to="/modules/statistics-module">Module: statistics</router-link>
-- <router-link to="/cheatsheet/basics">Cheat Sheet: Basics</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [Module: statistics](/modules/statistics-module)
+- [Cheat Sheet: Basics](/cheatsheet/basics)
+- [round()](/builtin/round)

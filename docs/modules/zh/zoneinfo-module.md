@@ -3,9 +3,7 @@ title: "Python Zoneinfo 模块 - Python 速查表"
 description: "`zoneinfo` 模块为 `datetime` 对象提供 IANA 时区支持。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Zoneinfo 模块
-</base-title>
+# Python Zoneinfo 模块
 
 `zoneinfo` 模块为 `datetime` 对象提供 IANA 时区支持。
 
@@ -72,5 +70,5 @@ Asia/Shanghai
 
 ## 相关链接
 
-- <router-link to="/modules/datetime-module">模块：datetime</router-link>
-- <router-link to="/cheatsheet/basics">速查表：基础知识</router-link>
+- [模块：datetime](/modules/datetime-module)
+- [速查表：基础知识](/cheatsheet/basics)

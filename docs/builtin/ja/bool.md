@@ -3,18 +3,11 @@ title: 'Python bool() 組み込み関数 - Python チートシート'
 description: 'ブール値（True または False）を返します。x は標準の真偽判定手順を使用して変換されます。x が偽または省略された場合、False を返します。それ以外の場合は True を返します。bool クラスは int のサブクラスです。これ以上サブクラス化することはできません。その唯一のインスタンスは False と True です。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 組み込み関数 bool()
-</base-title>
+# Python 組み込み関数 bool()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#bool">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    ブール値 (True または False) を返します。x は標準の真偽値テスト手順を使用して変換されます。x が偽または省略された場合、これは False を返します。それ以外の場合は True を返します。bool クラスは int のサブクラスです。これ以上サブクラス化することはできません。そのインスタンスは False と True のみです。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#bool)より**
+>
+> ブール値 (True または False) を返します。x は標準の真偽値テスト手順を使用して変換されます。x が偽または省略された場合、これは False を返します。それ以外の場合は True を返します。bool クラスは int のサブクラスです。これ以上サブクラス化することはできません。そのインスタンスは False と True のみです。
 
 ## 導入
 
@@ -72,13 +65,13 @@ True
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/control-flow">チートシート：制御フロー</router-link>
-- <router-link to="/blog/python-data-types">ブログ：Python データ型</router-link>
-- <router-link to="/builtin/all">all()</router-link>
-- <router-link to="/builtin/any">any()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [チートシート：制御フロー](/cheatsheet/control-flow)
+- [ブログ：Python データ型](/blog/python-data-types)
+- [all()](/builtin/all)
+- [any()](/builtin/any)
+- [int()](/builtin/int)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)
+- [str()](/builtin/str)

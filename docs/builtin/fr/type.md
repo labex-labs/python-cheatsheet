@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python type() - Aide-mémoire Python'
 description: "Avec un argument, retourne le type d'un objet. La valeur de retour est un objet type et généralement le même objet que celui retourné par object.__class__."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python type()
-</base-title>
+# Fonction intégrée Python type()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#type">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Avec un seul argument, retourne le type d'un objet. La valeur de retour est un objet de type et généralement le même objet que celui retourné par object.__class__.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#type)**
+>
+> Avec un seul argument, retourne le type d'un objet. La valeur de retour est un objet de type et généralement le même objet que celui retourné par object.__class__.
 
 ## Introduction
 
@@ -44,13 +37,13 @@ type({'a': 1, 'b': 2})
 
 ## Relevant links
 
-- <router-link to="/blog/python-data-types/">Types de données Python</router-link>
-- <router-link to="/builtin/isinstance/">isinstance()</router-link>
-- <router-link to="/builtin/issubclass/">issubclass()</router-link>
-- <router-link to="/builtin/str/">str()</router-link>
-- <router-link to="/builtin/int/">int()</router-link>
-- <router-link to="/builtin/float/">float()</router-link>
-- <router-link to="/builtin/list/">list()</router-link>
-- <router-link to="/builtin/tuple/">tuple()</router-link>
-- <router-link to="/builtin/dict/">dict()</router-link>
-- <router-link to="/builtin/set/">set()</router-link>
+- [Types de données Python](/blog/python-data-types/)
+- [isinstance()](/builtin/isinstance/)
+- [issubclass()](/builtin/issubclass/)
+- [str()](/builtin/str/)
+- [int()](/builtin/int/)
+- [float()](/builtin/float/)
+- [list()](/builtin/list/)
+- [tuple()](/builtin/tuple/)
+- [dict()](/builtin/dict/)
+- [set()](/builtin/set/)

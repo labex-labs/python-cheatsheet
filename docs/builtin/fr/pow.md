@@ -3,21 +3,14 @@ title: 'Fonction intégrée pow() en Python - Aide-mémoire Python'
 description: "La fonction pow() retourne la puissance d'un nombre."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-La fonction intégrée Python pow()
-</base-title>
+# La fonction intégrée Python pow()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#pow">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-      La fonction pow() retourne la puissance d'un nombre. Elle prend deux ou trois arguments :
-      pow(base, exp): Retourne base élevé à la puissance exp (base ** exp).
-      pow(base, exp, mod): Retourne (base ** exp) % mod (pour l'arithmétique modulaire).
-      Le résultat est calculé plus efficacement que base ** exp % mod, si l'argument mod est présent.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#pow)**
+>
+> La fonction pow() retourne la puissance d'un nombre. Elle prend deux ou trois arguments :
+> pow(base, exp): Retourne base élevé à la puissance exp (base ** exp).
+> pow(base, exp, mod): Retourne (base ** exp) % mod (pour l'arithmétique modulaire).
+> Le résultat est calculé plus efficacement que base ** exp % mod, si l'argument mod est présent.
 
 ## Introduction
 
@@ -49,8 +42,8 @@ print(pow(2, 3, 5))  # puisque 2**3 est 8, et 8 % 5 est 3
 
 ## Liens pertinents
 
-- <router-link to="/blog/python-data-types">Blog : Types de données Python</router-link>
-- <router-link to="/builtin/divmod">divmod()</router-link>
-- <router-link to="/builtin/abs">abs()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [Blog : Types de données Python](/blog/python-data-types)
+- [divmod()](/builtin/divmod)
+- [abs()](/builtin/abs)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

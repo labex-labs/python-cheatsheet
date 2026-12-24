@@ -3,9 +3,7 @@ title: "Módulo re do Python - Folha de Referência Python"
 description: "O módulo `re` permite pesquisar, comparar, dividir e substituir texto usando expressões regulares."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo re do Python
-</base-title>
+# Módulo re do Python
 
 O módulo `re` permite pesquisar, comparar, dividir e substituir texto usando expressões regulares.
 
@@ -112,6 +110,6 @@ No match
 
 ## Links relacionados
 
-- <router-link to="/cheatsheet/regular-expressions">Folha de Referência: Expressões regulares</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Folha de Referência: Manipulação de strings</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Folha de Referência: Expressões regulares](/cheatsheet/regular-expressions)
+- [Folha de Referência: Manipulação de strings](/cheatsheet/manipulating-strings)
+- [str()](/builtin/str)

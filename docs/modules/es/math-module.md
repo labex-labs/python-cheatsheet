@@ -3,9 +3,7 @@ title: "Módulo Math de Python - Hoja de trucos de Python"
 description: "El módulo `math` proporciona funciones matemáticas como `sqrt`, `ceil`, `floor`, `pi` e `isclose`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Math de Python
-</base-title>
+# Módulo Math de Python
 
 El módulo `math` proporciona funciones matemáticas como `sqrt`, `ceil`, `floor`, `pi` e `isclose`.
 
@@ -13,7 +11,7 @@ El módulo `math` proporciona funciones matemáticas como `sqrt`, `ceil`, `floor
 import math
 ```
 
-Las funciones de `math` trabajan con números normales y devuelven valores `int` o `float`. Para listas de números, consulta el módulo <router-link to="/modules/statistics-module">statistics</router-link>.
+Las funciones de `math` trabajan con números normales y devuelven valores `int` o `float`. Para listas de números, consulta el módulo [statistics](/modules/statistics-module).
 
 ## Funciones básicas
 
@@ -95,6 +93,6 @@ print(math.gcd(12, 18))
 
 ## Enlaces relacionados
 
-- <router-link to="/modules/statistics-module">Módulo: statistics</router-link>
-- <router-link to="/cheatsheet/basics">Hoja de trucos: Conceptos básicos</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [Módulo: statistics](/modules/statistics-module)
+- [Hoja de trucos: Conceptos básicos](/cheatsheet/basics)
+- [round()](/builtin/round)

@@ -3,18 +3,11 @@ title: 'Python abs()-Funktion: Absolute Werte berechnen'
 description: 'Gibt den Absolutwert einer Zahl zurück. Das Argument kann eine Ganzzahl, eine Gleitkommazahl oder ein Objekt sein, das __abs__() implementiert. Bei einer komplexen Zahl wird deren Betrag zurückgegeben.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python abs() eingebaute Funktion
-</base-title>
+# Python abs() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#abs">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Gibt den Absolutwert einer Zahl zurück. Das Argument kann eine ganze Zahl, eine Gleitkommazahl oder ein Objekt sein, das <code>__abs__()</code> implementiert. Wenn das Argument eine komplexe Zahl ist, wird deren Betrag zurückgegeben.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#abs)**
+>
+> Gibt den Absolutwert einer Zahl zurück. Das Argument kann eine ganze Zahl, eine Gleitkommazahl oder ein Objekt sein, das `__abs__()` implementiert. Wenn das Argument eine komplexe Zahl ist, wird deren Betrag zurückgegeben.
 
 ## Einführung
 
@@ -51,9 +44,9 @@ abs(0o20)  # Oktal
 
 ## Relevante Links
 
-- <router-link to="/blog/python-data-types">Blog: Python Datentypen</router-link>
-- <router-link to="/builtin/pow">pow()</router-link>
-- <router-link to="/builtin/round">round()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/complex">complex()</router-link>
+- [Blog: Python Datentypen](/blog/python-data-types)
+- [pow()](/builtin/pow)
+- [round()](/builtin/round)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [complex()](/builtin/complex)

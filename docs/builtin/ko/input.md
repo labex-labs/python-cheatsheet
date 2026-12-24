@@ -3,18 +3,11 @@ title: 'Python 내장 함수 input() - 파이썬 치트 시트'
 description: '프롬프트 인수가 있으면 후행 줄 바꿈 없이 표준 출력에 작성됩니다. 그런 다음 함수는 입력에서 한 줄을 읽고 문자열로 변환한 후 (후행 줄 바꿈 제거) 반환합니다. EOF 가 읽히면 EOFError 가 발생합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python input() 내장 함수
-</base-title>
+# Python input() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#input">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   프롬프트 인수가 있는 경우, 이는 줄 바꿈 없이 표준 출력에 기록됩니다. 그런 다음 함수는 입력에서 한 줄을 읽고, 이를 문자열로 변환하고 (끝의 줄 바꿈을 제거함), 해당 문자열을 반환합니다. EOF 가 읽히면 EOFError 가 발생합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#input)에서 발췌**
+>
+> 프롬프트 인수가 있는 경우, 이는 줄 바꿈 없이 표준 출력에 기록됩니다. 그런 다음 함수는 입력에서 한 줄을 읽고, 이를 문자열로 변환하고 (끝의 줄 바꿈을 제거함), 해당 문자열을 반환합니다. EOF 가 읽히면 EOFError 가 발생합니다.
 
 ## 소개
 
@@ -52,9 +45,9 @@ Hi, Martha
 
 ## 관련 링크
 
-- <router-link :to="'/builtin/print'">print()</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/float'">float()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">문자열 포매팅</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">문자열 조작</router-link>
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [문자열 포매팅](/cheatsheet/string-formatting)
+- [문자열 조작](/cheatsheet/manipulating-strings)

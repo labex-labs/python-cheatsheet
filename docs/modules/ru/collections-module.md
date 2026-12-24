@@ -3,9 +3,7 @@ title: "Модуль Collections Python - Шпаргалка Python"
 description: "Модуль `collections` предоставляет специализированные типы контейнеров, такие как `Counter`, `defaultdict` и `deque`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Collections Python
-</base-title>
+# Модуль Collections Python
 
 Модуль `collections` предоставляет специализированные типы контейнеров, такие как `Counter`, `defaultdict` и `deque`.
 
@@ -122,7 +120,7 @@ deque(['docs', 'blog', 'contact'], maxlen=3)
 
 ## Ссылки по теме
 
-- <router-link to="/cheatsheet/lists-and-tuples">Шпаргалка: списки и кортежи</router-link>
-- <router-link to="/cheatsheet/dictionaries">Шпаргалка: словари</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Шпаргалка: списки и кортежи](/cheatsheet/lists-and-tuples)
+- [Шпаргалка: словари](/cheatsheet/dictionaries)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)

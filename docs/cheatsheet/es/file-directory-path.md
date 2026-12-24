@@ -4,25 +4,16 @@ description: 'Hay dos módulos principales en Python que se ocupan de la manipul
 labUrl: 'https://labex.io/es/labs/python-python-file-and-directory-path-manipulation-633657?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Manejo de Rutas de Archivos y Directorios
-</base-title>
+# Manejo de Rutas de Archivos y Directorios
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-Para una inmersión profunda en las operaciones prácticas del sistema de archivos, consulte nuestra publicación de blog: <router-link to="/blog/python-pathlib-essentials">10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer</router-link>.
+Para una inmersión profunda en las operaciones prácticas del sistema de archivos, consulte nuestra publicación de blog: [10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer](/blog/python-pathlib-essentials).
 
 Hay dos módulos principales en Python que se ocupan de la manipulación de rutas.
-Uno es el módulo <router-link to="/modules/os-module">os.path</router-link> y el otro es el módulo <router-link to="/modules/pathlib-module">pathlib</router-link>.
+Uno es el módulo [os.path](/modules/os-module) y el otro es el módulo [pathlib](/modules/pathlib-module).
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib vs Módulo OS
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>pathlib</code> proporciona mucha más funcionalidad que las enumeradas anteriormente, como obtener el nombre del archivo, obtener la extensión del archivo, leer/escribir un archivo sin abrirlo manualmente, etc. Consulte la <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">documentación oficial</a> si tiene la intención de saber más.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib vs Módulo OS**
+>
+> `pathlib` proporciona mucha más funcionalidad que las enumeradas anteriormente, como obtener el nombre del archivo, obtener la extensión del archivo, leer/escribir un archivo sin abrirlo manualmente, etc. Consulte la [documentación oficial](https://docs.python.org/3/library/pathlib.html) si tiene la intención de saber más.
 
 ## Rutas de Linux y Windows
 
@@ -62,17 +53,16 @@ usr/bin/spam
 Observe que el separador de ruta es diferente entre Windows y los sistemas operativos basados en Unix, por eso querrá usar `pathlib` en lugar de
 agregar cadenas para unir rutas.
 
-<BaseQuiz id="cheatsheet-file-directory-path-1" correct="B">
-<template #question>
+:::quiz cheatsheet-file-directory-path-1
 ¿Cuál es la forma correcta de unir rutas usando pathlib en Python?
-</template>
 
-<BaseQuizOption value="A">A. <code>Path('usr') + 'bin' + 'spam'</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>Path('usr') / 'bin' / 'spam'</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>Path('usr').join('bin').join('spam')</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>Path('usr/bin/spam')</code></BaseQuizOption>
-<BaseQuizAnswer>El operador <code>/</code> es la forma recomendada para unir rutas con pathlib. Funciona en múltiples plataformas y es más legible que la concatenación de cadenas.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `Path('usr') + 'bin' + 'spam'`
+- [x] `Path('usr') / 'bin' / 'spam'`
+- [ ] `Path('usr').join('bin').join('spam')`
+- [ ] `Path('usr/bin/spam')`
+
+El operador `/` es la forma recomendada para unir rutas con pathlib. Funciona en múltiples plataformas y es más legible que la concatenación de cadenas.
+:::
 
 Unir rutas es útil si necesita crear diferentes rutas de archivo bajo el
 mismo directorio.
@@ -203,17 +193,16 @@ Path('..').is_absolute()
 False
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-2" correct="A">
-<template #question>
-¿Qué devuelve <code>Path('/').is_absolute()</code>?
-</template>
+:::quiz cheatsheet-file-directory-path-2
+¿Qué devuelve `Path('/').is_absolute()`?
 
-<BaseQuizOption value="A" correct>A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>'/'</code></BaseQuizOption>
-<BaseQuizAnswer>El método <code>is_absolute()</code> devuelve <code>True</code> para rutas absolutas (aquellas que comienzan con <code>/</code> en Unix o una letra de unidad en Windows).</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `True`
+- [ ] `False`
+- [ ] `None`
+- [ ] `'/'`
+
+El método `is_absolute()` devuelve `True` para rutas absolutas (aquellas que comienzan con `/` en Unix o una letra de unidad en Windows).
+:::
 
 Puede extraer una ruta absoluta con `pathlib`:
 
@@ -317,17 +306,16 @@ Path('nonexistentfile').is_file()
 False
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-3" correct="C">
-<template #question>
-¿Qué devolverá <code>Path('setup.py').is_file()</code> si existe setup.py?
-</template>
+:::quiz cheatsheet-file-directory-path-3
+¿Qué devolverá `Path('setup.py').is_file()` si existe setup.py?
 
-<BaseQuizOption value="A">A. <code>'setup.py'</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>None</code></BaseQuizOption>
-<BaseQuizAnswer>El método <code>is_file()</code> devuelve <code>True</code> si la ruta existe y es un archivo, <code>False</code> en caso contrario.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'setup.py'`
+- [ ] `False`
+- [x] `True`
+- [ ] `None`
+
+El método `is_file()` devuelve `True` si la ruta existe y es un archivo, `False` en caso contrario.
+:::
 
 ### Comprobar si una ruta es un directorio
 
@@ -411,14 +399,9 @@ for f in Path('/usr/bin').iterdir():
 
 ## Tamaños de archivos de directorio
 
-<base-warning>
-  <base-warning-title>
-    ADVERTENCIA
-  </base-warning-title>
-  <base-warning-content>
-    ¡Los directorios también tienen un tamaño! Por lo tanto, es posible que desee verificar si una ruta es un archivo o un directorio utilizando los métodos discutidos en la sección anterior.
-  </base-warning-content>
-</base-warning>
+> **ADVERTENCIA**
+>
+> ¡Los directorios también tienen un tamaño! Por lo tanto, es posible que desee verificar si una ruta es un archivo o un directorio utilizando los métodos discutidos en la sección anterior.
 
 Usando `pathlib` en \*nix:
 
@@ -458,17 +441,16 @@ shutil.copy('/tmp/eggs.txt', '/tmp/delicious/eggs2.txt')
 /tmp/delicious/eggs2.txt
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-4" correct="D">
-<template #question>
+:::quiz cheatsheet-file-directory-path-4
 ¿Qué función debe usar para copiar un árbol de directorios completo, incluidos todos los subdirectorios y archivos?
-</template>
 
-<BaseQuizOption value="A">A. <code>shutil.copy()</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>Path.copy()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>os.copy()</code></BaseQuizOption>
-<BaseQuizOption value="D" correct>D. <code>shutil.copytree()</code></BaseQuizOption>
-<BaseQuizAnswer>La función <code>shutil.copytree()</code> copia un árbol de directorios completo recursivamente, mientras que <code>shutil.copy()</code> solo copia un único archivo.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `shutil.copy()`
+- [ ] `Path.copy()`
+- [ ] `os.copy()`
+- [x] `shutil.copytree()`
+
+La función `shutil.copytree()` copia un árbol de directorios completo recursivamente, mientras que `shutil.copy()` solo copia un único archivo.
+:::
 
 Mientras que `shutil.copy()` copiará un solo archivo, `shutil.copytree()` copiará una carpeta completa y cada carpeta y archivo que contenga:
 
@@ -520,17 +502,16 @@ shutil.move('/tmp/bacon.txt', '/tmp/eggs')
 - Llamar a `Path.rmdir()` eliminará la carpeta en la ruta. Esta carpeta debe estar vacía de cualquier archivo o carpeta.
 - Llamar a `shutil.rmtree(path)` eliminará la carpeta en la ruta, y todos los archivos y carpetas que contenga también se eliminarán.
 
-<BaseQuiz id="cheatsheet-file-directory-path-5" correct="B">
-<template #question>
+:::quiz cheatsheet-file-directory-path-5
 ¿Qué método puede eliminar un directorio no vacío y todo su contenido?
-</template>
 
-<BaseQuizOption value="A">A. <code>Path.rmdir()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>shutil.rmtree()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>Path.unlink()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>os.remove()</code></BaseQuizOption>
-<BaseQuizAnswer>La función <code>shutil.rmtree()</code> puede eliminar un directorio y todo su contenido recursivamente. <code>Path.rmdir()</code> solo funciona en directorios vacíos.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `Path.rmdir()`
+- [x] `shutil.rmtree()`
+- [ ] `Path.unlink()`
+- [ ] `os.remove()`
+
+La función `shutil.rmtree()` puede eliminar un directorio y todo su contenido recursivamente. `Path.rmdir()` solo funciona en directorios vacíos.
+:::
 
 ## Recorrer un Árbol de Directorios
 
@@ -556,6 +537,6 @@ for i in p.rglob('*'):
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Lectura y Escritura de Archivos</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Lectura y Escritura de Archivos](/cheatsheet/reading-and-writing-files)
+- [10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)

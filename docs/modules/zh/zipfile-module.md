@@ -3,18 +3,11 @@ title: 'Python Zipfile 模块 - Python 速查表'
 description: '此模块提供创建、读取、写入、追加和列出 ZIP 文件所需的工具。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Zipfile 模块
-</base-title>
+# Python Zipfile 模块
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/zipfile.html">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   此模块提供了创建、读取、写入、追加和列出 ZIP 文件的工具。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/zipfile.html)**
+>
+> 此模块提供了创建、读取、写入、追加和列出 ZIP 文件的工具。
 
 ## 读取 ZIP 文件
 
@@ -131,10 +124,10 @@ Uncompressed: 76 bytes
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/reading-and-writing-files">备忘单：读取和写入文件</router-link>
-- <router-link to="/cheatsheet/file-directory-path">备忘单：文件和目录路径</router-link>
-- <router-link to="/cheatsheet/context-manager">备忘单：上下文管理器</router-link>
-- <router-link to="/modules/os-module">模块：os</router-link>
-- <router-link to="/modules/pathlib-module">模块：pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
+- [备忘单：读取和写入文件](/cheatsheet/reading-and-writing-files)
+- [备忘单：文件和目录路径](/cheatsheet/file-directory-path)
+- [备忘单：上下文管理器](/cheatsheet/context-manager)
+- [模块：os](/modules/os-module)
+- [模块：pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [bytes()](/builtin/bytes)

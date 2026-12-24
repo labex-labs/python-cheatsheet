@@ -1,14 +1,10 @@
 ---
 title: Python Main function - Python Cheat Sheet
-description: is the name of the scope in which top-level code executes. A module's name is set equal to main when read from standard input, a script, or from an interactive prompt.
+description: "See when Python sets __name__ to \"__main__\" and how to run code as a script without executing it when another module imports the file."
 labUrl: https://labex.io/labs/python-python-main-function-633661?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Main top-level script environment
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Main top-level script environment
 
 ## What is it
 
@@ -37,17 +33,16 @@ if __name__ == "__main__":  # Only runs when file is executed, not when imported
     add(3, 5)
 ```
 
-<BaseQuiz id="cheatsheet-main-1" correct="B">
-<template #question>
-What is the value of <code>__name__</code> when a Python file is run directly as a script?
-</template>
+:::quiz cheatsheet-main-1
+What is the value of `__name__` when a Python file is run directly as a script?
 
-<BaseQuizOption value="A">A. The filename</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>"**main**"</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>True</code></BaseQuizOption>
-<BaseQuizAnswer>When a Python file is run directly as a script, <code>**name**</code> is set to <code>"**main**"</code>. When the file is imported as a module, <code>**name**</code> is set to the module's name.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] The filename
+- [x] `"__main__"`
+- [ ] `None`
+- [ ] `True`
+
+When a Python file is run directly as a script, `__name__` is set to `"__main__"`. When the file is imported as a module, `__name__` is set to the module's name.
+:::
 
 ## Advantages
 
@@ -56,21 +51,20 @@ What is the value of <code>__name__</code> when a Python file is run directly as
 3. Python files can act as either reusable modules, or as standalone programs.
 4. `if __name__ == "__main__":` is used to execute some code only if the file is run directly, and is not being imported.
 
-<BaseQuiz id="cheatsheet-main-2" correct="A">
-<template #question>
-What is the main purpose of using <code>if __name__ == "__main__":</code>?
-</template>
+:::quiz cheatsheet-main-2
+What is the main purpose of using `if __name__ == "__main__":`?
 
-<BaseQuizOption value="A" correct>A. To execute code only when the file is run directly, not when imported</BaseQuizOption>
-<BaseQuizOption value="B">B. To prevent the file from being imported</BaseQuizOption>
-<BaseQuizOption value="C">C. To make the file execute faster</BaseQuizOption>
-<BaseQuizOption value="D">D. To hide code from other modules</BaseQuizOption>
-<BaseQuizAnswer>The <code>if **name** == "**main**":</code> idiom allows a Python file to act as both a reusable module and a standalone program. Code inside this block only runs when the file is executed directly, not when it's imported.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] To execute code only when the file is run directly, not when imported
+- [ ] To prevent the file from being imported
+- [ ] To make the file execute faster
+- [ ] To hide code from other modules
+
+The `if __name__ == "__main__":` idiom allows a Python file to act as both a reusable module and a standalone program. Code inside this block only runs when the file is executed directly, not when it's imported.
+:::
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/functions">Functions</router-link>
-- <router-link to="/cheatsheet/packaging">Packaging</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Python projects with Poetry and VSCode. Part 1</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [Functions](/cheatsheet/functions)
+- [Packaging](/cheatsheet/packaging)
+- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [import()](/builtin/import)

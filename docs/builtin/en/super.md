@@ -3,18 +3,11 @@ title: Python super() built-in function - Python Cheat Sheet
 description: Return a proxy object that delegates method calls to a parent or sibling class of type. This is useful for accessing inherited methods that have been overridden in a class.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python super() built-in function
-</base-title>
+# Python super() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#super">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Return a proxy object that delegates method calls to a parent or sibling class of type. This is useful for accessing inherited methods that have been overridden in a class.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#super)**
+>
+> Return a proxy object that delegates method calls to a parent or sibling class of type. This is useful for accessing inherited methods that have been overridden in a class.
 
 ## Introduction
 
@@ -44,12 +37,12 @@ Hello from Child
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP Basics</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: Decorators</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Functions</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
+- [Cheat Sheet: OOP Basics](/cheatsheet/oop-basics)
+- [Cheat Sheet: Decorators](/cheatsheet/decorators)
+- [Cheat Sheet: Functions](/cheatsheet/functions)
+- [object()](/builtin/object)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)

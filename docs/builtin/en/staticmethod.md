@@ -3,18 +3,11 @@ title: Python staticmethod() built-in function - Python Cheat Sheet
 description: Transform a method into a static method.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python staticmethod() built-in function
-</base-title>
+# Python staticmethod() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#staticmethod">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Transform a method into a static method.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#staticmethod)**
+>
+> Transform a method into a static method.
 
 ## Introduction
 
@@ -51,8 +44,8 @@ A static method does not have access to the class (`cls`) or the instance (`self
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP Basics</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: Decorators</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Functions</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
+- [Cheat Sheet: OOP Basics](/cheatsheet/oop-basics)
+- [Cheat Sheet: Decorators](/cheatsheet/decorators)
+- [Cheat Sheet: Functions](/cheatsheet/functions)
+- [classmethod()](/builtin/classmethod)
+- [property()](/builtin/property)

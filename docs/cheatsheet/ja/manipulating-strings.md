@@ -4,11 +4,7 @@ description: "エスケープ文字は、バックスラッシュ（\\）の後�
 labUrl: 'https://labex.io/ja/labs/python-python-string-manipulation-633668?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-文字列の操作
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# 文字列の操作
 
 ## エスケープ文字
 
@@ -50,19 +46,18 @@ print(r"Hello there!\nHow are you?\nI\'m doing fine.")  # \n がリテラルと�
 Hello there!\nHow are you?\nI\'m doing fine.
 ```
 
-Raw 文字列は、主に <router-link to="/cheatsheet/regular-expressions">正規表現</router-link> の定義に使用されます。
+Raw 文字列は、主に [正規表現](/cheatsheet/regular-expressions) の定義に使用されます。
 
-<BaseQuiz id="cheatsheet-manipulating-strings-1" correct="B">
-<template #question>
-Python で<code>r</code>をプレフィックスとする Raw 文字列は何をしますか？
-</template>
+:::quiz cheatsheet-manipulating-strings-1
+Python で`r`をプレフィックスとする Raw 文字列は何をしますか？
 
-<BaseQuizOption value="A">A. すべての文字を大文字に変換する</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. バックスラッシュをリテラル文字として扱い、エスケープシーケンスを無視する</BaseQuizOption>
-<BaseQuizOption value="C">C. すべての空白を削除する</BaseQuizOption>
-<BaseQuizOption value="D">D. 文字列を反転させる</BaseQuizOption>
-<BaseQuizAnswer>Raw 文字列（<code>r</code>をプレフィックスとする）は、バックスラッシュをリテラル文字として扱うため、<code>\n</code>のようなエスケープシーケンスは解釈されません。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] すべての文字を大文字に変換する
+- [x] バックスラッシュをリテラル文字として扱い、エスケープシーケンスを無視する
+- [ ] すべての空白を削除する
+- [ ] 文字列を反転させる
+
+Raw 文字列（`r`をプレフィックスとする）は、バックスラッシュをリテラル文字として扱うため、`\n`のようなエスケープシーケンスは解釈されません。
+:::
 
 ## 複数行文字列
 
@@ -175,17 +170,16 @@ spam[::-1]
 '!dlrow olleH'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-2" correct="C">
-<template #question>
-<code>spam[::-1]</code>は文字列に対して何を行いますか？
-</template>
+:::quiz cheatsheet-manipulating-strings-2
+`spam[::-1]`は文字列に対して何を行いますか？
 
-<BaseQuizOption value="A">A. 最初の文字を返します</BaseQuizOption>
-<BaseQuizOption value="B">B. 最後の文字を返します</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 文字列を反転させます</BaseQuizOption>
-<BaseQuizOption value="D">D. すべての文字を削除します</BaseQuizOption>
-<BaseQuizAnswer>スライス <code>[::-1]</code> は、すべての文字を逆方向にステップすることで文字列を反転させます。ステップ値 <code>-1</code> は「逆行する」ことを意味します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 最初の文字を返します
+- [ ] 最後の文字を返します
+- [x] 文字列を反転させます
+- [ ] すべての文字を削除します
+
+スライス `[::-1]` は、すべての文字を逆方向にステップすることで文字列を反転させます。ステップ値 `-1` は「逆行する」ことを意味します。
+:::
 
 ```python
 fizz = spam[0:5]
@@ -380,23 +374,22 @@ True
 True
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-3" correct="A">
-<template #question>
-<code>startswith()</code>は何を返しますか？
-</template>
+:::quiz cheatsheet-manipulating-strings-3
+`startswith()`は何を返しますか？
 
-<BaseQuizOption value="A" correct>A. 文字列が指定された部分文字列で始まる場合は<code>True</code>、そうでない場合は<code>False</code></BaseQuizOption>
-<BaseQuizOption value="B">B. 一致する部分文字列</BaseQuizOption>
-<BaseQuizOption value="C">C. 部分文字列が始まるインデックス</BaseQuizOption>
-<BaseQuizOption value="D">D. プレフィックスのない新しい文字列</BaseQuizOption>
-<BaseQuizAnswer><code>startswith()</code>メソッドはブール値を返します：文字列が指定された部分文字列で始まる場合は<code>True</code>、そうでない場合は<code>False</code>です。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 文字列が指定された部分文字列で始まる場合は`True`、そうでない場合は`False`
+- [ ] 一致する部分文字列
+- [ ] 部分文字列が始まるインデックス
+- [ ] プレフィックスのない新しい文字列
+
+`startswith()`メソッドはブール値を返します：文字列が指定された部分文字列で始まる場合は`True`、そうでない場合は`False`です。
+:::
 
 ## join() および split()
 
 ### join()
 
-`join()` メソッドは、<router-link to="/cheatsheet/lists-and-tuples">リスト</router-link>、<router-link to="/cheatsheet/dictionaries">辞書</router-link>、<router-link to="/cheatsheet/lists-and-tuples#the-tuple-data-type">タプル</router-link>、または <router-link to="/cheatsheet/sets">セット</router-link> などのイテラブル内のすべての要素を取得し、それらを文字列に結合します。区切り文字を指定することもできます。
+`join()` メソッドは、[リスト](/cheatsheet/lists-and-tuples)、[辞書](/cheatsheet/dictionaries)、[タプル](/cheatsheet/lists-and-tuples#tuple)、または [セット](/cheatsheet/sets) などのイテラブル内のすべての要素を取得し、それらを文字列に結合します。区切り文字を指定することもできます。
 
 ```python
 ''.join(['My', 'name', 'is', 'Simon'])
@@ -474,17 +467,16 @@ True
 ['', 'My', '', 'name', 'is', '', 'Simon']
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-4" correct="B">
-<template #question>
-文字列に対して<code>split()</code>を呼び出すと、何が返されますか？
-</template>
+:::quiz cheatsheet-manipulating-strings-4
+文字列に対して`split()`を呼び出すと、何が返されますか？
 
-<BaseQuizOption value="A">A. 文字列</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 文字列のリスト</BaseQuizOption>
-<BaseQuizOption value="C">C. 文字列のタプル</BaseQuizOption>
-<BaseQuizOption value="D">D. 辞書</BaseQuizOption>
-<BaseQuizAnswer><code>split()</code>メソッドは、文字列を部分文字列のリストに分割します。デフォルトでは空白文字で分割しますが、別の区切り文字を指定できます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 文字列
+- [x] 文字列のリスト
+- [ ] 文字列のタプル
+- [ ] 辞書
+
+`split()`メソッドは、文字列を部分文字列のリストに分割します。デフォルトでは空白文字で分割しますが、別の区切り文字を指定できます。
+:::
 
 ## rjust(), ljust() および center() によるテキストの配置調整
 
@@ -659,24 +651,23 @@ sentence.replace("apples", "oranges")
 'I like oranges, Apples are my favorite fruit'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-5" correct="C">
-<template #question>
-<code>replace()</code>メソッドは何を返しますか？
-</template>
+:::quiz cheatsheet-manipulating-strings-5
+`replace()`メソッドは何を返しますか？
 
-<BaseQuizOption value="A">A. 元の文字列を変更する</BaseQuizOption>
-<BaseQuizOption value="B">B. <code>None</code>を返す</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 置換が行われた新しい文字列を返す</BaseQuizOption>
-<BaseQuizOption value="D">D. 置換された文字列のリストを返す</BaseQuizOption>
-<BaseQuizAnswer><code>replace()</code>メソッドは、古い部分文字列のすべての出現が新しい部分文字列に置き換えられた新しい文字列を返します。元の文字列は変更されません。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 元の文字列を変更する
+- [ ] `None`を返す
+- [x] 置換が行われた新しい文字列を返す
+- [ ] 置換された文字列のリストを返す
+
+`replace()`メソッドは、古い部分文字列のすべての出現が新しい部分文字列に置き換えられた新しい文字列を返します。元の文字列は変更されません。
+:::
 
 ## 関連リンク
 
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/cheatsheet/string-formatting">文字列のフォーマット</router-link>
-- <router-link to="/cheatsheet/regular-expressions">正規表現</router-link>
+- [format()](/builtin/format)
+- [len()](/builtin/len)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [input()](/builtin/input)
+- [文字列のフォーマット](/cheatsheet/string-formatting)
+- [正規表現](/cheatsheet/regular-expressions)

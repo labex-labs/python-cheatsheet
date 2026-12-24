@@ -3,18 +3,11 @@ title: 'Python bytes() 내장 함수 - Python 치트 시트'
 description: "0 에서 255 사이의 정수로 구성된 변경 불가능한 시퀀스인 새 'bytes' 객체를 반환합니다. bytes 는 bytearray 의 변경 불가능한 버전으로, 동일한 비변경 메서드와 동일한 인덱싱 및 슬라이싱 동작을 가집니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python bytes() 내장 함수
-</base-title>
+# Python bytes() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#bytes">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    범위 내의 정수 시퀀스인 새 "bytes" 객체를 반환합니다 [...]. bytes 는 bytearray 의 변경 불가능한 버전입니다. 동일한 비변경 메서드와 동일한 인덱싱 및 슬라이싱 동작을 가집니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#bytes)에서 발췌**
+>
+> 범위 내의 정수 시퀀스인 새 "bytes" 객체를 반환합니다 [...]. bytes 는 bytearray 의 변경 불가능한 버전입니다. 동일한 비변경 메서드와 동일한 인덱싱 및 슬라이싱 동작을 가집니다.
 
 ## 소개
 
@@ -45,7 +38,7 @@ b'Hello, World!'
 
 ## 관련 링크
 
-- <router-link :to="'/builtin/bytearray'">bytearray()</router-link>
-- <router-link :to="'/builtin/memoryview'">memoryview()</router-link>
-- <router-link :to="'/cheatsheet/reading-and-writing-files'">파일 읽기 및 쓰기</router-link>
-- <router-link :to="'/blog/python-data-types'">Python 데이터 타입</router-link>
+- [bytearray()](/builtin/bytearray)
+- [memoryview()](/builtin/memoryview)
+- [파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
+- [Python 데이터 타입](/blog/python-data-types)

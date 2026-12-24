@@ -3,9 +3,7 @@ title: 'Python JSON 模块 - Python 速查表'
 description: 'Python 内置 json 模块，可用于处理 JSON (JavaScript 对象表示法) 数据。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python JSON 模块
-</base-title>
+# Python JSON 模块
 
 JSON 代表 JavaScript Object Notation，是一种用于存储和传输数据的轻量级格式。当数据从服务器发送到网页时，通常使用 JSON。
 
@@ -142,10 +140,10 @@ with open("filename.json", "w") as f:
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/json-yaml">备忘单：JSON 和 YAML</router-link>
-- <router-link to="/cheatsheet/dictionaries">备忘单：字典</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">备忘单：读取和写入文件</router-link>
-- <router-link to="/blog/python-data-types">博客：Python 数据类型</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [备忘单：JSON 和 YAML](/cheatsheet/json-yaml)
+- [备忘单：字典](/cheatsheet/dictionaries)
+- [备忘单：读取和写入文件](/cheatsheet/reading-and-writing-files)
+- [博客：Python 数据类型](/blog/python-data-types)
+- [dict()](/builtin/dict)
+- [str()](/builtin/str)
+- [open()](/builtin/open)

@@ -3,18 +3,11 @@ title: 'Встроенная функция Python type() - Шпаргалка �
 description: 'С одним аргументом возвращает тип объекта. Возвращаемое значение — объект типа, как правило, тот же, что возвращается методом object.__class__.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python type()
-</base-title>
+# Встроенная функция Python type()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#type">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    С одним аргументом возвращает тип объекта. Возвращаемое значение является объектом типа и, как правило, тем же объектом, что возвращается при вызове object.__class__.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#type)**
+>
+> С одним аргументом возвращает тип объекта. Возвращаемое значение является объектом типа и, как правило, тем же объектом, что возвращается при вызове object.__class__.
 
 ## Введение
 
@@ -44,13 +37,13 @@ type({'a': 1, 'b': 2})
 
 ## Связанные ссылки
 
-- <router-link to="/blog/python-data-types/">Типы данных Python</router-link>
-- <router-link to="/builtin/isinstance/">isinstance()</router-link>
-- <router-link to="/builtin/issubclass/">issubclass()</router-link>
-- <router-link to="/builtin/str/">str()</router-link>
-- <router-link to="/builtin/int/">int()</router-link>
-- <router-link to="/builtin/float/">float()</router-link>
-- <router-link to="/builtin/list/">list()</router-link>
-- <router-link to="/builtin/tuple/">tuple()</router-link>
-- <router-link to="/builtin/dict/">dict()</router-link>
-- <router-link to="/builtin/set/">set()</router-link>
+- [Типы данных Python](/blog/python-data-types/)
+- [isinstance()](/builtin/isinstance/)
+- [issubclass()](/builtin/issubclass/)
+- [str()](/builtin/str/)
+- [int()](/builtin/int/)
+- [float()](/builtin/float/)
+- [list()](/builtin/list/)
+- [tuple()](/builtin/tuple/)
+- [dict()](/builtin/dict/)
+- [set()](/builtin/set/)

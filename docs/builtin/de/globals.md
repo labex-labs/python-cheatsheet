@@ -3,18 +3,11 @@ title: 'Python globals()-Funktion – Python Spickzettel'
 description: 'Gibt das Wörterbuch zurück, das den aktuellen Modul-Namespace implementiert. Für Code innerhalb von Funktionen wird dies bei der Definition der Funktion festgelegt und bleibt unabhängig davon, wo die Funktion aufgerufen wird, unverändert.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python eingebaute Funktion globals()
-</base-title>
+# Python eingebaute Funktion globals()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#globals">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt das Wörterbuch zurück, das den aktuellen Modul-Namensraum implementiert. Für Code innerhalb von Funktionen wird dies beim Definieren der Funktion festgelegt und bleibt unabhängig davon, wo die Funktion aufgerufen wird, gleich.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#globals)**
+>
+> Gibt das Wörterbuch zurück, das den aktuellen Modul-Namensraum implementiert. Für Code innerhalb von Funktionen wird dies beim Definieren der Funktion festgelegt und bleibt unabhängig davon, wo die Funktion aufgerufen wird, gleich.
 
 ## Einführung
 
@@ -61,8 +54,8 @@ This was created dynamically
 
 ## Relevante Links
 
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/eval'">`eval()`</router-link>
-- <router-link :to="'/cheatsheet/functions'">Functions</router-link>
+- [`locals()`](/builtin/locals)
+- [`dir()`](/builtin/dir)
+- [`exec()`](/builtin/exec)
+- [`eval()`](/builtin/eval)
+- [Functions](/cheatsheet/functions)

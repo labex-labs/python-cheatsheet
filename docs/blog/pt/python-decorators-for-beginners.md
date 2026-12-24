@@ -5,23 +5,11 @@ date: 'Aug 16, 2025'
 updated: 'Aug 16, 2025'
 tags: 'python, intermediate, decorators'
 socialImage: '/blog/python-decorators.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Decoradores Python - Padrões Simples para Elevar Seu Código - Guia Rápido Python"
-    description: "Se você sabe escrever uma função, sabe escrever um decorador. Aprenda a adicionar recursos como temporizadores e registradores ao seu código com estes padrões fáceis e amigáveis para iniciantes."
-    date: "Aug 16, 2025"
-    updated: "Aug 16, 2025"
-    tags: "python, intermediate, decorators"
-    socialImage: "/blog/python-decorators.jpg"
-</route>
+# Decoradores Python - Padrões Simples para Elevar Seu Código
 
-<blog-title-header :frontmatter="frontmatter" title="Decoradores Python - Padrões Simples para Elevar Seu Código - Guia Rápido Python" />
-
-Você conhece aquela sensação quando vê `@algo` acima de uma função e se pergunta que mágica negra está acontecendo? Eu também já passei por isso. Decoradores podem parecer intimidantes, mas na verdade são um dos recursos mais elegantes do Python assim que você entende o básico — veja <router-link to="/cheatsheet/decorators">Decorators (cheatsheet)</router-link> para uma referência compacta.
+Você conhece aquela sensação quando vê `@algo` acima de uma função e se pergunta que mágica negra está acontecendo? Eu também já passei por isso. Decoradores podem parecer intimidantes, mas na verdade são um dos recursos mais elegantes do Python assim que você entende o básico — veja [Decorators (cheatsheet)](/cheatsheet/decorators) para uma referência compacta.
 
 Pense em decoradores como embrulho de presente para suas funções. A função interna permanece a mesma, mas o decorador adiciona um belo laço por cima — funcionalidade extra sem alterar o código original.
 
@@ -77,13 +65,13 @@ result = slow_function()
 print(result)  # Done!
 ```
 
-Veja o <router-link to="/cheatsheet/decorators">Decorators (cheatsheet)</router-link> para modelos de decoradores adicionais e padrões comuns.
+Veja o [Decorators (cheatsheet)](/cheatsheet/decorators) para modelos de decoradores adicionais e padrões comuns.
 
-Note como usamos `*args` e `**kwargs` (veja <router-link to="/cheatsheet/args-and-kwargs">Args & kwargs</router-link>)? Isso faz com que nosso decorador funcione com qualquer função, independentemente de quantos argumentos ela aceite.
+Note como usamos `*args` e `**kwargs` (veja [Args & kwargs](/cheatsheet/args-and-kwargs))? Isso faz com que nosso decorador funcione com qualquer função, independentemente de quantos argumentos ela aceite.
 
 ## Depure Seu Código: Decorador Logger
 
-Quando você está tentando descobrir o que está dando errado, este decorador é incrivelmente útil — confira também o <router-link to="/cheatsheet/debugging">Debugging (cheatsheet)</router-link> para dicas e técnicas complementares:
+Quando você está tentando descobrir o que está dando errado, este decorador é incrivelmente útil — confira também o [Debugging (cheatsheet)](/cheatsheet/debugging) para dicas e técnicas complementares:
 
 ```python
 def debug(func):
@@ -309,7 +297,7 @@ except TypeError as e:
 
 ## Dicas para Usar Decoradores
 
-**Sempre use `@functools.wraps`** — Isso preserva o nome e a documentação da função original, facilitando a depuração (veja <router-link to="/cheatsheet/decorators">Decorators cheatsheet</router-link> para exemplos).
+**Sempre use `@functools.wraps`** — Isso preserva o nome e a documentação da função original, facilitando a depuração (veja [Decorators cheatsheet](/cheatsheet/decorators) para exemplos).
 
 **Mantenha-os simples** — Se o seu decorador estiver ficando complexo, considere se ele deveria ser uma classe ou uma função separada.
 
@@ -339,12 +327,12 @@ Quer praticar? Tente adicionar o decorador `@timer` a algumas de suas funções 
 
 Adicione links de documentação interna relevantes abaixo para leitura adicional:
 
-- <router-link to="/cheatsheet/decorators">Decorators (cheatsheet)</router-link>
-- <router-link to="/cheatsheet/functions">Functions (cheatsheet)</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args & kwargs (cheatsheet)</router-link>
-- <router-link to="/cheatsheet/debugging">Debugging (cheatsheet)</router-link>
-- <router-link to="/cheatsheet/oop-basics">OOP basics (cheatsheet)</router-link>
-- <router-link to="/builtin/callable">callable() (builtin)</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod (builtin)</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python: Easy args & kwargs (blog)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python comprehensions (blog)</router-link>
+- [Decorators (cheatsheet)](/cheatsheet/decorators)
+- [Functions (cheatsheet)](/cheatsheet/functions)
+- [Args & kwargs (cheatsheet)](/cheatsheet/args-and-kwargs)
+- [Debugging (cheatsheet)](/cheatsheet/debugging)
+- [OOP basics (cheatsheet)](/cheatsheet/oop-basics)
+- [callable() (builtin)](/builtin/callable)
+- [staticmethod (builtin)](/builtin/staticmethod)
+- [Python: Easy args & kwargs (blog)](/blog/python-easy-args-kwargs)
+- [Python comprehensions (blog)](/blog/python-comprehensions-step-by-step)

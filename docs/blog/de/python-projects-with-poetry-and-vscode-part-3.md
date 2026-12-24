@@ -5,23 +5,11 @@ date: 'May 21, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-3.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Python-Projekte mit Poetry und VSCode Teil 3 - Python Spickzettel"
-    description: "Im dritten Teil schreiben wir eine Beispielbibliothek, erstellen unser Projekt mit *Poetry* und veröffentlichen es auf PyPI."
-    date: "May 21, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-3.jpg"
-</route>
+# Python-Projekte mit Poetry und VSCode Teil 3
 
-<blog-title-header :frontmatter="frontmatter" title="Python-Projekte mit Poetry und VSCode Teil 3 - Python Spickzettel" />
-
-Im <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">ersten Artikel</router-link> haben wir ein neues Projekt gestartet, eine virtuelle Umgebung erstellt und Abhängigkeiten verwaltet. Im <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">zweiten Teil</router-link> haben wir unsere virtuelle Umgebung zu [VSCode](https://code.visualstudio.com/) hinzugefügt und unsere Entwicklungsabhängigkeiten integriert.
+Im [ersten Artikel](/blog/python-projects-with-poetry-and-vscode-part-1) haben wir ein neues Projekt gestartet, eine virtuelle Umgebung erstellt und Abhängigkeiten verwaltet. Im [zweiten Teil](/blog/python-projects-with-poetry-and-vscode-part-2) haben wir unsere virtuelle Umgebung zu [VSCode](https://code.visualstudio.com/) hinzugefügt und unsere Entwicklungsabhängigkeiten integriert.
 
 Und schließlich werden wir in diesem dritten und letzten Teil:
 
@@ -173,7 +161,7 @@ Sie können nun `poetry install` in Ihrem Terminal ausführen, um Ihr Paket loka
 Execution Time: 705 ms.
 ```
 
-[Führen Sie die Tests aus](https://labex.io/pythoncheatsheet/de/blog/python-projects-with-poetry-and-vscode-part-2#Pytest) und wenn alles in Ordnung ist, fahren Sie fort.
+[Führen Sie die Tests aus](/blog/python-projects-with-poetry-and-vscode-part-2#pytest) und wenn alles in Ordnung ist, fahren Sie fort.
 
 ## Bauen und Veröffentlichen
 

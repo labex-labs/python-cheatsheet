@@ -4,11 +4,7 @@ description: '데이터 클래스는 데이터를 저장하는 데 적합한 Pyt
 labUrl: 'https://labex.io/ko/labs/python-python-dataclasses-633652?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Dataclasses
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python Dataclasses
 
 `Dataclasses`는 파이썬 클래스이지만 데이터 객체를 저장하는 데 적합합니다.
 이 모듈은 사용자 정의 클래스에 `__init__()` 및 `__repr__()`와 같은 자동으로 생성되는 특수 메서드를 추가하기 위한 데코레이터와 함수를 제공합니다.
@@ -88,17 +84,16 @@ obj.price
 0.0
 ```
 
-<BaseQuiz id="cheatsheet-dataclasses-1" correct="B">
-<template #question>
+:::quiz cheatsheet-dataclasses-1
 데이터 클래스에서 기본값이 있는 필드는 어디에 배치되어야 합니까?
-</template>
 
-<BaseQuizOption value="A">A. 기본값이 없는 필드 앞에</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 기본값이 없는 필드 뒤에</BaseQuizOption>
-<BaseQuizOption value="C">C. 상관없다</BaseQuizOption>
-<BaseQuizOption value="D">D. 별도의 섹션에</BaseQuizOption>
-<BaseQuizAnswer>데이터 클래스에서는 기본값이 있는 필드가 기본값이 없는 필드 뒤에 와야 합니다. 이는 Python 이 생성된 <code>**init**</code> 메서드에 대해 필수 매개변수와 선택적 매개변수의 순서를 알아야 하기 때문입니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 기본값이 없는 필드 앞에
+- [x] 기본값이 없는 필드 뒤에
+- [ ] 상관없다
+- [ ] 별도의 섹션에
+
+데이터 클래스에서는 기본값이 있는 필드가 기본값이 없는 필드 뒤에 와야 합니다. 이는 Python 이 생성된 `__init__` 메서드에 대해 필수 매개변수와 선택적 매개변수의 순서를 알아야 하기 때문입니다.
+:::
 
 ## 타입 힌트 (Type hints)
 
@@ -116,9 +111,9 @@ class WithoutExplicitTypes:
 
 ## 관련 링크 (Relevant links)
 
-- <router-link to="/cheatsheet/oop-basics">OOP Basics</router-link>
-- <router-link to="/cheatsheet/decorators">Decorators</router-link>
-- <router-link to="/blog/python-data-types">Python Data Types Blog Post</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/type">type()</router-link>
+- [OOP Basics](/cheatsheet/oop-basics)
+- [Decorators](/cheatsheet/decorators)
+- [Python Data Types Blog Post](/blog/python-data-types)
+- [object()](/builtin/object)
+- [repr()](/builtin/repr)
+- [type()](/builtin/type)

@@ -4,31 +4,17 @@ description: 'Si vous utilisez Python 3.6+, les f-strings sont la méthode recom
 labUrl: 'https://labex.io/fr/labs/python-python-string-formatting-633667?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Formatage de Chaînes Python
-</base-title>
+# Formatage de Chaînes Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Extrait de la <a href="https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Les opérations de formatage décrites ici (<b>opérateur %</b>) présentent diverses particularités qui entraînent un certain nombre d'erreurs courantes [...]. L'utilisation des littéraux de chaîne formatés <a href="#formatted-string-literals-or-f-strings">plus récents</a> [...] aide à éviter ces erreurs. Ces alternatives offrent également des approches plus puissantes, flexibles et extensibles pour le formatage de texte.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Extrait de la [documentation Python 3](https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting)**
+>
+> Les opérations de formatage décrites ici (**opérateur %**) présentent diverses particularités qui entraînent un certain nombre d'erreurs courantes [...]. L'utilisation des littéraux de chaîne formatés [plus récents](#litteraux-de-chaine-formates-ou-f-strings) [...] aide à éviter ces erreurs. Ces alternatives offrent également des approches plus puissantes, flexibles et extensibles pour le formatage de texte.
 
 ## opérateur %
 
-<base-warning>
-  <base-warning-title>
-    Privilégier les littéraux de chaîne
-  </base-warning-title>
-  <base-warning-content>
-    Pour le nouveau code, il est fortement recommandé d'utiliser <a href="#strformat">str.format</a>, ou les <a href="#formatted-string-literals-or-f-strings">littéraux de chaîne formatés</a> (Python 3.6+) plutôt que l'opérateur <code>%</code>.
-  </base-warning-content>
-</base-warning>
+> **Privilégier les littéraux de chaîne**
+>
+> Pour le nouveau code, il est fortement recommandé d'utiliser [str.format](#strformat), ou les [littéraux de chaîne formatés](#litteraux-de-chaine-formates-ou-f-strings) (Python 3.6+) plutôt que l'opérateur `%`.
 
 ```python
 # opérateur % : formatage de chaîne de style ancien (non recommandé pour le nouveau code)
@@ -79,14 +65,9 @@ age = 20
 
 Si vous utilisez Python 3.6+, les `f-Strings` de chaîne sont la méthode recommandée pour formater les chaînes.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Extrait de la <a href="https://docs.python.org/3/reference/lexical_analysis.html#f-strings">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Un littéral de chaîne formaté ou f-string est un littéral de chaîne préfixé par <code>f</code> ou <code>F</code>. Ces chaînes peuvent contenir des champs de remplacement, qui sont des expressions délimitées par des accolades {}. Alors que les autres littéraux de chaîne ont toujours une valeur constante, les chaînes formatées sont de véritables expressions évaluées à l'exécution.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Extrait de la [documentation Python 3](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)**
+>
+> Un littéral de chaîne formaté ou f-string est un littéral de chaîne préfixé par `f` ou `F`. Ces chaînes peuvent contenir des champs de remplacement, qui sont des expressions délimitées par des accolades {}. Alors que les autres littéraux de chaîne ont toujours une valeur constante, les chaînes formatées sont de véritables expressions évaluées à l'exécution.
 
 ```python
 # f-string : méthode recommandée pour formater les chaînes (Python 3.6+)
@@ -98,17 +79,16 @@ f'Hello {name}!'  # Le préfixe f permet les expressions dans {}
 'Hello Elizabeth!'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-1" correct="B">
-<template #question>
+:::quiz cheatsheet-string-formatting-1
 Quel préfixe est utilisé pour les f-strings en Python ?
-</template>
 
-<BaseQuizOption value="A">A. <code>fmt</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>f</code> ou <code>F</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>format</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>str</code></BaseQuizOption>
-<BaseQuizAnswer>Les f-strings sont préfixées par <code>f</code> ou <code>F</code> avant la guillemet d'ouverture. Elles vous permettent d'intégrer des expressions entre accolades <code>{}</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `fmt`
+- [x] `f` ou `F`
+- [ ] `format`
+- [ ] `str`
+
+Les f-strings sont préfixées par `f` ou `F` avant la guillemet d'ouverture. Elles vous permettent d'intégrer des expressions entre accolades `{}`.
+:::
 
 Il est même possible d'effectuer des calculs en ligne avec :
 
@@ -204,17 +184,16 @@ f"{a:.2f}"
 '3.14'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-2" correct="C">
-<template #question>
-Que fait <code>f"{a:.2f}"</code> ?
-</template>
+:::quiz cheatsheet-string-formatting-2
+Que fait `f"{a:.2f}"` ?
 
-<BaseQuizOption value="A">A. Arrondit le nombre à l'entier le plus proche</BaseQuizOption>
-<BaseQuizOption value="B">B. Formate en pourcentage</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Formate le nombre en flottant avec 2 décimales</BaseQuizOption>
-<BaseQuizOption value="D">D. Convertit en notation scientifique</BaseQuizOption>
-<BaseQuizAnswer>Le spécificateur de format <code>:.2f</code> formate un nombre en flottant avec exactement 2 décimales. Le <code>.2</code> spécifie la précision, et <code>f</code> signifie format flottant.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Arrondit le nombre à l'entier le plus proche
+- [ ] Formate en pourcentage
+- [x] Formate le nombre en flottant avec 2 décimales
+- [ ] Convertit en notation scientifique
+
+Le spécificateur de format `:.2f` formate un nombre en flottant avec exactement 2 décimales. Le `.2` spécifie la précision, et `f` signifie format flottant.
+:::
 
 Affichage en Pourcentage
 
@@ -262,10 +241,10 @@ t.substitute(name=name)
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/manipulating-strings">Manipulation des Chaînes</router-link>
-- <router-link to="/blog/python-data-types">Article de Blog sur les Types de Données Python</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
+- [Manipulation des Chaînes](/cheatsheet/manipulating-strings)
+- [Article de Blog sur les Types de Données Python](/blog/python-data-types)
+- [format()](/builtin/format)
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [ascii()](/builtin/ascii)

@@ -3,22 +3,16 @@ title: 'Python OS Modul - Python Spickzettel'
 description: 'Dieses Modul bietet eine portable Möglichkeit zur Nutzung betriebssystemabhängiger Funktionen.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python OS Modul
-</base-title>
+# Python OS Modul
 
 Dieses Modul bietet eine portable Möglichkeit, betriebssystemabhängige Funktionalität zu nutzen.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib vs OS Modul
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Das <router-link to="/modules/pathlib-module">pathlib</router-link>-Modul bietet weitaus mehr Funktionalität als die hier aufgeführten, wie z.B. das Abrufen des Dateinamens, das Abrufen der Dateiendung, das Lesen/Schreiben einer Datei ohne manuelles Öffnen usw. Sehen Sie sich die <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">offizielle Dokumentation</a> an, wenn Sie mehr erfahren möchten.
-    <br>
-    Für einen tiefergehenden Blick auf beide, siehe die Seite <router-link to="/cheatsheet/file-directory-path">Datei- und Verzeichnispfade</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib vs OS Modul**
+>
+> Das [pathlib](/modules/pathlib-module)-Modul bietet weitaus mehr Funktionalität als die hier aufgeführten, wie z.B. das Abrufen des Dateinamens, das Abrufen der Dateiendung, das Lesen/Schreiben einer Datei ohne manuelles Öffnen usw. Sehen Sie sich die [offizielle Dokumentation](https://docs.python.org/3/library/pathlib.html) an, wenn Sie mehr erfahren möchten.
+>
+>
+> Für einen tiefergehenden Blick auf beide, siehe die Seite [Datei- und Verzeichnispfade](/cheatsheet/file-directory-path).
 
 ## Linux- und Windows-Pfade
 
@@ -280,14 +274,9 @@ os.listdir('/usr/bin')
 
 ## Dateigrößen von Verzeichnissen
 
-<base-warning>
-  <base-warning-title>
-    WARNUNG
-  </base-warning-title>
-  <base-warning-content>
-    Verzeichnisse selbst haben auch eine Größe! Sie sollten also prüfen, ob ein Pfad eine Datei oder ein Verzeichnis ist, indem Sie die Methoden verwenden, die im obigen Abschnitt besprochen wurden.
-  </base-warning-content>
-</base-warning>
+> **WARNUNG**
+>
+> Verzeichnisse selbst haben auch eine Größe! Sie sollten also prüfen, ob ein Pfad eine Datei oder ein Verzeichnis ist, indem Sie die Methoden verwenden, die im obigen Abschnitt besprochen wurden.
 
 ```python
 import os
@@ -346,9 +335,9 @@ DATEI IN /tmp/delicious/walnut/waffles: butter.txt
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/file-directory-path">Spickzettel: Datei- & Verzeichnispfad</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Spickzettel: Dateien lesen und schreiben</router-link>
-- <router-link to="/blog/python-pathlib-essentials">Blog: Pathlib Grundlagen</router-link>
-- <router-link to="/modules/pathlib-module">Modul: pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Spickzettel: Datei- & Verzeichnispfad](/cheatsheet/file-directory-path)
+- [Spickzettel: Dateien lesen und schreiben](/cheatsheet/reading-and-writing-files)
+- [Blog: Pathlib Grundlagen](/blog/python-pathlib-essentials)
+- [Modul: pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [str()](/builtin/str)

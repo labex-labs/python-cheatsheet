@@ -3,20 +3,14 @@ title: 'Python 내장 함수 breakpoint() - Python 치트 시트'
 description: '이 함수는 호출 지점에서 디버거로 진입하게 합니다. 구체적으로 sys.breakpointhook() 을 호출하며 인자 (args) 와 키워드 인자 (kws) 를 그대로 전달합니다. 기본적으로 sys.breakpointhook() 은 인자를 받지 않는 pdb.set_trace() 를 호출합니다. 이 경우, 명시적으로 pdb 를 가져오거나 디버거에 진입하기 위해 더 많은 코드를 입력할 필요가 없는 편리한 함수입니다. 하지만 sys.breakpointhook() 을 다른 함수로 설정할 수 있으며, breakpoint() 는 자동으로 해당 함수를 호출하여 원하는 디버거로 진입할 수 있게 합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python breakpoint() 내장 함수
-</base-title>
+# Python breakpoint() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#breakpoint">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    이 함수는 호출 지점에서 디버거로 진입합니다 [...].
-    <br/>
-    Python breakpoint() 는 주어진 줄에서 Python 디버거를 호출합니다
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#breakpoint)에서 발췌**
+>
+> 이 함수는 호출 지점에서 디버거로 진입합니다 [...].
+>
+>
+> Python breakpoint() 는 주어진 줄에서 Python 디버거를 호출합니다
 
 ## 소개
 
@@ -49,11 +43,11 @@ print(final_sum)
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/debugging">치트 시트: 디버깅</router-link>
-- <router-link to="/cheatsheet/control-flow">치트 시트: 제어 흐름</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/exec">exec()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [치트 시트: 디버깅](/cheatsheet/debugging)
+- [치트 시트: 제어 흐름](/cheatsheet/control-flow)
+- [print()](/builtin/print)
+- [input()](/builtin/input)
+- [eval()](/builtin/eval)
+- [exec()](/builtin/exec)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

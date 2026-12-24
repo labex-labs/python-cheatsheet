@@ -3,18 +3,11 @@ title: 'Função Embutida Python setattr() - Guia Rápido Python'
 description: "É o correspondente de getattr(). Os argumentos são um objeto, uma string e um valor arbitrário. A string pode nomear um atributo existente ou um novo. A função atribui o valor ao atributo, desde que o objeto permita. Por exemplo, setattr(x, 'foobar', 123) é equivalente a x.foobar = 123."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in Python setattr()
-</base-title>
+# Função built-in Python setattr()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#setattr">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Este é o correspondente de <router-link to="/builtin/getattr">getattr()</router-link>. Os argumentos são um objeto, uma string e um valor arbitrário. A string pode nomear um atributo existente ou um novo atributo. A função atribui o valor ao atributo, desde que o objeto o permita. Por exemplo, setattr(x, 'foobar', 123) é equivalente a x.foobar = 123.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#setattr)**
+>
+> Este é o correspondente de [getattr()](/builtin/getattr). Os argumentos são um objeto, uma string e um valor arbitrário. A string pode nomear um atributo existente ou um novo atributo. A função atribui o valor ao atributo, desde que o objeto o permita. Por exemplo, setattr(x, 'foobar', 123) é equivalente a x.foobar = 123.
 
 ## Introdução
 
@@ -49,9 +42,9 @@ Jane
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: Noções Básicas de OOP</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/getattr">getattr()</router-link>
-- <router-link to="/builtin/hasattr">hasattr()</router-link>
-- <router-link to="/builtin/delattr">delattr()</router-link>
+- [Cheat Sheet: Noções Básicas de OOP](/cheatsheet/oop-basics)
+- [object()](/builtin/object)
+- [dir()](/builtin/dir)
+- [getattr()](/builtin/getattr)
+- [hasattr()](/builtin/hasattr)
+- [delattr()](/builtin/delattr)

@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 abs() - Python チートシート'
 description: '数値の絶対値を返します。引数は整数、浮動小数点数、または__abs__() を実装するオブジェクトにできます。引数が複素数の場合、その大きさが返されます。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python abs() 組み込み関数
-</base-title>
+# Python abs() 組み込み関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#abs">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    数値の絶対値を返します。引数は整数、浮動小数点数、または <code>__abs__()</code> を実装するオブジェクトにすることができます。引数が複素数の場合、そのマグニチュード（大きさ）が返されます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#abs)より**
+>
+> 数値の絶対値を返します。引数は整数、浮動小数点数、または `__abs__()` を実装するオブジェクトにすることができます。引数が複素数の場合、そのマグニチュード（大きさ）が返されます。
 
 ## 導入
 
@@ -51,9 +44,9 @@ abs(0o20)  # 8 進数
 
 ## 関連リンク
 
-- <router-link to="/blog/python-data-types">ブログ：Python データ型</router-link>
-- <router-link to="/builtin/pow">pow()</router-link>
-- <router-link to="/builtin/round">round()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/complex">complex()</router-link>
+- [ブログ：Python データ型](/blog/python-data-types)
+- [pow()](/builtin/pow)
+- [round()](/builtin/round)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [complex()](/builtin/complex)

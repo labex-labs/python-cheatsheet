@@ -3,18 +3,11 @@ title: 'Встроенная функция Python __import__() - Справоч
 description: 'Эта функция вызывается оператором import. Ее можно заменить [...] для изменения семантики оператора импорта, но это крайне не рекомендуется, так как обычно проще использовать хуки импорта [...]. Прямое использование __import__() также не рекомендуется в пользу importlib.import_module().'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python `__import__`
-</base-title>
+# Встроенная функция Python `__import__`
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#import__">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Эта функция вызывается оператором import. Ее можно заменить [...] для изменения семантики оператора import, но это настоятельно не рекомендуется, поскольку обычно проще использовать хуки импорта [...]. Прямое использование __import__() также не рекомендуется в пользу importlib.import_module().
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#import__)**
+>
+> Эта функция вызывается оператором import. Ее можно заменить [...] для изменения семантики оператора import, но это настоятельно не рекомендуется, поскольку обычно проще использовать хуки импорта [...]. Прямое использование __import__() также не рекомендуется в пользу importlib.import_module().
 
 ## Введение
 
@@ -51,8 +44,8 @@ print(math_module.sqrt(4))
 
 ## Соответствующие ссылки
 
-- <router-link :to="'/modules/importlib'">Модуль importlib</router-link>
-- <router-link :to="'/cheatsheet/packaging'">Packaging</router-link>
-- <router-link :to="'/blog/python-projects-with-poetry-and-vscode-part-1'">Проекты Python с Poetry и VS Code (Часть 1)</router-link>
-- <router-link :to="'/builtin/globals'">globals()</router-link>
-- <router-link :to="'/builtin/locals'">locals()</router-link>
+- [Модуль importlib](https://docs.python.org/3/library/importlib.html)
+- [Packaging](/cheatsheet/packaging)
+- [Проекты Python с Poetry и VS Code (Часть 1)](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

@@ -3,18 +3,11 @@ title: 'Python bool() 内置函数 - Python 速查表'
 description: '返回布尔值，即 True 或 False。x 使用标准的真值测试程序进行转换。如果 x 为假或被省略，则返回 False；否则返回 True。bool 类是 int 的子类，不能进一步被子类化。其唯一实例是 False 和 True。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python bool() 内置函数
-</base-title>
+# Python bool() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#bool">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    返回一个布尔值，True 或 False。x 使用标准的真值测试过程进行转换。如果 x 为假或被省略，则返回 False；否则返回 True。bool 类是 int 的子类。它不能被进一步子类化。它唯一的实例是 False 和 True。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#bool)**
+>
+> 返回一个布尔值，True 或 False。x 使用标准的真值测试过程进行转换。如果 x 为假或被省略，则返回 False；否则返回 True。bool 类是 int 的子类。它不能被进一步子类化。它唯一的实例是 False 和 True。
 
 ## 简介
 
@@ -72,13 +65,13 @@ True
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/control-flow">备忘单：控制流</router-link>
-- <router-link to="/blog/python-data-types">博客：Python 数据类型</router-link>
-- <router-link to="/builtin/all">all()</router-link>
-- <router-link to="/builtin/any">any()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [备忘单：控制流](/cheatsheet/control-flow)
+- [博客：Python 数据类型](/blog/python-data-types)
+- [all()](/builtin/all)
+- [any()](/builtin/any)
+- [int()](/builtin/int)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)
+- [str()](/builtin/str)

@@ -4,11 +4,7 @@ description: 'Obwohl Python-Kontextmanager weit verbreitet sind, verstehen nur w
 labUrl: 'https://labex.io/de/labs/python-python-context-manager-633650?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Context Manager
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python Context Manager
 
 Obwohl Python-Kontextmanager weit verbreitet sind, verstehen nur wenige den Zweck hinter ihrer Verwendung. Diese Anweisungen, die üblicherweise beim Lesen und Schreiben von Dateien verwendet werden, helfen der Anwendung, Systemspeicher zu schonen und die Ressourcenverwaltung zu verbessern, indem sichergestellt wird, dass bestimmte Ressourcen nur für bestimmte Prozesse verwendet werden.
 
@@ -27,17 +23,16 @@ with open(filename) as f:  # 'f' ist das Datei-Objekt
 # Die Datei ist hier automatisch geschlossen, auch wenn ein Fehler aufgetreten ist
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-1" correct="A">
-<template #question>
-Was ist der Hauptvorteil der Verwendung eines Kontextmanagers (der <code>with</code>-Anweisung)?
-</template>
+:::quiz cheatsheet-context-manager-1
+Was ist der Hauptvorteil der Verwendung eines Kontextmanagers (der `with`-Anweisung)?
 
-<BaseQuizOption value="A" correct>A. Automatische Bereinigung von Ressourcen, auch wenn ein Fehler auftritt</BaseQuizOption>
-<BaseQuizOption value="B">B. Lässt Code schneller ausführen</BaseQuizOption>
-<BaseQuizOption value="C">C. Ermöglicht das gleichzeitige Öffnen mehrerer Dateien</BaseQuizOption>
-<BaseQuizOption value="D">D. Verhindert alle Fehler</BaseQuizOption>
-<BaseQuizAnswer>Kontextmanager stellen sicher, dass Ressourcen (wie Dateien) ordnungsgemäß bereinigt werden, wenn der Block verlassen wird, auch wenn eine Ausnahme auftritt. Dies verhindert Ressourcenlecks und Datenverlust.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Automatische Bereinigung von Ressourcen, auch wenn ein Fehler auftritt
+- [ ] Lässt Code schneller ausführen
+- [ ] Ermöglicht das gleichzeitige Öffnen mehrerer Dateien
+- [ ] Verhindert alle Fehler
+
+Kontextmanager stellen sicher, dass Ressourcen (wie Dateien) ordnungsgemäß bereinigt werden, wenn der Block verlassen wird, auch wenn eine Ausnahme auftritt. Dies verhindert Ressourcenlecks und Datenverlust.
+:::
 
 Alles, was die Ausführung des Blocks beendet, führt dazu, dass die Exit-Methode des Kontextmanagers aufgerufen wird. Dies schließt Ausnahmen ein und kann nützlich sein, wenn ein Fehler dazu führt, dass Sie vorzeitig eine geöffnete Datei oder Verbindung verlassen. Ein Skript zu beenden, ohne Dateien/Verbindungen ordnungsgemäß zu schließen, ist eine schlechte Idee, die zu Datenverlust oder anderen Problemen führen kann. Durch die Verwendung eines Kontextmanagers können Sie sicherstellen, dass Vorkehrungen immer getroffen werden, um auf diese Weise Schäden oder Verluste zu verhindern.
 
@@ -90,22 +85,21 @@ test
 --exit--
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-2" correct="B">
-<template #question>
+:::quiz cheatsheet-context-manager-2
 Welche Methoden muss eine Klasse implementieren, um als Kontextmanager verwendet werden zu können?
-</template>
 
-<BaseQuizOption value="A">A. <code>**init**</code> und <code>**del**</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>**enter**</code> und <code>**exit**</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>open</code> und <code>close</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>start</code> und <code>stop</code></BaseQuizOption>
-<BaseQuizAnswer>Ein klassenbasierter Kontextmanager muss <code>**enter**</code> (aufgerufen beim Betreten des <code>with</code>-Blocks) und <code>**exit**</code> (aufgerufen beim Verlassen des Blocks) implementieren.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `__init__` und `__del__`
+- [x] `__enter__` und `__exit__`
+- [ ] `open` und `close`
+- [ ] `start` und `stop`
+
+Ein klassenbasierter Kontextmanager muss `__enter__` (aufgerufen beim Betreten des `with`-Blocks) und `__exit__` (aufgerufen beim Verlassen des Blocks) implementieren.
+:::
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Lesen und Schreiben von Dateien</router-link>
-- <router-link to="/cheatsheet/exception-handling">Fehlerbehandlung</router-link>
-- <router-link to="/cheatsheet/decorators">Decorators</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 wesentliche Dateisystemoperationen, die jeder Entwickler kennen sollte</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Lesen und Schreiben von Dateien](/cheatsheet/reading-and-writing-files)
+- [Fehlerbehandlung](/cheatsheet/exception-handling)
+- [Decorators](/cheatsheet/decorators)
+- [10 wesentliche Dateisystemoperationen, die jeder Entwickler kennen sollte](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)

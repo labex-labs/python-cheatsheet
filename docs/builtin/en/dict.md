@@ -3,22 +3,15 @@ title: Python dict() built-in function - Python Cheat Sheet
 description: Create a new dictionary. The dict object is the dictionary class. See dict and Mapping Types — dict for documentation about this class.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python dict() built-in function
-</base-title>
+# Python dict() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/stdtypes.html#dict">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Create a new dictionary. The `dict` object is the dictionary class.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/stdtypes.html#dict)**
+>
+> Create a new dictionary. The `dict` object is the dictionary class.
 
 The `dict()` constructor in Python is a versatile way to create dictionaries.
 
-You can create an empty dictionary, or create a dictionary from keyword arguments or from an <router-link to="/builtin/iter">iterable</router-link> of key-value pairs.
+You can create an empty dictionary, or create a dictionary from keyword arguments or from an [iterable](/builtin/iter) of key-value pairs.
 
 ## Examples
 
@@ -70,9 +63,9 @@ type(a)
 
 ## Relevant links
 
-- <router-link :to="'/builtin/iter'">`iter()`</router-link>
-- <router-link :to="'/cheatsheet/dictionaries'">Dictionaries</router-link>
-- <router-link :to="'/blog/python-data-types'">Python Data Types</router-link>
-- <router-link :to="'/builtin/len'">`len()`</router-link>
-- <router-link :to="'/builtin/list'">`list()`</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
+- [`iter()`](/builtin/iter)
+- [Dictionaries](/cheatsheet/dictionaries)
+- [Python Data Types](/blog/python-data-types)
+- [`len()`](/builtin/len)
+- [`list()`](/builtin/list)
+- [`tuple()`](/builtin/tuple)

@@ -3,18 +3,11 @@ title: 'Python id() eingebaute Funktion – Python Spickzettel'
 description: 'Gibt die „Identität“ eines Objekts zurück. Dies ist eine Ganzzahl, die für dieses Objekt während seiner Lebensdauer garantiert eindeutig und konstant ist. Zwei Objekte mit nicht überlappenden Lebensdauern können denselben id()-Wert haben.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python eingebaute Funktion id()
-</base-title>
+# Python eingebaute Funktion id()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#id">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt die „Identität“ eines Objekts zurück. Dies ist eine ganze Zahl, die für dieses Objekt während seiner Lebensdauer garantiert eindeutig und konstant ist. Zwei Objekte mit sich nicht überschneidenden Lebensdauern können denselben id()-Wert haben.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#id)**
+>
+> Gibt die „Identität“ eines Objekts zurück. Dies ist eine ganze Zahl, die für dieses Objekt während seiner Lebensdauer garantiert eindeutig und konstant ist. Zwei Objekte mit sich nicht überschneidenden Lebensdauern können denselben id()-Wert haben.
 
 ## Einführung
 
@@ -46,8 +39,8 @@ print(id([1, 2]))
 
 ## Relevante Links
 
-- <router-link :to="'/builtin/hash'">hash()</router-link>
-- <router-link :to="'/builtin/object'">object()</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Grundlagen</router-link>
-- <router-link :to="'/blog/python-data-types'">Python Datentypen</router-link>
-- <router-link :to="'/builtin/type'">type()</router-link>
+- [hash()](/builtin/hash)
+- [object()](/builtin/object)
+- [OOP Grundlagen](/cheatsheet/oop-basics)
+- [Python Datentypen](/blog/python-data-types)
+- [type()](/builtin/type)

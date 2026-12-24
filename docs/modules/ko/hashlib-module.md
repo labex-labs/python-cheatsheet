@@ -3,9 +3,7 @@ title: "Python Hashlib 모듈 - Python 치트시트"
 description: "`hashlib` 모듈은 SHA-256, MD5 같은 안전한 해시 함수를 제공합니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Hashlib 모듈
-</base-title>
+# Python Hashlib 모듈
 
 `hashlib` 모듈은 SHA-256, MD5 같은 안전한 해시 함수를 제공합니다.
 
@@ -99,17 +97,12 @@ path.unlink()
 b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    새 코드에서는 SHA-256이나 SHA-512 같은 현대적인 알고리즘을 우선 사용하세요. MD5와 SHA-1은 체크섬에는 여전히 유용하지만, 보안이 중요한 용도에는 적합하지 않습니다.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> 새 코드에서는 SHA-256이나 SHA-512 같은 현대적인 알고리즘을 우선 사용하세요. MD5와 SHA-1은 체크섬에는 여전히 유용하지만, 보안이 중요한 용도에는 적합하지 않습니다.
 
 ## 관련 링크
 
-- <router-link to="/modules/pathlib-module">Module: pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">치트시트: 파일 읽기와 쓰기</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Module: pathlib](/modules/pathlib-module)
+- [치트시트: 파일 읽기와 쓰기](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

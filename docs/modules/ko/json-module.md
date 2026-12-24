@@ -3,9 +3,7 @@ title: '파이썬 JSON 모듈 - 파이썬 치트 시트'
 description: '파이썬에는 JSON(JavaScript Object Notation) 데이터를 다룰 수 있게 해주는 내장 모듈인 json 이 있습니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python JSON 모듈
-</base-title>
+# Python JSON 모듈
 
 JSON 은 JavaScript Object Notation 의 약자로, 데이터를 저장하고 전송하기 위한 경량 형식입니다. JSON 은 종종 데이터가 서버에서 웹 페이지로 전송될 때 사용됩니다.
 
@@ -142,10 +140,10 @@ with open("filename.json", "w") as f:
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/json-yaml">치트시트: JSON 및 YAML</router-link>
-- <router-link to="/cheatsheet/dictionaries">치트시트: 딕셔너리</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">치트시트: 파일 읽기 및 쓰기</router-link>
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 타입</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [치트시트: JSON 및 YAML](/cheatsheet/json-yaml)
+- [치트시트: 딕셔너리](/cheatsheet/dictionaries)
+- [치트시트: 파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
+- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [dict()](/builtin/dict)
+- [str()](/builtin/str)
+- [open()](/builtin/open)

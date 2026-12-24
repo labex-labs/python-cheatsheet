@@ -3,18 +3,11 @@ title: 'Python print()-Funktion – Python Spickzettel'
 description: 'Gibt Objekte im Textstrom aus, getrennt durch sep und gefolgt von end. sep, end, file und flush müssen, falls vorhanden, als Schlüsselwortargumente angegeben werden.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python print()-Funktion (eingebaut)
-</base-title>
+# Python print()-Funktion (eingebaut)
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#print">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Druckt Objekte in den Textstrom Datei, getrennt durch sep und gefolgt von end. sep, end, file und flush, falls vorhanden, müssen als Schlüsselwortargumente angegeben werden.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#print)**
+>
+> Druckt Objekte in den Textstrom Datei, getrennt durch sep und gefolgt von end. sep, end, file und flush, falls vorhanden, müssen als Schlüsselwortargumente angegeben werden.
 
 ## Einführung
 
@@ -65,10 +58,10 @@ cats,dogs,mice
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: String-Formatierung</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: Zeichenketten bearbeiten</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
+- [Cheat Sheet: String-Formatierung](/cheatsheet/string-formatting)
+- [Cheat Sheet: Zeichenketten bearbeiten](/cheatsheet/manipulating-strings)
+- [format()](/builtin/format)
+- [input()](/builtin/input)
+- [open()](/builtin/open)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)

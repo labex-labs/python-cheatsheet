@@ -3,9 +3,7 @@ title: 'Python サブプロセスモジュール - Python チートシート'
 description: 'subprocess モジュールは、システムプロセスを開始および管理できるようにします。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Subprocess モジュール
-</base-title>
+# Python Subprocess モジュール
 
 [Subprocess](https://docs.python.org/3/library/subprocess.html) は、新しいシステムプロセスを生成し、それらの入力/出力/エラー ストリームに接続し、リターンコードを取得できるようにする組み込みモジュールです。
 
@@ -37,14 +35,9 @@ Hello World!
 
 どちらの方法でも、出力は自動的にターミナルに表示されます。
 
-<base-warning>
-  <base-warning-title>
-    警告
-  </base-warning-title>
-  <base-warning-content>
-    信頼できない入力に対しては `shell=True` を避けてください（シェルインジェクションのリスクがあります）。
-  </base-warning-content>
-</base-warning>
+> **警告**
+>
+> 信頼できない入力に対しては `shell=True` を避けてください（シェルインジェクションのリスクがあります）。
 
 ## 出力のキャプチャ
 
@@ -123,8 +116,8 @@ with open('output.txt', 'w') as f:
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/reading-and-writing-files">チートシート：ファイルの読み書き</router-link>
-- <router-link to="/cheatsheet/file-directory-path">チートシート：ファイルとディレクトリのパス</router-link>
-- <router-link to="/cheatsheet/exception-handling">チートシート：例外処理</router-link>
-- <router-link to="/modules/os-module">モジュール：os</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [チートシート：ファイルの読み書き](/cheatsheet/reading-and-writing-files)
+- [チートシート：ファイルとディレクトリのパス](/cheatsheet/file-directory-path)
+- [チートシート：例外処理](/cheatsheet/exception-handling)
+- [モジュール：os](/modules/os-module)
+- [open()](/builtin/open)

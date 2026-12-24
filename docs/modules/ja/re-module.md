@@ -3,9 +3,7 @@ title: "Python re モジュール - Python チートシート"
 description: "`re` モジュールを使うと、正規表現でテキストの検索、照合、分割、置換ができます。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python re モジュール
-</base-title>
+# Python re モジュール
 
 `re` モジュールを使うと、正規表現でテキストの検索、照合、分割、置換ができます。
 
@@ -112,6 +110,6 @@ No match
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/regular-expressions">チートシート: 正規表現</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">チートシート: 文字列操作</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [チートシート: 正規表現](/cheatsheet/regular-expressions)
+- [チートシート: 文字列操作](/cheatsheet/manipulating-strings)
+- [str()](/builtin/str)

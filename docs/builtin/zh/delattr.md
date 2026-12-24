@@ -3,22 +3,15 @@ title: 'Python delattr() 内置函数 - Python 速查表'
 description: "这是 setattr() 的相关函数。参数为一个对象和一个字符串，字符串必须是对象某个属性的名称。如果对象允许，该函数将删除指定的属性。例如，delattr(x, 'foobar') 等同于 del x.foobar。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python delattr() 内置函数
-</base-title>
+# Python delattr() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#delattr">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   它是 `setattr()` 的对应函数。参数是一个对象和一个字符串。该字符串必须是对象的一个属性的名称。如果对象允许，该函数将删除指定的属性。例如，`delattr(x, 'foobar')` 等同于 `del x.foobar`。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#delattr)**
+>
+> 它是 `setattr()` 的对应函数。参数是一个对象和一个字符串。该字符串必须是对象的一个属性的名称。如果对象允许，该函数将删除指定的属性。例如，`delattr(x, 'foobar')` 等同于 `del x.foobar`。
 
 ## 简介
 
-Python 中的 `delattr()` 函数用于从对象中删除一个属性。它是 `setattr()` 和 <router-link to="/builtin/getattr">`getattr()`</router-link> 的对应函数。
+Python 中的 `delattr()` 函数用于从对象中删除一个属性。它是 `setattr()` 和 [`getattr()`](/builtin/getattr) 的对应函数。
 
 ## 语法
 
@@ -68,7 +61,7 @@ Error: age
 
 ## 相关链接
 
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/builtin/getattr'">`getattr()`</router-link>
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP 基础</router-link>
+- [`setattr()`](/builtin/setattr)
+- [`getattr()`](/builtin/getattr)
+- [`hasattr()`](/builtin/hasattr)
+- [OOP 基础](/cheatsheet/oop-basics)

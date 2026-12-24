@@ -3,18 +3,11 @@ title: 'Python bytes() 内置函数 - Python 速查表'
 description: '返回一个新的“bytes”对象，它是一个范围在 [...] 内的整数的不可变序列。bytes 是 bytearray 的不可变版本——它具有相同的非修改方法以及相同的索引和切片行为。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python bytes() 内置函数
-</base-title>
+# Python bytes() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#bytes">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    返回一个新的“bytes”对象，它是一个范围在 [...] 内的整数的不可变序列。bytes 是 bytearray 的不可变版本——它具有相同的非变异方法以及相同的索引和切片行为。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#bytes)**
+>
+> 返回一个新的“bytes”对象，它是一个范围在 [...] 内的整数的不可变序列。bytes 是 bytearray 的不可变版本——它具有相同的非变异方法以及相同的索引和切片行为。
 
 ## 简介
 
@@ -45,7 +38,7 @@ b'Hello, World!'
 
 ## 相关链接
 
-- <router-link :to="'/builtin/bytearray'">bytearray()</router-link>
-- <router-link :to="'/builtin/memoryview'">memoryview()</router-link>
-- <router-link :to="'/cheatsheet/reading-and-writing-files'">读写文件</router-link>
-- <router-link :to="'/blog/python-data-types'">Python 数据类型</router-link>
+- [bytearray()](/builtin/bytearray)
+- [memoryview()](/builtin/memoryview)
+- [读写文件](/cheatsheet/reading-and-writing-files)
+- [Python 数据类型](/blog/python-data-types)

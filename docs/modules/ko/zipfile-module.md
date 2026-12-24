@@ -3,18 +3,11 @@ title: '파이썬 Zipfile 모듈 - 파이썬 치트 시트'
 description: '이 모듈은 ZIP 파일을 생성, 읽기, 쓰기, 추가 및 나열하는 도구를 제공합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Zipfile 모듈
-</base-title>
+# Python Zipfile 모듈
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/zipfile.html">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   이 모듈은 ZIP 파일을 생성, 읽기, 쓰기, 추가 및 나열하기 위한 도구를 제공합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/zipfile.html)에서 발췌**
+>
+> 이 모듈은 ZIP 파일을 생성, 읽기, 쓰기, 추가 및 나열하기 위한 도구를 제공합니다.
 
 ## ZIP 파일 읽기
 
@@ -131,10 +124,10 @@ Uncompressed: 76 bytes
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/reading-and-writing-files">치트시트: 파일 읽기 및 쓰기</router-link>
-- <router-link to="/cheatsheet/file-directory-path">치트시트: 파일 및 디렉토리 경로</router-link>
-- <router-link to="/cheatsheet/context-manager">치트시트: 컨텍스트 관리자</router-link>
-- <router-link to="/modules/os-module">모듈: os</router-link>
-- <router-link to="/modules/pathlib-module">모듈: pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
+- [치트시트: 파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
+- [치트시트: 파일 및 디렉토리 경로](/cheatsheet/file-directory-path)
+- [치트시트: 컨텍스트 관리자](/cheatsheet/context-manager)
+- [모듈: os](/modules/os-module)
+- [모듈: pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [bytes()](/builtin/bytes)

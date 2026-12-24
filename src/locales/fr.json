@@ -1,19 +1,16 @@
 {
   "sidebar": {
-    "introduction": "Introduction",
-    "cheatsheet": "Aide-mémoire",
-    "standardLibrary": "Bibliothèque standard",
-    "builtinFunctions": "Fonctions intégrées",
-    "gettingStarted": "Pour commencer"
+    "all": "Aide-mémoire Python",
+    "categories": {
+      "cheatsheet": "Aide-mémoire",
+      "modules": "Bibliothèque standard",
+      "builtin": "Fonctions intégrées",
+      "blog": "Blog"
+    }
   },
   "navbar": {
-    "blog": "Blog",
-    "pythonCheatsheetPdf": "Aide-mémoire Python PDF",
-    "repositoryLink": "dépôt de l'aide-mémoire Python",
+    "cheatsheets": "Aide-mémoire Python",
     "login": "Connexion"
-  },
-  "footer": {
-    "moreCheatsheets": "Plus d'aides-mémoire"
   },
   "mobile": {
     "openNavigation": "Ouvrir la navigation",
@@ -22,7 +19,7 @@
   },
   "common": {
     "language": "Langue",
-    "practiceInLabexVm": "Pratiquer dans LabEx VM",
+    "downloadPdf": "Télécharger PDF",
     "previousPage": "Page précédente",
     "nextPage": "Page suivante",
     "localeNames": {
@@ -35,7 +32,14 @@
       "ru": "Русский",
       "ko": "한국어",
       "pt": "Português"
-    }
+    },
+    "contents": "Sur cette page",
+    "practice": "Pratiquer dans LabEx VM",
+    "share": "Partager",
+    "breadcrumb": "Fil d’Ariane",
+    "edit": "Modifier sur GitHub",
+    "onePage": "1 page",
+    "ninePages": "9 pages"
   },
   "error404": {
     "title": "404 Non trouvé",
@@ -46,33 +50,94 @@
   },
   "home": {
     "title": "Aide-mémoire Python",
-    "anyoneCanForget": "N'importe qui peut oublier comment",
-    "makeCharacterClasses": "créer des classes de caractères",
-    "forRegex": "pour une expression régulière,",
-    "sliceAList": "trancher une liste",
-    "orDoA": "ou faire une",
-    "forLoop": "boucle for",
-    "description": "Cet aide-mémoire Python essaie de fournir une référence de base pour les développeurs débutants et avancés, réduire la barrière d'entrée pour les nouveaux venus et aider les vétérans à rafraîchir les anciennes astuces. Voir tous les",
-    "contributors": "contributeurs",
-    "onGithub": "sur GitHub.",
-    "cardLinks": {
-      "viewOnGithub": "Voir sur GitHub",
-      "viewOnGithubDesc": "Laissez une étoile sur GitHub si vous trouvez ce projet utile.",
-      "pythonPlayground": "Python Playground",
-      "pythonPlaygroundDesc": "Essayez le code Python dans un environnement en ligne interactif.",
-      "pythonCourse": "Cours Python",
-      "pythonCourseDesc": "Apprenez Python avec des laboratoires pratiques interactifs et maîtrisez la programmation Python.",
-      "contribute": "Contribuer",
-      "contributeDesc": "Découvrez à quel point il est facile de contribuer à l'Aide-mémoire Python.",
-      "blog": "Blog",
-      "blogDesc": "Lisez des articles détaillés sur Python et son écosystème.",
-      "changelog": "Journal des modifications",
-      "changelogDesc": "Découvrez ce qui est nouveau, ce qui a été corrigé et ce qui arrive."
-    },
-    "disclaimer": {
-      "title": "Python Cheat Sheet fait maintenant partie de LabEx !",
-      "content": "Désormais avec des laboratoires interactifs, des téléchargements PDF, un module de fonctions intégrées, des questions de quiz et un support multilingue (🇨🇳 🇯🇵 🇪🇸 🇩🇪 🇫🇷 🇵🇹 🇰🇷 🇷🇺), tout en restant open-source et gratuit comme toujours."
-    }
+    "metaTitle": "Aide-mémoire Python – Syntaxe Python 3, exemples et PDF | LabEx",
+    "description": "Consultez la syntaxe Python, copiez des exemples exécutables ou téléchargez le PDF d’une page.",
+    "viewOnGithub": "Voir sur GitHub",
+    "directory": "Référence Python",
+    "cards": [
+      "Nombres",
+      "Chaînes",
+      "Listes",
+      "Dictionnaires",
+      "Ensembles",
+      "Contrôle de flux",
+      "Fonctions",
+      "Compréhensions",
+      "Fichiers et chemins"
+    ],
+    "playground": "Python Playground",
+    "course": "Cours Python",
+    "contribute": "Contribuer",
+    "changelog": "Journal des modifications",
+    "more": "Plus d'aides-mémoire",
+    "contributors": "Contributeurs"
+  },
+  "codeBlock": {
+    "copy": "Copier",
+    "copied": "Copié"
+  },
+  "quiz": {
+    "label": "Quiz",
+    "correct": "Correct",
+    "wrong": "Incorrect",
+    "correctAnswer": "Bonne Réponse",
+    "completions": "complétions",
+    "completion": "complétion",
+    "totalCompletions": "Total des complétions",
+    "completed": "Terminé",
+    "notCompleted": "Non Terminé",
+    "loginToUnlockDesc": "Connectez-vous pour répondre à ce quiz et suivre votre progression d'apprentissage",
+    "loginRefreshDesc": "Veuillez actualiser cette page après vous être connecté pour continuer",
+    "refresh": "Actualiser"
+  },
+  "footer": {
+    "learn": "Apprendre",
+    "playgrounds": "Environnements",
+    "paths": "Parcours",
+    "resources": "Ressources",
+    "challenges": "Défis",
+    "pythonLab": "Python en ligne",
+    "gitLab": "Git en ligne",
+    "blog": "Blog",
+    "teams": "Équipes",
+    "pricing": "Tarifs",
+    "terminal": "Terminal Linux en ligne",
+    "kali": "Kali Linux en ligne",
+    "dockerLab": "Docker en ligne",
+    "kubernetesLab": "Kubernetes en ligne",
+    "security": "Cybersécurité",
+    "allPaths": "Tous les parcours",
+    "labs": "Labos gratuits",
+    "tutorials": "Tutoriels",
+    "exercises": "Exercices",
+    "flashcards": "Fiches de révision",
+    "forum": "Forum",
+    "support": "Centre d’aide",
+    "slogan": "Apprenez Linux, DevOps & Cybersécurité avec des Labs pratiques",
+    "explore": "Explorer LabEx"
+  },
+  "tools": {
+    "quick": "Aide-mémoire",
+    "search": "Rechercher",
+    "find": "Rechercher un sujet ou une fonction Python",
+    "nothing": "Aucun résultat. Essayez un autre terme.",
+    "error": "Recherche indisponible. Rouvrez pour réessayer.",
+    "close": "Fermer",
+    "theme": "Mode sombre",
+    "reader": "Mode lecture",
+    "exit": "Quitter le mode lecture",
+    "smaller": "Réduire le texte",
+    "larger": "Agrandir le texte",
+    "top": "Haut de page",
+    "link": "Lien copié",
+    "failed": "Échec de la copie",
+    "section": "Aller à la section",
+    "skip": "Aller au contenu",
+    "task": "Action",
+    "example": "Exemple",
+    "copyLink": "Copier le lien",
+    "print": "Imprimer",
+    "output": "Résultat"
   },
   "blog": {
     "previous": "Précédent",
@@ -84,68 +149,29 @@
     "description": "Ces articles offrent un aperçu plus approfondi du contenu de l'Aide-mémoire Python."
   },
   "navigation": {
-    "cheatsheet": {
-      "basics": "Bases",
-      "built-in-functions": "Fonctions intégrées",
-      "control-flow": "Flux de contrôle",
-      "functions": "Fonctions",
-      "lists-and-tuples": "Listes et tuples",
-      "dictionaries": "Dictionnaires",
-      "sets": "Ensembles",
-      "comprehensions": "Compréhensions",
-      "manipulating-strings": "Manipulation de chaînes",
-      "string-formatting": "Formatage de chaînes",
-      "regular-expressions": "Expressions régulières",
-      "file-directory-path": "Fichiers et chemins de répertoire",
-      "reading-and-writing-files": "Lecture et écriture de fichiers",
-      "json-yaml": "JSON et YAML",
-      "exception-handling": "Gestion des exceptions",
-      "debugging": "Débogage",
-      "args-and-kwargs": "Args et kwargs",
-      "decorators": "Décorateurs",
-      "context-manager": "Gestionnaire de contexte",
-      "oop-basics": "POO",
-      "dataclasses": "Classes de données",
-      "setup-py": "setup.py",
-      "main": "Principal : Script de niveau supérieur",
-      "virtual-environments": "Environnements virtuels"
-    },
-    "modules": {
-      "copy-module": "Copy",
-      "csv-module": "CSV",
-      "datetime-module": "Datetime",
-      "itertools-module": "Itertools",
-      "json-module": "JSON",
-      "os-module": "OS",
-      "pathlib-module": "Pathlib",
-      "random-module": "Random",
-      "shelve-module": "Shelve",
-      "zipfile-module": "Zipfile"
-    }
-  },
-  "codeBlock": {
-    "copy": "Copier",
-    "copied": "Copié",
-    "expand": "Développer",
-    "collapse": "Réduire"
-  },
-  "quiz": {
-    "label": "Quiz",
-    "correct": "Correct",
-    "wrong": "Incorrect",
-    "correctAnswer": "Bonne réponse",
-    "completions": "complétions",
-    "completion": "complétion",
-    "totalCompletions": "Total de complétions",
-    "completed": "Terminé",
-    "notCompleted": "Non Terminé",
-    "loginToUnlockDesc": "Connectez-vous pour répondre à ce quiz et suivre votre progression d'apprentissage",
-    "loginRefreshDesc": "Veuillez actualiser cette page après vous être connecté pour continuer",
-    "refresh": "Actualiser"
-  },
-  "meta": {
-    "title": "Aide-mémoire Python – Bases de Python pour débutants",
-    "description": "L'aide-mémoire Python le plus complet en ligne. Apprenez étape par étape avec des laboratoires interactifs, téléchargez des aides-mémoire PDF gratuits et explorez des guides Python pour débutants.",
-    "keywords": "aide-mémoire python, python cheat sheet, bases python, guide syntaxe python, référence python, apprendre python, aide-mémoire pdf python"
+    "basics": "Bases",
+    "built-in-functions": "Fonctions intégrées",
+    "control-flow": "Flux de contrôle",
+    "functions": "Fonctions",
+    "lists-and-tuples": "Listes et tuples",
+    "dictionaries": "Dictionnaires",
+    "sets": "Ensembles",
+    "comprehensions": "Compréhensions",
+    "manipulating-strings": "Manipulation de chaînes",
+    "string-formatting": "Formatage de chaînes",
+    "regular-expressions": "Expressions régulières",
+    "file-directory-path": "Fichiers et chemins de répertoire",
+    "reading-and-writing-files": "Lecture et écriture de fichiers",
+    "json-yaml": "JSON et YAML",
+    "exception-handling": "Gestion des exceptions",
+    "debugging": "Débogage",
+    "args-and-kwargs": "Args et kwargs",
+    "decorators": "Décorateurs",
+    "context-manager": "Gestionnaire de contexte",
+    "oop-basics": "POO",
+    "dataclasses": "Classes de données",
+    "packaging": "Création de paquets",
+    "main": "Principal : Script de niveau supérieur",
+    "virtual-environments": "Environnements virtuels"
   }
 }

@@ -3,24 +3,18 @@ title: 'Python Pathlib Modul – Python Spickzettel'
 description: 'Das pathlib-Modul wurde in Python 3.4 hinzugefügt und bietet einen objektorientierten Ansatz zur Verwaltung von Dateisystempfaden.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Pathlib Modul
-</base-title>
+# Python Pathlib Modul
 
-For a deep dive into practical file system operations, check out our blog post: <router-link to="/blog/python-pathlib-essentials">10 Essential File System Operations Every Developer Should Know</router-link>.
+For a deep dive into practical file system operations, check out our blog post: [10 Essential File System Operations Every Developer Should Know](/blog/python-pathlib-essentials).
 
 Das `pathlib`-Modul wurde in Python 3.4 hinzugefügt und bietet eine objektorientierte Möglichkeit zur Handhabung von Dateisystempfaden.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib vs OS Modul
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>pathlib</code> bietet weitaus mehr Funktionalität als die hier aufgeführten des <code>os</code>-Moduls, wie z. B. das Abrufen des Dateinamens, das Abrufen der Dateierweiterung, das Lesen/Schreiben einer Datei ohne manuelles Öffnen usw. Sehen Sie sich die <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">offizielle Dokumentation</a> an, wenn Sie mehr erfahren möchten.
-    <br>
-    Für einen detaillierteren Blick auf beide siehe die Seite <router-link to="/cheatsheet/file-directory-path">File and directory Paths</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib vs OS Modul**
+>
+> `pathlib` bietet weitaus mehr Funktionalität als die hier aufgeführten des `os`-Moduls, wie z. B. das Abrufen des Dateinamens, das Abrufen der Dateierweiterung, das Lesen/Schreiben einer Datei ohne manuelles Öffnen usw. Sehen Sie sich die [offizielle Dokumentation](https://docs.python.org/3/library/pathlib.html) an, wenn Sie mehr erfahren möchten.
+>
+>
+> Für einen detaillierteren Blick auf beide siehe die Seite [File and directory Paths](/cheatsheet/file-directory-path).
 
 ## Linux- und Windows-Pfade
 
@@ -337,14 +331,9 @@ for f in Path('/usr/bin').iterdir():
 
 ## Dateigrößen von Verzeichnissen
 
-<base-warning>
-  <base-warning-title>
-    WARNUNG
-  </base-warning-title>
-  <base-warning-content>
-    Verzeichnisse selbst haben auch eine Größe! Sie sollten also mit den Methoden aus den oben genannten Abschnitten überprüfen, ob ein Pfad eine Datei oder ein Verzeichnis ist.
-  </base-warning-content>
-</base-warning>
+> **WARNUNG**
+>
+> Verzeichnisse selbst haben auch eine Größe! Sie sollten also mit den Methoden aus den oben genannten Abschnitten überprüfen, ob ein Pfad eine Datei oder ein Verzeichnis ist.
 
 ```python
 from pathlib import Path
@@ -368,7 +357,7 @@ print(total_size)
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Spickzettel: Dateien lesen und schreiben</router-link>
-- <router-link to="/modules/os-module">Modul: os</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Spickzettel: Dateien lesen und schreiben](/cheatsheet/reading-and-writing-files)
+- [Modul: os](/modules/os-module)
+- [open()](/builtin/open)
+- [str()](/builtin/str)

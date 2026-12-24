@@ -3,24 +3,17 @@ title: 'Python 組み込み関数 min() - Python チートシート'
 description: 'イテラブル内の最小の要素、または 2 つ以上の引数の中で最小のものを返します。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python min() 組み込み関数
-</base-title>
+# Python min() 組み込み関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#min">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   イテラブル内の最小の項目、または 2 つ以上の引数の中で最小のものを返します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#min)より**
+>
+> イテラブル内の最小の項目、または 2 つ以上の引数の中で最小のものを返します。
 
 ## 導入
 
-`min()` 関数は、<router-link to="/builtin/max">max()</router-link> の対となる関数です。使用方法は 2 通りあります。
+`min()` 関数は、[max()](/builtin/max) の対となる関数です。使用方法は 2 通りあります。
 
-1. イテラブル（<router-link to="/builtin/list">リスト</router-link> や <router-link to="/builtin/tuple">タプル</router-link> など）と共に使用する場合、最小の項目を返します。
+1. イテラブル（[リスト](/builtin/list) や [タプル](/builtin/tuple) など）と共に使用する場合、最小の項目を返します。
 2. 2 つ以上の引数を指定して使用する場合、それらの中で最小のものを返します。
 
 ### 例
@@ -52,7 +45,7 @@ print(min(10, 20, 5))
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/lists-and-tuples">チートシート：リストとタプル</router-link>
-- <router-link to="/builtin/max">max()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/sum">sum()</router-link>
+- [チートシート：リストとタプル](/cheatsheet/lists-and-tuples)
+- [max()](/builtin/max)
+- [sorted()](/builtin/sorted)
+- [sum()](/builtin/sum)

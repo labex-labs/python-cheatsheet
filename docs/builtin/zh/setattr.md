@@ -3,18 +3,11 @@ title: 'Python setattr() 内置函数 - Python 速查表'
 description: "setattr() 是 getattr() 的对应函数。参数包括一个对象、一个字符串和一个任意值。该字符串可以命名现有属性或新属性。如果对象允许，函数会将值赋给该属性。例如，setattr(x, 'foobar', 123) 等同于 x.foobar = 123。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 内置函数 setattr()
-</base-title>
+# Python 内置函数 setattr()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#setattr">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   它是 <router-link to="/builtin/getattr">getattr()</router-link> 的对应函数。参数包括一个对象、一个字符串和一个任意值。该字符串可以命名一个现有属性或一个新属性。如果对象允许，该函数将值赋给该属性。例如，`setattr(x, 'foobar', 123)` 等同于 `x.foobar = 123`。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#setattr)**
+>
+> 它是 [getattr()](/builtin/getattr) 的对应函数。参数包括一个对象、一个字符串和一个任意值。该字符串可以命名一个现有属性或一个新属性。如果对象允许，该函数将值赋给该属性。例如，`setattr(x, 'foobar', 123)` 等同于 `x.foobar = 123`。
 
 ## 简介
 
@@ -49,9 +42,9 @@ Jane
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/oop-basics">速查表：OOP 基础</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/getattr">getattr()</router-link>
-- <router-link to="/builtin/hasattr">hasattr()</router-link>
-- <router-link to="/builtin/delattr">delattr()</router-link>
+- [速查表：OOP 基础](/cheatsheet/oop-basics)
+- [object()](/builtin/object)
+- [dir()](/builtin/dir)
+- [getattr()](/builtin/getattr)
+- [hasattr()](/builtin/hasattr)
+- [delattr()](/builtin/delattr)

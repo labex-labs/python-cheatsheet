@@ -3,18 +3,11 @@ title: 'Função Embutida round() do Python - Folha de Dicas Python'
 description: 'Retorna o número arredondado para a precisão de ndigits após o ponto decimal. Se ndigits for omitido ou for None, retorna o inteiro mais próximo do seu valor de entrada.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in Python round()
-</base-title>
+# Função built-in Python round()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#round">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retorna o número arredondado para a precisão de ndigits após o ponto decimal. Se ndigits for omitido ou for None, retorna o inteiro mais próximo de sua entrada.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#round)**
+>
+> Retorna o número arredondado para a precisão de ndigits após o ponto decimal. Se ndigits for omitido ou for None, retorna o inteiro mais próximo de sua entrada.
 
 ## Introdução
 
@@ -47,9 +40,9 @@ print(round(3.5))
 
 ## Links relevantes
 
-- <router-link to="/blog/python-data-types">Blog: Tipos de Dados Python</router-link>
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: Formatação de Strings</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/abs">abs()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Blog: Tipos de Dados Python](/blog/python-data-types)
+- [Cheat Sheet: Formatação de Strings](/cheatsheet/string-formatting)
+- [format()](/builtin/format)
+- [abs()](/builtin/abs)
+- [float()](/builtin/float)
+- [int()](/builtin/int)

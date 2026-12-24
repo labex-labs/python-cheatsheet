@@ -4,11 +4,7 @@ description: 'Python 上下文管理器用途广泛，但很少有人真正理�
 labUrl: 'https://labex.io/zh/labs/python-python-context-manager-633650?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 上下文管理器
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python 上下文管理器
 
 虽然 Python 的上下文管理器被广泛使用，但很少有人理解其背后的目的。这些语句通常用于读写文件，通过确保特定资源仅在特定进程中使用，来帮助应用程序节省系统内存并改进资源管理。
 
@@ -27,17 +23,16 @@ with open(filename) as f:  # 'f' 是文件对象
 # 即使发生错误，文件也会在此处自动关闭
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-1" correct="A">
-<template #question>
-使用上下文管理器（<code>with</code> 语句）的主要好处是什么？
-</template>
+:::quiz cheatsheet-context-manager-1
+使用上下文管理器（`with` 语句）的主要好处是什么？
 
-<BaseQuizOption value="A" correct>A. 自动处理资源清理，即使发生错误</BaseQuizOption>
-<BaseQuizOption value="B">B. 使代码执行速度更快</BaseQuizOption>
-<BaseQuizOption value="C">C. 允许多个文件同时打开</BaseQuizOption>
-<BaseQuizOption value="D">D. 阻止所有错误</BaseQuizOption>
-<BaseQuizAnswer>上下文管理器确保资源（如文件）在退出代码块时得到妥善清理，即使发生异常也是如此。这可以防止资源泄漏和数据丢失。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 自动处理资源清理，即使发生错误
+- [ ] 使代码执行速度更快
+- [ ] 允许多个文件同时打开
+- [ ] 阻止所有错误
+
+上下文管理器确保资源（如文件）在退出代码块时得到妥善清理，即使发生异常也是如此。这可以防止资源泄漏和数据丢失。
+:::
 
 任何导致代码块执行结束的操作都会导致调用上下文管理器的退出方法。这包括异常，当错误导致你过早地退出一个打开的文件或连接时，这会很有用。在没有正确关闭文件/连接的情况下退出脚本是个坏主意，可能会导致数据丢失或其他问题。通过使用上下文管理器，你可以确保始终采取预防措施以防止以这种方式造成损害或损失。
 
@@ -90,22 +85,21 @@ test
 --exit--
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-2" correct="B">
-<template #question>
+:::quiz cheatsheet-context-manager-2
 一个类要用作上下文管理器，必须实现哪些方法？
-</template>
 
-<BaseQuizOption value="A">A. <code>**init**</code> 和 <code>**del**</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>**enter**</code> 和 <code>**exit**</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>open</code> 和 <code>close</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>start</code> 和 <code>stop</code></BaseQuizOption>
-<BaseQuizAnswer>基于类的上下文管理器必须实现 <code>**enter**</code>（在进入 <code>with</code> 块时调用）和 <code>**exit**</code>（在退出该块时调用）。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `__init__` 和 `__del__`
+- [x] `__enter__` 和 `__exit__`
+- [ ] `open` 和 `close`
+- [ ] `start` 和 `stop`
+
+基于类的上下文管理器必须实现 `__enter__`（在进入 `with` 块时调用）和 `__exit__`（在退出该块时调用）。
+:::
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/reading-and-writing-files">读写文件</router-link>
-- <router-link to="/cheatsheet/exception-handling">异常处理</router-link>
-- <router-link to="/cheatsheet/decorators">装饰器</router-link>
-- <router-link to="/blog/python-pathlib-essentials">每位开发者都应知道的 10 个基本文件系统操作</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [读写文件](/cheatsheet/reading-and-writing-files)
+- [异常处理](/cheatsheet/exception-handling)
+- [装饰器](/cheatsheet/decorators)
+- [每位开发者都应知道的 10 个基本文件系统操作](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)

@@ -5,23 +5,11 @@ date: 'Aug 16, 2025'
 updated: 'Aug 16, 2025'
 tags: 'python, intermediate, decorators'
 socialImage: '/blog/python-decorators.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Декораторы Python: Простые шаблоны для улучшения кода – Шпаргалка"
-    description: "Если вы умеете писать функции, вы можете писать декораторы. Узнайте, как добавлять функции, такие как таймеры и логгеры, в ваш код с помощью этих простых, понятных шаблонов."
-    date: "Aug 16, 2025"
-    updated: "Aug 16, 2025"
-    tags: "python, intermediate, decorators"
-    socialImage: "/blog/python-decorators.jpg"
-</route>
+# Декораторы Python: Простые шаблоны для улучшения кода
 
-<blog-title-header :frontmatter="frontmatter" title="Декораторы Python: Простые шаблоны для улучшения кода – Шпаргалка" />
-
-Вы знаете это чувство, когда видите `@something` над функцией и гадаете, какая черная магия там происходит? Я тоже через это проходил. Декораторы могут показаться устрашающими, но на самом деле это одна из самых элегантных особенностей Python, как только вы поймете основы — см. <router-link to="/cheatsheet/decorators">Декораторы (шпаргалка)</router-link> для краткого справочника.
+Вы знаете это чувство, когда видите `@something` над функцией и гадаете, какая черная магия там происходит? Я тоже через это проходил. Декораторы могут показаться устрашающими, но на самом деле это одна из самых элегантных особенностей Python, как только вы поймете основы — см. [Декораторы (шпаргалка)](/cheatsheet/decorators) для краткого справочника.
 
 Представьте себе декораторы как подарочную упаковку для ваших функций. Функция внутри остается прежней, но декоратор добавляет красивый бант сверху — дополнительную функциональность без изменения исходного кода.
 
@@ -77,13 +65,13 @@ result = slow_function()
 print(result)  # Done!
 ```
 
-См. <router-link to="/cheatsheet/decorators">Декораторы (шпаргалка)</router-link> для дополнительных шаблонов декораторов и общих паттернов.
+См. [Декораторы (шпаргалка)](/cheatsheet/decorators) для дополнительных шаблонов декораторов и общих паттернов.
 
-Видите, как мы используем `*args` и `**kwargs` (см. <router-link to="/cheatsheet/args-and-kwargs">Аргументы и ключевые аргументы</router-link>)? Это позволяет нашему декоратору работать с любой функцией, независимо от того, сколько аргументов она принимает.
+Видите, как мы используем `*args` и `**kwargs` (см. [Аргументы и ключевые аргументы](/cheatsheet/args-and-kwargs))? Это позволяет нашему декоратору работать с любой функцией, независимо от того, сколько аргументов она принимает.
 
 ## Отладка вашего кода: Декоратор-логгер
 
-Когда вы пытаетесь выяснить, что идет не так, этот декоратор невероятно полезен — также проверьте <router-link to="/cheatsheet/debugging">Отладка (шпаргалка)</router-link> для сопутствующих советов и методов:
+Когда вы пытаетесь выяснить, что идет не так, этот декоратор невероятно полезен — также проверьте [Отладка (шпаргалка)](/cheatsheet/debugging) для сопутствующих советов и методов:
 
 ```python
 def debug(func):
@@ -309,7 +297,7 @@ except TypeError as e:
 
 ## Советы по использованию декораторов
 
-**Всегда используйте `@functools.wraps`** — это сохраняет имя и документацию исходной функции, облегчая отладку (см. <router-link to="/cheatsheet/decorators">Шпаргалка по декораторам</router-link> для примеров).
+**Всегда используйте `@functools.wraps`** — это сохраняет имя и документацию исходной функции, облегчая отладку (см. [Шпаргалка по декораторам](/cheatsheet/decorators) для примеров).
 
 **Сохраняйте их простыми** — если ваш декоратор становится сложным, подумайте, не лучше ли сделать его классом или отдельной функцией.
 
@@ -339,12 +327,12 @@ def my_function():
 
 Добавьте соответствующие внутренние ссылки на документацию ниже для дальнейшего чтения:
 
-- <router-link to="/cheatsheet/decorators">Декораторы (шпаргалка)</router-link>
-- <router-link to="/cheatsheet/functions">Функции (шпаргалка)</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Аргументы и ключевые аргументы (шпаргалка)</router-link>
-- <router-link to="/cheatsheet/debugging">Отладка (шпаргалка)</router-link>
-- <router-link to="/cheatsheet/oop-basics">Основы ООП (шпаргалка)</router-link>
-- <router-link to="/builtin/callable">callable() (встроенная)</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod (встроенная)</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python: Простые аргументы и ключевые аргументы (блог)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python: Генераторы списков (блог)</router-link>
+- [Декораторы (шпаргалка)](/cheatsheet/decorators)
+- [Функции (шпаргалка)](/cheatsheet/functions)
+- [Аргументы и ключевые аргументы (шпаргалка)](/cheatsheet/args-and-kwargs)
+- [Отладка (шпаргалка)](/cheatsheet/debugging)
+- [Основы ООП (шпаргалка)](/cheatsheet/oop-basics)
+- [callable() (встроенная)](/builtin/callable)
+- [staticmethod (встроенная)](/builtin/staticmethod)
+- [Python: Простые аргументы и ключевые аргументы (блог)](/blog/python-easy-args-kwargs)
+- [Python: Генераторы списков (блог)](/blog/python-comprehensions-step-by-step)

@@ -3,9 +3,7 @@ title: "Python urllib.request 模块 - Python 速查表"
 description: "`urllib.request` 模块可以让你使用 Python 标准库从 URL 获取数据。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python urllib.request 模块
-</base-title>
+# Python urllib.request 模块
 
 `urllib.request` 模块可以让你使用 Python 标准库从 URL 获取数据。
 
@@ -63,17 +61,12 @@ print(response.read().decode('utf-8'))
 ok
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    网络请求可能因为很多原因失败。请处理 <code>urllib.error.URLError</code> 之类的异常，并且在获取不可信 URL 时要格外小心。
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> 网络请求可能因为很多原因失败。请处理 `urllib.error.URLError` 之类的异常，并且在获取不可信 URL 时要格外小心。
 
 ## 相关链接
 
-- <router-link to="/modules/json-module">模块：json</router-link>
-- <router-link to="/cheatsheet/exception-handling">速查表：异常处理</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">速查表：读写文件</router-link>
+- [模块：json](/modules/json-module)
+- [速查表：异常处理](/cheatsheet/exception-handling)
+- [速查表：读写文件](/cheatsheet/reading-and-writing-files)

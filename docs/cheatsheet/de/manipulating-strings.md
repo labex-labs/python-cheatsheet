@@ -4,11 +4,7 @@ description: "Ein Escape-Zeichen wird durch Eingabe eines Backslashs \ gefolgt v
 labUrl: 'https://labex.io/de/labs/python-python-string-manipulation-633668?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Bearbeiten von Zeichenketten
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Bearbeiten von Zeichenketten
 
 ## Escape-Zeichen
 
@@ -50,19 +46,18 @@ print(r"Hello there!\nHow are you?\nI\'m doing fine.")  # \n wird wörtlich ausg
 Hello there!\nHow are you?\nI\'m doing fine.
 ```
 
-Raw Strings werden hauptsächlich für die Definition von <router-link to="/cheatsheet/regular-expressions">Regulären Ausdrücken</router-link> verwendet.
+Raw Strings werden hauptsächlich für die Definition von [Regulären Ausdrücken](/cheatsheet/regular-expressions) verwendet.
 
-<BaseQuiz id="cheatsheet-manipulating-strings-1" correct="B">
-<template #question>
-Was bewirkt ein Raw String (mit <code>r</code> präfixiert) in Python?
-</template>
+:::quiz cheatsheet-manipulating-strings-1
+Was bewirkt ein Raw String (mit `r` präfixiert) in Python?
 
-<BaseQuizOption value="A">A. Wandelt alle Zeichen in Großbuchstaben um</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Behandelt Backslashes als literale Zeichen und ignoriert Escape-Sequenzen</BaseQuizOption>
-<BaseQuizOption value="C">C. Entfernt alle Leerzeichen</BaseQuizOption>
-<BaseQuizOption value="D">D. Kehrt die Zeichenkette um</BaseQuizOption>
-<BaseQuizAnswer>Raw Strings (mit <code>r</code> präfixiert) behandeln Backslashes als literale Zeichen, sodass Escape-Sequenzen wie <code>\n</code> nicht interpretiert werden.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Wandelt alle Zeichen in Großbuchstaben um
+- [x] Behandelt Backslashes als literale Zeichen und ignoriert Escape-Sequenzen
+- [ ] Entfernt alle Leerzeichen
+- [ ] Kehrt die Zeichenkette um
+
+Raw Strings (mit `r` präfixiert) behandeln Backslashes als literale Zeichen, sodass Escape-Sequenzen wie `\n` nicht interpretiert werden.
+:::
 
 ## Mehrzeilige Zeichenketten
 
@@ -175,17 +170,16 @@ spam[::-1]
 '!dlrow olleH'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-2" correct="C">
-<template #question>
-Was bewirkt <code>spam[::-1]</code> mit einer Zeichenkette?
-</template>
+:::quiz cheatsheet-manipulating-strings-2
+Was bewirkt `spam[::-1]` mit einer Zeichenkette?
 
-<BaseQuizOption value="A">A. Gibt das erste Zeichen zurück</BaseQuizOption>
-<BaseQuizOption value="B">B. Gibt das letzte Zeichen zurück</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Kehrt die Zeichenkette um</BaseQuizOption>
-<BaseQuizOption value="D">D. Entfernt alle Zeichen</BaseQuizOption>
-<BaseQuizAnswer>Der Slice <code>[::-1]</code> kehrt eine Zeichenkette um, indem er rückwärts durch alle Zeichen geht. Der Schrittwert <code>-1</code> bedeutet "gehe rückwärts".</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Gibt das erste Zeichen zurück
+- [ ] Gibt das letzte Zeichen zurück
+- [x] Kehrt die Zeichenkette um
+- [ ] Entfernt alle Zeichen
+
+Der Slice `[::-1]` kehrt eine Zeichenkette um, indem er rückwärts durch alle Zeichen geht. Der Schrittwert `-1` bedeutet "gehe rückwärts".
+:::
 
 ```python
 fizz = spam[0:5]
@@ -380,23 +374,22 @@ True
 True
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-3" correct="A">
-<template #question>
-Was gibt <code>startswith()</code> zurück?
-</template>
+:::quiz cheatsheet-manipulating-strings-3
+Was gibt `startswith()` zurück?
 
-<BaseQuizOption value="A" correct>A. <code>True</code>, wenn die Zeichenkette mit dem angegebenen Teilstring beginnt, andernfalls <code>False</code></BaseQuizOption>
-<BaseQuizOption value="B">B. Den Teilstring, der übereinstimmt</BaseQuizOption>
-<BaseQuizOption value="C">C. Den Index, an dem der Teilstring beginnt</BaseQuizOption>
-<BaseQuizOption value="D">D. Eine neue Zeichenkette ohne das Präfix</BaseQuizOption>
-<BaseQuizAnswer>Die Methode <code>startswith()</code> gibt einen booleschen Wert zurück: <code>True</code>, wenn die Zeichenkette mit dem angegebenen Teilstring beginnt, andernfalls <code>False</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `True`, wenn die Zeichenkette mit dem angegebenen Teilstring beginnt, andernfalls `False`
+- [ ] Den Teilstring, der übereinstimmt
+- [ ] Den Index, an dem der Teilstring beginnt
+- [ ] Eine neue Zeichenkette ohne das Präfix
+
+Die Methode `startswith()` gibt einen booleschen Wert zurück: `True`, wenn die Zeichenkette mit dem angegebenen Teilstring beginnt, andernfalls `False`.
+:::
 
 ## join() und split()
 
 ### join()
 
-Die Methode `join()` nimmt alle Elemente eines Iterierbaren, wie einer <router-link to="/cheatsheet/lists-and-tuples">Liste</router-link>, <router-link to="/cheatsheet/dictionaries">Dictionary</router-link>, <router-link to="/cheatsheet/lists-and-tuples#the-tuple-data-type">Tupel</router-link> oder <router-link to="/cheatsheet/sets">Set</router-link>, und fügt sie zu einer Zeichenkette zusammen. Sie können auch einen Trennwert angeben.
+Die Methode `join()` nimmt alle Elemente eines Iterierbaren, wie einer [Liste](/cheatsheet/lists-and-tuples), [Dictionary](/cheatsheet/dictionaries), [Tupel](/cheatsheet/lists-and-tuples#der-tupel-datentyp) oder [Set](/cheatsheet/sets), und fügt sie zu einer Zeichenkette zusammen. Sie können auch einen Trennwert angeben.
 
 ```python
 ''.join(['My', 'name', 'is', 'Simon'])
@@ -474,17 +467,16 @@ Die Methode `split()` teilt eine `string` in eine `list` auf. Standardmäßig ve
 ['', 'My', '', 'name', 'is', '', 'Simon']
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-4" correct="B">
-<template #question>
-Was gibt <code>split()</code> zurück, wenn es auf eine Zeichenkette angewendet wird?
-</template>
+:::quiz cheatsheet-manipulating-strings-4
+Was gibt `split()` zurück, wenn es auf eine Zeichenkette angewendet wird?
 
-<BaseQuizOption value="A">A. Eine Zeichenkette</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Eine Liste von Zeichenketten</BaseQuizOption>
-<BaseQuizOption value="C">C. Ein Tupel von Zeichenketten</BaseQuizOption>
-<BaseQuizOption value="D">D. Ein Dictionary</BaseQuizOption>
-<BaseQuizAnswer>Die Methode <code>split()</code> teilt eine Zeichenkette in eine Liste von Teilzeichenketten auf. Standardmäßig wird nach Leerzeichen geteilt, aber Sie können einen anderen Trennwert angeben.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Eine Zeichenkette
+- [x] Eine Liste von Zeichenketten
+- [ ] Ein Tupel von Zeichenketten
+- [ ] Ein Dictionary
+
+Die Methode `split()` teilt eine Zeichenkette in eine Liste von Teilzeichenketten auf. Standardmäßig wird nach Leerzeichen geteilt, aber Sie können einen anderen Trennwert angeben.
+:::
 
 ## Textausrichtung mit rjust(), ljust() und center()
 
@@ -659,24 +651,23 @@ sentence.replace("apples", "oranges")
 'I like oranges, Apples are my favorite fruit'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-5" correct="C">
-<template #question>
-Was gibt die <code>replace()</code> Methode zurück?
-</template>
+:::quiz cheatsheet-manipulating-strings-5
+Was gibt die `replace()` Methode zurück?
 
-<BaseQuizOption value="A">A. Modifiziert die ursprüngliche Zeichenkette</BaseQuizOption>
-<BaseQuizOption value="B">B. Gibt <code>None</code> zurück</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Gibt eine neue Zeichenkette mit den vorgenommenen Ersetzungen zurück</BaseQuizOption>
-<BaseQuizOption value="D">D. Gibt eine Liste der ersetzten Zeichenketten zurück</BaseQuizOption>
-<BaseQuizAnswer>Die Methode <code>replace()</code> gibt eine neue Zeichenkette zurück, in der alle Vorkommen des alten Teilstrings durch den neuen Teilstring ersetzt wurden. Die ursprüngliche Zeichenkette wird nicht geändert.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Modifiziert die ursprüngliche Zeichenkette
+- [ ] Gibt `None` zurück
+- [x] Gibt eine neue Zeichenkette mit den vorgenommenen Ersetzungen zurück
+- [ ] Gibt eine Liste der ersetzten Zeichenketten zurück
+
+Die Methode `replace()` gibt eine neue Zeichenkette zurück, in der alle Vorkommen des alten Teilstrings durch den neuen Teilstring ersetzt wurden. Die ursprüngliche Zeichenkette wird nicht geändert.
+:::
 
 ## Relevante Links
 
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/cheatsheet/string-formatting">String Formatierung</router-link>
-- <router-link to="/cheatsheet/regular-expressions">Reguläre Ausdrücke</router-link>
+- [format()](/builtin/format)
+- [len()](/builtin/len)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [input()](/builtin/input)
+- [String Formatierung](/cheatsheet/string-formatting)
+- [Reguläre Ausdrücke](/cheatsheet/regular-expressions)

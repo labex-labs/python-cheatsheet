@@ -5,21 +5,9 @@ date: 'March 22, 2019'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/python-comprehensions.png'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Python 内包表記：ステップバイステップ入門 - Python チートシート"
-    description: "この記事では、for ループを作成し、それをステップバイステップで内包表記に書き換える方法を解説します。"
-    date: "March 22, 2019"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/python-comprehensions.png"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Python内包表記：ステップバイステップ入門 - Pythonチートシート" />
+# Python内包表記：ステップバイステップ入門
 
 _List Comprehensions_ は、他のリストからリストを作成するための特殊な構文です（[Wikipedia](https://en.wikipedia.org/wiki/List_comprehension)、[The Python Tutorial](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)）。これらは、数値や、1 つまたは 2 つのレベルのネストされた _for loops_ を扱う場合に非常に役立ちますが、それ以上になると、読みにくくなりすぎる可能性があります。
 
@@ -143,7 +131,7 @@ new_list = [
 
 ## Set と Dict の内包表記
 
-_List Comprehensions_ の基本を学んだなら...おめでとうございます！あなたはそれを <router-link to="/cheatsheet/sets">Sets</router-link> と <router-link to="/cheatsheet/dictionaries">Dictionaries</router-link> でも行ったことになります。
+_List Comprehensions_ の基本を学んだなら...おめでとうございます！あなたはそれを [Sets](/cheatsheet/sets) と [Dictionaries](/cheatsheet/dictionaries) でも行ったことになります。
 
 ### Set 内包表記
 
@@ -181,7 +169,7 @@ _List Comprehensions_ の基本を学んだなら...おめでとうございま�
 # {'name': 'Christine', 'age': 98}
 ```
 
-> 推奨記事：[Python Sets: What, Why and How ](https://labex.io/pythoncheatsheet/ja/blog/python-sets-what-why-how).
+> 推奨記事：[Python Sets: What, Why and How ](/blog/python-sets-what-why-how).
 
 ## まとめ
 

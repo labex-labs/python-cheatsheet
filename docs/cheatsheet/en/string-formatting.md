@@ -1,34 +1,20 @@
 ---
 title: Python String Formatting - Python Cheat Sheet
-description: If your are using Python 3.6+, string f-strings are the recommended way to format strings.
+description: "Format Python strings with f-strings, str.format(), % and templates. Look up number formatting syntax and compare the resulting text."
 labUrl: https://labex.io/labs/python-python-string-formatting-633667?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python String Formatting
-</base-title>
+# Python String Formatting
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a href="https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    The formatting operations described here (<b>% operator</b>) exhibit a variety of quirks that lead to a number of common errors [...]. Using the newer <a href="#formatted-string-literals-or-f-strings">formatted string literals</a> [...] helps avoid these errors. These alternatives also provide more powerful, flexible and extensible approaches to formatting text.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting)**
+>
+> The formatting operations described here (**% operator**) exhibit a variety of quirks that lead to a number of common errors [...]. Using the newer [formatted string literals](#formatted-string-literals-or-f-strings) [...] helps avoid these errors. These alternatives also provide more powerful, flexible and extensible approaches to formatting text.
 
 ## % operator
 
-<base-warning>
-  <base-warning-title>
-    Prefer String Literals
-  </base-warning-title>
-  <base-warning-content>
-    For new code, using <a href="#strformat">str.format</a>, or <a href="#formatted-string-literals-or-f-strings">formatted string literals</a> (Python 3.6+) over the <code>%</code> operator is strongly recommended.
-  </base-warning-content>
-</base-warning>
+> **Prefer String Literals**
+>
+> For new code, using [str.format](#strformat), or [formatted string literals](#formatted-string-literals-or-f-strings) (Python 3.6+) over the `%` operator is strongly recommended.
 
 ```python
 # % operator: old-style string formatting (not recommended for new code)
@@ -79,14 +65,9 @@ age = 20
 
 If your are using Python 3.6+, string `f-Strings` are the recommended way to format strings.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a href="https://docs.python.org/3/reference/lexical_analysis.html#f-strings">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    A formatted string literal or f-string is a string literal that is prefixed with `f` or `F`. These strings may contain replacement fields, which are expressions delimited by curly braces {}. While other string literals always have a constant value, formatted strings are really expressions evaluated at run time.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)**
+>
+> A formatted string literal or f-string is a string literal that is prefixed with `f` or `F`. These strings may contain replacement fields, which are expressions delimited by curly braces {}. While other string literals always have a constant value, formatted strings are really expressions evaluated at run time.
 
 ```python
 # f-string: recommended way to format strings (Python 3.6+)
@@ -98,17 +79,16 @@ f'Hello {name}!'  # f prefix allows expressions in {}
 'Hello Elizabeth!'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-1" correct="B">
-<template #question>
+:::quiz cheatsheet-string-formatting-1
 What prefix is used for f-strings in Python?
-</template>
 
-<BaseQuizOption value="A">A. <code>fmt</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>f</code> or <code>F</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>format</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>str</code></BaseQuizOption>
-<BaseQuizAnswer>F-strings are prefixed with <code>f</code> or <code>F</code> before the opening quote. They allow you to embed expressions inside curly braces <code>{}</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `fmt`
+- [x] `f` or `F`
+- [ ] `format`
+- [ ] `str`
+
+F-strings are prefixed with `f` or `F` before the opening quote. They allow you to embed expressions inside curly braces `{}`.
+:::
 
 It is even possible to do inline arithmetic with it:
 
@@ -204,17 +184,16 @@ f"{a:.2f}"
 '3.14'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-2" correct="C">
-<template #question>
-What does <code>f"{a:.2f}"</code> do?
-</template>
+:::quiz cheatsheet-string-formatting-2
+What does `f"{a:.2f}"` do?
 
-<BaseQuizOption value="A">A. Rounds the number to the nearest integer</BaseQuizOption>
-<BaseQuizOption value="B">B. Formats as a percentage</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Formats the number as a float with 2 decimal places</BaseQuizOption>
-<BaseQuizOption value="D">D. Converts to scientific notation</BaseQuizOption>
-<BaseQuizAnswer>The format specifier <code>:.2f</code> formats a number as a float with exactly 2 decimal places. The <code>.2</code> specifies the precision, and <code>f</code> means float format.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Rounds the number to the nearest integer
+- [ ] Formats as a percentage
+- [x] Formats the number as a float with 2 decimal places
+- [ ] Converts to scientific notation
+
+The format specifier `:.2f` formats a number as a float with exactly 2 decimal places. The `.2` specifies the precision, and `f` means float format.
+:::
 
 Showing as Percentage
 
@@ -262,10 +241,10 @@ t.substitute(name=name)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/manipulating-strings">Manipulating Strings</router-link>
-- <router-link to="/blog/python-data-types">Python Data Types Blog Post</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
+- [Manipulating Strings](/cheatsheet/manipulating-strings)
+- [Python Data Types Blog Post](/blog/python-data-types)
+- [format()](/builtin/format)
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [ascii()](/builtin/ascii)

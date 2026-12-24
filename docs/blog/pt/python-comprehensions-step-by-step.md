@@ -5,21 +5,9 @@ date: 'March 22, 2019'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/python-comprehensions.png'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Compreensões Python: Introdução Passo a Passo - Guia Rápido Python"
-    description: "Neste artigo conciso, transformaremos laços 'for' passo a passo em compreensões."
-    date: "March 22, 2019"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/python-comprehensions.png"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Compreensões Python: Introdução Passo a Passo - Guia Rápido Python" />
+# Compreensões Python: Introdução Passo a Passo
 
 _List Comprehensions_ são um tipo especial de sintaxe que nos permite criar listas a partir de outras listas ([Wikipedia](https://en.wikipedia.org/wiki/List_comprehension), [The Python Tutorial](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)). Elas são incrivelmente úteis ao lidar com números e com um ou dois níveis de _for loops_ aninhados, mas além disso, podem se tornar um pouco difíceis de ler.
 
@@ -143,7 +131,7 @@ new_list = [
 
 ## Set e Dict Comprehensions
 
-Se você aprendeu o básico de _List Comprehensions_... Parabéns! Você acabou de fazer isso com <router-link to="/cheatsheet/sets">Sets</router-link> e <router-link to="/cheatsheet/dictionaries">Dictionaries</router-link>.
+Se você aprendeu o básico de _List Comprehensions_... Parabéns! Você acabou de fazer isso com [Sets](/cheatsheet/sets) e [Dictionaries](/cheatsheet/dictionaries).
 
 ### Set comprehension
 
@@ -181,7 +169,7 @@ Se você aprendeu o básico de _List Comprehensions_... Parabéns! Você acabou 
 # {'name': 'Christine', 'age': 98}
 ```
 
-> Artigo Recomendado: [Python Sets: O Que, Por Que e Como ](https://labex.io/pythoncheatsheet/pt/blog/python-sets-what-why-how).
+> Artigo Recomendado: [Python Sets: O Que, Por Que e Como ](/blog/python-sets-what-why-how).
 
 ## Conclusão
 

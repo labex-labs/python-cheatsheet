@@ -3,18 +3,11 @@ title: 'Встроенная функция Python abs() - Шпаргалка п
 description: 'Возвращает абсолютное значение числа. Аргументом может быть целое число, число с плавающей запятой или объект, реализующий __abs__(). Если аргумент является комплексным числом, возвращается его модуль.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python abs()
-</base-title>
+# Встроенная функция Python abs()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#abs">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Возвращает абсолютное значение числа. Аргументом может быть целое число, число с плавающей запятой или объект, реализующий <code>__abs__()</code>. Если аргумент является комплексным числом, возвращается его модуль.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#abs)**
+>
+> Возвращает абсолютное значение числа. Аргументом может быть целое число, число с плавающей запятой или объект, реализующий `__abs__()`. Если аргумент является комплексным числом, возвращается его модуль.
 
 ## Введение
 
@@ -51,9 +44,9 @@ abs(0o20)  # Восьмеричная
 
 ## Связанные ссылки
 
-- <router-link to="/blog/python-data-types">Блог: Типы данных Python</router-link>
-- <router-link to="/builtin/pow">pow()</router-link>
-- <router-link to="/builtin/round">round()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/complex">complex()</router-link>
+- [Блог: Типы данных Python](/blog/python-data-types)
+- [pow()](/builtin/pow)
+- [round()](/builtin/round)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [complex()](/builtin/complex)

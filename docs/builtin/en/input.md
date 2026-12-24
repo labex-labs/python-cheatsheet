@@ -3,18 +3,11 @@ title: Python input() built-in function - Python Cheat Sheet
 description: If the prompt argument is present, it is written to standard output without a trailing newline. The function then reads a line from input, converts it to a string (stripping a trailing newline), and returns that. When EOF is read, EOFError is raised.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python input() built-in function
-</base-title>
+# Python input() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#input">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   If the prompt argument is present, it is written to standard output without a trailing newline. The function then reads a line from input, converts it to a string (stripping a trailing newline), and returns that. When EOF is read, EOFError is raised.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#input)**
+>
+> If the prompt argument is present, it is written to standard output without a trailing newline. The function then reads a line from input, converts it to a string (stripping a trailing newline), and returns that. When EOF is read, EOFError is raised.
 
 ## Introduction
 
@@ -52,9 +45,9 @@ Hi, Martha
 
 ## Relevant links
 
-- <router-link :to="'/builtin/print'">print()</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/float'">float()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">String Formatting</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">Manipulating Strings</router-link>
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [String Formatting](/cheatsheet/string-formatting)
+- [Manipulating Strings](/cheatsheet/manipulating-strings)

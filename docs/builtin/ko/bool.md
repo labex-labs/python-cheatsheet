@@ -3,18 +3,11 @@ title: 'Python bool() 내장 함수 - Python 치트 시트'
 description: '불리언 값 (True 또는 False) 을 반환합니다. x 는 표준 진리 테스트 절차를 사용하여 변환됩니다. x 가 거짓이거나 생략되면 False 를 반환하고, 그렇지 않으면 True 를 반환합니다. bool 클래스는 int 의 하위 클래스이며 더 이상 하위 클래스화할 수 없습니다. 유일한 인스턴스는 False 와 True 입니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python bool() 내장 함수
-</base-title>
+# Python bool() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#bool">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Boolean 값인 True 또는 False 를 반환합니다. x 는 표준 진실성 테스트 절차를 사용하여 변환됩니다. x 가 거짓이거나 생략되면 False 를 반환하고, 그렇지 않으면 True 를 반환합니다. bool 클래스는 int 의 하위 클래스입니다. 더 이상 하위 클래스로 만들 수 없습니다. 유일한 인스턴스는 False 와 True 입니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#bool)에서 발췌**
+>
+> Boolean 값인 True 또는 False 를 반환합니다. x 는 표준 진실성 테스트 절차를 사용하여 변환됩니다. x 가 거짓이거나 생략되면 False 를 반환하고, 그렇지 않으면 True 를 반환합니다. bool 클래스는 int 의 하위 클래스입니다. 더 이상 하위 클래스로 만들 수 없습니다. 유일한 인스턴스는 False 와 True 입니다.
 
 ## 소개
 
@@ -72,13 +65,13 @@ True
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/control-flow">치트 시트: 제어 흐름</router-link>
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 타입</router-link>
-- <router-link to="/builtin/all">all()</router-link>
-- <router-link to="/builtin/any">any()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [치트 시트: 제어 흐름](/cheatsheet/control-flow)
+- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [all()](/builtin/all)
+- [any()](/builtin/any)
+- [int()](/builtin/int)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)
+- [str()](/builtin/str)

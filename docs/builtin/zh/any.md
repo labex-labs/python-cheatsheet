@@ -3,18 +3,11 @@ title: 'Python any() 内置函数 - Python 速查表'
 description: '如果可迭代对象中任何元素为真，则返回 True。如果可迭代对象为空，则返回 False。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python any() 内置函数
-</base-title>
+# Python any() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#any">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    如果可迭代对象中至少有一个元素为 True，则返回 True。如果可迭代对象为空，则返回 False。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#any)**
+>
+> 如果可迭代对象中至少有一个元素为 True，则返回 True。如果可迭代对象为空，则返回 False。
 
 ## 简介
 
@@ -41,12 +34,12 @@ False
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/control-flow">备忘单：控制流</router-link>
-- <router-link to="/cheatsheet/comprehensions">备忘单：推导式</router-link>
-- <router-link to="/blog/python-data-types">博客：Python 数据类型</router-link>
-- <router-link to="/builtin/all">all()</router-link>
-- <router-link to="/builtin/bool">bool()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [备忘单：控制流](/cheatsheet/control-flow)
+- [备忘单：推导式](/cheatsheet/comprehensions)
+- [博客：Python 数据类型](/blog/python-data-types)
+- [all()](/builtin/all)
+- [bool()](/builtin/bool)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)

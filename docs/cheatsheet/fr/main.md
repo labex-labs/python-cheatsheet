@@ -4,11 +4,7 @@ description: "Nom du scope où le code de haut niveau s'exécute. Le nom d'un mo
 labUrl: 'https://labex.io/fr/labs/python-python-main-function-633661?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Environnement de script de haut niveau principal
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Environnement de script de haut niveau principal
 
 ## Qu'est-ce que c'est
 
@@ -37,17 +33,16 @@ if __name__ == "__main__":  # Ne s'exécute que lorsque le fichier est exécuté
     add(3, 5)
 ```
 
-<BaseQuiz id="cheatsheet-main-1" correct="B">
-<template #question>
-Quelle est la valeur de <code>__name__</code> lorsqu'un fichier Python est exécuté directement comme un script ?
-</template>
+:::quiz cheatsheet-main-1
+Quelle est la valeur de `__name__` lorsqu'un fichier Python est exécuté directement comme un script ?
 
-<BaseQuizOption value="A">A. Le nom du fichier</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>"**main**"</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>True</code></BaseQuizOption>
-<BaseQuizAnswer>Lorsqu'un fichier Python est exécuté directement comme un script, <code>**name**</code> est défini sur <code>"**main**"</code>. Lorsque le fichier est importé comme un module, <code>**name**</code> est défini sur le nom du module.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Le nom du fichier
+- [x] `"__main__"`
+- [ ] `None`
+- [ ] `True`
+
+Lorsqu'un fichier Python est exécuté directement comme un script, `__name__` est défini sur `"__main__"`. Lorsque le fichier est importé comme un module, `__name__` est défini sur le nom du module.
+:::
 
 ## Avantages
 
@@ -56,21 +51,20 @@ Quelle est la valeur de <code>__name__</code> lorsqu'un fichier Python est exéc
 3. Les fichiers Python peuvent agir soit comme des modules réutilisables, soit comme des programmes autonomes.
 4. `if __name__ == "__main__":` est utilisé pour exécuter du code uniquement si le fichier est exécuté directement et n'est pas importé.
 
-<BaseQuiz id="cheatsheet-main-2" correct="A">
-<template #question>
-Quel est l'objectif principal de l'utilisation de <code>if __name__ == "__main__":</code> ?
-</template>
+:::quiz cheatsheet-main-2
+Quel est l'objectif principal de l'utilisation de `if __name__ == "__main__":` ?
 
-<BaseQuizOption value="A" correct>A. Exécuter du code uniquement lorsque le fichier est exécuté directement, et non lorsqu'il est importé</BaseQuizOption>
-<BaseQuizOption value="B">B. Empêcher l'importation du fichier</BaseQuizOption>
-<BaseQuizOption value="C">C. Rendre l'exécution du fichier plus rapide</BaseQuizOption>
-<BaseQuizOption value="D">D. Cacher du code aux autres modules</BaseQuizOption>
-<BaseQuizAnswer>L'idiome <code>if **name** == "**main**":</code> permet à un fichier Python d'agir à la fois comme un module réutilisable et comme un programme autonome. Le code à l'intérieur de ce bloc ne s'exécute que lorsque le fichier est exécuté directement, et non lorsqu'il est importé.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Exécuter du code uniquement lorsque le fichier est exécuté directement, et non lorsqu'il est importé
+- [ ] Empêcher l'importation du fichier
+- [ ] Rendre l'exécution du fichier plus rapide
+- [ ] Cacher du code aux autres modules
+
+L'idiome `if __name__ == "__main__":` permet à un fichier Python d'agir à la fois comme un module réutilisable et comme un programme autonome. Le code à l'intérieur de ce bloc ne s'exécute que lorsque le fichier est exécuté directement, et non lorsqu'il est importé.
+:::
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/functions">Fonctions</router-link>
-- <router-link to="/cheatsheet/packaging">Packaging</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Projets Python avec Poetry et VSCode. Partie 1</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [Fonctions](/cheatsheet/functions)
+- [Packaging](/cheatsheet/packaging)
+- [Projets Python avec Poetry et VSCode. Partie 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [import()](/builtin/import)

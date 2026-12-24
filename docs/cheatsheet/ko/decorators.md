@@ -4,13 +4,9 @@ description: '파이썬 데코레이터는 함수나 클래스를 확장하는 �
 labUrl: 'https://labex.io/ko/labs/python-python-decorators-633654?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 데코레이터
-</base-title>
+# Python 데코레이터
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-Python 데코레이터는 함수나 클래스를 확장하는 간결하고 재사용 가능한 방법을 제공합니다. 실용적인 예제와 패턴은 관련 아티클 <router-link to="/blog/python-decorators-for-beginners">Python 데코레이터: 코드를 향상시키는 간단한 패턴</router-link>을 참조하십시오.
+Python 데코레이터는 함수나 클래스를 확장하는 간결하고 재사용 가능한 방법을 제공합니다. 실용적인 예제와 패턴은 관련 아티클 [Python 데코레이터: 코드를 향상시키는 간단한 패턴](/blog/python-decorators-for-beginners)을 참조하십시오.
 
 ## 기본 데코레이터
 
@@ -41,17 +37,16 @@ Hello World!
 After func!
 ```
 
-<BaseQuiz id="cheatsheet-decorators-1" correct="A">
-<template #question>
+:::quiz cheatsheet-decorators-1
 Python 에서 데코레이터란 무엇입니까?
-</template>
 
-<BaseQuizOption value="A" correct>A. 다른 함수를 인수로 받아 래퍼 함수를 반환하는 함수</BaseQuizOption>
-<BaseQuizOption value="B">B. 특수한 유형의 클래스</BaseQuizOption>
-<BaseQuizOption value="C">C. 내장된 Python 키워드</BaseQuizOption>
-<BaseQuizOption value="D">D. 함수를 삭제하는 방법</BaseQuizOption>
-<BaseQuizAnswer>데코레이터는 다른 함수를 인수로 받아 래퍼 함수를 반환하는 함수입니다. <code>@</code> 구문은 데코레이터를 함수에 적용하는 구문 설탕입니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 다른 함수를 인수로 받아 래퍼 함수를 반환하는 함수
+- [ ] 특수한 유형의 클래스
+- [ ] 내장된 Python 키워드
+- [ ] 함수를 삭제하는 방법
+
+데코레이터는 다른 함수를 인수로 받아 래퍼 함수를 반환하는 함수입니다. `@` 구문은 데코레이터를 함수에 적용하는 구문 설탕입니다.
+:::
 
 ## 매개변수가 있는 함수를 위한 데코레이터
 
@@ -97,17 +92,16 @@ def your_decorator(func):
   return wrapper
 ```
 
-<BaseQuiz id="cheatsheet-decorators-2" correct="B">
-<template #question>
-데코레이터에서 <code>@functools.wraps(func)</code>는 무엇을 합니까?
-</template>
+:::quiz cheatsheet-decorators-2
+데코레이터에서 `@functools.wraps(func)`는 무엇을 합니까?
 
-<BaseQuizOption value="A">A. 데코레이터 실행 속도를 높입니다</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 원본 함수의 메타데이터 (이름, docstring 등) 를 보존합니다</BaseQuizOption>
-<BaseQuizOption value="C">C. 함수 호출을 방지합니다</BaseQuizOption>
-<BaseQuizOption value="D">D. 함수를 클래스로 변환합니다</BaseQuizOption>
-<BaseQuizAnswer><code>@functools.wraps(func)</code> 데코레이터는 원본 함수의 메타데이터 (이름 및 docstring 등) 를 래퍼 함수에 보존합니다. 이는 데코레이터를 작성할 때 모범 사례로 간주됩니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 데코레이터 실행 속도를 높입니다
+- [x] 원본 함수의 메타데이터 (이름, docstring 등) 를 보존합니다
+- [ ] 함수 호출을 방지합니다
+- [ ] 함수를 클래스로 변환합니다
+
+`@functools.wraps(func)` 데코레이터는 원본 함수의 메타데이터 (이름 및 docstring 등) 를 래퍼 함수에 보존합니다. 이는 데코레이터를 작성할 때 모범 사례로 간주됩니다.
+:::
 
 ## 매개변수가 있는 데코레이터
 
@@ -220,22 +214,17 @@ This is execution number 2
 Hi! My name is James
 ```
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    카운트 예제
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  이 카운트 예제는 Patrick Loeber 의 <a href="https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV" target="_blank">YouTube 튜토리얼</a>에서 영감을 받았습니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **카운트 예제**
+>
+> 이 카운트 예제는 Patrick Loeber 의 [YouTube 튜토리얼](https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV)에서 영감을 받았습니다.
 
 ## 관련 링크
 
-- <router-link to="/blog/python-decorators-for-beginners">Python 데코레이터: 코드를 향상시키는 간단한 패턴</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args 및 \*\*kwargs 쉽게 이해하기</router-link>
-- <router-link to="/cheatsheet/functions">함수</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args 및 Kwargs</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/callable">callable()</router-link>
+- [Python 데코레이터: 코드를 향상시키는 간단한 패턴](/blog/python-decorators-for-beginners)
+- [Python \*args 및 \*\*kwargs 쉽게 이해하기](/blog/python-easy-args-kwargs)
+- [함수](/cheatsheet/functions)
+- [Args 및 Kwargs](/cheatsheet/args-and-kwargs)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [callable()](/builtin/callable)

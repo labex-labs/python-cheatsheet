@@ -3,22 +3,15 @@ title: 'Встроенная функция Python dict() - Шпаргалка �
 description: 'Создание нового словаря. Объект dict — это класс словаря. См. dict и Типы отображений — dict для документации по этому классу.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python dict()
-</base-title>
+# Встроенная функция Python dict()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/stdtypes.html#dict">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Создает новый словарь. Объект `dict` — это класс словаря.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/stdtypes.html#dict)**
+>
+> Создает новый словарь. Объект `dict` — это класс словаря.
 
 Конструктор `dict()` в Python — это универсальный способ создания словарей.
 
-Вы можете создать пустой словарь, или создать словарь из аргументов ключевого слова или из <router-link to="/builtin/iter">итерируемого объекта</router-link> пар ключ-значение.
+Вы можете создать пустой словарь, или создать словарь из аргументов ключевого слова или из [итерируемого объекта](/builtin/iter) пар ключ-значение.
 
 ## Примеры
 
@@ -70,9 +63,9 @@ type(a)
 
 ## Связанные ссылки
 
-- <router-link :to="'/builtin/iter'">`iter()`</router-link>
-- <router-link :to="'/cheatsheet/dictionaries'">Словари (Dictionaries)</router-link>
-- <router-link :to="'/blog/python-data-types'">Типы данных Python</router-link>
-- <router-link :to="'/builtin/len'">`len()`</router-link>
-- <router-link :to="'/builtin/list'">`list()`</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
+- [`iter()`](/builtin/iter)
+- [Словари (Dictionaries)](/cheatsheet/dictionaries)
+- [Типы данных Python](/blog/python-data-types)
+- [`len()`](/builtin/len)
+- [`list()`](/builtin/list)
+- [`tuple()`](/builtin/tuple)

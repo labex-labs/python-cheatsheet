@@ -3,18 +3,11 @@ title: 'Función incorporada complex() de Python - Hoja de trucos de Python'
 description: 'Devuelve un número complejo con el valor real + imag*1j o convierte una cadena o número a un número complejo. [...] Cada argumento puede ser cualquier tipo numérico (incluido complejo). Si se omite imag, por defecto es cero y el constructor sirve como conversión numérica como int y float. Si se omiten ambos argumentos, devuelve 0j.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada complex() de Python
-</base-title>
+# Función incorporada complex() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#complex">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Devuelve un número complejo con el valor real + imag*1j o convierte una cadena o un número a un número complejo. [...] Cada argumento puede ser cualquier tipo numérico (incluido complejo). Si se omite imag, por defecto es cero y el constructor sirve como una conversión numérica como <router-link to="/builtin/int">`int()`</router-link> y <router-link to="/builtin/float">`float()`</router-link>. Si se omiten ambos argumentos, devuelve 0j.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#complex)**
+>
+> Devuelve un número complejo con el valor real + imag*1j o convierte una cadena o un número a un número complejo. [...] Cada argumento puede ser cualquier tipo numérico (incluido complejo). Si se omite imag, por defecto es cero y el constructor sirve como una conversión numérica como [`int()`](/builtin/int) y [`float()`](/builtin/float). Si se omiten ambos argumentos, devuelve 0j.
 
 ## Introducción
 
@@ -41,8 +34,8 @@ print(complex("2+3j"))
 
 ## Enlaces relevantes
 
-- <router-link to="/blog/python-data-types">Blog: Tipos de datos de Python</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/abs">abs()</router-link>
-- <router-link to="/builtin/pow">pow()</router-link>
+- [Blog: Tipos de datos de Python](/blog/python-data-types)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [abs()](/builtin/abs)
+- [pow()](/builtin/pow)

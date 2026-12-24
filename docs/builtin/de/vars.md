@@ -3,18 +3,11 @@ title: 'Python vars() eingebaute Funktion - Python Spickzettel'
 description: 'Gibt das __dict__-Attribut für ein Modul, eine Klasse, eine Instanz oder ein beliebiges anderes Objekt mit einem __dict__-Attribut zurück.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python vars() eingebaute Funktion
-</base-title>
+# Python vars() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#vars">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Gibt das __dict__-Attribut eines Moduls, einer Klasse, einer Instanz oder eines anderen Objekts mit einem __dict__-Attribut zurück.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#vars)**
+>
+> Gibt das __dict__-Attribut eines Moduls, einer Klasse, einer Instanz oder eines anderen Objekts mit einem __dict__-Attribut zurück.
 
 ## Einführung
 
@@ -56,10 +49,10 @@ my_function()
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP Grundlagen</router-link>
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Debugging</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Dictionaries</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [Cheat Sheet: OOP Grundlagen](/cheatsheet/oop-basics)
+- [Cheat Sheet: Debugging](/cheatsheet/debugging)
+- [Cheat Sheet: Dictionaries](/cheatsheet/dictionaries)
+- [dir()](/builtin/dir)
+- [object()](/builtin/object)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

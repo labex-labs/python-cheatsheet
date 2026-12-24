@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 eval() - Python チートシート'
 description: '引数は文字列とオプションの globals、locals です。指定する場合、globals は辞書である必要があります。指定する場合、locals はいかなるマッピングオブジェクトでも構いません。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python eval() 内蔵関数
-</base-title>
+# Python eval() 内蔵関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#eval">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   引数は、文字列とオプションの globals および locals です。指定された場合、globals は辞書である必要があります。指定された場合、locals は任意のマッピングオブジェクトにすることができます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#eval)より**
+>
+> 引数は、文字列とオプションの globals および locals です。指定された場合、globals は辞書である必要があります。指定された場合、locals は任意のマッピングオブジェクトにすることができます。
 
 ## Introduction
 
@@ -47,12 +40,12 @@ eval('x == 10')
 True
 ```
 
-`eval()` 関数は、<router-link to="/builtin/print">print()</router-link> 関数と組み合わせて、コンソールに出力を表示するためにも使用できます。
+`eval()` 関数は、[print()](/builtin/print) 関数と組み合わせて、コンソールに出力を表示するためにも使用できます。
 
 ## Relevant links
 
-- <router-link :to="'/builtin/compile'">`compile()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Debugging</router-link>
+- [`compile()`](/builtin/compile)
+- [`exec()`](/builtin/exec)
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [Debugging](/cheatsheet/debugging)

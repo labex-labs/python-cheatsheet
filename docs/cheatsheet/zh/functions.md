@@ -4,20 +4,11 @@ description: '在 Python 中，函数是一段组织良好的代码块，用于�
 labUrl: 'https://labex.io/zh/labs/python-python-functions-633658?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 函数
-</base-title>
+# Python 函数
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikiversity.org/wiki/Programming_Fundamentals/Functions">编程函数</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    函数是一个组织良好的代码块，用于执行单个任务。它们为您的应用程序提供了更好的模块化和可重用性。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[编程函数](https://en.wikiversity.org/wiki/Programming_Fundamentals/Functions)**
+>
+> 函数是一个组织良好的代码块，用于执行单个任务。它们为您的应用程序提供了更好的模块化和可重用性。
 
 ## 函数参数
 
@@ -80,17 +71,16 @@ say_hi(name='Anna', greeting='Hi')
 Hi Anna
 ```
 
-<BaseQuiz id="cheatsheet-functions-1" correct="C">
-<template #question>
+:::quiz cheatsheet-functions-1
 在 Python 函数中使用关键字参数的主要优点是什么？
-</template>
 
-<BaseQuizOption value="A">A. 它们执行得更快</BaseQuizOption>
-<BaseQuizOption value="B">B. 它们使用的内存更少</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 它们提高了代码的可读性，并且顺序不重要</BaseQuizOption>
-<BaseQuizOption value="D">D. 它们可以防止错误</BaseQuizOption>
-<BaseQuizAnswer>关键字参数通过使每个参数的含义清晰来提高代码的可读性，并且允许您以任何顺序传递参数。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 它们执行得更快
+- [ ] 它们使用的内存更少
+- [x] 它们提高了代码的可读性，并且顺序不重要
+- [ ] 它们可以防止错误
+
+关键字参数通过使每个参数的含义清晰来提高代码的可读性，并且允许您以任何顺序传递参数。
+:::
 
 ## 返回值
 
@@ -114,17 +104,16 @@ print(result)
 15
 ```
 
-<BaseQuiz id="cheatsheet-functions-2" correct="A">
-<template #question>
+:::quiz cheatsheet-functions-2
 在 Python 中，使用哪个关键字从函数中返回一个值？
-</template>
 
-<BaseQuizOption value="A" correct>A. <code>return</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>output</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>yield</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>exit</code></BaseQuizOption>
-<BaseQuizAnswer>使用 <code>return</code> 关键字从函数返回一个值。如果未使用 return 语句，函数将返回 <code>None</code>。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `return`
+- [ ] `output`
+- [ ] `yield`
+- [ ] `exit`
+
+使用 `return` 关键字从函数返回一个值。如果未使用 return 语句，函数将返回 `None`。
+:::
 
 ## 局部和全局作用域
 
@@ -175,17 +164,16 @@ print(eggs)  # 打印 'spam'，而不是 'global'
 spam
 ```
 
-<BaseQuiz id="cheatsheet-functions-3" correct="B">
-<template #question>
+:::quiz cheatsheet-functions-3
 在函数内部，您必须使用哪个关键字来修改全局变量？
-</template>
 
-<BaseQuizOption value="A">A. <code>nonlocal</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>global</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>extern</code></BaseQuizOption>
-<BaseQuizOption value="D">D. 不需要关键字</BaseQuizOption>
-<BaseQuizAnswer>必须在函数内部使用 <code>global</code> 关键字来修改全局变量。如果没有它，Python 将创建一个局部变量。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `nonlocal`
+- [x] `global`
+- [ ] `extern`
+- [ ] 不需要关键字
+
+必须在函数内部使用 `global` 关键字来修改全局变量。如果没有它，Python 将创建一个局部变量。
+:::
 
 判断变量是在局部作用域还是全局作用域有四个规则：
 
@@ -201,23 +189,13 @@ spam
 
 在 Python 中，lambda 函数是单行、匿名函数，可以有任意数量的参数，但只能有一个表达式。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/ast.html?highlight=lambda#function-and-class-definitions">Python 3 教程</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    lambda 是一个最小函数定义，可以在表达式中使用。与 FunctionDef 不同，body 包含单个节点。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 教程](https://docs.python.org/3/library/ast.html?highlight=lambda#function-and-class-definitions)**
+>
+> lambda 是一个最小函数定义，可以在表达式中使用。与 FunctionDef 不同，body 包含单个节点。
 
-<base-warning>
-  <base-warning-title>
-    单行表达式
-  </base-warning-title>
-  <base-warning-content>
-    Lambda 函数只能评估一个表达式，例如单行代码。
-  </base-warning-content>
-</base-warning>
+> **单行表达式**
+>
+> Lambda 函数只能评估一个表达式，例如单行代码。
 
 这个函数：
 
@@ -246,17 +224,16 @@ add(5, 3)
 8
 ```
 
-<BaseQuiz id="cheatsheet-functions-4" correct="D">
-<template #question>
+:::quiz cheatsheet-functions-4
 Python 中的 lambda 函数是什么？
-</template>
 
-<BaseQuizOption value="A">A. 只能调用一次的函数</BaseQuizOption>
-<BaseQuizOption value="B">B. 不接受任何参数的函数</BaseQuizOption>
-<BaseQuizOption value="C">C. 返回多个值的函数</BaseQuizOption>
-<BaseQuizOption value="D" correct>D. 可以有任意数量的参数但只有一个表达式的单行匿名函数</BaseQuizOption>
-<BaseQuizAnswer>Lambda 函数是使用 <code>lambda</code> 关键字定义的匿名、单行函数。它可以接受任意数量的参数，但只能包含一个表达式。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 只能调用一次的函数
+- [ ] 不接受任何参数的函数
+- [ ] 返回多个值的函数
+- [x] 可以有任意数量的参数但只有一个表达式的单行匿名函数
+
+Lambda 函数是使用 `lambda` 关键字定义的匿名、单行函数。它可以接受任意数量的参数，但只能包含一个表达式。
+:::
 
 与常规嵌套函数一样，lambda 也可以作为词法闭包：
 
@@ -284,23 +261,22 @@ plus_5(4)
 9
 ```
 
-<BaseQuiz id="cheatsheet-functions-5" correct="A">
-<template #question>
+:::quiz cheatsheet-functions-5
 Lambda 闭包允许您做什么？
-</template>
 
-<BaseQuizOption value="A" correct>A. 从外部作用域捕获变量</BaseQuizOption>
-<BaseQuizOption value="B">B. 在不使用 global 关键字的情况下修改全局变量</BaseQuizOption>
-<BaseQuizOption value="C">C. 返回多个值</BaseQuizOption>
-<BaseQuizOption value="D">D. 异步执行代码</BaseQuizOption>
-<BaseQuizAnswer>Lambda 闭包允许 lambda 函数捕获并使用其封闭作用域中的变量，类似于常规的嵌套函数。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 从外部作用域捕获变量
+- [ ] 在不使用 global 关键字的情况下修改全局变量
+- [ ] 返回多个值
+- [ ] 异步执行代码
+
+Lambda 闭包允许 lambda 函数捕获并使用其封闭作用域中的变量，类似于常规的嵌套函数。
+:::
 
 ## 相关链接
 
-- <router-link to="/blog/python-easy-args-kwargs">\*args 和 \*\*kwargs 解释</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args 和 Kwargs</router-link>
-- <router-link to="/cheatsheet/decorators">装饰器</router-link>
-- <router-link to="/cheatsheet/control-flow">控制流</router-link>
-- <router-link to="/cheatsheet/basics">基础知识</router-link>
-- <router-link to="/builtin">内置函数</router-link>
+- [\*args 和 \*\*kwargs 解释](/blog/python-easy-args-kwargs)
+- [Args 和 Kwargs](/cheatsheet/args-and-kwargs)
+- [装饰器](/cheatsheet/decorators)
+- [控制流](/cheatsheet/control-flow)
+- [基础知识](/cheatsheet/basics)
+- [内置函数](/cheatsheet/built-in-functions)

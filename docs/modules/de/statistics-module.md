@@ -3,9 +3,7 @@ title: "Python Statistics Modul - Python Spickzettel"
 description: "Das `statistics`-Modul bietet einfache Werkzeuge zum Berechnen von Durchschnittswerten, Medianen und anderer beschreibender Statistik."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Statistics Modul
-</base-title>
+# Python Statistics Modul
 
 Das `statistics`-Modul bietet einfache Werkzeuge zum Berechnen von Durchschnittswerten, Medianen und anderer beschreibender Statistik.
 
@@ -114,6 +112,6 @@ StatisticsError
 
 ## Relevante Links
 
-- <router-link to="/modules/math-module">Modul: math</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Spickzettel: Listen und Tupel</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [Modul: math](/modules/math-module)
+- [Spickzettel: Listen und Tupel](/cheatsheet/lists-and-tuples)
+- [round()](/builtin/round)

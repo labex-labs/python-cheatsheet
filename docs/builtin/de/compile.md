@@ -3,22 +3,15 @@ title: 'Python compile()-Funktion – Python Spickzettel'
 description: 'Kompiliert die Quelle in ein Code- oder AST-Objekt. Code-Objekte können mit exec() oder eval() ausgeführt werden. Die Quelle kann ein normaler String, ein Byte-String oder ein AST-Objekt sein. Informationen zur Arbeit mit AST-Objekten finden Sie in der Dokumentation des ast-Moduls.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python built-in Funktion compile()
-</base-title>
+# Python built-in Funktion compile()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#compile">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Kompiliert den Quellcode in ein Code- oder AST-Objekt. Code-Objekte können durch <router-link to="/builtin/exec">exec()</router-link> oder <router-link to="/builtin/eval">eval()</router-link> ausgeführt werden. source kann entweder ein normaler String, ein Byte-String oder ein AST-Objekt sein. Informationen zur Arbeit mit AST-Objekten finden Sie in der Dokumentation des ast-Moduls.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#compile)**
+>
+> Kompiliert den Quellcode in ein Code- oder AST-Objekt. Code-Objekte können durch [exec()](/builtin/exec) oder [eval()](/builtin/eval) ausgeführt werden. source kann entweder ein normaler String, ein Byte-String oder ein AST-Objekt sein. Informationen zur Arbeit mit AST-Objekten finden Sie in der Dokumentation des ast-Moduls.
 
 ## Einführung
 
-Die Funktion `compile()` in Python ist eine eingebaute Funktion, die verwendet wird, um einen String oder ein Abstract Syntax Tree (AST)-Objekt in ein Code-Objekt umzuwandeln. Dieses Code-Objekt kann dann von Funktionen wie <router-link to="/builtin/exec">exec()</router-link> oder <router-link to="/builtin/eval">eval()</router-link> ausgeführt werden.
+Die Funktion `compile()` in Python ist eine eingebaute Funktion, die verwendet wird, um einen String oder ein Abstract Syntax Tree (AST)-Objekt in ein Code-Objekt umzuwandeln. Dieses Code-Objekt kann dann von Funktionen wie [exec()](/builtin/exec) oder [eval()](/builtin/eval) ausgeführt werden.
 
 ## Beispiel
 
@@ -48,7 +41,7 @@ Hello, world!
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Debugging</router-link>
-- <router-link to="/builtin/exec">exec()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/breakpoint">breakpoint()</router-link>
+- [Cheat Sheet: Debugging](/cheatsheet/debugging)
+- [exec()](/builtin/exec)
+- [eval()](/builtin/eval)
+- [breakpoint()](/builtin/breakpoint)

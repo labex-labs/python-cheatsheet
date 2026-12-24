@@ -3,18 +3,11 @@ title: Python next() built-in function - Python Cheat Sheet
 description: Retrieve the next item from the iterator by calling its __next__() method. If default is given, it is returned if the iterator is exhausted, otherwise StopIteration is raised.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python next() built-in function
-</base-title>
+# Python next() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#next">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retrieve the next item from the iterator by calling its __next__() method. If default is given, it is returned if the iterator is exhausted, otherwise StopIteration is raised.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#next)**
+>
+> Retrieve the next item from the iterator by calling its __next__() method. If default is given, it is returned if the iterator is exhausted, otherwise StopIteration is raised.
 
 ## Introduction
 
@@ -75,9 +68,9 @@ print(next(i))
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Control Flow (for loops)</router-link>
-- <router-link to="/modules/itertools-module">Module: itertools</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
+- [Cheat Sheet: Control Flow (for loops)](/cheatsheet/control-flow)
+- [Module: itertools](/modules/itertools-module)
+- [iter()](/builtin/iter)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)

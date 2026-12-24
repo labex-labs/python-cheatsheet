@@ -3,9 +3,7 @@ title: "Módulo Logging do Python - Folha de Referência Python"
 description: "O módulo `logging` permite registrar mensagens de debug, info, warning, error e exception de forma consistente."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Logging do Python
-</base-title>
+# Módulo Logging do Python
 
 O módulo `logging` permite registrar mensagens de debug, info, warning, error e exception de forma consistente.
 
@@ -107,6 +105,6 @@ ZeroDivisionError: division by zero
 
 ## Links relacionados
 
-- <router-link to="/cheatsheet/debugging">Folha de Referência: Depuração</router-link>
-- <router-link to="/cheatsheet/exception-handling">Folha de Referência: Tratamento de exceções</router-link>
-- <router-link to="/modules/sys-module">Módulo: sys</router-link>
+- [Folha de Referência: Depuração](/cheatsheet/debugging)
+- [Folha de Referência: Tratamento de exceções](/cheatsheet/exception-handling)
+- [Módulo: sys](/modules/sys-module)

@@ -3,18 +3,11 @@ title: 'Fonction intégrée tuple() en Python - Aide-mémoire Python'
 description: "Plutôt qu'une fonction, tuple est en réalité un type de séquence immuable, comme documenté dans Tuples et types de séquences — list, tuple, range."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-La fonction intégrée Python tuple()
-</base-title>
+# La fonction intégrée Python tuple()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#tuple">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Plutôt que d'être une fonction, tuple est en fait un type de séquence immuable, comme documenté dans Tuples and Sequence Types — list, tuple, range.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#tuple)**
+>
+> Plutôt que d'être une fonction, tuple est en fait un type de séquence immuable, comme documenté dans Tuples and Sequence Types — list, tuple, range.
 
 ## Introduction
 
@@ -49,15 +42,15 @@ print(my_tuple)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet : Listes et Tuples</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Cheat Sheet : \*args et \*\*kwargs</router-link>
-- <router-link to="/blog/python-data-types">Blog : Types de données Python</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Blog : \*args et \*\*kwargs expliqués</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Cheat Sheet : Listes et Tuples](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet : \*args et \*\*kwargs](/cheatsheet/args-and-kwargs)
+- [Blog : Types de données Python](/blog/python-data-types)
+- [Blog : \*args et \*\*kwargs expliqués](/blog/python-easy-args-kwargs)
+- [len()](/builtin/len)
+- [sorted()](/builtin/sorted)
+- [reversed()](/builtin/reversed)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [list()](/builtin/list)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)

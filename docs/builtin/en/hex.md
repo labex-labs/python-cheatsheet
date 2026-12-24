@@ -3,18 +3,11 @@ title: Python hex() built-in function - Python Cheat Sheet
 description: Convert an integer number to a lowercase hexadecimal string prefixed with “0x”. If x is not a Python int object, it has to define an __index__() method that returns an integer.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python hex() built-in function
-</base-title>
+# Python hex() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#hex">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Convert an integer number to a lowercase hexadecimal string prefixed with “0x”. If x is not a Python int object, it has to define an __index__() method that returns an integer.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#hex)**
+>
+> Convert an integer number to a lowercase hexadecimal string prefixed with “0x”. If x is not a Python int object, it has to define an __index__() method that returns an integer.
 
 ## Introduction
 
@@ -38,9 +31,9 @@ hex(1000)
 
 ## Relevant links
 
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">String Formatting</router-link>
-- <router-link :to="'/blog/python-data-types'">Python Data Types</router-link>
-- <router-link :to="'/builtin/format'">format()</router-link>
+- [bin()](/builtin/bin)
+- [int()](/builtin/int)
+- [oct()](/builtin/oct)
+- [String Formatting](/cheatsheet/string-formatting)
+- [Python Data Types](/blog/python-data-types)
+- [format()](/builtin/format)

@@ -3,9 +3,7 @@ title: "Python Zoneinfo モジュール - Python チートシート"
 description: "`zoneinfo` モジュールは、`datetime` オブジェクトに IANA タイムゾーンのサポートを提供します。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Zoneinfo モジュール
-</base-title>
+# Python Zoneinfo モジュール
 
 `zoneinfo` モジュールは、`datetime` オブジェクトに IANA タイムゾーンのサポートを提供します。
 
@@ -72,5 +70,5 @@ Asia/Shanghai
 
 ## 関連リンク
 
-- <router-link to="/modules/datetime-module">モジュール: datetime</router-link>
-- <router-link to="/cheatsheet/basics">チートシート: 基礎</router-link>
+- [モジュール: datetime](/modules/datetime-module)
+- [チートシート: 基礎](/cheatsheet/basics)

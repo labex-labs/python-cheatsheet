@@ -3,18 +3,11 @@ title: 'Встроенная функция Python len() - Справочник 
 description: 'Возвращает длину (количество элементов) объекта. Аргументом может быть последовательность (строка, байты, кортеж, список, диапазон) или коллекция (словарь, множество, замороженное множество).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python len()
-</base-title>
+# Встроенная функция Python len()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#len">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает длину (количество элементов) объекта. Аргументом может быть последовательность (например, строка, байты, <router-link to="/builtin/tuple">кортеж</router-link>, <router-link to="/builtin/list">список</router-link> или <router-link to="/builtin/range">диапазон</router-link>) или коллекция (например, <router-link to="/builtin/dict">словарь</router-link>, <router-link to="/builtin/set">множество</router-link> или <router-link to="/builtin/frozenset">неизменяемое множество</router-link>).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#len)**
+>
+> Возвращает длину (количество элементов) объекта. Аргументом может быть последовательность (например, строка, байты, [кортеж](/builtin/tuple), [список](/builtin/list) или [диапазон](/builtin/range)) или коллекция (например, [словарь](/builtin/dict), [множество](/builtin/set) или [неизменяемое множество](/builtin/frozenset)).
 
 ## Introduction
 
@@ -36,13 +29,10 @@ len(['cat', 3, 'dog'])
 
 ## Test of emptiness
 
-<base-warning>
-  <base-warning-title>Проверка на пустоту</base-warning-title>
-    <base-warning-content>
-      Для проверки на пустоту строк, списков, словарей и т. д. не следует использовать
-    <code>len</code>, а предпочесть прямое булево преобразование.
-  </base-warning-content>
-</base-warning>
+> **Проверка на пустоту**
+>
+> Для проверки на пустоту строк, списков, словарей и т. д. не следует использовать
+> `len`, а предпочесть прямое булево преобразование.
 
 ```python
 a = [1, 2, 3]
@@ -63,11 +53,11 @@ the list is not empty!
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Списки и кортежи</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Словари</router-link>
-- <router-link to="/cheatsheet/sets">Cheat Sheet: Множества</router-link>
-- <router-link to="/blog/python-data-types">Blog: Типы данных Python</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
+- [Cheat Sheet: Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Словари](/cheatsheet/dictionaries)
+- [Cheat Sheet: Множества](/cheatsheet/sets)
+- [Blog: Типы данных Python](/blog/python-data-types)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [dict()](/builtin/dict)
+- [set()](/builtin/set)

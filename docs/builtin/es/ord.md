@@ -3,22 +3,15 @@ title: 'Función incorporada ord() de Python - Hoja de trucos de Python'
 description: 'Dada una cadena que representa un carácter Unicode, devuelve un entero que representa el punto de código Unicode de ese carácter.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada ord() de Python
-</base-title>
+# Función incorporada ord() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#ord">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Dada una cadena que representa un único carácter Unicode, devuelve un entero que representa el punto de código Unicode de ese carácter.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#ord)**
+>
+> Dada una cadena que representa un único carácter Unicode, devuelve un entero que representa el punto de código Unicode de ese carácter.
 
 ## Introducción
 
-La función `ord()` es la inversa de <router-link to="/builtin/chr">chr()</router-link>. Toma una cadena de un solo carácter y devuelve su punto de código Unicode, que es un entero.
+La función `ord()` es la inversa de [chr()](/builtin/chr). Toma una cadena de un solo carácter y devuelve su punto de código Unicode, que es un entero.
 
 ### Ejemplos
 
@@ -39,7 +32,7 @@ print(ord('a'))
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/manipulating-strings">Hoja de trucos: Manipulación de cadenas</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de datos de Python</router-link>
-- <router-link to="/builtin/chr">chr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
+- [Hoja de trucos: Manipulación de cadenas](/cheatsheet/manipulating-strings)
+- [Blog: Tipos de datos de Python](/blog/python-data-types)
+- [chr()](/builtin/chr)
+- [ascii()](/builtin/ascii)

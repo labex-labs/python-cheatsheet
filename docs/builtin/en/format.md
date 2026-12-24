@@ -3,24 +3,17 @@ title: Python format() built-in function - Python Cheat Sheet
 description: Convert a value to a “formatted” representation, as controlled by format_spec. The interpretation of format_spec will depend on the type of the value argument. [...].
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python format() built-in function
-</base-title>
+# Python format() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#format">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Convert a value to a “formatted” representation, as controlled by format_spec. The interpretation of format_spec will depend on the type of the value argument. [...].
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#format)**
+>
+> Convert a value to a “formatted” representation, as controlled by format_spec. The interpretation of format_spec will depend on the type of the value argument. [...].
 
 ## Introduction
 
 The `format()` function in Python is a versatile built-in function that allows you to create formatted strings. It provides a way to embed values into a string, control their alignment, and specify their presentation, such as the number of decimal places or the padding.
 
-The <router-link to="/builtin/format">format()</router-link> function formats a specified value into a specified format.
+The [format()](/builtin/format) function formats a specified value into a specified format.
 
 ## Examples
 
@@ -41,7 +34,7 @@ My name is Micheal and I work for Dunder Mifflin.
 
 ## Relevant links
 
-- <router-link :to="'/builtin/str/'">str()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">String Formatting</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">Manipulating Strings</router-link>
-- <router-link :to="'/builtin/print'">print()</router-link>
+- [str()](/builtin/str/)
+- [String Formatting](/cheatsheet/string-formatting)
+- [Manipulating Strings](/cheatsheet/manipulating-strings)
+- [print()](/builtin/print)

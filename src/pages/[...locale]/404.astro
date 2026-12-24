@@ -1,0 +1,28 @@
+---
+import { SUPPORTED_LOCALES, type Locale } from '../../../shared/site'
+import { translations, href } from '../../lib/site'
+import Frame from '../../components/Frame.astro'
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map(lang => ({
+    params: { locale: lang === 'en' ? undefined : lang }, props: { lang },
+  }))
+}
+
+interface Props { lang: Locale }
+const { lang } = Astro.props
+const t = translations(lang)
+---
+<Frame {lang}>
+  <Fragment slot="head">
+    <meta name="robots" content="noindex" />
+    <title>{t.error404.title}</title>
+    <meta name="description" content={t.error404.description} />
+  </Fragment>
+  <main id="content" tabindex="-1" class="site-width py-24 text-center">
+    <p class="mb-4 font-medium text-accent">{t.error404.error}</p>
+    <h1 class="display-title">{t.error404.pageNotFound}</h1>
+    <p class="mt-4 text-body">{t.error404.description}</p>
+    <a class="pill mt-8" href={href(lang)}>{t.error404.goBackHome} →</a>
+  </main>
+</Frame>

@@ -3,18 +3,11 @@ title: 'Função Embutida staticmethod() do Python - Folha de Dicas Python'
 description: 'Transforma um método em um método estático.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in staticmethod() do Python
-</base-title>
+# Função built-in staticmethod() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#staticmethod">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Transforma um método em um método estático.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#staticmethod)**
+>
+> Transforma um método em um método estático.
 
 ## Introdução
 
@@ -51,8 +44,8 @@ Um método estático não tem acesso à classe (`cls`) ou à instância (`self`)
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: Noções Básicas de OOP</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: Decoradores</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Funções</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
+- [Cheat Sheet: Noções Básicas de OOP](/cheatsheet/oop-basics)
+- [Cheat Sheet: Decoradores](/cheatsheet/decorators)
+- [Cheat Sheet: Funções](/cheatsheet/functions)
+- [classmethod()](/builtin/classmethod)
+- [property()](/builtin/property)

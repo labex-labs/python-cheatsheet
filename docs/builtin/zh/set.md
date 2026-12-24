@@ -3,18 +3,11 @@ title: 'Python set() 内置函数 - Python 速查表'
 description: '返回一个新的 set 对象，可选地包含来自可迭代对象的元素。set 是一个内置类。有关此类文档，请参阅 set 和 Set 类型 — set, frozenset。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python set() 内置函数
-</base-title>
+# Python set() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#set">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   返回一个新的 set 对象，可选地包含从可迭代对象中获取的元素。set 是一个内置类。有关此类文档，请参阅 <router-link to="/cheatsheet/sets">set</router-link> 和 Set Types — set, frozenset。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#set)**
+>
+> 返回一个新的 set 对象，可选地包含从可迭代对象中获取的元素。set 是一个内置类。有关此类文档，请参阅 [set](/cheatsheet/sets) 和 Set Types — set, frozenset。
 
 ## 简介
 
@@ -47,11 +40,11 @@ print(my_set)
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/sets">备忘单：Set</router-link>
-- <router-link to="/cheatsheet/comprehensions">备忘单：推导式</router-link>
-- <router-link to="/blog/python-sets-what-why-how">博客：Python Set - 是什么、为什么、如何使用</router-link>
-- <router-link to="/blog/python-data-types">博客：Python 数据类型</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/frozenset">frozenset()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
+- [备忘单：Set](/cheatsheet/sets)
+- [备忘单：推导式](/cheatsheet/comprehensions)
+- [博客：Python Set - 是什么、为什么、如何使用](/blog/python-sets-what-why-how)
+- [博客：Python 数据类型](/blog/python-data-types)
+- [len()](/builtin/len)
+- [frozenset()](/builtin/frozenset)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)

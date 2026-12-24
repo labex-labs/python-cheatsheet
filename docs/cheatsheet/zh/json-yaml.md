@@ -4,11 +4,7 @@ description: 'JSON（JavaScript 对象表示法）是一种轻量级的数据存
 labUrl: 'https://labex.io/zh/labs/python-python-json-and-yaml-633659?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-JSON 和 YAML
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# JSON 和 YAML
 
 ## JSON
 
@@ -32,17 +28,16 @@ with open("filename.json", "w") as f:  # 以写入模式打开文件
     json.dump(content, f, indent=2)  # 写入 JSON，使用 2 个空格缩进
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-1" correct="B">
-<template #question>
+:::quiz cheatsheet-json-yaml-1
 哪个函数用于将 Python 字典写入 JSON 文件？
-</template>
 
-<BaseQuizOption value="A">A. <code>json.write()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>json.dump()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>json.save()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>json.export()</code></BaseQuizOption>
-<BaseQuizAnswer><code>json.dump()</code> 函数将 Python 对象（如字典）写入 JSON 文件。<code>json.load()</code> 用于读取 JSON 文件。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `json.write()`
+- [x] `json.dump()`
+- [ ] `json.save()`
+- [ ] `json.export()`
+
+`json.dump()` 函数将 Python 对象（如字典）写入 JSON 文件。`json.load()` 用于读取 JSON 文件。
+:::
 
 ## YAML
 
@@ -68,17 +63,16 @@ with open("filename.yaml") as f:
     yaml.load(f)  # 解析 YAML 并返回 Python 字典/列表
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-2" correct="C">
-<template #question>
+:::quiz cheatsheet-json-yaml-2
 YAML 相对于 JSON 的一个优点是什么？
-</template>
 
-<BaseQuizOption value="A">A. YAML 文件更小</BaseQuizOption>
-<BaseQuizOption value="B">B. YAML 解析速度更快</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. YAML 允许注释且更易于人类阅读</BaseQuizOption>
-<BaseQuizOption value="D">D. YAML 是 Python 内置的</BaseQuizOption>
-<BaseQuizAnswer>YAML 允许注释，并且比 JSON 更易于人类阅读，使其成为需要人工编辑的配置文件的方便选择。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] YAML 文件更小
+- [ ] YAML 解析速度更快
+- [x] YAML 允许注释且更易于人类阅读
+- [ ] YAML 是 Python 内置的
+
+YAML 允许注释，并且比 JSON 更易于人类阅读，使其成为需要人工编辑的配置文件的方便选择。
+:::
 
 ## Anyconfig
 
@@ -98,23 +92,22 @@ import anyconfig
 conf1 = anyconfig.load("/path/to/foo/conf.d/a.yml")  # 自动检测格式
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-3" correct="A">
-<template #question>
+:::quiz cheatsheet-json-yaml-3
 anyconfig 库允许您做什么？
-</template>
 
-<BaseQuizOption value="A" correct>A. 以各种格式（JSON、YAML、TOML）加载配置文件，而无需指定格式</BaseQuizOption>
-<BaseQuizOption value="B">B. 在不同配置格式之间转换</BaseQuizOption>
-<BaseQuizOption value="C">C. 验证配置文件语法</BaseQuizOption>
-<BaseQuizOption value="D">D. 加密配置文件</BaseQuizOption>
-<BaseQuizAnswer>anyconfig 库抽象了底层配置文件格式，允许您从 JSON、YAML、TOML 等格式加载 Python 字典，而无需知道正在使用的具体格式。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 以各种格式（JSON、YAML、TOML）加载配置文件，而无需指定格式
+- [ ] 在不同配置格式之间转换
+- [ ] 验证配置文件语法
+- [ ] 加密配置文件
+
+anyconfig 库抽象了底层配置文件格式，允许您从 JSON、YAML、TOML 等格式加载 Python 字典，而无需知道正在使用的具体格式。
+:::
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/reading-and-writing-files">读取和写入文件</router-link>
-- <router-link to="/cheatsheet/dictionaries">Python 字典</router-link>
-- <router-link to="/modules/json-module">json 模块</router-link>
-- <router-link to="/blog/python-pathlib-essentials">每位开发者都应知道的 10 个基本文件系统操作</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [读取和写入文件](/cheatsheet/reading-and-writing-files)
+- [Python 字典](/cheatsheet/dictionaries)
+- [json 模块](/modules/json-module)
+- [每位开发者都应知道的 10 个基本文件系统操作](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)
+- [dict()](/builtin/dict)

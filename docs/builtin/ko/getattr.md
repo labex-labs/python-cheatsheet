@@ -3,18 +3,11 @@ title: 'Python getattr() 내장 함수 - Python 치트 시트'
 description: '객체의 명명된 속성 값을 반환합니다. name 은 문자열이어야 합니다. 문자열이 객체의 속성 이름인 경우 결과는 해당 속성의 값입니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python getattr() 내장 함수
-</base-title>
+# Python getattr() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#getattr">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   객체의 이름이 지정된 속성 값을 반환합니다. name 은 문자열이어야 합니다. 문자열이 객체의 속성 중 하나의 이름인 경우 결과는 해당 속성의 값입니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#getattr)에서 발췌**
+>
+> 객체의 이름이 지정된 속성 값을 반환합니다. name 은 문자열이어야 합니다. 문자열이 객체의 속성 중 하나의 이름인 경우 결과는 해당 속성의 값입니다.
 
 ## 소개
 
@@ -61,8 +54,8 @@ Hello, World!
 
 ## 관련 링크
 
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/delattr'">`delattr()`</router-link>
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP 기본 사항</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
+- [`hasattr()`](/builtin/hasattr)
+- [`delattr()`](/builtin/delattr)
+- [`setattr()`](/builtin/setattr)
+- [OOP 기본 사항](/cheatsheet/oop-basics)
+- [`dir()`](/builtin/dir)

@@ -4,20 +4,11 @@ description: 'Una expresión regular (abreviada como regex) es una secuencia de 
 labUrl: 'https://labex.io/es/labs/python-python-regular-expressions-633664?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Expresiones Regulares
-</base-title>
+# Expresiones Regulares
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Regular_expression">Expresiones Regulares</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Una expresión regular (abreviada como regex [...]) es una secuencia de caracteres que especifica un patrón de búsqueda en texto. [...] utilizada por algoritmos de búsqueda de cadenas para operaciones de "buscar" o "buscar y reemplazar" en cadenas, o para validación de entrada.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Expresiones Regulares](https://en.wikipedia.org/wiki/Regular_expression)**
+>
+> Una expresión regular (abreviada como regex [...]) es una secuencia de caracteres que especifica un patrón de búsqueda en texto. [...] utilizada por algoritmos de búsqueda de cadenas para operaciones de "buscar" o "buscar y reemplazar" en cadenas, o para validación de entrada.
 
 1. Importe el módulo regex con `import re`.
 2. Cree un objeto Regex con la función `re.compile()`. (Recuerde usar una cadena sin formato/raw string).
@@ -104,17 +95,16 @@ mo.group()
 '415-555-4242'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-1" correct="A">
-<template #question>
-¿Qué devuelve <code>group()</code> cuando se llama en un objeto de coincidencia?
-</template>
+:::quiz cheatsheet-regular-expressions-1
+¿Qué devuelve `group()` cuando se llama en un objeto de coincidencia?
 
-<BaseQuizOption value="A" correct>A. El texto completo coincidente</BaseQuizOption>
-<BaseQuizOption value="B">B. Solo el primer grupo</BaseQuizOption>
-<BaseQuizOption value="C">C. Todos los grupos como una lista</BaseQuizOption>
-<BaseQuizOption value="D">D. El índice de la coincidencia</BaseQuizOption>
-<BaseQuizAnswer>El método <code>group()</code> (o <code>group(0)</code>) devuelve el texto completo coincidente. Para obtener grupos específicos, use <code>group(1)</code>, <code>group(2)</code>, etc.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] El texto completo coincidente
+- [ ] Solo el primer grupo
+- [ ] Todos los grupos como una lista
+- [ ] El índice de la coincidencia
+
+El método `group()` (o `group(0)`) devuelve el texto completo coincidente. Para obtener grupos específicos, use `group(1)`, `group(2)`, etc.
+:::
 
 Para recuperar todos los grupos a la vez, use el método `groups()`:
 
@@ -340,17 +330,16 @@ mo2.group()
 'HaHaHa'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-2" correct="B">
-<template #question>
+:::quiz cheatsheet-regular-expressions-2
 ¿Qué hace que un patrón regex no sea codicioso (non-greedy)?
-</template>
 
-<BaseQuizOption value="A">A. Usar <code>_</code> en lugar de <code>+</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Añadir un <code>?</code> después del cuantificador (ej. <code>_?</code>, <code>+?</code>, <code>{3,5}?</code>)</BaseQuizOption>
-<BaseQuizOption value="C">C. Usar paréntesis</BaseQuizOption>
-<BaseQuizOption value="D">D. Usar corchetes</BaseQuizOption>
-<BaseQuizAnswer>Añadir un <code>?</code> después de cuantificadores como <code>\*</code>, <code>+</code>, o <code>{n,m}</code> los hace no codiciosos, haciendo coincidir la cadena más corta posible en lugar de la más larga.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Usar `_` en lugar de `+`
+- [x] Añadir un `?` después del cuantificador (ej. `_?`, `+?`, `{3,5}?`)
+- [ ] Usar paréntesis
+- [ ] Usar corchetes
+
+Añadir un `?` después de cuantificadores como `*`, `+`, o `{n,m}` los hace no codiciosos, haciendo coincidir la cadena más corta posible en lugar de la más larga.
+:::
 
 ## El método findall()
 
@@ -575,17 +564,16 @@ names_regex.sub('CENSURADO', 'El Agente Alice dio los documentos secretos al Age
 'CENSORED gave the secret documents to CENSORED.'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-3" correct="B">
-<template #question>
-¿Qué hace el método <code>sub()</code>?
-</template>
+:::quiz cheatsheet-regular-expressions-3
+¿Qué hace el método `sub()`?
 
-<BaseQuizOption value="A">A. Encuentra todas las coincidencias en una cadena</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Reemplaza todas las coincidencias con una cadena de reemplazo</BaseQuizOption>
-<BaseQuizOption value="C">C. Divide una cadena en las coincidencias</BaseQuizOption>
-<BaseQuizOption value="D">D. Valida el formato de una cadena</BaseQuizOption>
-<BaseQuizAnswer>El método <code>sub()</code> sustituye todas las coincidencias del patrón con una cadena de reemplazo. Devuelve una nueva cadena con las sustituciones aplicadas.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Encuentra todas las coincidencias en una cadena
+- [x] Reemplaza todas las coincidencias con una cadena de reemplazo
+- [ ] Divide una cadena en las coincidencias
+- [ ] Valida el formato de una cadena
+
+El método `sub()` sustituye todas las coincidencias del patrón con una cadena de reemplazo. Devuelve una nueva cadena con las sustituciones aplicadas.
+:::
 
 ## Gestión de Regexes complejas
 
@@ -610,21 +598,20 @@ phone_regex = re.compile(r'''(
     )''', re.VERBOSE)
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-4" correct="A">
-<template #question>
-¿Qué hace <code>re.VERBOSE</code> cuando se pasa a <code>re.compile()</code>?
-</template>
+:::quiz cheatsheet-regular-expressions-4
+¿Qué hace `re.VERBOSE` cuando se pasa a `re.compile()`?
 
-<BaseQuizOption value="A" correct>A. Permite espacios en blanco y comentarios en el patrón regex para una mejor legibilidad</BaseQuizOption>
-<BaseQuizOption value="B">B. Hace que la regex no distinga entre mayúsculas y minúsculas</BaseQuizOption>
-<BaseQuizOption value="C">C. Hace que el punto coincida con los caracteres de nueva línea</BaseQuizOption>
-<BaseQuizOption value="D">D. Acelera la coincidencia de regex</BaseQuizOption>
-<BaseQuizAnswer>La bandera <code>re.VERBOSE</code> le permite agregar espacios en blanco y comentarios a su patrón regex, haciendo que las regex complejas sean mucho más legibles sin afectar la coincidencia del patrón.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Permite espacios en blanco y comentarios en el patrón regex para una mejor legibilidad
+- [ ] Hace que la regex no distinga entre mayúsculas y minúsculas
+- [ ] Hace que el punto coincida con los caracteres de nueva línea
+- [ ] Acelera la coincidencia de regex
+
+La bandera `re.VERBOSE` le permite agregar espacios en blanco y comentarios a su patrón regex, haciendo que las regex complejas sean mucho más legibles sin afectar la coincidencia del patrón.
+:::
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/manipulating-strings">Manipulación de Cadenas</router-link>
-- <router-link to="/cheatsheet/string-formatting">Formato de Cadenas</router-link>
-- <router-link to="/blog/python-data-types">Publicación del Blog sobre Tipos de Datos de Python</router-link>
-- <router-link to="/builtin/compile">compile()</router-link>
+- [Manipulación de Cadenas](/cheatsheet/manipulating-strings)
+- [Formato de Cadenas](/cheatsheet/string-formatting)
+- [Publicación del Blog sobre Tipos de Datos de Python](/blog/python-data-types)
+- [compile()](/builtin/compile)

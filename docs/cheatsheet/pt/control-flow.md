@@ -4,20 +4,11 @@ description: 'O fluxo de controle é a ordem em que instruções individuais, co
 labUrl: 'https://labex.io/pt/labs/python-python-control-flow-633651?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fluxo de Controle em Python
-</base-title>
+# Fluxo de Controle em Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Fluxo de controle em Python
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  O fluxo de controle é a ordem em que instruções individuais, comandos ou chamadas de função são executados ou avaliados. O fluxo de controle de um programa Python é regulado por instruções condicionais, loops e chamadas de função.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Fluxo de controle em Python**
+>
+> O fluxo de controle é a ordem em que instruções individuais, comandos ou chamadas de função são executados ou avaliados. O fluxo de controle de um programa Python é regulado por instruções condicionais, loops e chamadas de função.
 
 ## Operadores de Comparação
 
@@ -90,17 +81,16 @@ True
 False
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-1" correct="B">
-<template #question>
-A que avalia <code>'hello' == 'Hello'</code>?
-</template>
+:::quiz cheatsheet-control-flow-1
+A que avalia `'hello' == 'Hello'`?
 
-<BaseQuizOption value="A">A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Levanta um erro</BaseQuizOption>
-<BaseQuizAnswer>A comparação de strings em Python diferencia maiúsculas de minúsculas. <code>'hello'</code> e <code>'Hello'</code> são strings diferentes, então a comparação retorna <code>False</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `True`
+- [x] `False`
+- [ ] `None`
+- [ ] Levanta um erro
+
+A comparação de strings em Python diferencia maiúsculas de minúsculas. `'hello'` e `'Hello'` são strings diferentes, então a comparação retorna `False`.
+:::
 
 ## Operadores Booleanos
 
@@ -230,17 +220,16 @@ else:  # Executa se a condição if for False
 You are not George
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-2" correct="B">
-<template #question>
-Quando o bloco <code>else</code> é executado em uma instrução if-else?
-</template>
+:::quiz cheatsheet-control-flow-2
+Quando o bloco `else` é executado em uma instrução if-else?
 
-<BaseQuizOption value="A">A. Sempre</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Somente quando a condição <code>if</code> (e todas as condições <code>elif</code>, se presentes) forem <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Somente quando a condição <code>if</code> for <code>True</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Nunca</BaseQuizOption>
-<BaseQuizAnswer>O bloco <code>else</code> é executado somente quando a condição <code>if</code> e todas as condições <code>elif</code> (se houver) avaliam para <code>False</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Sempre
+- [x] Somente quando a condição `if` (e todas as condições `elif`, se presentes) forem `False`
+- [ ] Somente quando a condição `if` for `True`
+- [ ] Nunca
+
+O bloco `else` é executado somente quando a condição `if` e todas as condições `elif` (se houver) avaliam para `False`.
+:::
 
 Somente depois que a expressão da instrução `if` for `False`, a instrução `elif` é avaliada e executada:
 
@@ -339,25 +328,15 @@ teen
 
 ## Instrução Switch-Case
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Instruções Switch-Case
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  Em linguagens de programação de computador, uma instrução switch é um tipo de mecanismo de controle de seleção usado para permitir que o valor de uma variável ou expressão mude o fluxo de controle da execução do programa através de pesquisa e mapeamento.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Instruções Switch-Case**
+>
+> Em linguagens de programação de computador, uma instrução switch é um tipo de mecanismo de controle de seleção usado para permitir que o valor de uma variável ou expressão mude o fluxo de controle da execução do programa através de pesquisa e mapeamento.
 
 As instruções _Switch-Case_, ou **Structural Pattern Matching**, foram introduzidas pela primeira vez em 2020 através da [PEP 622](https://peps.python.org/pep-0622/), e depois oficialmente lançadas com o **Python 3.10** em setembro de 2022.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tutorial Oficial
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  A <a href="https://peps.python.org/pep-0636/" target="_blank">PEP 636</a> fornece um tutorial oficial para o Pattern Matching do Python ou instruções Switch-Case.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tutorial Oficial**
+>
+> A [PEP 636](https://peps.python.org/pep-0636/) fornece um tutorial oficial para o Pattern Matching do Python ou instruções Switch-Case.
 
 ### Correspondência de valores únicos
 
@@ -497,17 +476,16 @@ Hello, world.
 Hello, world.
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-3" correct="A">
-<template #question>
-O que um loop <code>while</code> faz?
-</template>
+:::quiz cheatsheet-control-flow-3
+O que um loop `while` faz?
 
-<BaseQuizOption value="A" correct>A. Repete o código enquanto a condição for <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B">B. Executa o código exatamente uma vez</BaseQuizOption>
-<BaseQuizOption value="C">C. Executa o código um número fixo de vezes</BaseQuizOption>
-<BaseQuizOption value="D">D. Pula a execução do código</BaseQuizOption>
-<BaseQuizAnswer>Um loop <code>while</code> executa repetidamente um bloco de código enquanto a condição for avaliada como <code>True</code>. Quando a condição se torna <code>False</code>, o loop para.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Repete o código enquanto a condição for `True`
+- [ ] Executa o código exatamente uma vez
+- [ ] Executa o código um número fixo de vezes
+- [ ] Pula a execução do código
+
+Um loop `while` executa repetidamente um bloco de código enquanto a condição for avaliada como `True`. Quando a condição se torna `False`, o loop para.
+:::
 
 ## Instruções break
 
@@ -570,17 +548,16 @@ Milo
 Loki
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-4" correct="C">
-<template #question>
-Sobre o que um loop <code>for</code> itera?
-</template>
+:::quiz cheatsheet-control-flow-4
+Sobre o que um loop `for` itera?
 
-<BaseQuizOption value="A">A. Apenas números</BaseQuizOption>
-<BaseQuizOption value="B">B. Apenas strings</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Qualquer sequência iterável (lista, tupla, dicionário, conjunto, string, etc.)</BaseQuizOption>
-<BaseQuizOption value="D">D. Apenas listas</BaseQuizOption>
-<BaseQuizAnswer>Um loop <code>for</code> pode iterar sobre qualquer sequência iterável, incluindo listas, tuplas, dicionários, conjuntos, strings e outros objetos iteráveis.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Apenas números
+- [ ] Apenas strings
+- [x] Qualquer sequência iterável (lista, tupla, dicionário, conjunto, string, etc.)
+- [ ] Apenas listas
+
+Um loop `for` pode iterar sobre qualquer sequência iterável, incluindo listas, tuplas, dicionários, conjuntos, strings e outros objetos iteráveis.
+:::
 
 ## A função range()
 
@@ -599,17 +576,16 @@ Will stop at 5! or 4? (3)
 Will stop at 5! or 4? (4)
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-5" correct="B">
-<template #question>
-O que <code>range(5)</code> gera?
-</template>
+:::quiz cheatsheet-control-flow-5
+O que `range(5)` gera?
 
-<BaseQuizOption value="A">A. Números de 1 a 5</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Números de 0 a 4</BaseQuizOption>
-<BaseQuizOption value="C">C. Números de 0 a 5</BaseQuizOption>
-<BaseQuizOption value="D">D. Cinco números aleatórios</BaseQuizOption>
-<BaseQuizAnswer>A função <code>range(5)</code> gera números de 0 a 4 (5 números no total). O valor de parada é exclusivo, então para antes de atingir 5.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Números de 1 a 5
+- [x] Números de 0 a 4
+- [ ] Números de 0 a 5
+- [ ] Cinco números aleatórios
+
+A função `range(5)` gera números de 0 a 4 (5 números no total). O valor de parada é exclusivo, então para antes de atingir 5.
+:::
 
 A função `range()` também pode modificar seus 3 argumentos padrão. Os dois primeiros serão os valores de `start` e `stop`, e o terceiro será o argumento `step`. O passo é a quantidade pela qual a variável é aumentada após cada iteração.
 
@@ -678,10 +654,10 @@ You typed exit.
 
 ## Links Relevantes
 
-- <router-link to="/cheatsheet/basics">Básicos</router-link>
-- <router-link to="/cheatsheet/functions">Funções</router-link>
-- <router-link to="/cheatsheet/exception-handling">Tratamento de Exceções</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Listas e Tuplas</router-link>
-- <router-link to="/cheatsheet/sets">Conjuntos</router-link>
-- <router-link to="/cheatsheet/dictionaries">Dicionários</router-link>
-- <router-link to="/cheatsheet/comprehensions">Compreensões</router-link>
+- [Básicos](/cheatsheet/basics)
+- [Funções](/cheatsheet/functions)
+- [Tratamento de Exceções](/cheatsheet/exception-handling)
+- [Listas e Tuplas](/cheatsheet/lists-and-tuples)
+- [Conjuntos](/cheatsheet/sets)
+- [Dicionários](/cheatsheet/dictionaries)
+- [Compreensões](/cheatsheet/comprehensions)

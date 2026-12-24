@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python enumerate() - Aide-mémoire Python'
 description: "Retourne un objet énuméré. L'itérable doit être une séquence, un itérateur ou un autre objet supportant l'itération. La méthode __next__() de l'itérateur retourné par enumerate() renvoie un tuple contenant un compteur (à partir de start, qui vaut 0 par défaut) et les valeurs obtenues lors de l'itération sur l'itérable."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python enumerate()
-</base-title>
+# Fonction intégrée Python enumerate()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    À partir de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#enumerate">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retourne un objet enumerate. L'itérable doit être une séquence, un itérateur ou un autre objet prenant en charge l'itération. La méthode __next__() de l'itérateur retourné par enumerate() retourne un tuple contenant un compteur (à partir de start qui vaut par défaut 0) et les valeurs obtenues en itérant sur l'itérable.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **À partir de la [documentation Python 3](https://docs.python.org/3/library/functions.html#enumerate)**
+>
+> Retourne un objet enumerate. L'itérable doit être une séquence, un itérateur ou un autre objet prenant en charge l'itération. La méthode __next__() de l'itérateur retourné par enumerate() retourne un tuple contenant un compteur (à partir de start qui vaut par défaut 0) et les valeurs obtenues en itérant sur l'itérable.
 
 ## Introduction
 
@@ -58,9 +51,9 @@ Index: 4, Item: 5
 
 ## Liens pertinents
 
-- <router-link :to="'/cheatsheet/control-flow'">Flux de contrôle</router-link>
-- <router-link :to="'/builtin/iter'">iter()</router-link>
-- <router-link :to="'/builtin/next'">next()</router-link>
-- <router-link :to="'/cheatsheet/lists-and-tuples'">Listes et Tuples</router-link>
-- <router-link :to="'/builtin/zip'">zip()</router-link>
-- <router-link :to="'/builtin/range'">range()</router-link>
+- [Flux de contrôle](/cheatsheet/control-flow)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [Listes et Tuples](/cheatsheet/lists-and-tuples)
+- [zip()](/builtin/zip)
+- [range()](/builtin/range)

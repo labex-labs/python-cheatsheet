@@ -3,18 +3,11 @@ title: 'Встроенная функция Python bytearray() - Шпаргал�
 description: 'Возвращает новый массив байтов. Класс bytearray представляет собой изменяемую последовательность целых чисел в диапазоне [...]. Он имеет большинство обычных методов изменяемых последовательностей, описанных в Mutable Sequence Types, а также большинство методов, присущих типу bytes [...]'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python bytearray()
-</base-title>
+# Встроенная функция Python bytearray()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#bytearray">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Возвращает новый массив байтов. Класс bytearray представляет собой изменяемую последовательность целых чисел в диапазоне [...]. Он имеет большинство обычных методов изменяемых последовательностей, описанных в Mutable Sequence Types, а также большинство методов, которые есть у типа bytes [...].
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#bytearray)**
+>
+> Возвращает новый массив байтов. Класс bytearray представляет собой изменяемую последовательность целых чисел в диапазоне [...]. Он имеет большинство обычных методов изменяемых последовательностей, описанных в Mutable Sequence Types, а также большинство методов, которые есть у типа bytes [...].
 
 ## Introduction
 
@@ -55,11 +48,11 @@ bytearray(b'hello!')
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Чтение и запись файлов</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Списки и кортежи</router-link>
-- <router-link to="/blog/python-data-types">Blog: Типы данных Python</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/memoryview">memoryview()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Cheat Sheet: Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [Blog: Типы данных Python](/blog/python-data-types)
+- [bytes()](/builtin/bytes)
+- [str()](/builtin/str)
+- [memoryview()](/builtin/memoryview)
+- [open()](/builtin/open)
+- [int()](/builtin/int)

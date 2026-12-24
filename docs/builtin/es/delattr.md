@@ -3,22 +3,15 @@ title: 'Función incorporada delattr() de Python - Hoja de trucos de Python'
 description: "Es un relativo de setattr(). Los argumentos son un objeto y una cadena. La cadena debe ser el nombre de uno de los atributos del objeto. La función elimina el atributo nombrado, siempre que el objeto lo permita. Por ejemplo, delattr(x, 'foobar') es equivalente a del x.foobar."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada Python delattr()
-</base-title>
+# Función incorporada Python delattr()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#delattr">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Es un pariente de `setattr()`. Los argumentos son un objeto y una cadena. La cadena debe ser el nombre de uno de los atributos del objeto. La función elimina el atributo con nombre, siempre que el objeto lo permita. Por ejemplo, `delattr(x, 'foobar')` es equivalente a `del x.foobar`.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#delattr)**
+>
+> Es un pariente de `setattr()`. Los argumentos son un objeto y una cadena. La cadena debe ser el nombre de uno de los atributos del objeto. La función elimina el atributo con nombre, siempre que el objeto lo permita. Por ejemplo, `delattr(x, 'foobar')` es equivalente a `del x.foobar`.
 
 ## Introducción
 
-La función `delattr()` en Python se utiliza para eliminar un atributo de un objeto. Es la contraparte de `setattr()` y <router-link to="/builtin/getattr">`getattr()`</router-link>.
+La función `delattr()` en Python se utiliza para eliminar un atributo de un objeto. Es la contraparte de `setattr()` y [`getattr()`](/builtin/getattr).
 
 ## Sintaxis
 
@@ -68,7 +61,7 @@ Error: age
 
 ## Enlaces relevantes
 
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/builtin/getattr'">`getattr()`</router-link>
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Conceptos básicos de OOP</router-link>
+- [`setattr()`](/builtin/setattr)
+- [`getattr()`](/builtin/getattr)
+- [`hasattr()`](/builtin/hasattr)
+- [Conceptos básicos de OOP](/cheatsheet/oop-basics)

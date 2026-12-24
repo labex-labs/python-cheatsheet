@@ -3,18 +3,11 @@ title: 'Python zip()-Funktion – Python Spickzettel'
 description: 'Paralleles Iterieren über mehrere Iterables, wobei Tupel mit je einem Element aus jedem erzeugt werden.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python eingebaute Funktion zip()
-</base-title>
+# Python eingebaute Funktion zip()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#zip">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Iteriert parallel über mehrere iterierbare Objekte und erzeugt Tupel mit einem Element aus jedem Objekt.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#zip)**
+>
+> Iteriert parallel über mehrere iterierbare Objekte und erzeugt Tupel mit einem Element aus jedem Objekt.
 
 ## Einführung
 
@@ -123,12 +116,12 @@ print(summed)
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/lists-and-tuples/">Listen und Tupel</router-link>
-- <router-link to="/cheatsheet/comprehensions/">Comprehensions</router-link>
-- <router-link to="/builtin/slice/">slice()</router-link>
-- <router-link to="/builtin/sorted/">sorted()</router-link>
-- <router-link to="/builtin/sum/">sum()</router-link>
-- <router-link to="/builtin/map/">map()</router-link>
-- <router-link to="/builtin/filter/">filter()</router-link>
-- <router-link to="/builtin/enumerate/">enumerate()</router-link>
-- <router-link to="/modules/itertools-module/">Itertools Modul</router-link>
+- [Listen und Tupel](/cheatsheet/lists-and-tuples/)
+- [Comprehensions](/cheatsheet/comprehensions/)
+- [slice()](/builtin/slice/)
+- [sorted()](/builtin/sorted/)
+- [sum()](/builtin/sum/)
+- [map()](/builtin/map/)
+- [filter()](/builtin/filter/)
+- [enumerate()](/builtin/enumerate/)
+- [Itertools Modul](/modules/itertools-module/)

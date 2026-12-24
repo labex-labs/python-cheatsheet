@@ -3,22 +3,16 @@ title: 'Módulo OS de Python - Hoja de Trucos de Python'
 description: 'Este módulo proporciona una forma portátil de utilizar la funcionalidad dependiente del sistema operativo.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo OS de Python
-</base-title>
+# Módulo OS de Python
 
 Este módulo proporciona una forma portable de utilizar la funcionalidad dependiente del sistema operativo.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib vs Módulo OS
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    El módulo <router-link to="/modules/pathlib-module">pathlib</router-link> proporciona mucha más funcionalidad que la que se enumera aquí, como obtener el nombre del archivo, obtener la extensión del archivo, leer/escribir un archivo sin abrirlo manualmente, etc. Consulte la <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">documentación oficial</a> si tiene la intención de saber más.
-    <br>
-    Para una mirada más profunda a ambos, consulte la página <router-link to="/cheatsheet/file-directory-path">Rutas de Archivos y Directorios</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib vs Módulo OS**
+>
+> El módulo [pathlib](/modules/pathlib-module) proporciona mucha más funcionalidad que la que se enumera aquí, como obtener el nombre del archivo, obtener la extensión del archivo, leer/escribir un archivo sin abrirlo manualmente, etc. Consulte la [documentación oficial](https://docs.python.org/3/library/pathlib.html) si tiene la intención de saber más.
+>
+>
+> Para una mirada más profunda a ambos, consulte la página [Rutas de Archivos y Directorios](/cheatsheet/file-directory-path).
 
 ## Rutas de Linux y Windows
 
@@ -280,14 +274,9 @@ os.listdir('/usr/bin')
 
 ## Tamaños de archivos de directorio
 
-<base-warning>
-  <base-warning-title>
-    ADVERTENCIA
-  </base-warning-title>
-  <base-warning-content>
-    ¡Los directorios en sí también tienen un tamaño! Por lo tanto, es posible que desee comprobar si una ruta es un archivo o un directorio utilizando los métodos discutidos en la sección anterior.
-  </base-warning-content>
-</base-warning>
+> **ADVERTENCIA**
+>
+> ¡Los directorios en sí también tienen un tamaño! Por lo tanto, es posible que desee comprobar si una ruta es un archivo o un directorio utilizando los métodos discutidos en la sección anterior.
 
 ```python
 import os
@@ -346,9 +335,9 @@ ARCHIVO DENTRO DE /tmp/delicious/walnut/waffles: butter.txt
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/file-directory-path">Hoja de trucos: Ruta de Archivo y Directorio</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Hoja de trucos: Lectura y Escritura de Archivos</router-link>
-- <router-link to="/blog/python-pathlib-essentials">Blog: Fundamentos de Pathlib</router-link>
-- <router-link to="/modules/pathlib-module">Módulo: pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Hoja de trucos: Ruta de Archivo y Directorio](/cheatsheet/file-directory-path)
+- [Hoja de trucos: Lectura y Escritura de Archivos](/cheatsheet/reading-and-writing-files)
+- [Blog: Fundamentos de Pathlib](/blog/python-pathlib-essentials)
+- [Módulo: pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [str()](/builtin/str)

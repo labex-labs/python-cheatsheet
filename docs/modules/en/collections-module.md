@@ -3,9 +3,7 @@ title: Python Collections Module - Python Cheat Sheet
 description: The collections module provides specialized container datatypes such as Counter, defaultdict, and deque.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Collections Module
-</base-title>
+# Python Collections Module
 
 The `collections` module provides specialized container datatypes such as `Counter`, `defaultdict`, and `deque`.
 
@@ -122,7 +120,7 @@ deque(['docs', 'blog', 'contact'], maxlen=3)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Lists and Tuples</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Dictionaries</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Cheat Sheet: Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Dictionaries](/cheatsheet/dictionaries)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)

@@ -4,34 +4,25 @@ description: 'Aprenda a empaquetar proyectos Python usando setup.py y pyproject.
 labUrl: 'https://labex.io/es/labs/python-python-setup-py-633666?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Empaquetado de Python
-</base-title>
+# Empaquetado de Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-warning>
-  <base-warning-title>
-    Una opinión 'controvertida'
-  </base-warning-title>
-  <base-warning-content>
-    Usar `setup.py` para empaquetar y distribuir tus paquetes de python puede ser bastante desafiante de vez en cuando. Herramientas modernas como <a target="_blank" href="https://python-poetry.org/">Poetry</a> y <a target="_blank" href="https://docs.astral.sh/uv/">UV</a> no solo hacen que el empaquetado sea **mucho más fácil**, sino que también te ayudan a gestionar tus dependencias de una manera muy conveniente. UV es particularmente notable por ser entre 10 y 100 veces más rápido que las herramientas tradicionales.
-  </base-warning-content>
-</base-warning>
+> **Una opinión 'controvertida'**
+>
+> Usar `setup.py` para empaquetar y distribuir tus paquetes de python puede ser bastante desafiante de vez en cuando. Herramientas modernas como [Poetry](https://python-poetry.org/) y [UV](https://docs.astral.sh/uv/) no solo hacen que el empaquetado sea **mucho más fácil**, sino que también te ayudan a gestionar tus dependencias de una manera muy conveniente. UV es particularmente notable por ser entre 10 y 100 veces más rápido que las herramientas tradicionales.
 
 Si deseas más información sobre Poetry, puedes leer los siguientes artículos:
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Proyectos de Python con Poetry y VSCode. Parte 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Proyectos de Python con Poetry y VSCode. Parte 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Proyectos de Python con Poetry y VSCode. Parte 3</router-link>
+- [Proyectos de Python con Poetry y VSCode. Parte 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Proyectos de Python con Poetry y VSCode. Parte 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Proyectos de Python con Poetry y VSCode. Parte 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 
-Para una guía completa sobre UV, el gestor de paquetes de Python ultrarrápido, lee: <router-link to="/blog/python-uv-package-manager">UV: El gestor de paquetes de Python ultrarrápido</router-link>.
+Para una guía completa sobre UV, el gestor de paquetes de Python ultrarrápido, lee: [UV: El gestor de paquetes de Python ultrarrápido](/blog/python-uv-package-manager).
 
 ## Introducción
 
 El empaquetado de Python es el proceso de preparar tu proyecto de Python para su distribución e instalación. Hay dos enfoques principales: el método tradicional de `setup.py` y el enfoque moderno de `pyproject.toml` (definido en PEP-517, PEP-518 y PEP-660).
 
-Para una guía completa sobre el manejo de rutas de archivos y directorios, lo cual es esencial para gestionar estructuras de proyectos, consulta la página de <router-link to="/cheatsheet/file-directory-path">Rutas de Archivos y Directorios</router-link>.
+Para una guía completa sobre el manejo de rutas de archivos y directorios, lo cual es esencial para gestionar estructuras de proyectos, consulta la página de [Rutas de Archivos y Directorios](/cheatsheet/file-directory-path).
 
 ## Enfoque Tradicional: setup.py
 
@@ -61,17 +52,16 @@ setup(
 )
 ```
 
-<BaseQuiz id="cheatsheet-packaging-1" correct="C">
-<template #question>
-¿Cuáles son los tres campos obligatorios en un archivo <code>setup.py</code>?
-</template>
+:::quiz cheatsheet-packaging-1
+¿Cuáles son los tres campos obligatorios en un archivo `setup.py`?
 
-<BaseQuizOption value="A">A. name, author, license</BaseQuizOption>
-<BaseQuizOption value="B">B. name, description, packages</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. name, version, packages</BaseQuizOption>
-<BaseQuizOption value="D">D. name, version, license</BaseQuizOption>
-<BaseQuizAnswer>Los tres campos obligatorios en <code>setup.py</code> son <code>name</code> (nombre del paquete, debe ser único en PyPI), <code>version</code> (rastrea las versiones) y <code>packages</code> (describe dónde se encuentra el código fuente de Python).</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] name, author, license
+- [ ] name, description, packages
+- [x] name, version, packages
+- [ ] name, version, license
+
+Los tres campos obligatorios en `setup.py` son `name` (nombre del paquete, debe ser único en PyPI), `version` (rastrea las versiones) y `packages` (describe dónde se encuentra el código fuente de Python).
+:::
 
 ## Enfoque Moderno: pyproject.toml
 
@@ -129,17 +119,16 @@ O en modo editable:
 pip install -e .
 ```
 
-<BaseQuiz id="cheatsheet-packaging-2" correct="B">
-<template #question>
-¿Cuál es la principal ventaja de <code>pyproject.toml</code> sobre <code>setup.py</code>?
-</template>
+:::quiz cheatsheet-packaging-2
+¿Cuál es la principal ventaja de `pyproject.toml` sobre `setup.py`?
 
-<BaseQuizOption value="A">A. Es más rápido de ejecutar</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Es declarativo, más seguro (sin ejecución de código) y sigue los estándares PEP</BaseQuizOption>
-<BaseQuizOption value="C">C. Requiere menos configuración</BaseQuizOption>
-<BaseQuizOption value="D">D. Solo funciona con Python 3.10+</BaseQuizOption>
-<BaseQuizAnswer>El enfoque de <code>pyproject.toml</code> es declarativo (todos los metadatos en un solo lugar), más seguro porque no ejecuta código como lo hace <code>setup.py</code>, y sigue los estándares PEP (PEP-517, PEP-518, PEP-660) para un mejor soporte de herramientas.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Es más rápido de ejecutar
+- [x] Es declarativo, más seguro (sin ejecución de código) y sigue los estándares PEP
+- [ ] Requiere menos configuración
+- [ ] Solo funciona con Python 3.10+
+
+El enfoque de `pyproject.toml` es declarativo (todos los metadatos en un solo lugar), más seguro porque no ejecuta código como lo hace `setup.py`, y sigue los estándares PEP (PEP-517, PEP-518, PEP-660) para un mejor soporte de herramientas.
+:::
 
 ## Elegir el Enfoque Correcto
 
@@ -150,10 +139,10 @@ Encuentra más información visitando la [documentación oficial](http://docs.py
 
 ## Enlaces Relevantes
 
-- <router-link to="/cheatsheet/virtual-environments">Entornos Virtuales</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Rutas de Archivos y Directorios</router-link>
-- <router-link to="/blog/python-uv-package-manager">UV: El gestor de paquetes de Python ultrarrápido</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Proyectos de Python con Poetry y VSCode. Parte 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Proyectos de Python con Poetry y VSCode. Parte 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Proyectos de Python con Poetry y VSCode. Parte 3</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [Entornos Virtuales](/cheatsheet/virtual-environments)
+- [Rutas de Archivos y Directorios](/cheatsheet/file-directory-path)
+- [UV: El gestor de paquetes de Python ultrarrápido](/blog/python-uv-package-manager)
+- [Proyectos de Python con Poetry y VSCode. Parte 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Proyectos de Python con Poetry y VSCode. Parte 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Proyectos de Python con Poetry y VSCode. Parte 3](/blog/python-projects-with-poetry-and-vscode-part-3)
+- [import()](/builtin/import)

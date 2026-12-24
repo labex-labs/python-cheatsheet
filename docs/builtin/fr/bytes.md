@@ -3,18 +3,11 @@ title: 'Fonction intégrée bytes() de Python - Aide-mémoire Python'
 description: "Retourne un nouvel objet « bytes » qui est une séquence immuable d'entiers dans la plage [...]. bytes est une version immuable de bytearray – il possède les mêmes méthodes non mutables et le même comportement d'indexation et de découpage."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python bytes()
-</base-title>
+# Fonction intégrée Python bytes()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#bytes">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Retourne un nouvel objet « bytes » qui est une séquence immuable d'entiers dans la plage [...]. bytes est une version immuable de bytearray – il possède les mêmes méthodes non mutantes et le même comportement d'indexation et de découpage.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#bytes)**
+>
+> Retourne un nouvel objet « bytes » qui est une séquence immuable d'entiers dans la plage [...]. bytes est une version immuable de bytearray – il possède les mêmes méthodes non mutantes et le même comportement d'indexation et de découpage.
 
 ## Introduction
 
@@ -45,7 +38,7 @@ b'Hello, World!'
 
 ## Liens pertinents
 
-- <router-link :to="'/builtin/bytearray'">bytearray()</router-link>
-- <router-link :to="'/builtin/memoryview'">memoryview()</router-link>
-- <router-link :to="'/cheatsheet/reading-and-writing-files'">Lecture et écriture de fichiers</router-link>
-- <router-link :to="'/blog/python-data-types'">Types de données Python</router-link>
+- [bytearray()](/builtin/bytearray)
+- [memoryview()](/builtin/memoryview)
+- [Lecture et écriture de fichiers](/cheatsheet/reading-and-writing-files)
+- [Types de données Python](/blog/python-data-types)

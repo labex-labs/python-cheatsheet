@@ -4,25 +4,16 @@ description: 'Python utilise deux modules principaux pour la manipulation des ch
 labUrl: 'https://labex.io/fr/labs/python-python-file-and-directory-path-manipulation-633657?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Gestion des chemins de fichiers et de répertoires
-</base-title>
+# Gestion des chemins de fichiers et de répertoires
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-Pour une plongée approfondie dans les opérations pratiques du système de fichiers, consultez notre article de blog : <router-link to="/blog/python-pathlib-essentials">10 Opérations Essentielles du Système de Fichiers que Tout Développeur Devrait Connaître</router-link>.
+Pour une plongée approfondie dans les opérations pratiques du système de fichiers, consultez notre article de blog : [10 Opérations Essentielles du Système de Fichiers que Tout Développeur Devrait Connaître](/blog/python-pathlib-essentials).
 
 Il existe deux modules principaux en Python qui traitent de la manipulation des chemins.
-L'un est le module <router-link to="/modules/os-module">os.path</router-link> et l'autre est le module <router-link to="/modules/pathlib-module">pathlib</router-link>.
+L'un est le module [os.path](/modules/os-module) et l'autre est le module [pathlib](/modules/pathlib-module).
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib vs Module OS
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>pathlib</code> offre beaucoup plus de fonctionnalités que celles énumérées ci-dessus, comme obtenir le nom du fichier, obtenir l'extension du fichier, lire/écrire un fichier sans l'ouvrir manuellement, etc. Consultez la <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">documentation officielle</a> si vous souhaitez en savoir plus.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib vs Module OS**
+>
+> `pathlib` offre beaucoup plus de fonctionnalités que celles énumérées ci-dessus, comme obtenir le nom du fichier, obtenir l'extension du fichier, lire/écrire un fichier sans l'ouvrir manuellement, etc. Consultez la [documentation officielle](https://docs.python.org/3/library/pathlib.html) si vous souhaitez en savoir plus.
 
 ## Chemins Linux et Windows
 
@@ -58,17 +49,16 @@ usr/bin/spam
 
 Remarquez que le séparateur de chemin est différent entre Windows et les systèmes d'exploitation basés sur Unix, c'est pourquoi vous voulez utiliser `pathlib` au lieu d'ajouter des chaînes de caractères ensemble pour joindre des chemins.
 
-<BaseQuiz id="cheatsheet-file-directory-path-1" correct="B">
-<template #question>
+:::quiz cheatsheet-file-directory-path-1
 Quelle est la bonne façon de joindre des chemins en utilisant pathlib en Python ?
-</template>
 
-<BaseQuizOption value="A">A. <code>Path('usr') + 'bin' + 'spam'</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>Path('usr') / 'bin' / 'spam'</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>Path('usr').join('bin').join('spam')</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>Path('usr/bin/spam')</code></BaseQuizOption>
-<BaseQuizAnswer>L'opérateur <code>/</code> est la méthode recommandée pour joindre des chemins avec pathlib. Il fonctionne sur toutes les plateformes et est plus lisible que la concaténation de chaînes.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `Path('usr') + 'bin' + 'spam'`
+- [x] `Path('usr') / 'bin' / 'spam'`
+- [ ] `Path('usr').join('bin').join('spam')`
+- [ ] `Path('usr/bin/spam')`
+
+L'opérateur `/` est la méthode recommandée pour joindre des chemins avec pathlib. Il fonctionne sur toutes les plateformes et est plus lisible que la concaténation de chaînes.
+:::
 
 Joindre des chemins est utile si vous avez besoin de créer différents chemins de fichiers sous le même répertoire.
 
@@ -197,17 +187,16 @@ Path('..').is_absolute()
 False
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-2" correct="A">
-<template #question>
-Que retourne <code>Path('/').is_absolute()</code> ?
-</template>
+:::quiz cheatsheet-file-directory-path-2
+Que retourne `Path('/').is_absolute()` ?
 
-<BaseQuizOption value="A" correct>A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>'/'</code></BaseQuizOption>
-<BaseQuizAnswer>La méthode <code>is_absolute()</code> retourne <code>True</code> pour les chemins absolus (ceux qui commencent par <code>/</code> sur Unix ou une lettre de lecteur sur Windows).</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `True`
+- [ ] `False`
+- [ ] `None`
+- [ ] `'/'`
+
+La méthode `is_absolute()` retourne `True` pour les chemins absolus (ceux qui commencent par `/` sur Unix ou une lettre de lecteur sur Windows).
+:::
 
 Vous pouvez extraire un chemin absolu avec `pathlib` :
 
@@ -311,17 +300,16 @@ Path('nonexistentfile').is_file()
 False
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-3" correct="C">
-<template #question>
-Que retournera <code>Path('setup.py').is_file()</code> si setup.py existe ?
-</template>
+:::quiz cheatsheet-file-directory-path-3
+Que retournera `Path('setup.py').is_file()` si setup.py existe ?
 
-<BaseQuizOption value="A">A. <code>'setup.py'</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>None</code></BaseQuizOption>
-<BaseQuizAnswer>La méthode <code>is_file()</code> retourne <code>True</code> si le chemin existe et est un fichier, <code>False</code> sinon.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'setup.py'`
+- [ ] `False`
+- [x] `True`
+- [ ] `None`
+
+La méthode `is_file()` retourne `True` si le chemin existe et est un fichier, `False` sinon.
+:::
 
 ### Vérification si un chemin est un répertoire
 
@@ -405,14 +393,9 @@ for f in Path('/usr/bin').iterdir():
 
 ## Tailles de fichiers de répertoire
 
-<base-warning>
-  <base-warning-title>
-    ATTENTION
-  </base-warning-title>
-  <base-warning-content>
-    Les répertoires eux-mêmes ont également une taille ! Vous voudrez donc vérifier si un chemin est un fichier ou un répertoire en utilisant les méthodes discutées dans la section précédente.
-  </base-warning-content>
-</base-warning>
+> **ATTENTION**
+>
+> Les répertoires eux-mêmes ont également une taille ! Vous voudrez donc vérifier si un chemin est un fichier ou un répertoire en utilisant les méthodes discutées dans la section précédente.
 
 Utilisation de `pathlib` sur \*nix :
 
@@ -452,17 +435,16 @@ shutil.copy('/tmp/eggs.txt', '/tmp/delicious/eggs2.txt')
 /tmp/delicious/eggs2.txt
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-4" correct="D">
-<template #question>
+:::quiz cheatsheet-file-directory-path-4
 Quelle fonction devez-vous utiliser pour copier une arborescence de répertoires entière, y compris tous les sous-répertoires et fichiers ?
-</template>
 
-<BaseQuizOption value="A">A. <code>shutil.copy()</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>Path.copy()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>os.copy()</code></BaseQuizOption>
-<BaseQuizOption value="D" correct>D. <code>shutil.copytree()</code></BaseQuizOption>
-<BaseQuizAnswer>La fonction <code>shutil.copytree()</code> copie une arborescence de répertoires entière de manière récursive, tandis que <code>shutil.copy()</code> ne copie qu'un seul fichier.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `shutil.copy()`
+- [ ] `Path.copy()`
+- [ ] `os.copy()`
+- [x] `shutil.copytree()`
+
+La fonction `shutil.copytree()` copie une arborescence de répertoires entière de manière récursive, tandis que `shutil.copy()` ne copie qu'un seul fichier.
+:::
 
 Alors que `shutil.copy()` copiera un seul fichier, `shutil.copytree()` copiera un dossier entier et tous les dossiers et fichiers qu'il contient :
 
@@ -514,17 +496,16 @@ shutil.move('/tmp/bacon.txt', '/tmp/eggs')
 - Appeler `Path.rmdir()` supprimera le dossier au chemin spécifié. Ce dossier doit être vide de tout fichier ou dossier.
 - Appeler `shutil.rmtree(path)` supprimera le dossier au chemin spécifié, et tous les fichiers et dossiers qu'il contient seront également supprimés.
 
-<BaseQuiz id="cheatsheet-file-directory-path-5" correct="B">
-<template #question>
+:::quiz cheatsheet-file-directory-path-5
 Quelle méthode peut supprimer un répertoire non vide et tout son contenu ?
-</template>
 
-<BaseQuizOption value="A">A. <code>Path.rmdir()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>shutil.rmtree()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>Path.unlink()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>os.remove()</code></BaseQuizOption>
-<BaseQuizAnswer>La fonction <code>shutil.rmtree()</code> peut supprimer un répertoire et tout son contenu de manière récursive. <code>Path.rmdir()</code> ne fonctionne que sur les répertoires vides.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `Path.rmdir()`
+- [x] `shutil.rmtree()`
+- [ ] `Path.unlink()`
+- [ ] `os.remove()`
+
+La fonction `shutil.rmtree()` peut supprimer un répertoire et tout son contenu de manière récursive. `Path.rmdir()` ne fonctionne que sur les répertoires vides.
+:::
 
 ## Parcours d'une arborescence de répertoires
 
@@ -550,6 +531,6 @@ for i in p.rglob('*'):
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Lecture et Écriture de Fichiers</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 Opérations Essentielles du Système de Fichiers que Tout Développeur Devrait Connaître</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Lecture et Écriture de Fichiers](/cheatsheet/reading-and-writing-files)
+- [10 Opérations Essentielles du Système de Fichiers que Tout Développeur Devrait Connaître](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)

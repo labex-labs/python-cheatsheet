@@ -3,20 +3,13 @@ title: 'Módulo Copy do Python - Folha de Dicas Python'
 description: 'O Módulo Copy oferece funções para copiar diversos elementos como listas, objetos e arrays. Permite criar cópias rasas (shallow) e cópias profundas (deep).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Copy do Python
-</base-title>
+# Módulo Copy do Python
 
 O Módulo Copy é um conjunto de funções relacionadas à cópia de diferentes elementos de uma lista, objetos, arrays, etc. Pode ser usado para criar cópias rasas (shallow copies) bem como cópias profundas (deep copies).
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da documentação do Python 3 <a target="_blank" href="https://docs.python.org/3/library/copy.html">documentação</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    As instruções de atribuição em Python não copiam objetos, elas criam ligações entre um alvo e um objeto. Para coleções que são mutáveis ou contêm itens mutáveis, uma cópia é às vezes necessária para que se possa alterar uma cópia sem alterar a outra. Este módulo fornece operações genéricas de cópia <b>rasa</b> (shallow) e <b>profunda</b> (deep).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da documentação do Python 3 [documentação](https://docs.python.org/3/library/copy.html)**
+>
+> As instruções de atribuição em Python não copiam objetos, elas criam ligações entre um alvo e um objeto. Para coleções que são mutáveis ou contêm itens mutáveis, uma cópia é às vezes necessária para que se possa alterar uma cópia sem alterar a outra. Este módulo fornece operações genéricas de cópia **rasa** (shallow) e **profunda** (deep).
 
 ## Operações de cópia rasa (Shallow copy operations)
 
@@ -88,11 +81,11 @@ b
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: Noções Básicas de OOP</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas e Tuplas</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Dicionários</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Dados do Python</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/slice">slice()</router-link>
+- [Cheat Sheet: Noções Básicas de OOP](/cheatsheet/oop-basics)
+- [Cheat Sheet: Listas e Tuplas](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Dicionários](/cheatsheet/dictionaries)
+- [Blog: Tipos de Dados do Python](/blog/python-data-types)
+- [object()](/builtin/object)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)
+- [slice()](/builtin/slice)

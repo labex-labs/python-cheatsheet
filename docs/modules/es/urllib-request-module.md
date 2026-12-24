@@ -3,9 +3,7 @@ title: "Módulo urllib.request de Python - Hoja de trucos de Python"
 description: "El módulo `urllib.request` te permite obtener datos desde URL usando la biblioteca estándar de Python."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo urllib.request de Python
-</base-title>
+# Módulo urllib.request de Python
 
 El módulo `urllib.request` te permite obtener datos desde URL usando la biblioteca estándar de Python.
 
@@ -63,17 +61,12 @@ print(response.read().decode('utf-8'))
 ok
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Las llamadas de red pueden fallar por muchas razones. Maneja excepciones como <code>urllib.error.URLError</code> y ten cuidado al obtener URL no confiables.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Las llamadas de red pueden fallar por muchas razones. Maneja excepciones como `urllib.error.URLError` y ten cuidado al obtener URL no confiables.
 
 ## Enlaces relacionados
 
-- <router-link to="/modules/json-module">Módulo: json</router-link>
-- <router-link to="/cheatsheet/exception-handling">Hoja de trucos: Manejo de excepciones</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Hoja de trucos: Leer y escribir archivos</router-link>
+- [Módulo: json](/modules/json-module)
+- [Hoja de trucos: Manejo de excepciones](/cheatsheet/exception-handling)
+- [Hoja de trucos: Leer y escribir archivos](/cheatsheet/reading-and-writing-files)

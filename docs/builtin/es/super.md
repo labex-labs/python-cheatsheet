@@ -3,18 +3,11 @@ title: 'Función incorporada super() de Python - Hoja de trucos de Python'
 description: 'Devuelve un objeto proxy que delega llamadas a métodos a una clase padre o hermana. Esto es útil para acceder a métodos heredados que han sido anulados en una clase.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada Python super()
-</base-title>
+# Función incorporada Python super()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#super">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Devuelve un objeto proxy que delega las llamadas a métodos a una clase padre o hermana. Esto es útil para acceder a métodos heredados que han sido anulados en una clase.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#super)**
+>
+> Devuelve un objeto proxy que delega las llamadas a métodos a una clase padre o hermana. Esto es útil para acceder a métodos heredados que han sido anulados en una clase.
 
 ## Introducción
 
@@ -44,12 +37,12 @@ Hello from Child
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: Conceptos básicos de OOP</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: Decoradores</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Funciones</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
+- [Cheat Sheet: Conceptos básicos de OOP](/cheatsheet/oop-basics)
+- [Cheat Sheet: Decoradores](/cheatsheet/decorators)
+- [Cheat Sheet: Funciones](/cheatsheet/functions)
+- [object()](/builtin/object)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)

@@ -3,18 +3,11 @@ title: 'Função Embutida print() do Python - Folha de Dicas Python'
 description: 'Imprime objetos no fluxo de texto do arquivo, separados por sep e seguidos por end. sep, end, file e flush, se presentes, devem ser fornecidos como argumentos de palavra-chave.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in print() do Python
-</base-title>
+# Função built-in print() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#print">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Imprime objetos no fluxo de texto arquivo, separados por sep e seguidos por end. sep, end, file e flush, se presentes, devem ser fornecidos como argumentos de palavra-chave.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#print)**
+>
+> Imprime objetos no fluxo de texto arquivo, separados por sep e seguidos por end. sep, end, file e flush, se presentes, devem ser fornecidos como argumentos de palavra-chave.
 
 ## Introdução
 
@@ -65,10 +58,10 @@ cats,dogs,mice
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: Formatação de Strings</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: Manipulação de Strings</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
+- [Cheat Sheet: Formatação de Strings](/cheatsheet/string-formatting)
+- [Cheat Sheet: Manipulação de Strings](/cheatsheet/manipulating-strings)
+- [format()](/builtin/format)
+- [input()](/builtin/input)
+- [open()](/builtin/open)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)

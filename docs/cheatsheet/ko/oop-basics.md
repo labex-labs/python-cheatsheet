@@ -4,20 +4,11 @@ description: '객체 지향 프로그래밍 (OOP) 은 클래스의 인스턴스�
 labUrl: 'https://labex.io/ko/labs/python-python-oop-basics-633662?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python OOP 기초
-</base-title>
+# Python OOP 기초
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://en.wikipedia.org/wiki/Object-oriented_programming">객체 지향 프로그래밍</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    객체 지향 프로그래밍 (OOP) 은 "객체"라는 개념에 기반한 프로그래밍 패러다임으로, 객체는 데이터와 코드를 포함할 수 있습니다. 데이터는 필드 (종종 속성 또는 프로퍼티라고 함) 형태이며, 코드는 프로시저 (종종 메서드라고 함) 형태입니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[객체 지향 프로그래밍](https://en.wikipedia.org/wiki/Object-oriented_programming)**
+>
+> 객체 지향 프로그래밍 (OOP) 은 "객체"라는 개념에 기반한 프로그래밍 패러다임으로, 객체는 데이터와 코드를 포함할 수 있습니다. 데이터는 필드 (종종 속성 또는 프로퍼티라고 함) 형태이며, 코드는 프로시저 (종종 메서드라고 함) 형태입니다.
 
 ## 캡슐화 (Encapsulation)
 
@@ -61,17 +52,16 @@ print(obj.__private_var)    # AttributeError: 'MyClass' object has no attribute 
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-1" correct="B">
-<template #question>
+:::quiz cheatsheet-oop-basics-1
 Python 에서 보호 변수를 나타내는 방법은 무엇입니까?
-</template>
 
-<BaseQuizOption value="A">A. 두 개의 밑줄 접두사: <code>**variable</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 단일 밑줄 접두사: <code>_variable</code></BaseQuizOption>
-<BaseQuizOption value="C">C. 밑줄이 필요 없음</BaseQuizOption>
-<BaseQuizOption value="D">D. 세 개의 밑줄 접두사: <code>_**variable</code></BaseQuizOption>
-<BaseQuizAnswer>Python 에서 단일 밑줄 접두사 (<code>\_variable</code>) 는 보호 변수를 나타내며, 이는 클래스 또는 그 서브클래스 내에서 사용되어야 함을 의미하는 관례입니다. 두 개의 밑줄 (<code>\_\_variable</code>) 은 private 변수를 나타냅니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 두 개의 밑줄 접두사: `**variable`
+- [x] 단일 밑줄 접두사: `_variable`
+- [ ] 밑줄이 필요 없음
+- [ ] 세 개의 밑줄 접두사: `_**variable`
+
+Python 에서 단일 밑줄 접두사 (`_variable`) 는 보호 변수를 나타내며, 이는 클래스 또는 그 서브클래스 내에서 사용되어야 함을 의미하는 관례입니다. 두 개의 밑줄 (`__variable`) 은 private 변수를 나타냅니다.
+:::
 
 ## 상속 (Inheritance)
 
@@ -128,17 +118,16 @@ cat.speak()   # 출력: Meow!
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-2" correct="A">
-<template #question>
+:::quiz cheatsheet-oop-basics-2
 Python OOP 에서 상속이란 무엇입니까?
-</template>
 
-<BaseQuizOption value="A" correct>A. 한 클래스가 다른 클래스로부터 속성과 메서드를 상속받는 메커니즘</BaseQuizOption>
-<BaseQuizOption value="B">B. 객체를 복사하는 방법</BaseQuizOption>
-<BaseQuizOption value="C">C. 클래스를 삭제하는 메서드</BaseQuizOption>
-<BaseQuizOption value="D">D. 내장 함수</BaseQuizOption>
-<BaseQuizAnswer>상속은 클래스 (자식/서브클래스) 가 다른 클래스 (부모/기본 클래스) 로부터 속성과 메서드를 상속받을 수 있도록 허용합니다. 이는 코드 재사용을 촉진하고 클래스 계층 구조를 생성할 수 있게 합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 한 클래스가 다른 클래스로부터 속성과 메서드를 상속받는 메커니즘
+- [ ] 객체를 복사하는 방법
+- [ ] 클래스를 삭제하는 메서드
+- [ ] 내장 함수
+
+상속은 클래스 (자식/서브클래스) 가 다른 클래스 (부모/기본 클래스) 로부터 속성과 메서드를 상속받을 수 있도록 허용합니다. 이는 코드 재사용을 촉진하고 클래스 계층 구조를 생성할 수 있게 합니다.
+:::
 
 ## 다형성 (Polymorphism)
 
@@ -185,17 +174,16 @@ for shape in shapes:
     print(shape.area())  # 각 Shape 객체의 면적 출력
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-3" correct="C">
-<template #question>
+:::quiz cheatsheet-oop-basics-3
 Python OOP 에서 다형성이란 무엇입니까?
-</template>
 
-<BaseQuizOption value="A">A. 동일한 이름을 가진 여러 클래스 생성</BaseQuizOption>
-<BaseQuizOption value="B">B. 구현 세부 사항 숨기기</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 공통 인터페이스를 통해 서로 다른 클래스의 객체를 균일한 방식으로 사용할 수 있는 능력</BaseQuizOption>
-<BaseQuizOption value="D">D. 객체 복사</BaseQuizOption>
-<BaseQuizAnswer>다형성은 서로 다른 클래스의 객체에 대해 균일한 방식으로 작동하는 코드를 작성할 수 있도록 합니다. 서로 다른 클래스가 동일한 메서드 이름을 구현할 수 있으며, Python 은 객체의 유형에 따라 적절한 구현을 호출합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 동일한 이름을 가진 여러 클래스 생성
+- [ ] 구현 세부 사항 숨기기
+- [x] 공통 인터페이스를 통해 서로 다른 클래스의 객체를 균일한 방식으로 사용할 수 있는 능력
+- [ ] 객체 복사
+
+다형성은 서로 다른 클래스의 객체에 대해 균일한 방식으로 작동하는 코드를 작성할 수 있도록 합니다. 서로 다른 클래스가 동일한 메서드 이름을 구현할 수 있으며, Python 은 객체의 유형에 따라 적절한 구현을 호출합니다.
+:::
 
 ## 추상화 (Abstraction)
 
@@ -251,14 +239,14 @@ for shape in shapes:
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/functions">함수 (Functions)</router-link>
-- <router-link to="/cheatsheet/decorators">데코레이터 (Decorators)</router-link>
-- <router-link to="/cheatsheet/exception-handling">예외 처리 (Exception Handling)</router-link>
-- <router-link to="/cheatsheet/dataclasses">데이터 클래스 (Dataclasses)</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/super">super()</router-link>
+- [함수 (Functions)](/cheatsheet/functions)
+- [데코레이터 (Decorators)](/cheatsheet/decorators)
+- [예외 처리 (Exception Handling)](/cheatsheet/exception-handling)
+- [데이터 클래스 (Dataclasses)](/cheatsheet/dataclasses)
+- [object()](/builtin/object)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [super()](/builtin/super)

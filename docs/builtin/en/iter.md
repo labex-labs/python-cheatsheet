@@ -3,18 +3,11 @@ title: Python iter() built-in function - Python Cheat Sheet
 description: Return an iterator object. The first argument is interpreted very differently depending on the presence of the second argument. Without a second argument, object must be a collection object which supports the iterable protocol, or it must support the sequence protocol. If it does not support either of those protocols, TypeError is raised.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python iter() built-in function
-</base-title>
+# Python iter() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#iter">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Return an iterator object. The first argument is interpreted very differently depending on the presence of the second argument. Without a second argument, object must be a collection object which supports the iterable protocol, or it must support the sequence protocol. If it does not support either of those protocols, TypeError is raised.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#iter)**
+>
+> Return an iterator object. The first argument is interpreted very differently depending on the presence of the second argument. Without a second argument, object must be a collection object which supports the iterable protocol, or it must support the sequence protocol. If it does not support either of those protocols, TypeError is raised.
 
 ## Introduction
 
@@ -58,10 +51,10 @@ print(i.__next__())
 
 ## Relevant links
 
-- <router-link :to="'/builtin/next'">`next()`</router-link>
-- <router-link :to="'/cheatsheet/control-flow'">Control Flow</router-link>
-- <router-link :to="'/cheatsheet/lists-and-tuples'">Lists and Tuples</router-link>
-- <router-link :to="'/builtin/enumerate'">`enumerate()`</router-link>
-- <router-link :to="'/builtin/zip'">`zip()`</router-link>
-- <router-link :to="'/builtin/map'">`map()`</router-link>
-- <router-link :to="'/builtin/filter'">`filter()`</router-link>
+- [`next()`](/builtin/next)
+- [Control Flow](/cheatsheet/control-flow)
+- [Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [`enumerate()`](/builtin/enumerate)
+- [`zip()`](/builtin/zip)
+- [`map()`](/builtin/map)
+- [`filter()`](/builtin/filter)

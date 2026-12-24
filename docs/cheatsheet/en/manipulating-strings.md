@@ -1,14 +1,10 @@
 ---
 title: Manipulating strings - Python Cheat Sheet
-description: An escape character is created by typing a backslash \ followed by the character you want to insert.
+description: "Slice and search Python strings, escape special characters and write raw or multiline strings. Check common string methods against their output."
 labUrl: https://labex.io/labs/python-python-string-manipulation-633668?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Manipulating Strings
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Manipulating Strings
 
 ## Escape characters
 
@@ -39,7 +35,7 @@ I'm doing fine.
 
 ## Raw strings
 
-A raw string entirely ignores all escape characters and prints any backslash that appears in the string.
+A raw string keeps backslashes as literal characters. This is useful for [regular expressions](/cheatsheet/regular-expressions). A raw string literal cannot end in an odd number of backslashes.
 
 ```python
 # Raw string (r prefix): treats backslashes as literal characters
@@ -50,19 +46,18 @@ print(r"Hello there!\nHow are you?\nI\'m doing fine.")  # \n printed literally
 Hello there!\nHow are you?\nI\'m doing fine.
 ```
 
-Raw strings are mostly used for <router-link to="/cheatsheet/regular-expressions">regular expression</router-link> definition.
+Raw strings are mostly used for [regular expression](/cheatsheet/regular-expressions) definition.
 
-<BaseQuiz id="cheatsheet-manipulating-strings-1" correct="B">
-<template #question>
-What does a raw string (prefixed with <code>r</code>) do in Python?
-</template>
+:::quiz cheatsheet-manipulating-strings-1
+What does a raw string (prefixed with `r`) do in Python?
 
-<BaseQuizOption value="A">A. Converts all characters to uppercase</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Treats backslashes as literal characters, ignoring escape sequences</BaseQuizOption>
-<BaseQuizOption value="C">C. Removes all whitespace</BaseQuizOption>
-<BaseQuizOption value="D">D. Reverses the string</BaseQuizOption>
-<BaseQuizAnswer>Raw strings (prefixed with <code>r</code>) treat backslashes as literal characters, so escape sequences like <code>\n</code> are not interpreted.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Converts all characters to uppercase
+- [x] Treats backslashes as literal characters, ignoring escape sequences
+- [ ] Removes all whitespace
+- [ ] Reverses the string
+
+Raw strings (prefixed with `r`) treat backslashes as literal characters, so escape sequences like `\n` are not interpreted.
+:::
 
 ## Multiline Strings
 
@@ -175,17 +170,16 @@ spam[::-1]
 '!dlrow olleH'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-2" correct="C">
-<template #question>
-What does <code>spam[::-1]</code> do to a string?
-</template>
+:::quiz cheatsheet-manipulating-strings-2
+What does `spam[::-1]` do to a string?
 
-<BaseQuizOption value="A">A. Returns the first character</BaseQuizOption>
-<BaseQuizOption value="B">B. Returns the last character</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Reverses the string</BaseQuizOption>
-<BaseQuizOption value="D">D. Removes all characters</BaseQuizOption>
-<BaseQuizAnswer>The slice <code>[::-1]</code> reverses a string by stepping backwards through all characters. The <code>-1</code> step value means "go backwards".</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Returns the first character
+- [ ] Returns the last character
+- [x] Reverses the string
+- [ ] Removes all characters
+
+The slice `[::-1]` reverses a string by stepping backwards through all characters. The `-1` step value means "go backwards".
+:::
 
 ```python
 fizz = spam[0:5]
@@ -380,23 +374,22 @@ True
 True
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-3" correct="A">
-<template #question>
-What does <code>startswith()</code> return?
-</template>
+:::quiz cheatsheet-manipulating-strings-3
+What does `startswith()` return?
 
-<BaseQuizOption value="A" correct>A. <code>True</code> if the string starts with the specified substring, <code>False</code> otherwise</BaseQuizOption>
-<BaseQuizOption value="B">B. The substring that matches the start</BaseQuizOption>
-<BaseQuizOption value="C">C. The index where the substring starts</BaseQuizOption>
-<BaseQuizOption value="D">D. A new string without the prefix</BaseQuizOption>
-<BaseQuizAnswer>The <code>startswith()</code> method returns a boolean value: <code>True</code> if the string starts with the specified substring, <code>False</code> otherwise.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `True` if the string starts with the specified substring, `False` otherwise
+- [ ] The substring that matches the start
+- [ ] The index where the substring starts
+- [ ] A new string without the prefix
+
+The `startswith()` method returns a boolean value: `True` if the string starts with the specified substring, `False` otherwise.
+:::
 
 ## join() and split()
 
 ### join()
 
-The `join()` method takes all the items in an iterable, like a <router-link to="/cheatsheet/lists-and-tuples">list</router-link>, <router-link to="/cheatsheet/dictionaries">dictionary</router-link>, <router-link to="/cheatsheet/lists-and-tuples#the-tuple-data-type">tuple</router-link> or <router-link to="/cheatsheet/sets">set</router-link>, and joins them into a string. You can also specify a separator.
+The `join()` method takes all the items in an iterable, like a [list](/cheatsheet/lists-and-tuples), [dictionary](/cheatsheet/dictionaries), [tuple](/cheatsheet/lists-and-tuples#the-tuple-data-type) or [set](/cheatsheet/sets), and joins them into a string. You can also specify a separator.
 
 ```python
 ''.join(['My', 'name', 'is', 'Simon'])
@@ -474,17 +467,16 @@ The `split()` method splits a `string` into a `list`. By default, it will use wh
 ['', 'My', '', 'name', 'is', '', 'Simon']
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-4" correct="B">
-<template #question>
-What does <code>split()</code> return when called on a string?
-</template>
+:::quiz cheatsheet-manipulating-strings-4
+What does `split()` return when called on a string?
 
-<BaseQuizOption value="A">A. A string</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. A list of strings</BaseQuizOption>
-<BaseQuizOption value="C">C. A tuple of strings</BaseQuizOption>
-<BaseQuizOption value="D">D. A dictionary</BaseQuizOption>
-<BaseQuizAnswer>The <code>split()</code> method splits a string into a list of substrings. By default, it splits on whitespace, but you can specify a different separator.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] A string
+- [x] A list of strings
+- [ ] A tuple of strings
+- [ ] A dictionary
+
+The `split()` method splits a string into a list of substrings. By default, it splits on whitespace, but you can specify a different separator.
+:::
 
 ## Justifying text with rjust(), ljust() and center()
 
@@ -659,24 +651,23 @@ sentence.replace("apples", "oranges")
 'I like oranges, Apples are my favorite fruit'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-5" correct="C">
-<template #question>
-What does the <code>replace()</code> method return?
-</template>
+:::quiz cheatsheet-manipulating-strings-5
+What does the `replace()` method return?
 
-<BaseQuizOption value="A">A. Modifies the original string</BaseQuizOption>
-<BaseQuizOption value="B">B. Returns <code>None</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Returns a new string with replacements made</BaseQuizOption>
-<BaseQuizOption value="D">D. Returns a list of replaced strings</BaseQuizOption>
-<BaseQuizAnswer>The <code>replace()</code> method returns a new string with all occurrences of the old substring replaced with the new substring. The original string is not modified.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Modifies the original string
+- [ ] Returns `None`
+- [x] Returns a new string with replacements made
+- [ ] Returns a list of replaced strings
+
+The `replace()` method returns a new string with all occurrences of the old substring replaced with the new substring. The original string is not modified.
+:::
 
 ## Relevant links
 
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/cheatsheet/string-formatting">String Formatting</router-link>
-- <router-link to="/cheatsheet/regular-expressions">Regular Expressions</router-link>
+- [format()](/builtin/format)
+- [len()](/builtin/len)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [input()](/builtin/input)
+- [String Formatting](/cheatsheet/string-formatting)
+- [Regular Expressions](/cheatsheet/regular-expressions)

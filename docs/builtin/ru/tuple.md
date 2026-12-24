@@ -3,18 +3,11 @@ title: 'Встроенная функция tuple() в Python - Шпаргалк
 description: 'tuple на самом деле является неизменяемым типом последовательности, а не функцией, как описано в разделе Кортежи и типы последовательностей — list, tuple, range.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python tuple()
-</base-title>
+# Встроенная функция Python tuple()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#tuple">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    На самом деле tuple является не функцией, а неизменяемым типом последовательности, как описано в разделе Tuples and Sequence Types — list, tuple, range.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#tuple)**
+>
+> На самом деле tuple является не функцией, а неизменяемым типом последовательности, как описано в разделе Tuples and Sequence Types — list, tuple, range.
 
 ## Introduction
 
@@ -49,15 +42,15 @@ print(my_tuple)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Списки и кортежи</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Cheat Sheet: \*args и \*\*kwargs</router-link>
-- <router-link to="/blog/python-data-types">Блог: Типы данных Python</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Блог: \*args и \*\*kwargs объяснены</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Cheat Sheet: Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: \*args и \*\*kwargs](/cheatsheet/args-and-kwargs)
+- [Блог: Типы данных Python](/blog/python-data-types)
+- [Блог: \*args и \*\*kwargs объяснены](/blog/python-easy-args-kwargs)
+- [len()](/builtin/len)
+- [sorted()](/builtin/sorted)
+- [reversed()](/builtin/reversed)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [list()](/builtin/list)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)

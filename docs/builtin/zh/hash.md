@@ -3,18 +3,11 @@ title: 'Python hash() 内置函数 - Python 速查表'
 description: '返回对象的哈希值（如果存在）。哈希值是整数，用于在字典查找期间快速比较键。值相等（即使类型不同，如 1 和 1.0）的数字具有相同的哈希值。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python hash() 内置函数
-</base-title>
+# Python hash() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#hash">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   返回对象的哈希值（如果它有的话）。哈希值是整数。它们用于在字典查找期间快速比较字典键。值相等（即使类型不同，如 1 和 1.0）的数字具有相同的哈希值。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#hash)**
+>
+> 返回对象的哈希值（如果它有的话）。哈希值是整数。它们用于在字典查找期间快速比较字典键。值相等（即使类型不同，如 1 和 1.0）的数字具有相同的哈希值。
 
 ## 简介
 
@@ -52,9 +45,9 @@ unhashable type: 'list'
 
 ## 相关链接
 
-- <router-link :to="'/cheatsheet/dictionaries'">字典</router-link>
-- <router-link :to="'/builtin/id'">id()</router-link>
-- <router-link :to="'/cheatsheet/sets'">集合</router-link>
-- <router-link :to="'/blog/python-sets-what-why-how'">Python 集合：是什么、为什么以及如何使用</router-link>
-- <router-link :to="'/builtin/frozenset'">frozenset()</router-link>
-- <router-link :to="'/builtin/object'">object()</router-link>
+- [字典](/cheatsheet/dictionaries)
+- [id()](/builtin/id)
+- [集合](/cheatsheet/sets)
+- [Python 集合：是什么、为什么以及如何使用](/blog/python-sets-what-why-how)
+- [frozenset()](/builtin/frozenset)
+- [object()](/builtin/object)

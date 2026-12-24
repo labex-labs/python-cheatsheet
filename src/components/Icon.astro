@@ -1,0 +1,24 @@
+---
+const paths = {
+  account: 'M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21a8 7 0 0 1 16 0',
+  search: 'M20.5 20.5 16 16M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z',
+  moon: 'M20.7 13.8A9 9 0 0 1 10.2 3.3a9 9 0 1 0 10.5 10.5Z',
+  sun: 'M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5',
+  close: 'm6 6 12 12M6 18 18 6',
+  reader: 'M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14',
+  print: 'M6 8V3h12v5M6 17H3V8h18v9h-3m-12-3h12v7H6zm11-3h1',
+  link: 'm9 15 6-6M7 11l-2 2a4.25 4.25 0 0 0 6 6l3-3m-4-8 3-3a4.25 4.25 0 0 1 6 6l-2 2',
+  copy: 'M10 8h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2ZM4 15H3V3h12v1',
+  up: 'M12 20V4m-7 7 7-7 7 7',
+  check: 'm4 12 5 5L20 6',
+  external: 'M5 19 19 5M6 5h13v13',
+  menu: 'M3 6h18M3 12h18M3 18h18',
+  down: 'm6 9 6 6 6-6',
+  download: 'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',
+}
+interface Props { name: keyof typeof paths; size?: number }
+const { name, size = 19 } = Astro.props
+---
+<svg aria-hidden="true" class={'icon-' + name} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d={paths[name]} />
+</svg>

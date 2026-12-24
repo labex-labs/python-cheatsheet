@@ -4,13 +4,9 @@ description: 'Для чтения/записи в файл в Python испол�
 labUrl: 'https://labex.io/ru/labs/python-python-reading-and-writing-files-633663?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Чтение и запись файлов
-</base-title>
+# Чтение и запись файлов
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-Для более подробного изучения манипуляций с путями к файлам и каталогам см. страницу <router-link to="/cheatsheet/file-directory-path">Пути к файлам и каталогам</router-link>.
+Для более подробного изучения манипуляций с путями к файлам и каталогам см. страницу [Пути к файлам и каталогам](/cheatsheet/file-directory-path).
 
 ## Процесс чтения/записи файлов
 
@@ -32,17 +28,16 @@ hello_content
 'Hello World!'
 ```
 
-<BaseQuiz id="cheatsheet-reading-and-writing-files-1" correct="A">
-<template #question>
-Каково основное преимущество использования оператора <code>with</code> при открытии файлов?
-</template>
+:::quiz cheatsheet-reading-and-writing-files-1
+Каково основное преимущество использования оператора `with` при открытии файлов?
 
-<BaseQuizOption value="A" correct>A. Файл автоматически закрывается по завершении, даже если возникает ошибка</BaseQuizOption>
-<BaseQuizOption value="B">B. Файлы открываются быстрее</BaseQuizOption>
-<BaseQuizOption value="C">C. Файлы можно открывать одновременно в режиме чтения и записи</BaseQuizOption>
-<BaseQuizOption value="D">D. Файлы автоматически сжимаются</BaseQuizOption>
-<BaseQuizAnswer>Оператор <code>with</code> гарантирует, что файл будет автоматически закрыт при выходе из блока, даже если возникает исключение. Это помогает правильно управлять ресурсами.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Файл автоматически закрывается по завершении, даже если возникает ошибка
+- [ ] Файлы открываются быстрее
+- [ ] Файлы можно открывать одновременно в режиме чтения и записи
+- [ ] Файлы автоматически сжимаются
+
+Оператор `with` гарантирует, что файл будет автоматически закрыт при выходе из блока, даже если возникает исключение. Это помогает правильно управлять ресурсами.
+:::
 
 Альтернативно, вы можете использовать метод _readlines()_, чтобы получить список строковых значений из файла, по одной строке для каждой строки текста:
 
@@ -109,22 +104,21 @@ Hello world!
 Bacon is not a vegetable.
 ```
 
-<BaseQuiz id="cheatsheet-reading-and-writing-files-2" correct="B">
-<template #question>
-В чем разница между открытием файла в режиме <code>'w'</code> и режиме <code>'a'</code>?
-</template>
+:::quiz cheatsheet-reading-and-writing-files-2
+В чем разница между открытием файла в режиме `'w'` и режиме `'a'`?
 
-<BaseQuizOption value="A">A. <code>'w'</code> для чтения, <code>'a'</code> для записи</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>'w'</code> перезаписывает файл, <code>'a'</code> добавляет в конец файла</BaseQuizOption>
-<BaseQuizOption value="C">C. <code>'w'</code> для Windows, <code>'a'</code> для Apple</BaseQuizOption>
-<BaseQuizOption value="D">D. Разницы нет</BaseQuizOption>
-<BaseQuizAnswer>Режим <code>'w'</code> открывает файл для записи и перезаписывает любое существующее содержимое. Режим <code>'a'</code> открывает файл для добавления, добавляя новое содержимое в конец файла.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'w'` для чтения, `'a'` для записи
+- [x] `'w'` перезаписывает файл, `'a'` добавляет в конец файла
+- [ ] `'w'` для Windows, `'a'` для Apple
+- [ ] Разницы нет
+
+Режим `'w'` открывает файл для записи и перезаписывает любое существующее содержимое. Режим `'a'` открывает файл для добавления, добавляя новое содержимое в конец файла.
+:::
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/file-directory-path">Пути к файлам и каталогам</router-link>
-- <router-link to="/cheatsheet/json-yaml">JSON и YAML</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 основных операций с файловой системой, которые должен знать каждый разработчик</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
+- [Пути к файлам и каталогам](/cheatsheet/file-directory-path)
+- [JSON и YAML](/cheatsheet/json-yaml)
+- [10 основных операций с файловой системой, которые должен знать каждый разработчик](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)
+- [print()](/builtin/print)

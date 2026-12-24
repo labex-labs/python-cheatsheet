@@ -3,9 +3,7 @@ title: "Python Argparse 모듈 - Python 치트시트"
 description: "`argparse` 모듈은 위치 인자, 옵션, 플래그, 도움말 메시지를 갖는 명령줄 인터페이스를 만들 때 도움이 됩니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Argparse 모듈
-</base-title>
+# Python Argparse 모듈
 
 `argparse` 모듈은 위치 인자, 옵션, 플래그, 도움말 메시지를 갖는 명령줄 인터페이스를 만들 때 도움이 됩니다.
 
@@ -154,6 +152,6 @@ Hello Ada!
 
 ## 관련 링크
 
-- <router-link to="/modules/sys-module">모듈: sys</router-link>
-- <router-link to="/cheatsheet/functions">치트시트: 함수</router-link>
-- <router-link to="/cheatsheet/control-flow">치트시트: 제어 흐름</router-link>
+- [모듈: sys](/modules/sys-module)
+- [치트시트: 함수](/cheatsheet/functions)
+- [치트시트: 제어 흐름](/cheatsheet/control-flow)

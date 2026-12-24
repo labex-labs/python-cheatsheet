@@ -4,11 +4,7 @@ description: 'Aunque los gestores de contexto de Python son muy utilizados, poco
 labUrl: 'https://labex.io/es/labs/python-python-context-manager-633650?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Administrador de Contexto de Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Administrador de Contexto de Python
 
 Aunque los administradores de contexto de Python se utilizan ampliamente, pocos comprenden el propósito detrás de su uso. Estas sentencias, comúnmente utilizadas con la lectura y escritura de archivos, ayudan a la aplicación a conservar la memoria del sistema y mejoran la gestión de recursos asegurando que ciertos recursos solo estén en uso para procesos específicos.
 
@@ -27,17 +23,16 @@ with open(filename) as f:  # 'f' es el objeto de archivo
 # El archivo se cierra automáticamente aquí, incluso si ocurrió un error
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-1" correct="A">
-<template #question>
-¿Cuál es el principal beneficio de usar un administrador de contexto (la sentencia <code>with</code>)?
-</template>
+:::quiz cheatsheet-context-manager-1
+¿Cuál es el principal beneficio de usar un administrador de contexto (la sentencia `with`)?
 
-<BaseQuizOption value="A" correct>A. Maneja automáticamente la limpieza de recursos, incluso si ocurre un error</BaseQuizOption>
-<BaseQuizOption value="B">B. Hace que el código se ejecute más rápido</BaseQuizOption>
-<BaseQuizOption value="C">C. Permite abrir múltiples archivos simultáneamente</BaseQuizOption>
-<BaseQuizOption value="D">D. Previene todos los errores</BaseQuizOption>
-<BaseQuizAnswer>Los administradores de contexto aseguran que los recursos (como los archivos) se limpien adecuadamente al salir del bloque, incluso si ocurre una excepción. Esto previene fugas de recursos y pérdida de datos.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Maneja automáticamente la limpieza de recursos, incluso si ocurre un error
+- [ ] Hace que el código se ejecute más rápido
+- [ ] Permite abrir múltiples archivos simultáneamente
+- [ ] Previene todos los errores
+
+Los administradores de contexto aseguran que los recursos (como los archivos) se limpien adecuadamente al salir del bloque, incluso si ocurre una excepción. Esto previene fugas de recursos y pérdida de datos.
+:::
 
 Cualquier cosa que finalice la ejecución del bloque provoca que se llame al método de salida del administrador de contexto. Esto incluye excepciones, y puede ser útil cuando un error provoca que salga prematuramente de un archivo o conexión abierta. Salir de un script sin cerrar correctamente los archivos/conexiones es una mala idea, lo que puede causar pérdida de datos u otros problemas. Al usar un administrador de contexto, puede asegurarse de que siempre se tomen precauciones para prevenir daños o pérdidas de esta manera.
 
@@ -90,22 +85,21 @@ test
 --exit--
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-2" correct="B">
-<template #question>
+:::quiz cheatsheet-context-manager-2
 ¿Qué métodos debe implementar una clase para ser utilizada como administrador de contexto?
-</template>
 
-<BaseQuizOption value="A">A. <code>**init**</code> y <code>**del**</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>**enter**</code> y <code>**exit**</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>open</code> y <code>close</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>start</code> y <code>stop</code></BaseQuizOption>
-<BaseQuizAnswer>Un administrador de contexto basado en clases debe implementar <code>**enter**</code> (llamado al entrar en el bloque <code>with</code>) y <code>**exit**</code> (llamado al salir del bloque).</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `__init__` y `__del__`
+- [x] `__enter__` y `__exit__`
+- [ ] `open` y `close`
+- [ ] `start` y `stop`
+
+Un administrador de contexto basado en clases debe implementar `__enter__` (llamado al entrar en el bloque `with`) y `__exit__` (llamado al salir del bloque).
+:::
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Lectura y Escritura de Archivos</router-link>
-- <router-link to="/cheatsheet/exception-handling">Manejo de Excepciones</router-link>
-- <router-link to="/cheatsheet/decorators">Decoradores</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Lectura y Escritura de Archivos](/cheatsheet/reading-and-writing-files)
+- [Manejo de Excepciones](/cheatsheet/exception-handling)
+- [Decoradores](/cheatsheet/decorators)
+- [10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)

@@ -3,9 +3,7 @@ title: 'Python 랜덤 모듈 - 파이썬 치트 시트'
 description: '랜덤 모듈은 무작위 요소를 생성할 수 있게 해주는 내장 모듈입니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Random 모듈
-</base-title>
+# Python Random 모듈
 
 [random](https://docs.python.org/3/library/random.html) 모듈은 무작위 요소를 생성할 수 있게 해주는 내장 모듈입니다.
 
@@ -342,9 +340,9 @@ random.uniform(1, 5)
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/lists-and-tuples">치트 시트: 리스트와 튜플</router-link>
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 유형</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [치트 시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
+- [블로그: Python 데이터 유형](/blog/python-data-types)
+- [list()](/builtin/list)
+- [set()](/builtin/set)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

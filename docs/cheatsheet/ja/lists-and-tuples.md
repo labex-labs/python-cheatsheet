@@ -1,16 +1,19 @@
 ---
 title: 'Python リストとタプル - Python チートシート'
-description: 'Python のリストは、データを格納するために使用される 4 つのデータ型の一つです。'
+description: "要素の追加・削除・置換にはリスト、固定の並びにはタプルを使います。どちらもインデックス指定、スライス、アンパックに対応しています。"
 labUrl: 'https://labex.io/ja/labs/python-python-lists-and-tuples-633660?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python リスト
-</base-title>
+# Python リストとタプル
 
-<base-lab-url :url="frontmatter.labUrl" />
+要素の追加・削除・置換にはリスト、固定の並びにはタプルを使います。どちらもインデックス指定、スライス、アンパックに対応しています。
 
-リストは、Python にあるデータを格納するための 4 つのデータ型のうちの 1 つです。
+| 操作 | 式 | 結果 |
+| --- | --- | --- |
+| 最後の要素 | `[1, 2, 3][-1]` | `3` |
+| 先頭の 2 要素 | `[1, 2, 3][:2]` | `[1, 2]` |
+| タプルの逆順 | `(1, 2)[::-1]` | `(2, 1)` |
+| 要素が 1 つのタプル | `(1,)` | `(1,)` |
 
 ```python
 # List: 角括弧で囲まれた順序付けられたアイテムのコレクション
@@ -83,17 +86,16 @@ f'The {furniture[-1]} is bigger than the {furniture[-3]}'
 'The shelf is bigger than the chair'
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-1" correct="B">
-<template #question>
-<code>furniture = ['table', 'chair', 'rack', 'shelf']</code> の場合、<code>furniture[-1]</code> は何を返しますか？
-</template>
+:::quiz cheatsheet-lists-and-tuples-1
+`furniture = ['table', 'chair', 'rack', 'shelf']` の場合、`furniture[-1]` は何を返しますか？
 
-<BaseQuizOption value="A">A. <code>'table'</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>'shelf'</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>['shelf']</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>IndexError</code></BaseQuizOption>
-<BaseQuizAnswer>負のインデックスはリストの末尾から要素にアクセスします。<code>-1</code> は最後の要素を指し、<code>-2</code> は最後から 2 番目の要素を指します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'table'`
+- [x] `'shelf'`
+- [ ] `['shelf']`
+- [ ] `IndexError`
+
+負のインデックスはリストの末尾から要素にアクセスします。`-1` は最後の要素を指し、`-2` は最後から 2 番目の要素を指します。
+:::
 
 ## スライスを使用したサブリストの取得
 
@@ -180,17 +182,16 @@ spam2
 ['cat', 'bat', 'rat', 'elephant']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-2" correct="C">
-<template #question>
-<code>spam</code> がリストである場合、<code>spam[:]</code> は何を作成しますか？
-</template>
+:::quiz cheatsheet-lists-and-tuples-2
+`spam` がリストである場合、`spam[:]` は何を作成しますか？
 
-<BaseQuizOption value="A">A. 同じリストへの参照</BaseQuizOption>
-<BaseQuizOption value="B">B. 空のリスト</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. リストのシャローコピー</BaseQuizOption>
-<BaseQuizOption value="D">D. 逆順のリスト</BaseQuizOption>
-<BaseQuizAnswer>リスト全体を <code>[:]</code> でスライスするとシャローコピーが作成されます。コピーを変更しても元のリストには影響しません。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 同じリストへの参照
+- [ ] 空のリスト
+- [x] リストのシャローコピー
+- [ ] 逆順のリスト
+
+リスト全体を `[:]` でスライスするとシャローコピーが作成されます。コピーを変更しても元のリストには影響しません。
+:::
 
 ## len() を使用したリストの長さの取得
 
@@ -452,17 +453,16 @@ furniture
 ['table', 'chair', 'rack', 'shelf', 'bed']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-3" correct="A">
-<template #question>
-<code>append()</code> メソッドはリストに対して何を行いますか？
-</template>
+:::quiz cheatsheet-lists-and-tuples-3
+`append()` メソッドはリストに対して何を行いますか？
 
-<BaseQuizOption value="A" correct>A. リストの末尾に要素を追加する</BaseQuizOption>
-<BaseQuizOption value="B">B. リストの先頭に要素を追加する</BaseQuizOption>
-<BaseQuizOption value="C">C. 最後の要素を置き換える</BaseQuizOption>
-<BaseQuizOption value="D">D. 最後の要素を削除する</BaseQuizOption>
-<BaseQuizAnswer><code>append()</code> メソッドは単一の要素をリストの末尾に追加します。特定の位置に要素を追加するには、<code>insert()</code> を使用します。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] リストの末尾に要素を追加する
+- [ ] リストの先頭に要素を追加する
+- [ ] 最後の要素を置き換える
+- [ ] 最後の要素を削除する
+
+`append()` メソッドは単一の要素をリストの末尾に追加します。特定の位置に要素を追加するには、`insert()` を使用します。
+:::
 
 ### insert()
 
@@ -517,14 +517,9 @@ furniture
 ['table', 'rack', 'shelf']
 ```
 
-<base-warning>
-  <base-warning-title>
-    繰り返し出現するアイテムの削除
-  </base-warning-title>
-  <base-warning-content>
-    値がリスト内に複数回出現する場合、その値の最初の出現箇所のみが削除されます。
-  </base-warning-content>
-</base-warning>
+> **繰り返し出現するアイテムの削除**
+>
+> 値がリスト内に複数回出現する場合、その値の最初の出現箇所のみが削除されます。
 
 ### pop()
 
@@ -564,17 +559,16 @@ animals
 ['bat', 'rat']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-4" correct="B">
-<template #question>
-リストに対して <code>pop()</code> を呼び出すと、何が起こりますか？
-</template>
+:::quiz cheatsheet-lists-and-tuples-4
+リストに対して `pop()` を呼び出すと、何が起こりますか？
 
-<BaseQuizOption value="A">A. 最後のアイテムのみを削除する</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. アイテムを削除して返す (デフォルトは最後のアイテム、または指定されたインデックス)</BaseQuizOption>
-<BaseQuizOption value="C">C. 最後のアイテムのみを返し、削除はしない</BaseQuizOption>
-<BaseQuizOption value="D">D. リストからすべてのアイテムを削除する</BaseQuizOption>
-<BaseQuizAnswer><code>pop()</code> メソッドはアイテムを削除して返します。デフォルトでは最後のアイテムを削除しますが、インデックスを渡して特定のアイテムを削除することもできます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 最後のアイテムのみを削除する
+- [x] アイテムを削除して返す (デフォルトは最後のアイテム、または指定されたインデックス)
+- [ ] 最後のアイテムのみを返し、削除はしない
+- [ ] リストからすべてのアイテムを削除する
+
+`pop()` メソッドはアイテムを削除して返します。デフォルトでは最後のアイテムを削除しますが、インデックスを渡して特定のアイテムを削除することもできます。
+:::
 
 ## sort() を使用した値のソート
 
@@ -609,7 +603,7 @@ furniture
 ['table', 'shelf', 'rack', 'chair']
 ```
 
-通常のアルファベット順に値をソートする必要がある場合は、sort() メソッド呼び出しで key キーワード引数に <code>str.lower</code> を渡します：
+通常のアルファベット順に値をソートする必要がある場合は、sort() メソッド呼び出しで key キーワード引数に `str.lower` を渡します：
 
 ```python
 letters = ['a', 'z', 'A', 'Z']
@@ -634,14 +628,9 @@ sorted(furniture)
 
 ## タプル (Tuple) データ型
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each">タプルとリスト</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    タプルとリストの主な違いは、<code>タプル</code>が<i>イミュータブル</i>（変更不可能）なオブジェクトであるのに対し、<code>リスト</code>は<i>ミュータブル</i>（変更可能）であるという点です。これは、リストは変更できますが、タプルは変更できないことを意味します。タプルはリストよりもメモリ効率が良いです。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[タプルとリスト](https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each)**
+>
+> タプルとリストの主な違いは、`タプル`が*イミュータブル*（変更不可能）なオブジェクトであるのに対し、`リスト`は*ミュータブル*（変更可能）であるという点です。これは、リストは変更できますが、タプルは変更できないことを意味します。タプルはリストよりもメモリ効率が良いです。
 
 ```python
 furniture = ('table', 'chair', 'rack', 'shelf')
@@ -697,24 +686,23 @@ list('hello')
 ['h', 'e', 'l', 'l', 'o']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-5" correct="C">
-<template #question>
+:::quiz cheatsheet-lists-and-tuples-5
 Python のリストとタプルの主な違いは何ですか？
-</template>
 
-<BaseQuizOption value="A">A. リストは数値のみを含むことができ、タプルは何でも含むことができる</BaseQuizOption>
-<BaseQuizOption value="B">B. タプルの方が作成が速い</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. リストはミュータブル（変更可能）であり、タプルはイミュータブル（変更不可能）である</BaseQuizOption>
-<BaseQuizOption value="D">D. リストは角括弧を使い、タプルは波括弧を使う</BaseQuizOption>
-<BaseQuizAnswer>リストはミュータブルであり、作成後に変更できます。タプルはイミュータブルであり、作成後は変更できません。どちらも任意の型のデータを格納できます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] リストは数値のみを含むことができ、タプルは何でも含むことができる
+- [ ] タプルの方が作成が速い
+- [x] リストはミュータブル（変更可能）であり、タプルはイミュータブル（変更不可能）である
+- [ ] リストは角括弧を使い、タプルは波括弧を使う
+
+リストはミュータブルであり、作成後に変更できます。タプルはイミュータブルであり、作成後は変更できません。どちらも任意の型のデータを格納できます。
+:::
 
 ## 関連リンク
 
-- <router-link to="/blog/python-data-types">Python Data Types: A Visual Guide for Beginners</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python Comprehensions Step-by-Step</router-link>
-- <router-link to="/cheatsheet/comprehensions">Python Comprehensions</router-link>
-- <router-link to="/modules/itertools-module">The itertools Module</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
+- [Python Data Types: A Visual Guide for Beginners](/blog/python-data-types)
+- [Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [Python Comprehensions](/cheatsheet/comprehensions)
+- [The itertools Module](/modules/itertools-module)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [len()](/builtin/len)

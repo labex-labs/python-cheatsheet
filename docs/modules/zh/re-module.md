@@ -3,9 +3,7 @@ title: "Python re 模块 - Python 速查表"
 description: "`re` 模块可以使用正则表达式搜索、匹配、拆分和替换文本。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python re 模块
-</base-title>
+# Python re 模块
 
 `re` 模块可以使用正则表达式来搜索、匹配、拆分和替换文本。
 
@@ -112,6 +110,6 @@ No match
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/regular-expressions">速查表：正则表达式</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">速查表：字符串处理</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [速查表：正则表达式](/cheatsheet/regular-expressions)
+- [速查表：字符串处理](/cheatsheet/manipulating-strings)
+- [str()](/builtin/str)

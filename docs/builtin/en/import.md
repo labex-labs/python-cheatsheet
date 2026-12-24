@@ -3,18 +3,11 @@ title: Python __import__() built-in function - Python Cheat Sheet
 description: This function is invoked by the import statement. It can be replaced [...] in order to change semantics of the import statement, but doing so is strongly discouraged as it is usually simpler to use import hooks [...]. Direct use of __import__() is also discouraged in favor of importlib.import_module().
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python `__import__` built-in function
-</base-title>
+# Python `__import__` built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#import__">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    This function is invoked by the import statement. It can be replaced [...] in order to change semantics of the import statement, but doing so is strongly discouraged as it is usually simpler to use import hooks [...]. Direct use of __import__() is also discouraged in favor of importlib.import_module().
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#import__)**
+>
+> This function is invoked by the import statement. It can be replaced [...] in order to change semantics of the import statement, but doing so is strongly discouraged as it is usually simpler to use import hooks [...]. Direct use of __import__() is also discouraged in favor of importlib.import_module().
 
 ## Introduction
 
@@ -51,8 +44,8 @@ print(math_module.sqrt(4))
 
 ## Relevant links
 
-- <router-link :to="'/modules/importlib'">importlib module</router-link>
-- <router-link :to="'/cheatsheet/packaging'">Packaging</router-link>
-- <router-link :to="'/blog/python-projects-with-poetry-and-vscode-part-1'">Python Projects with Poetry and VS Code (Part 1)</router-link>
-- <router-link :to="'/builtin/globals'">globals()</router-link>
-- <router-link :to="'/builtin/locals'">locals()</router-link>
+- [importlib module](https://docs.python.org/3/library/importlib.html)
+- [Packaging](/cheatsheet/packaging)
+- [Python Projects with Poetry and VS Code (Part 1)](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

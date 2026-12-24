@@ -3,9 +3,7 @@ title: "Python SQLite3 モジュール - Python チートシート"
 description: "`sqlite3` モジュールを使うと、別のデータベースサーバーなしで Python から直接 SQLite データベースを利用できます。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python SQLite3 モジュール
-</base-title>
+# Python SQLite3 モジュール
 
 `sqlite3` モジュールを使うと、別のデータベースサーバーなしで Python から直接 SQLite データベースを利用できます。
 
@@ -46,14 +44,9 @@ connection.commit()
 
 SQL 文字列を手で組み立てる代わりに、プレースホルダーを使ってください。
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    ユーザー入力を連結して SQL クエリを作らないでください。SQL インジェクションを避けるため、<code>?</code> のようなプレースホルダーを使います。
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> ユーザー入力を連結して SQL クエリを作らないでください。SQL インジェクションを避けるため、`?` のようなプレースホルダーを使います。
 
 ## 行を問い合わせる
 
@@ -105,6 +98,6 @@ print(rows)
 
 ## 関連リンク
 
-- <router-link to="/modules/json-module">モジュール: json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">チートシート: ファイルの読み書き</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [モジュール: json](/modules/json-module)
+- [チートシート: ファイルの読み書き](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

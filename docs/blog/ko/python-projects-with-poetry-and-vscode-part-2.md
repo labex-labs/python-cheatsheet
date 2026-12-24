@@ -5,23 +5,11 @@ date: 'April 23, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-2.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Poetry 와 VSCode 를 활용한 Python 프로젝트 2 부 - Python 치트 시트"
-    description: "2 부에서는 가상 환경을 VSCode 에 추가하고, 종속성을 업데이트하며, Flake8, Black, Pytest 를 편집기에 통합하는 방법을 다룹니다."
-    date: "April 23, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-2.jpg"
-</route>
+# Poetry와 VSCode를 활용한 Python 프로젝트 2부
 
-<blog-title-header :frontmatter="frontmatter" title="Poetry와 VSCode를 활용한 Python 프로젝트 2부 - Python 치트 시트" />
-
-<router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">첫 번째 글</router-link>에서 우리는 `pyproject.toml` 파일이 무엇인지, 어떻게 다루는지 배웠고, [Poetry](https://poetry.eustace.io/)를 사용하여 새 프로젝트를 시작하고, 가상 환경을 생성하고, 종속성을 추가하고 제거하는 방법을 배웠습니다. 이 모든 것은 다음 명령어로 수행되었습니다.
+[첫 번째 글](/blog/python-projects-with-poetry-and-vscode-part-1)에서 우리는 `pyproject.toml` 파일이 무엇인지, 어떻게 다루는지 배웠고, [Poetry](https://poetry.eustace.io/)를 사용하여 새 프로젝트를 시작하고, 가상 환경을 생성하고, 종속성을 추가하고 제거하는 방법을 배웠습니다. 이 모든 것은 다음 명령어로 수행되었습니다.
 
 | Command                           | Description                              |
 | --------------------------------- | ---------------------------------------- |
@@ -42,9 +30,9 @@ meta:
   - _Black_
   - _Pytest_
 
-그리고 <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">세 번째 글</router-link>에서는 샘플 라이브러리를 작성하고, *Poetry*로 프로젝트를 빌드하고, *PyPI*에 게시할 것입니다.
+그리고 [세 번째 글](/blog/python-projects-with-poetry-and-vscode-part-3)에서는 샘플 라이브러리를 작성하고, *Poetry*로 프로젝트를 빌드하고, *PyPI*에 게시할 것입니다.
 
-시작하기 전에 [VSCode](https://code.visualstudio.com/)가 설치되어 있고, Python 확장 프로그램이 추가되었으며, 이 시리즈의 <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">첫 번째 글</router-link>을 따라 이해했는지 확인하십시오.
+시작하기 전에 [VSCode](https://code.visualstudio.com/)가 설치되어 있고, Python 확장 프로그램이 추가되었으며, 이 시리즈의 [첫 번째 글](/blog/python-projects-with-poetry-and-vscode-part-1)을 따라 이해했는지 확인하십시오.
 
 ## VSCode 에서 Poetry 설정하기
 
@@ -127,7 +115,7 @@ for i in range(5):         # this comment has too many spaces
 
 프로그래밍에 진지하다면 프로젝트 테스트 방법을 배우는 것이 중요합니다. 이는 출시 후 치명적인 버그가 나타날 가능성을 줄여 자신감을 가지고 프로그램을 작성하고 제공할 수 있게 해주는 매우 유용한 기술입니다.
 
-[Pytest](https://docs.pytest.org/en/latest/)은 테스트 작성을 위한 매우 인기 있고 사용자 친화적인 프레임워크입니다. 우리는 이미 [설치했습니다](https://labex.io/pythoncheatsheet/ko/blog/python-projects-with-poetry-and-vscode-part-1#Dependency-Management). 따라서 *VSCode*와 통합할 것입니다.
+[Pytest](https://docs.pytest.org/en/latest/)은 테스트 작성을 위한 매우 인기 있고 사용자 친화적인 프레임워크입니다. 우리는 이미 [설치했습니다](/blog/python-projects-with-poetry-and-vscode-part-1#종속성-관리). 따라서 *VSCode*와 통합할 것입니다.
 
 **tests** 폴더를 열고 `test_how_long.py` 파일을 선택하십시오. *Poetry*는 이미 첫 번째 테스트를 제공합니다.
 
@@ -173,10 +161,10 @@ pytest
 
 지금까지 우리는 다음을 수행했습니다.
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">새 프로젝트 시작</router-link>, 가상 환경 생성, 종속성 추가, 삭제 및 업데이트.
-- 가상 환경을 [VSCode](#setting-up-poetry-on-vscode)에 추가, 코드를 입력하는 동안 코드를 *린트*하도록 [_Flake8_](#flake8) 구성, 포맷터로 [_Black_](#black) 선택 및 *Pytest*를 포함하여 테스트를 시각적으로 실행.
+- [새 프로젝트 시작](/blog/python-projects-with-poetry-and-vscode-part-1), 가상 환경 생성, 종속성 추가, 삭제 및 업데이트.
+- 가상 환경을 [VSCode](#vscode-poetry)에 추가, 코드를 입력하는 동안 코드를 *린트*하도록 [_Flake8_](#flake8) 구성, 포맷터로 [_Black_](#black) 선택 및 *Pytest*를 포함하여 테스트를 시각적으로 실행.
 
-마지막으로, <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">세 번째이자 마지막 글</router-link>에서는 다음을 수행할 것입니다.
+마지막으로, [세 번째이자 마지막 글](/blog/python-projects-with-poetry-and-vscode-part-3)에서는 다음을 수행할 것입니다.
 
 - 샘플 라이브러리 작성.
 - *Poetry*로 프로젝트 빌드.

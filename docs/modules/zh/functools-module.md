@@ -3,9 +3,7 @@ title: "Python Functools 模块 - Python 速查表"
 description: "`functools` 模块包含处理高阶函数的工具，例如 `partial`、`reduce` 和 `lru_cache`。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Functools 模块
-</base-title>
+# Python Functools 模块
 
 `functools` 模块提供了处理高阶函数的工具，例如 `partial`、`reduce` 和 `lru_cache`。
 
@@ -110,6 +108,6 @@ True
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/functions">速查表：函数</router-link>
-- <router-link to="/cheatsheet/decorators">速查表：装饰器</router-link>
-- <router-link to="/modules/itertools-module">模块：itertools</router-link>
+- [速查表：函数](/cheatsheet/functions)
+- [速查表：装饰器](/cheatsheet/decorators)
+- [模块：itertools](/modules/itertools-module)

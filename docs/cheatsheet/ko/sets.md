@@ -4,37 +4,23 @@ description: '파이썬은 데이터를 구성하는 데 도움이 되는 여러
 labUrl: 'https://labex.io/ko/labs/python-python-sets-633665?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 집합 (Sets)
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python 집합 (Sets)
 
 Python 은 데이터를 구성하는 데 도움이 되는 여러 내장 데이터 유형을 갖추고 있습니다. 이러한 구조에는 리스트, 딕셔너리, 튜플 및 **집합 (sets)**이 포함됩니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python 3 <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#sets">문서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    집합은 중복 요소가 없는 순서가 없는 컬렉션입니다. 기본 용도는 멤버십 테스트 및 중복 항목 제거입니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python 3 [문서](https://docs.python.org/3/tutorial/datastructures.html#sets)에서 발췌**
+>
+> 집합은 중복 요소가 없는 순서가 없는 컬렉션입니다. 기본 용도는 멤버십 테스트 및 중복 항목 제거입니다.
 
-더 깊이 있는 참조를 위해 <router-link to="/blog/python-sets-what-why-how">Python 집합: 무엇을, 왜, 어떻게</router-link>를 읽어보세요.
+더 깊이 있는 참조를 위해 [Python 집합: 무엇을, 왜, 어떻게](/blog/python-sets-what-why-how)를 읽어보세요.
 
 ## 집합 초기화
 
 집합을 생성하는 두 가지 방법이 있습니다. 중괄호 `{}`를 사용하거나 내장 함수 `set()`을 사용하는 것입니다.
 
-<base-warning>
-  <base-warning-title>
-    빈 집합
-  </base-warning-title>
-  <base-warning-content>
-    집합을 만들 때 빈 중괄호 <code>{}</code>를 사용하지 않도록 주의하세요. 그렇지 않으면 대신 빈 딕셔너리가 생성됩니다.
-  </base-warning-content>
-</base-warning>
+> **빈 집합**
+>
+> 집합을 만들 때 빈 중괄호 `{}`를 사용하지 않도록 주의하세요. 그렇지 않으면 대신 빈 딕셔너리가 생성됩니다.
 
 ```python
 # 중괄호 또는 set() 함수를 사용하여 집합 생성
@@ -64,17 +50,16 @@ s  # {1, 2, 3, 4} 반환
 {1, 2, 3, 4}
 ```
 
-<BaseQuiz id="cheatsheet-sets-1" correct="A">
-<template #question>
+:::quiz cheatsheet-sets-1
 중복 값이 있는 집합을 생성하면 어떻게 됩니까?
-</template>
 
-<BaseQuizOption value="A" correct>A. 중복이 자동으로 제거됩니다</BaseQuizOption>
-<BaseQuizOption value="B">B. 오류가 발생합니다</BaseQuizOption>
-<BaseQuizOption value="C">C. 집합은 모든 중복을 유지합니다</BaseQuizOption>
-<BaseQuizOption value="D">D. 첫 번째 발생만 유지됩니다</BaseQuizOption>
-<BaseQuizAnswer>집합은 중복 값을 자동으로 제거합니다. 집합은 중복 요소가 없는 순서가 없는 컬렉션입니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 중복이 자동으로 제거됩니다
+- [ ] 오류가 발생합니다
+- [ ] 집합은 모든 중복을 유지합니다
+- [ ] 첫 번째 발생만 유지됩니다
+
+집합은 중복 값을 자동으로 제거합니다. 집합은 중복 요소가 없는 순서가 없는 컬렉션입니다.
+:::
 
 그리고 순서가 없는 데이터 유형이므로 인덱싱할 수 없습니다.
 
@@ -159,17 +144,16 @@ s
 s.discard(3)
 ```
 
-<BaseQuiz id="cheatsheet-sets-2" correct="C">
-<template #question>
-집합의 <code>remove()</code>와 <code>discard()</code> 메서드의 차이점은 무엇입니까?
-</template>
+:::quiz cheatsheet-sets-2
+집합의 `remove()`와 `discard()` 메서드의 차이점은 무엇입니까?
 
-<BaseQuizOption value="A">A. <code>remove()</code>는 하나의 요소를 제거하고, <code>discard()</code>는 모든 요소를 제거합니다</BaseQuizOption>
-<BaseQuizOption value="B">B. 차이점이 없습니다</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>remove()</code>는 요소가 존재하지 않으면 오류를 발생시키지만, <code>discard()</code>는 그렇지 않습니다</BaseQuizOption>
-<BaseQuizOption value="D">D. <code>remove()</code>가 더 빠릅니다</BaseQuizOption>
-<BaseQuizAnswer>두 메서드 모두 집합에서 요소를 제거하지만, <code>remove()</code>는 요소가 존재하지 않으면 <code>KeyError</code>를 발생시키는 반면, <code>discard()</code>는 요소가 누락된 경우 아무 작업도 수행하지 않습니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `remove()`는 하나의 요소를 제거하고, `discard()`는 모든 요소를 제거합니다
+- [ ] 차이점이 없습니다
+- [x] `remove()`는 요소가 존재하지 않으면 오류를 발생시키지만, `discard()`는 그렇지 않습니다
+- [ ] `remove()`가 더 빠릅니다
+
+두 메서드 모두 집합에서 요소를 제거하지만, `remove()`는 요소가 존재하지 않으면 `KeyError`를 발생시키는 반면, `discard()`는 요소가 누락된 경우 아무 작업도 수행하지 않습니다.
+:::
 
 ## set union (합집합)
 
@@ -202,17 +186,16 @@ s1.intersection(s2, s3)  # 또는 's1 & s2 & s3' - {3} 반환
 {3}
 ```
 
-<BaseQuiz id="cheatsheet-sets-3" correct="B">
-<template #question>
-<code>intersection()</code>은 집합에 대해 무엇을 반환합니까?
-</template>
+:::quiz cheatsheet-sets-3
+`intersection()`은 집합에 대해 무엇을 반환합니까?
 
-<BaseQuizOption value="A">A. 모든 집합의 모든 요소</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 모든 집합에 공통된 요소만</BaseQuizOption>
-<BaseQuizOption value="C">C. 첫 번째 집합에는 있지만 다른 집합에는 없는 요소</BaseQuizOption>
-<BaseQuizOption value="D">D. 두 집합 중 하나에는 있지만 둘 다에는 없는 요소</BaseQuizOption>
-<BaseQuizAnswer><code>intersection()</code> 메서드는 비교되는 모든 집합에 존재하는 요소만 포함하는 집합을 반환합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 모든 집합의 모든 요소
+- [x] 모든 집합에 공통된 요소만
+- [ ] 첫 번째 집합에는 있지만 다른 집합에는 없는 요소
+- [ ] 두 집합 중 하나에는 있지만 둘 다에는 없는 요소
+
+`intersection()` 메서드는 비교되는 모든 집합에 존재하는 요소만 포함하는 집합을 반환합니다.
+:::
 
 ## set difference (차집합)
 
@@ -253,21 +236,20 @@ s1.symmetric_difference(s2)  # 또는 's1 ^ s2' - {1, 4} 반환
 {1, 4}
 ```
 
-<BaseQuiz id="cheatsheet-sets-4" correct="D">
-<template #question>
-두 집합에 대해 <code>symmetric_difference()</code>는 무엇을 반환합니까?
-</template>
+:::quiz cheatsheet-sets-4
+두 집합에 대해 `symmetric_difference()`는 무엇을 반환합니까?
 
-<BaseQuizOption value="A">A. 두 집합의 모든 요소</BaseQuizOption>
-<BaseQuizOption value="B">B. 두 집합에 공통된 요소만</BaseQuizOption>
-<BaseQuizOption value="C">C. 첫 번째 집합에는 있지만 두 번째 집합에는 없는 요소</BaseQuizOption>
-<BaseQuizOption value="D" correct>D. 두 집합 중 하나에는 있지만 둘 다에는 없는 요소</BaseQuizOption>
-<BaseQuizAnswer><code>symmetric_difference()</code> 메서드는 두 집합 모두에 포함되지 않고 어느 한쪽에만 포함된 요소를 포함하는 집합을 반환합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 두 집합의 모든 요소
+- [ ] 두 집합에 공통된 요소만
+- [ ] 첫 번째 집합에는 있지만 두 번째 집합에는 없는 요소
+- [x] 두 집합 중 하나에는 있지만 둘 다에는 없는 요소
+
+`symmetric_difference()` 메서드는 두 집합 모두에 포함되지 않고 어느 한쪽에만 포함된 요소를 포함하는 집합을 반환합니다.
+:::
 
 ## 관련 링크
 
-- <router-link to="/blog/python-data-types">Python 데이터 유형 블로그 게시물</router-link>
-- <router-link to="/blog/python-sets-what-why-how">Python 집합: 무엇을, 왜, 어떻게</router-link>
-- <router-link to="/cheatsheet/dictionaries">Python 딕셔너리</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Python 리스트 및 튜플</router-link>
+- [Python 데이터 유형 블로그 게시물](/blog/python-data-types)
+- [Python 집합: 무엇을, 왜, 어떻게](/blog/python-sets-what-why-how)
+- [Python 딕셔너리](/cheatsheet/dictionaries)
+- [Python 리스트 및 튜플](/cheatsheet/lists-and-tuples)

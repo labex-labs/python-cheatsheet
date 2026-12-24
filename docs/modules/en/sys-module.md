@@ -3,9 +3,7 @@ title: Python Sys Module - Python Cheat Sheet
 description: The sys module gives access to Python runtime details such as command-line arguments, the import path, and the current interpreter version.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Sys Module
-</base-title>
+# Python Sys Module
 
 The `sys` module gives access to Python runtime details such as command-line arguments, the import path, and the current interpreter version.
 
@@ -32,7 +30,7 @@ main.py
 ['--debug', 'app']
 ```
 
-For real command-line applications, prefer <router-link to="/modules/argparse-module">argparse</router-link>. It builds on the same idea but gives you validation and help messages.
+For real command-line applications, prefer [argparse](/modules/argparse-module). It builds on the same idea but gives you validation and help messages.
 
 ## Python version
 
@@ -99,6 +97,6 @@ except SystemExit as exc:
 
 ## Relevant links
 
-- <router-link to="/modules/argparse-module">Module: argparse</router-link>
-- <router-link to="/modules/subprocess-module">Module: subprocess</router-link>
-- <router-link to="/cheatsheet/main">Cheat Sheet: Main: Top-Level Script</router-link>
+- [Module: argparse](/modules/argparse-module)
+- [Module: subprocess](/modules/subprocess-module)
+- [Cheat Sheet: Main: Top-Level Script](/cheatsheet/main)

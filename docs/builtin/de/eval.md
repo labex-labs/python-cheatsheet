@@ -3,18 +3,11 @@ title: 'Python eval()-Funktion – Python Spickzettel'
 description: 'Die Argumente sind ein String sowie optionale Globals und Locals. Falls angegeben, muss Globals ein Dictionary sein. Falls angegeben, kann Locals jedes Mapping-Objekt sein.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Die eingebaute Python-Funktion eval()
-</base-title>
+# Die eingebaute Python-Funktion eval()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#eval">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Die Argumente sind ein String und optionale globals und locals. Wenn angegeben, muss globals ein Dictionary sein. Wenn angegeben, kann locals jedes Mapping-Objekt sein.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#eval)**
+>
+> Die Argumente sind ein String und optionale globals und locals. Wenn angegeben, muss globals ein Dictionary sein. Wenn angegeben, kann locals jedes Mapping-Objekt sein.
 
 ## Einführung
 
@@ -47,12 +40,12 @@ eval('x == 10')
 True
 ```
 
-Die `eval()`-Funktion kann auch zusammen mit der <router-link to="/builtin/print">print()</router-link>-Funktion verwendet werden, um Ausgaben auf der Konsole anzuzeigen.
+Die `eval()`-Funktion kann auch zusammen mit der [print()](/builtin/print)-Funktion verwendet werden, um Ausgaben auf der Konsole anzuzeigen.
 
 ## Relevante Links
 
-- <router-link :to="'/builtin/compile'">`compile()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Debugging</router-link>
+- [`compile()`](/builtin/compile)
+- [`exec()`](/builtin/exec)
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [Debugging](/cheatsheet/debugging)

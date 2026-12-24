@@ -3,18 +3,11 @@ title: 'Python hex() 内置函数 - Python 速查表'
 description: '将整数转换为带前缀“0x”的小写十六进制字符串。如果 x 不是 Python int 对象，则它必须定义一个返回整数的 __index__() 方法。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python hex() 内置函数
-</base-title>
+# Python hex() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#hex">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   将一个整数转换为带前缀“0x”的小写十六进制字符串。如果 x 不是 Python int 对象，则它必须定义一个返回整数的 __index__() 方法。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#hex)**
+>
+> 将一个整数转换为带前缀“0x”的小写十六进制字符串。如果 x 不是 Python int 对象，则它必须定义一个返回整数的 __index__() 方法。
 
 ## 简介
 
@@ -38,9 +31,9 @@ hex(1000)
 
 ## 相关链接
 
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">字符串格式化</router-link>
-- <router-link :to="'/blog/python-data-types'">Python 数据类型</router-link>
-- <router-link :to="'/builtin/format'">format()</router-link>
+- [bin()](/builtin/bin)
+- [int()](/builtin/int)
+- [oct()](/builtin/oct)
+- [字符串格式化](/cheatsheet/string-formatting)
+- [Python 数据类型](/blog/python-data-types)
+- [format()](/builtin/format)

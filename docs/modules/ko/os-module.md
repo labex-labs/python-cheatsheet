@@ -3,22 +3,16 @@ title: 'Python OS 모듈 - Python 치트 시트'
 description: '운영 체제 종속 기능을 이식성 있게 사용할 수 있도록 지원하는 모듈입니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python OS 모듈
-</base-title>
+# Python OS 모듈
 
 이 모듈은 운영 체제 종속적인 기능을 사용할 수 있는 이식 가능한 방법을 제공합니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib 대 OS 모듈
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <router-link to="/modules/pathlib-module">pathlib</router-link> 모듈은 파일 이름 가져오기, 파일 확장자 가져오기, 파일을 수동으로 열지 않고 읽기/쓰기와 같이 여기에 나열된 것보다 훨씬 더 많은 기능을 제공합니다. 더 자세히 알고 싶다면 <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">공식 문서</a>를 참조하십시오.
-    <br>
-    둘 다에 대해 더 자세히 알아보려면 <router-link to="/cheatsheet/file-directory-path">파일 및 디렉터리 경로</router-link> 페이지를 참조하십시오.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib 대 OS 모듈**
+>
+> [pathlib](/modules/pathlib-module) 모듈은 파일 이름 가져오기, 파일 확장자 가져오기, 파일을 수동으로 열지 않고 읽기/쓰기와 같이 여기에 나열된 것보다 훨씬 더 많은 기능을 제공합니다. 더 자세히 알고 싶다면 [공식 문서](https://docs.python.org/3/library/pathlib.html)를 참조하십시오.
+>
+>
+> 둘 다에 대해 더 자세히 알아보려면 [파일 및 디렉터리 경로](/cheatsheet/file-directory-path) 페이지를 참조하십시오.
 
 ## Linux 및 Windows 경로
 
@@ -280,14 +274,9 @@ os.listdir('/usr/bin')
 
 ## 디렉터리 파일 크기
 
-<base-warning>
-  <base-warning-title>
-    경고
-  </base-warning-title>
-  <base-warning-content>
-    디렉터리 자체에도 크기가 있습니다! 따라서 위 섹션에서 논의된 메서드를 사용하여 경로가 파일인지 디렉터리인지 확인하는 것이 좋습니다.
-  </base-warning-content>
-</base-warning>
+> **경고**
+>
+> 디렉터리 자체에도 크기가 있습니다! 따라서 위 섹션에서 논의된 메서드를 사용하여 경로가 파일인지 디렉터리인지 확인하는 것이 좋습니다.
 
 ```python
 import os
@@ -346,9 +335,9 @@ for folder_name, subfolders, filenames in os.walk('/tmp/delicious'):
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/file-directory-path">치트 시트: 파일 및 디렉터리 경로</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">치트 시트: 파일 읽기 및 쓰기</router-link>
-- <router-link to="/blog/python-pathlib-essentials">블로그: Pathlib 필수 사항</router-link>
-- <router-link to="/modules/pathlib-module">모듈: pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [치트 시트: 파일 및 디렉터리 경로](/cheatsheet/file-directory-path)
+- [치트 시트: 파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
+- [블로그: Pathlib 필수 사항](/blog/python-pathlib-essentials)
+- [모듈: pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [str()](/builtin/str)

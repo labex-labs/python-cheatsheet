@@ -3,9 +3,7 @@ title: "Модуль Tomllib Python - Шпаргалка Python"
 description: "Модуль `tomllib` разбирает TOML-файлы конфигурации в Python."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Tomllib Python
-</base-title>
+# Модуль Tomllib Python
 
 Модуль `tomllib` разбирает TOML-файлы конфигурации в Python.
 
@@ -87,6 +85,6 @@ with open('pyproject.toml', 'rb') as file:
 
 ## Ссылки по теме
 
-- <router-link to="/modules/json-module">Модуль: json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Шпаргалка: чтение и запись файлов</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Модуль: json](/modules/json-module)
+- [Шпаргалка: чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

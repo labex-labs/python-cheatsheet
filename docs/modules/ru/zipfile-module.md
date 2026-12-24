@@ -3,18 +3,11 @@ title: 'Модуль Python Zipfile - Шпаргалка по Python'
 description: 'Этот модуль предоставляет инструменты для создания, чтения, записи, добавления и просмотра содержимого ZIP-архива.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Python Zipfile
-</base-title>
+# Модуль Python Zipfile
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/zipfile.html">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Этот модуль предоставляет инструменты для создания, чтения, записи, добавления и перечисления содержимого ZIP-файла.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/zipfile.html)**
+>
+> Этот модуль предоставляет инструменты для создания, чтения, записи, добавления и перечисления содержимого ZIP-файла.
 
 ## Чтение ZIP-файлов
 
@@ -131,10 +124,10 @@ Uncompressed: 76 bytes
 
 ## Соответствующие ссылки
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Шпаргалка: Чтение и запись файлов</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Шпаргалка: Путь к файлу и каталогу</router-link>
-- <router-link to="/cheatsheet/context-manager">Шпаргалка: Менеджеры контекста</router-link>
-- <router-link to="/modules/os-module">Модуль: os</router-link>
-- <router-link to="/modules/pathlib-module">Модуль: pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
+- [Шпаргалка: Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [Шпаргалка: Путь к файлу и каталогу](/cheatsheet/file-directory-path)
+- [Шпаргалка: Менеджеры контекста](/cheatsheet/context-manager)
+- [Модуль: os](/modules/os-module)
+- [Модуль: pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [bytes()](/builtin/bytes)

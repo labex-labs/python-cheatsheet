@@ -3,18 +3,11 @@ title: 'Python exec() 内置函数 - Python 速查表'
 description: '此函数支持动态执行 Python 代码。object 必须是字符串或代码对象。如果是字符串，则将其解析为 Python 语句套件并执行（除非发生语法错误）[...]。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python exec() 内置函数
-</base-title>
+# Python exec() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#exec">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   此函数支持动态执行 Python 代码。object 必须是字符串或代码对象。如果它是一个字符串，该字符串将被解析为一组 Python 语句，然后被执行（除非发生语法错误）[...]。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#exec)**
+>
+> 此函数支持动态执行 Python 代码。object 必须是字符串或代码对象。如果它是一个字符串，该字符串将被解析为一组 Python 语句，然后被执行（除非发生语法错误）[...]。
 
 ## 简介
 
@@ -41,7 +34,7 @@ exec(code_to_execute)
 Hello, exec()!
 ```
 
-`exec()` 函数也可以与 <router-link to="/builtin/print">print()</router-link> 函数一起使用，将输出显示到控制台。
+`exec()` 函数也可以与 [print()](/builtin/print) 函数一起使用，将输出显示到控制台。
 
 ## 执行多条语句
 
@@ -61,7 +54,7 @@ exec(code)
 4
 ```
 
-在此示例中，`exec()` 函数用于执行一个 for 循环，该循环迭代一个数字的 <router-link to="/builtin/range">range</router-link> 并将每个数字 <router-link to="/builtin/print">打印</router-link> 到控制台。
+在此示例中，`exec()` 函数用于执行一个 for 循环，该循环迭代一个数字的 [range](/builtin/range) 并将每个数字 [打印](/builtin/print) 到控制台。
 
 ## 修改变量
 
@@ -111,7 +104,7 @@ print(result)
 10
 ```
 
-在此示例中，`exec()` 函数用于创建一个动态函数，该函数接受参数列表并返回它们的 <router-link to="/builtin/sum">和</router-link>。
+在此示例中，`exec()` 函数用于创建一个动态函数，该函数接受参数列表并返回它们的 [和](/builtin/sum)。
 
 ## 错误处理
 
@@ -138,9 +131,9 @@ exec(user_input)  # Caution: This can be a security risk if not properly sanitiz
 
 ## 相关链接
 
-- <router-link :to="'/builtin/compile'">`compile()`</router-link>
-- <router-link :to="'/builtin/eval'">`eval()`</router-link>
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/cheatsheet/exception-handling'">异常处理</router-link>
-- <router-link :to="'/cheatsheet/debugging'">调试</router-link>
+- [`compile()`](/builtin/compile)
+- [`eval()`](/builtin/eval)
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [异常处理](/cheatsheet/exception-handling)
+- [调试](/cheatsheet/debugging)

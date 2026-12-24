@@ -3,18 +3,11 @@ title: 'Función incorporada set() de Python - Hoja de trucos de Python'
 description: 'Devuelve un nuevo objeto conjunto, opcionalmente con elementos tomados de un iterable. set es una clase incorporada. Consulte set y Tipos de conjunto — set, frozenset para obtener documentación sobre esta clase.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada Python set()
-</base-title>
+# Función incorporada Python set()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#set">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Devuelve un nuevo objeto set, opcionalmente con elementos tomados de un iterable. set es una clase incorporada. Consulte <router-link to="/cheatsheet/sets">set</router-link> y Tipos de Conjunto — set, frozenset para obtener documentación sobre esta clase.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#set)**
+>
+> Devuelve un nuevo objeto set, opcionalmente con elementos tomados de un iterable. set es una clase incorporada. Consulte [set](/cheatsheet/sets) y Tipos de Conjunto — set, frozenset para obtener documentación sobre esta clase.
 
 ## Introducción
 
@@ -47,11 +40,11 @@ print(my_set)
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/sets">Hoja de trucos: Conjuntos (Sets)</router-link>
-- <router-link to="/cheatsheet/comprehensions">Hoja de trucos: Comprensiones</router-link>
-- <router-link to="/blog/python-sets-what-why-how">Blog: Conjuntos de Python - Qué, Por Qué, Cómo</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Datos de Python</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/frozenset">frozenset()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
+- [Hoja de trucos: Conjuntos (Sets)](/cheatsheet/sets)
+- [Hoja de trucos: Comprensiones](/cheatsheet/comprehensions)
+- [Blog: Conjuntos de Python - Qué, Por Qué, Cómo](/blog/python-sets-what-why-how)
+- [Blog: Tipos de Datos de Python](/blog/python-data-types)
+- [len()](/builtin/len)
+- [frozenset()](/builtin/frozenset)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)

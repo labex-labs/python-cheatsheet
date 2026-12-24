@@ -3,22 +3,15 @@ title: 'Python delattr() 組み込み関数 - Python チートシート'
 description: "setattr() の関連関数です。引数はオブジェクトと文字列です。文字列はオブジェクトの属性名のいずれかでなければなりません。オブジェクトが許可する場合、この関数は指定された属性を削除します。例えば、delattr(x, 'foobar') は del x.foobar と同等です。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python delattr() ビルトイン関数
-</base-title>
+# Python delattr() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#delattr">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   これは `setattr()` の仲間です。引数はオブジェクトと文字列です。文字列はオブジェクトの属性のいずれかの名前でなければなりません。この関数は、オブジェクトが許可する場合、指定された属性を削除します。例えば、`delattr(x, 'foobar')` は `del x.foobar` と同等です。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#delattr)より**
+>
+> これは `setattr()` の仲間です。引数はオブジェクトと文字列です。文字列はオブジェクトの属性のいずれかの名前でなければなりません。この関数は、オブジェクトが許可する場合、指定された属性を削除します。例えば、`delattr(x, 'foobar')` は `del x.foobar` と同等です。
 
 ## 導入
 
-Python の `delattr()` 関数は、オブジェクトから属性を削除するために使用されます。これは `setattr()` および <router-link to="/builtin/getattr">`getattr()`</router-link> の対応する関数です。
+Python の `delattr()` 関数は、オブジェクトから属性を削除するために使用されます。これは `setattr()` および [`getattr()`](/builtin/getattr) の対応する関数です。
 
 ## 構文
 
@@ -68,7 +61,7 @@ Error: age
 
 ## 関連リンク
 
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/builtin/getattr'">`getattr()`</router-link>
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP の基礎</router-link>
+- [`setattr()`](/builtin/setattr)
+- [`getattr()`](/builtin/getattr)
+- [`hasattr()`](/builtin/hasattr)
+- [OOP の基礎](/cheatsheet/oop-basics)

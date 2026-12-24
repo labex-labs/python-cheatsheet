@@ -1,16 +1,19 @@
 ---
 title: 'Python Listen und Tupel - Python Spickzettel'
-description: 'In Python sind Listen einer der 4 Datentypen, die zur Speicherung von Datensammlungen verwendet werden.'
+description: "Eine Liste eignet sich zum Hinzufügen, Entfernen oder Ersetzen von Elementen, ein Tupel für eine feste Folge. Beide unterstützen Indexzugriff, Slicing und Entpacken."
 labUrl: 'https://labex.io/de/labs/python-python-lists-and-tuples-633660?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Listen
-</base-title>
+# Python Listen und Tupel
 
-<base-lab-url :url="frontmatter.labUrl" />
+Eine Liste eignet sich zum Hinzufügen, Entfernen oder Ersetzen von Elementen, ein Tupel für eine feste Folge. Beide unterstützen Indexzugriff, Slicing und Entpacken.
 
-Listen sind einer der 4 Datentypen in Python, die zur Speicherung von Datensammlungen verwendet werden.
+| Aufgabe | Ausdruck | Ergebnis |
+| --- | --- | --- |
+| Letztes Element | `[1, 2, 3][-1]` | `3` |
+| Erste zwei | `[1, 2, 3][:2]` | `[1, 2]` |
+| Tupel umkehren | `(1, 2)[::-1]` | `(2, 1)` |
+| Tupel mit einem Element | `(1,)` | `(1,)` |
 
 ```python
 # Liste: geordnete Sammlung von Elementen, eingeschlossen in eckige Klammern
@@ -83,17 +86,16 @@ f'The {furniture[-1]} is bigger than the {furniture[-3]}'
 'The shelf is bigger than the chair'
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-1" correct="B">
-<template #question>
-Was gibt <code>furniture[-1]</code> zurück, wenn <code>furniture = ['table', 'chair', 'rack', 'shelf']</code>?
-</template>
+:::quiz cheatsheet-lists-and-tuples-1
+Was gibt `furniture[-1]` zurück, wenn `furniture = ['table', 'chair', 'rack', 'shelf']`?
 
-<BaseQuizOption value="A">A. <code>'table'</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>'shelf'</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>['shelf']</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>IndexError</code></BaseQuizOption>
-<BaseQuizAnswer>Negative Indizes greifen auf Elemente vom Ende der Liste zu. <code>-1</code> bezieht sich auf das letzte Element, <code>-2</code> auf das vorletzte und so weiter.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'table'`
+- [x] `'shelf'`
+- [ ] `['shelf']`
+- [ ] `IndexError`
+
+Negative Indizes greifen auf Elemente vom Ende der Liste zu. `-1` bezieht sich auf das letzte Element, `-2` auf das vorletzte und so weiter.
+:::
 
 ## Unterlisten mit Slices abrufen
 
@@ -180,17 +182,16 @@ spam2
 ['cat', 'bat', 'rat', 'elephant']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-2" correct="C">
-<template #question>
-Was erstellt <code>spam[:]</code>, wenn <code>spam</code> eine Liste ist?
-</template>
+:::quiz cheatsheet-lists-and-tuples-2
+Was erstellt `spam[:]`, wenn `spam` eine Liste ist?
 
-<BaseQuizOption value="A">A. Eine Referenz auf dieselbe Liste</BaseQuizOption>
-<BaseQuizOption value="B">B. Eine leere Liste</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Eine flache Kopie der Liste</BaseQuizOption>
-<BaseQuizOption value="D">D. Eine umgekehrte Liste</BaseQuizOption>
-<BaseQuizAnswer>Das Slicen der gesamten Liste mit <code>[:]</code> erstellt eine flache Kopie. Das Ändern der Kopie wirkt sich nicht auf die ursprüngliche Liste aus.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Eine Referenz auf dieselbe Liste
+- [ ] Eine leere Liste
+- [x] Eine flache Kopie der Liste
+- [ ] Eine umgekehrte Liste
+
+Das Slicen der gesamten Liste mit `[:]` erstellt eine flache Kopie. Das Ändern der Kopie wirkt sich nicht auf die ursprüngliche Liste aus.
+:::
 
 ## Die Länge einer Liste mit len() ermitteln
 
@@ -452,17 +453,16 @@ furniture
 ['table', 'chair', 'rack', 'shelf', 'bed']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-3" correct="A">
-<template #question>
-Was bewirkt die Methode <code>append()</code> bei einer Liste?
-</template>
+:::quiz cheatsheet-lists-and-tuples-3
+Was bewirkt die Methode `append()` bei einer Liste?
 
-<BaseQuizOption value="A" correct>A. Fügt ein Element am Ende der Liste hinzu</BaseQuizOption>
-<BaseQuizOption value="B">B. Fügt ein Element am Anfang der Liste hinzu</BaseQuizOption>
-<BaseQuizOption value="C">C. Ersetzt das letzte Element</BaseQuizOption>
-<BaseQuizOption value="D">D. Entfernt das letzte Element</BaseQuizOption>
-<BaseQuizAnswer>Die Methode <code>append()</code> fügt ein einzelnes Element am Ende einer Liste hinzu. Um ein Element an einer bestimmten Position hinzuzufügen, verwenden Sie <code>insert()</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Fügt ein Element am Ende der Liste hinzu
+- [ ] Fügt ein Element am Anfang der Liste hinzu
+- [ ] Ersetzt das letzte Element
+- [ ] Entfernt das letzte Element
+
+Die Methode `append()` fügt ein einzelnes Element am Ende einer Liste hinzu. Um ein Element an einer bestimmten Position hinzuzufügen, verwenden Sie `insert()`.
+:::
 
 ### insert()
 
@@ -517,14 +517,9 @@ furniture
 ['table', 'rack', 'shelf']
 ```
 
-<base-warning>
-  <base-warning-title>
-    Entfernen wiederholter Elemente
-  </base-warning-title>
-  <base-warning-content>
-    Wenn der Wert mehrmals in der Liste vorkommt, wird nur die erste Instanz des Wertes entfernt.
-  </base-warning-content>
-</base-warning>
+> **Entfernen wiederholter Elemente**
+>
+> Wenn der Wert mehrmals in der Liste vorkommt, wird nur die erste Instanz des Wertes entfernt.
 
 ### pop()
 
@@ -564,17 +559,16 @@ animals
 ['bat', 'rat']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-4" correct="B">
-<template #question>
-Was bewirkt <code>pop()</code>, wenn es für eine Liste aufgerufen wird?
-</template>
+:::quiz cheatsheet-lists-and-tuples-4
+Was bewirkt `pop()`, wenn es für eine Liste aufgerufen wird?
 
-<BaseQuizOption value="A">A. Entfernt nur das letzte Element</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Entfernt und gibt ein Element zurück (standardmäßig das letzte Element oder der angegebene Index)</BaseQuizOption>
-<BaseQuizOption value="C">C. Gibt nur das letzte Element zurück, ohne es zu entfernen</BaseQuizOption>
-<BaseQuizOption value="D">D. Entfernt alle Elemente aus der Liste</BaseQuizOption>
-<BaseQuizAnswer>Die Methode <code>pop()</code> entfernt und gibt ein Element zurück. Standardmäßig entfernt sie das letzte Element, aber Sie können einen Index übergeben, um ein bestimmtes Element zu entfernen.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Entfernt nur das letzte Element
+- [x] Entfernt und gibt ein Element zurück (standardmäßig das letzte Element oder der angegebene Index)
+- [ ] Gibt nur das letzte Element zurück, ohne es zu entfernen
+- [ ] Entfernt alle Elemente aus der Liste
+
+Die Methode `pop()` entfernt und gibt ein Element zurück. Standardmäßig entfernt sie das letzte Element, aber Sie können einen Index übergeben, um ein bestimmtes Element zu entfernen.
+:::
 
 ## Werte mit sort() sortieren
 
@@ -634,14 +628,9 @@ sorted(furniture)
 
 ## Der Tupel-Datentyp
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each">Tupel vs Listen</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Der Hauptunterschied zwischen Tupeln und Listen besteht darin, dass <code>Tupel</code> <i>unveränderliche</i> Objekte sind, während <code>Listen</code> <i>veränderliche</i> Objekte sind. Das bedeutet, dass Tupel nicht geändert werden können, während Listen modifiziert werden können. Tupel sind speichereffizienter als Listen.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Tupel vs Listen](https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each)**
+>
+> Der Hauptunterschied zwischen Tupeln und Listen besteht darin, dass `Tupel` *unveränderliche* Objekte sind, während `Listen` *veränderliche* Objekte sind. Das bedeutet, dass Tupel nicht geändert werden können, während Listen modifiziert werden können. Tupel sind speichereffizienter als Listen.
 
 ```python
 furniture = ('table', 'chair', 'rack', 'shelf')
@@ -697,24 +686,23 @@ list('hello')
 ['h', 'e', 'l', 'l', 'o']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-5" correct="C">
-<template #question>
+:::quiz cheatsheet-lists-and-tuples-5
 Was ist der Hauptunterschied zwischen Listen und Tupeln in Python?
-</template>
 
-<BaseQuizOption value="A">A. Listen können nur Zahlen enthalten, Tupel können alles enthalten</BaseQuizOption>
-<BaseQuizOption value="B">B. Tupel sind schneller zu erstellen</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Listen sind veränderlich (können geändert werden), Tupel sind unveränderlich (können nicht geändert werden)</BaseQuizOption>
-<BaseQuizOption value="D">D. Listen verwenden eckige Klammern, Tupel verwenden geschweifte Klammern</BaseQuizOption>
-<BaseQuizAnswer>Listen sind veränderlich, was bedeutet, dass Sie sie nach der Erstellung ändern können. Tupel sind unveränderlich, was bedeutet, dass sie nach der Erstellung nicht geändert werden können. Beide können beliebige Datentypen enthalten.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Listen können nur Zahlen enthalten, Tupel können alles enthalten
+- [ ] Tupel sind schneller zu erstellen
+- [x] Listen sind veränderlich (können geändert werden), Tupel sind unveränderlich (können nicht geändert werden)
+- [ ] Listen verwenden eckige Klammern, Tupel verwenden geschweifte Klammern
+
+Listen sind veränderlich, was bedeutet, dass Sie sie nach der Erstellung ändern können. Tupel sind unveränderlich, was bedeutet, dass sie nach der Erstellung nicht geändert werden können. Beide können beliebige Datentypen enthalten.
+:::
 
 ## Relevante Links
 
-- <router-link to="/blog/python-data-types">Python Data Types: A Visual Guide for Beginners</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python Comprehensions Step-by-Step</router-link>
-- <router-link to="/cheatsheet/comprehensions">Python Comprehensions</router-link>
-- <router-link to="/modules/itertools-module">The itertools Module</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
+- [Python Data Types: A Visual Guide for Beginners](/blog/python-data-types)
+- [Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [Python Comprehensions](/cheatsheet/comprehensions)
+- [The itertools Module](/modules/itertools-module)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [len()](/builtin/len)

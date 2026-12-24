@@ -3,18 +3,11 @@ title: 'Python next() 내장 함수 - Python 치트 시트'
 description: '이터레이터의 __next__() 메서드를 호출하여 다음 항목을 검색합니다. 기본값이 제공되면 이터레이터가 소진될 때 반환되며, 그렇지 않으면 StopIteration 이 발생합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python next() 내장 함수
-</base-title>
+# Python next() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#next">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   iterator 의 __next__() 메서드를 호출하여 다음 항목을 검색합니다. default 가 제공되면 iterator 가 소진되었을 때 반환되며, 그렇지 않으면 StopIteration 이 발생합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#next)에서 발췌**
+>
+> iterator 의 __next__() 메서드를 호출하여 다음 항목을 검색합니다. default 가 제공되면 iterator 가 소진되었을 때 반환되며, 그렇지 않으면 StopIteration 이 발생합니다.
 
 ## 소개
 
@@ -75,9 +68,9 @@ print(next(i))
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/control-flow">치트 시트: 제어 흐름 (for 루프)</router-link>
-- <router-link to="/modules/itertools-module">모듈: itertools</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
+- [치트 시트: 제어 흐름 (for 루프)](/cheatsheet/control-flow)
+- [모듈: itertools](/modules/itertools-module)
+- [iter()](/builtin/iter)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)

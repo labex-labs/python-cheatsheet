@@ -4,14 +4,10 @@ description: 'Декоратор Python — это синтаксис, обес�
 labUrl: 'https://labex.io/ru/labs/python-python-decorators-633654?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Декораторы Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Декораторы Python
 
 Декоратор Python предоставляет лаконичный и многократно используемый способ расширения
-функции или класса. Прочтите сопутствующую статью <router-link to="/blog/python-decorators-for-beginners">Декораторы Python: Простые шаблоны для улучшения вашего кода</router-link> для практических примеров и шаблонов.
+функции или класса. Прочтите сопутствующую статью [Декораторы Python: Простые шаблоны для улучшения вашего кода](/blog/python-decorators-for-beginners) для практических примеров и шаблонов.
 
 ## Базовый декоратор
 
@@ -44,17 +40,16 @@ Hello World!
 After func!
 ```
 
-<BaseQuiz id="cheatsheet-decorators-1" correct="A">
-<template #question>
+:::quiz cheatsheet-decorators-1
 Что такое декоратор в Python?
-</template>
 
-<BaseQuizOption value="A" correct>A. Функция, которая принимает другую функцию и возвращает функцию-обертку</BaseQuizOption>
-<BaseQuizOption value="B">B. Особый тип класса</BaseQuizOption>
-<BaseQuizOption value="C">C. Встроенное ключевое слово Python</BaseQuizOption>
-<BaseQuizOption value="D">D. Способ удаления функций</BaseQuizOption>
-<BaseQuizAnswer>Декоратор — это функция, которая принимает другую функцию в качестве аргумента и возвращает функцию-обертку. Синтаксис <code>@</code> является синтаксическим сахаром, который применяет декоратор к функции.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Функция, которая принимает другую функцию и возвращает функцию-обертку
+- [ ] Особый тип класса
+- [ ] Встроенное ключевое слово Python
+- [ ] Способ удаления функций
+
+Декоратор — это функция, которая принимает другую функцию в качестве аргумента и возвращает функцию-обертку. Синтаксис `@` является синтаксическим сахаром, который применяет декоратор к функции.
+:::
 
 ## Декоратор для функции с параметрами
 
@@ -101,17 +96,16 @@ def your_decorator(func):
   return wrapper
 ```
 
-<BaseQuiz id="cheatsheet-decorators-2" correct="B">
-<template #question>
-Что делает <code>@functools.wraps(func)</code> в декораторе?
-</template>
+:::quiz cheatsheet-decorators-2
+Что делает `@functools.wraps(func)` в декораторе?
 
-<BaseQuizOption value="A">A. Заставляет декоратор выполняться быстрее</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Сохраняет метаданные исходной функции (имя, docstring и т. д.)</BaseQuizOption>
-<BaseQuizOption value="C">C. Предотвращает вызов функции</BaseQuizOption>
-<BaseQuizOption value="D">D. Преобразует функцию в класс</BaseQuizOption>
-<BaseQuizAnswer>Декоратор <code>@functools.wraps(func)</code> сохраняет метаданные исходной функции (такие как ее имя и docstring) в функции-обертке. Это считается лучшей практикой при написании декораторов.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Заставляет декоратор выполняться быстрее
+- [x] Сохраняет метаданные исходной функции (имя, docstring и т. д.)
+- [ ] Предотвращает вызов функции
+- [ ] Преобразует функцию в класс
+
+Декоратор `@functools.wraps(func)` сохраняет метаданные исходной функции (такие как ее имя и docstring) в функции-обертке. Это считается лучшей практикой при написании декораторов.
+:::
 
 ## Декоратор с параметрами
 
@@ -230,22 +224,17 @@ This is execution number 2
 Hi! My name is James
 ```
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Пример подсчета
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  Этот пример подсчета вдохновлен <a href="https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV" target="_blank">видеоуроком Патрика Лобера на YouTube</a>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Пример подсчета**
+>
+> Этот пример подсчета вдохновлен [видеоуроком Патрика Лобера на YouTube](https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV).
 
 ## Связанные ссылки
 
-- <router-link to="/blog/python-decorators-for-beginners">Декораторы Python: Простые шаблоны для улучшения вашего кода</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args и \*\*kwargs: Простое объяснение</router-link>
-- <router-link to="/cheatsheet/functions">Функции</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args и Kwargs</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/callable">callable()</router-link>
+- [Декораторы Python: Простые шаблоны для улучшения вашего кода](/blog/python-decorators-for-beginners)
+- [Python \*args и \*\*kwargs: Простое объяснение](/blog/python-easy-args-kwargs)
+- [Функции](/cheatsheet/functions)
+- [Args и Kwargs](/cheatsheet/args-and-kwargs)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [callable()](/builtin/callable)

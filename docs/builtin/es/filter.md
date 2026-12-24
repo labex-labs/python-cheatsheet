@@ -3,22 +3,15 @@ title: 'Función incorporada filter() de Python - Hoja de trucos de Python'
 description: 'Construye un iterador a partir de aquellos elementos de iterable para los cuales la función devuelve verdadero. iterable puede ser una secuencia, un contenedor que admite la iteración o un iterador. Si la función es None, se asume la función de identidad, es decir, se eliminan todos los elementos de iterable que son falsos.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada filter() de Python
-</base-title>
+# Función incorporada filter() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#filter">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Construye un <router-link to="/builtin/iter">iterador</router-link> a partir de aquellos elementos del iterable para los cuales la función devuelve verdadero. iterable puede ser una secuencia, un contenedor que admite la iteración, o un <router-link to="/builtin/iter">iterador</router-link>. Si la función es None, se asume la función de identidad, es decir, se eliminan todos los elementos del iterable que son falsos.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#filter)**
+>
+> Construye un [iterador](/builtin/iter) a partir de aquellos elementos del iterable para los cuales la función devuelve verdadero. iterable puede ser una secuencia, un contenedor que admite la iteración, o un [iterador](/builtin/iter). Si la función es None, se asume la función de identidad, es decir, se eliminan todos los elementos del iterable que son falsos.
 
 ## Introducción
 
-La función `filter()` en Python es una función incorporada que permite procesar un iterable y extraer aquellos elementos que satisfacen una determinada condición. Devuelve un <router-link to="/builtin/iter">iterador</router-link> con los elementos que cumplen los criterios.
+La función `filter()` en Python es una función incorporada que permite procesar un iterable y extraer aquellos elementos que satisfacen una determinada condición. Devuelve un [iterador](/builtin/iter) con los elementos que cumplen los criterios.
 
 ## Sintaxis
 
@@ -48,13 +41,13 @@ print(even_numbers)
 [2, 4, 6]
 ```
 
-En este ejemplo, se define la función `is_even` para determinar si un número es par o no. El método filter toma `dos argumentos`: el `primer argumento` es la función a aplicar a cada elemento de la lista, y el `segundo argumento` es la lista a filtrar. El método filter devuelve un <router-link to="/builtin/iter">iterador</router-link>, que luego se convierte en una lista y se almacena en la variable even_numbers. El resultado final es la lista de números pares de la lista original.
+En este ejemplo, se define la función `is_even` para determinar si un número es par o no. El método filter toma `dos argumentos`: el `primer argumento` es la función a aplicar a cada elemento de la lista, y el `segundo argumento` es la lista a filtrar. El método filter devuelve un [iterador](/builtin/iter), que luego se convierte en una lista y se almacena en la variable even_numbers. El resultado final es la lista de números pares de la lista original.
 
 ## Enlaces relevantes
 
-- <router-link :to="'/builtin/map'">map()</router-link>: Aplica una función a cada elemento de un iterable y devuelve un iterador con los resultados.
-- <router-link :to="'/builtin/iter'">iter()</router-link>: Devuelve un objeto iterador.
-- <router-link :to="'/blog/python-comprehensions-step-by-step'">List Comprehensions</router-link>: Una forma concisa de crear listas, a menudo utilizada como alternativa a `filter()`.
-- <router-link :to="'/cheatsheet/comprehensions'">Comprehensions</router-link>
-- <router-link :to="'/cheatsheet/functions'">Functions</router-link>
-- <router-link :to="'/builtin/reduce'">reduce()</router-link>
+- [map()](/builtin/map): Aplica una función a cada elemento de un iterable y devuelve un iterador con los resultados.
+- [iter()](/builtin/iter): Devuelve un objeto iterador.
+- [List Comprehensions](/blog/python-comprehensions-step-by-step): Una forma concisa de crear listas, a menudo utilizada como alternativa a `filter()`.
+- [Comprehensions](/cheatsheet/comprehensions)
+- [Functions](/cheatsheet/functions)
+- [reduce()](/modules/functools-module#reduce)

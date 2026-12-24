@@ -3,9 +3,7 @@ title: "Python Sys 모듈 - Python 치트시트"
 description: "`sys` 모듈은 명령줄 인자, import 경로, 현재 인터프리터 버전 같은 Python 런타임 세부 정보에 접근할 수 있게 해줍니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Sys 모듈
-</base-title>
+# Python Sys 모듈
 
 `sys` 모듈은 명령줄 인자, import 경로, 현재 인터프리터 버전 같은 Python 런타임 세부 정보에 접근할 수 있게 해줍니다.
 
@@ -32,7 +30,7 @@ main.py
 ['--debug', 'app']
 ```
 
-실제 명령줄 애플리케이션에서는 <router-link to="/modules/argparse-module">argparse</router-link>를 권장합니다. 같은 개념 위에 검증과 도움말을 제공합니다.
+실제 명령줄 애플리케이션에서는 [argparse](/modules/argparse-module)를 권장합니다. 같은 개념 위에 검증과 도움말을 제공합니다.
 
 ## Python 버전
 
@@ -99,6 +97,6 @@ except SystemExit as exc:
 
 ## 관련 링크
 
-- <router-link to="/modules/argparse-module">모듈: argparse</router-link>
-- <router-link to="/modules/subprocess-module">모듈: subprocess</router-link>
-- <router-link to="/cheatsheet/main">치트시트: Main: 최상위 스크립트</router-link>
+- [모듈: argparse](/modules/argparse-module)
+- [모듈: subprocess](/modules/subprocess-module)
+- [치트시트: Main: 최상위 스크립트](/cheatsheet/main)

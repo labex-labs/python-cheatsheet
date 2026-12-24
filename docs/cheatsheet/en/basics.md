@@ -1,47 +1,26 @@
 ---
 title: Python Basics - Python Cheat Sheet
-description: Learn Python basics with our comprehensive guide covering operators, data types, variables, functions, and more. Perfect for beginners learning Python programming fundamentals.
+description: "Look up Python operators, precedence, data types, variables and type conversions. Check each example against its output and try the practice questions."
 labUrl: https://labex.io/labs/python-python-basics-633647?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Basics
-</base-title>
+# Python Basics
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-We all need to start somewhere, so how about doing it here. This guide covers the fundamental Python basics including operators, data types, variables, and core functions.
-
-<base-disclaimer>
-<base-disclaimer-title>
-Python Basics Overview
-</base-disclaimer-title>
-<base-disclaimer-content>
-The core Python basics every beginner should know:
-
-- Variables and basic types
-- Operators and expressions
-- Strings and common methods
-- Lists, tuples, and dictionaries
-- Basic control flow (if, for, while)
-- Simple functions
-
-</base-disclaimer-content>
-</base-disclaimer>
+In a Python shell, enter an expression to see its value. In a script, use [print()](/builtin/print) to display the result.
 
 ## Math Operators
 
-From **highest** to **lowest** precedence:
+Python evaluates powers first, then multiplication and division (including floor division and remainder), then addition and subtraction. Use parentheses to change the order.
 
-| Operators | Operation         | Example         |
-| --------- | ----------------- | --------------- |
-| \*\*      | Exponent          | `2 ** 3 = 8`    |
-| %         | Modulus/Remainder | `22 % 8 = 6`    |
-| //        | Integer division  | `22 // 8 = 2`   |
-| /         | Division          | `22 / 8 = 2.75` |
-| \*        | Multiplication    | `3 * 3 = 9`     |
-| -         | Subtraction       | `5 - 2 = 3`     |
-| +         | Addition          | `2 + 2 = 4`     |
+| Operator | Operation | Expression | Result |
+| --- | --- | --- | --- |
+| `**` | Power | `2 ** 3` | `8` |
+| `*` | Multiplication | `3 * 3` | `9` |
+| `/` | Division | `22 / 8` | `2.75` |
+| `//` | Floor division | `-7 // 2` | `-4` |
+| `%` | Remainder | `22 % 8` | `6` |
+| `+` | Addition | `2 + 2` | `4` |
+| `-` | Subtraction | `5 - 2` | `3` |
 
 Examples of expressions:
 
@@ -97,22 +76,20 @@ Examples of expressions:
 16.0
 ```
 
-<BaseQuiz id="cheatsheet-basics-1" correct="A">
-<template #question>
+:::quiz cheatsheet-basics-1
 What is the result of this Python expression?
 
 ```python
 4 + 2 * 3
 ```
 
-</template>
+- [x] 10
+- [ ] 18
+- [ ] 12
+- [ ] 20
 
-<BaseQuizOption value="A" correct>A. 10</BaseQuizOption>
-<BaseQuizOption value="B">B. 18</BaseQuizOption>
-<BaseQuizOption value="C">C. 12</BaseQuizOption>
-<BaseQuizOption value="D">D. 20</BaseQuizOption>
-<BaseQuizAnswer>Multiplication has higher precedence than addition, so this evaluates as: 4 + (2 \* 3) = 4 + 6 = 10</BaseQuizAnswer>
-</BaseQuiz>
+Multiplication has higher precedence than addition, so this evaluates as: 4 + (2 \* 3) = 4 + 6 = 10
+:::
 
 ## Augmented Assignment Operators
 
@@ -161,23 +138,21 @@ my_list
 ['item', 'item', 'item']
 ```
 
-<BaseQuiz id="cheatsheet-basics-2" correct="B">
-<template #question>
-What is the value of <code>x</code> after executing this code?
+:::quiz cheatsheet-basics-2
+What is the value of `x` after executing this code?
 
 ```python
 x = 5
 x += 3
 ```
 
-</template>
+- [ ] 3
+- [x] 8
+- [ ] 5
+- [ ] 15
 
-<BaseQuizOption value="A">A. 3</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 8</BaseQuizOption>
-<BaseQuizOption value="C">C. 5</BaseQuizOption>
-<BaseQuizOption value="D">D. 15</BaseQuizOption>
-<BaseQuizAnswer>The augmented assignment operator <code>+=</code> is equivalent to <code>x = x + 3</code>. So <code>x</code> starts as 5, then becomes 5 + 3 = 8.</BaseQuizAnswer>
-</BaseQuiz>
+The augmented assignment operator `+=` is equivalent to `x = x + 3`. So `x` starts as 5, then becomes 5 + 3 = 8.
+:::
 
 ## Walrus Operator
 
@@ -214,14 +189,9 @@ Hello
 
 The _Walrus Operator_, or **Assignment Expression Operator** was firstly introduced in 2018 via [PEP 572](https://peps.python.org/pep-0572/), and then officially released with **Python 3.8** in October 2019.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Syntax Semantics & Examples
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  The <a href="https://peps.python.org/pep-0572/" target="_blank">PEP 572</a> provides the syntax, semantics and examples for the Walrus Operator.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Syntax Semantics & Examples**
+>
+> The [PEP 572](https://peps.python.org/pep-0572/) provides the syntax, semantics and examples for the Walrus Operator.
 
 ## Data Types
 
@@ -230,20 +200,20 @@ Understanding data types is one of the most important Python basics. Python has 
 | Data Type                                                  | Examples                                 | Description                           |
 | ---------------------------------------------------------- | ---------------------------------------- | ------------------------------------- |
 | **Numbers**                                                |                                          |                                       |
-| <router-link to='/builtin/int'>`int`</router-link>         | `-2, -1, 0, 1, 2, 3, 4, 5`               | Whole numbers (integers)              |
-| <router-link to='/builtin/float'>`float`</router-link>     | `-1.25, -1.0, -0.5, 0.0, 0.5, 1.0, 1.25` | Numbers with decimal points           |
-| <router-link to='/builtin/complex'>`complex`</router-link> | `2+3j, complex(1, 4)`                    | Numbers with real and imaginary parts |
+| [`int`](/builtin/int)         | `-2, -1, 0, 1, 2, 3, 4, 5`               | Whole numbers (integers)              |
+| [`float`](/builtin/float)     | `-1.25, -1.0, -0.5, 0.0, 0.5, 1.0, 1.25` | Numbers with decimal points           |
+| [`complex`](/builtin/complex) | `2+3j, complex(1, 4)`                    | Numbers with real and imaginary parts |
 | **Text**                                                   |                                          |                                       |
-| <router-link to='/builtin/str'>`str`</router-link>         | `'a', 'Hello!', "Python"`                | Text and characters                   |
+| [`str`](/builtin/str)         | `'a', 'Hello!', "Python"`                | Text and characters                   |
 | **Boolean**                                                |                                          |                                       |
-| <router-link to='/builtin/bool'>`bool`</router-link>       | `True, False`                            | True or False values                  |
+| [`bool`](/builtin/bool)       | `True, False`                            | True or False values                  |
 | **None**                                                   |                                          |                                       |
 | `NoneType`                                                 | `None`                                   | Represents "no value" or "nothing"    |
 | **Collections**                                            |                                          |                                       |
-| <router-link to='/builtin/list'>`list`</router-link>       | `[1, 2, 3], ['a', 'b', 'c']`             | Ordered, changeable collections       |
-| <router-link to='/builtin/dict'>`dict`</router-link>       | `{'name': 'Alice', 'age': 30}`           | Key-value pairs                       |
-| <router-link to='/builtin/tuple'>`tuple`</router-link>     | `(1, 2, 3), ('a', 'b')`                  | Ordered, unchangeable collections     |
-| <router-link to='/builtin/set'>`set`</router-link>         | `{1, 2, 3}, {'a', 'b', 'c'}`             | Unordered collections of unique items |
+| [`list`](/builtin/list)       | `[1, 2, 3], ['a', 'b', 'c']`             | Ordered, changeable collections       |
+| [`dict`](/builtin/dict)       | `{'name': 'Alice', 'age': 30}`           | Key-value pairs                       |
+| [`tuple`](/builtin/tuple)     | `(1, 2, 3), ('a', 'b')`                  | Ordered, unchangeable collections     |
+| [`set`](/builtin/set)         | `{1, 2, 3}, {'a', 'b', 'c'}`             | Unordered collections of unique items |
 
 ### Quick Examples
 
@@ -269,7 +239,7 @@ coordinates = (10, 20)     # tuple
 unique_ids = {1, 2, 3}     # set
 ```
 
-For a comprehensive guide with visual examples and detailed explanations of when to use each type, see: <router-link to="/blog/python-data-types">Python Data Types: A Visual Guide for Beginners</router-link>.
+For a comprehensive guide with visual examples and detailed explanations of when to use each type, see: [Python Data Types: A Visual Guide for Beginners](/blog/python-data-types).
 
 ## Concatenation and Replication
 
@@ -336,17 +306,16 @@ my_var_2 = 'Hello'
 _spam = 'Hello'
 ```
 
-<BaseQuiz id="cheatsheet-basics-3" correct="C">
-<template #question>
+:::quiz cheatsheet-basics-3
 In Python basics, which of the following is a valid variable name?
-</template>
 
-<BaseQuizOption value="A">A. <code>3value</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>user-name</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>user_name</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>for</code></BaseQuizOption>
-<BaseQuizAnswer><code>user_name</code> is a valid variable name because it uses only letters, numbers, and underscores, and doesn't start with a number.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `3value`
+- [ ] `user-name`
+- [x] `user_name`
+- [ ] `for`
+
+`user_name` is a valid variable name because it uses only letters, numbers, and underscores, and doesn't start with a number.
+:::
 
 ## Comments
 
@@ -473,17 +442,16 @@ What is your name? Martha
 Hi, Martha
 ```
 
-<BaseQuiz id="cheatsheet-basics-4" correct="B">
-<template #question>
+:::quiz cheatsheet-basics-4
 In Python basics, what type does `input()` return?
-</template>
 
-<BaseQuizOption value="A">A. int</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. str</BaseQuizOption>
-<BaseQuizOption value="C">C. float</BaseQuizOption>
-<BaseQuizOption value="D">D. Depends on user input</BaseQuizOption>
-<BaseQuizAnswer>The <code>input()</code> function always returns a string, regardless of what the user types. You need to convert it to other types if needed.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] int
+- [x] str
+- [ ] float
+- [ ] Depends on user input
+
+The `input()` function always returns a string, regardless of what the user types. You need to convert it to other types if needed.
+:::
 
 ## The len() Function
 
@@ -507,13 +475,10 @@ len(['cat', 3, 'dog'])  # Returns 3 (three items)
 3
 ```
 
-<base-warning>
-  <base-warning-title>Test of emptiness</base-warning-title>
-  <base-warning-content>
-    Test of emptiness of strings, lists, dictionaries, etc., should not use
-    <code>len</code>, but prefer direct boolean evaluation.
-  </base-warning-content>
-</base-warning>
+> **Test of emptiness**
+>
+> Test of emptiness of strings, lists, dictionaries, etc., should not use
+> `len`, but prefer direct boolean evaluation.
 
 Test of emptiness example:
 
@@ -580,8 +545,7 @@ float('3.14')  # Returns 3.14
 3.14
 ```
 
-<BaseQuiz id="cheatsheet-basics-5" correct="C">
-<template #question>
+:::quiz cheatsheet-basics-5
 What is the result of this Python code?
 
 ```python
@@ -589,22 +553,21 @@ result = int('42')
 type(result)
 ```
 
-</template>
+- [ ] `str`
+- [ ] `float`
+- [x] `int`
+- [ ] `NoneType`
 
-<BaseQuizOption value="A">A. <code>str</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>float</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>int</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>NoneType</code></BaseQuizOption>
-<BaseQuizAnswer>The <code>int()</code> function converts a string to an integer. So <code>int('42')</code> returns the integer <code>42</code>, and <code>type(42)</code> returns <code>int</code>.</BaseQuizAnswer>
-</BaseQuiz>
+The `int()` function converts a string to an integer. So `int('42')` returns the integer `42`, and `type(42)` returns `int`.
+:::
 
 ## Relevant Links
 
-- <router-link to="/blog/python-data-types">Python Data Types: A Visual Guide for Beginners</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python Comprehensions Step-by-Step</router-link>
-- <router-link to="/cheatsheet/control-flow">Control Flow</router-link>
-- <router-link to="/cheatsheet/functions">Functions</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Lists and Tuples</router-link>
-- <router-link to="/cheatsheet/dictionaries">Dictionaries</router-link>
-- <router-link to="/cheatsheet/sets">Sets</router-link>
-- <router-link to="/cheatsheet/string-formatting">String Formatting</router-link>
+- [Python Data Types: A Visual Guide for Beginners](/blog/python-data-types)
+- [Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [Control Flow](/cheatsheet/control-flow)
+- [Functions](/cheatsheet/functions)
+- [Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [Dictionaries](/cheatsheet/dictionaries)
+- [Sets](/cheatsheet/sets)
+- [String Formatting](/cheatsheet/string-formatting)

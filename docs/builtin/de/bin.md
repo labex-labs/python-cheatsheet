@@ -3,18 +3,11 @@ title: 'Python bin()-Funktion – Python Spickzettel'
 description: 'Konvertiert eine Ganzzahl in einen binären String, dem „0b“ vorangestellt ist. Das Ergebnis ist ein gültiger Python-Ausdruck. Wenn x kein Python-int-Objekt ist, muss es eine __index__()-Methode definieren, die eine Ganzzahl zurückgibt.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python eingebaute Funktion bin()
-</base-title>
+# Python eingebaute Funktion bin()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#bin">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Konvertiert eine Ganzzahl in eine binäre Zeichenkette, der „0b“ vorangestellt ist. Das Ergebnis ist ein gültiger Python-Ausdruck. Wenn x kein Python int-Objekt ist, muss es eine <code>__index__()</code> Methode definieren, die eine Ganzzahl zurückgibt.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#bin)**
+>
+> Konvertiert eine Ganzzahl in eine binäre Zeichenkette, der „0b“ vorangestellt ist. Das Ergebnis ist ein gültiger Python-Ausdruck. Wenn x kein Python int-Objekt ist, muss es eine `__index__()` Methode definieren, die eine Ganzzahl zurückgibt.
 
 ## Einführung
 
@@ -45,9 +38,9 @@ print(bin(1000))
 
 ## Relevante Links
 
-- <router-link to="/blog/python-data-types">Blog: Python Datentypen</router-link>
-- <router-link to="/cheatsheet/string-formatting">Spickzettel: String-Formatierung</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/hex">hex()</router-link>
-- <router-link to="/builtin/oct">oct()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
+- [Blog: Python Datentypen](/blog/python-data-types)
+- [Spickzettel: String-Formatierung](/cheatsheet/string-formatting)
+- [int()](/builtin/int)
+- [hex()](/builtin/hex)
+- [oct()](/builtin/oct)
+- [format()](/builtin/format)

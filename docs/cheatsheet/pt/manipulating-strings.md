@@ -4,11 +4,7 @@ description: "Um caractere de escape é criado digitando uma barra invertida \ s
 labUrl: 'https://labex.io/pt/labs/python-python-string-manipulation-633668?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Manipulação de Strings
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Manipulação de Strings
 
 ## Caracteres de Escape
 
@@ -50,19 +46,18 @@ print(r"Hello there!\nHow are you?\nI\'m doing fine.")  # \n impresso literalmen
 Hello there!\nHow are you?\nI\'m doing fine.
 ```
 
-Strings brutas são usadas principalmente para definição de <router-link to="/cheatsheet/regular-expressions">expressões regulares</router-link>.
+Strings brutas são usadas principalmente para definição de [expressões regulares](/cheatsheet/regular-expressions).
 
-<BaseQuiz id="cheatsheet-manipulating-strings-1" correct="B">
-<template #question>
-O que uma string bruta (prefixada com <code>r</code>) faz em Python?
-</template>
+:::quiz cheatsheet-manipulating-strings-1
+O que uma string bruta (prefixada com `r`) faz em Python?
 
-<BaseQuizOption value="A">A. Converte todos os caracteres para maiúsculas</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Trata barras invertidas como caracteres literais, ignorando sequências de escape</BaseQuizOption>
-<BaseQuizOption value="C">C. Remove todos os espaços em branco</BaseQuizOption>
-<BaseQuizOption value="D">D. Inverte a string</BaseQuizOption>
-<BaseQuizAnswer>Strings brutas (prefixadas com <code>r</code>) tratam barras invertidas como caracteres literais, então sequências de escape como <code>\n</code> não são interpretadas.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Converte todos os caracteres para maiúsculas
+- [x] Trata barras invertidas como caracteres literais, ignorando sequências de escape
+- [ ] Remove todos os espaços em branco
+- [ ] Inverte a string
+
+Strings brutas (prefixadas com `r`) tratam barras invertidas como caracteres literais, então sequências de escape como `\n` não são interpretadas.
+:::
 
 ## Strings Multilinhas
 
@@ -175,17 +170,16 @@ spam[::-1]
 '!dlrow olleH'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-2" correct="C">
-<template #question>
-O que <code>spam[::-1]</code> faz com uma string?
-</template>
+:::quiz cheatsheet-manipulating-strings-2
+O que `spam[::-1]` faz com uma string?
 
-<BaseQuizOption value="A">A. Retorna o primeiro caractere</BaseQuizOption>
-<BaseQuizOption value="B">B. Retorna o último caractere</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Inverte a string</BaseQuizOption>
-<BaseQuizOption value="D">D. Remove todos os caracteres</BaseQuizOption>
-<BaseQuizAnswer>O fatiamento <code>[::-1]</code> inverte uma string percorrendo todos os caracteres de trás para frente. O valor de passo <code>-1</code> significa "voltar".</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Retorna o primeiro caractere
+- [ ] Retorna o último caractere
+- [x] Inverte a string
+- [ ] Remove todos os caracteres
+
+O fatiamento `[::-1]` inverte uma string percorrendo todos os caracteres de trás para frente. O valor de passo `-1` significa "voltar".
+:::
 
 ```python
 fizz = spam[0:5]
@@ -380,23 +374,22 @@ True
 True
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-3" correct="A">
-<template #question>
-O que <code>startswith()</code> retorna?
-</template>
+:::quiz cheatsheet-manipulating-strings-3
+O que `startswith()` retorna?
 
-<BaseQuizOption value="A" correct>A. <code>True</code> se a string começa com a substring especificada, <code>False</code> caso contrário</BaseQuizOption>
-<BaseQuizOption value="B">B. A substring que corresponde ao início</BaseQuizOption>
-<BaseQuizOption value="C">C. O índice onde a substring começa</BaseQuizOption>
-<BaseQuizOption value="D">D. Uma nova string sem o prefixo</BaseQuizOption>
-<BaseQuizAnswer>O método <code>startswith()</code> retorna um valor booleano: <code>True</code> se a string começa com a substring especificada, <code>False</code> caso contrário.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `True` se a string começa com a substring especificada, `False` caso contrário
+- [ ] A substring que corresponde ao início
+- [ ] O índice onde a substring começa
+- [ ] Uma nova string sem o prefixo
+
+O método `startswith()` retorna um valor booleano: `True` se a string começa com a substring especificada, `False` caso contrário.
+:::
 
 ## join() e split()
 
 ### join()
 
-O método `join()` pega todos os itens em um iterável, como uma <router-link to="/cheatsheet/lists-and-tuples">lista</router-link>, <router-link to="/cheatsheet/dictionaries">dicionário</router-link>, <router-link to="/cheatsheet/lists-and-tuples#the-tuple-data-type">tupla</router-link> ou <router-link to="/cheatsheet/sets">conjunto</router-link>, e os une em uma string. Você também pode especificar um separador.
+O método `join()` pega todos os itens em um iterável, como uma [lista](/cheatsheet/lists-and-tuples), [dicionário](/cheatsheet/dictionaries), [tupla](/cheatsheet/lists-and-tuples#o-tipo-de-dado-tuple) ou [conjunto](/cheatsheet/sets), e os une em uma string. Você também pode especificar um separador.
 
 ```python
 ''.join(['My', 'name', 'is', 'Simon'])
@@ -474,17 +467,16 @@ O método `split()` divide uma `string` em uma `lista`. Por padrão, ele usará 
 ['', 'My', '', 'name', 'is', '', 'Simon']
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-4" correct="B">
-<template #question>
-O que <code>split()</code> retorna quando chamado em uma string?
-</template>
+:::quiz cheatsheet-manipulating-strings-4
+O que `split()` retorna quando chamado em uma string?
 
-<BaseQuizOption value="A">A. Uma string</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Uma lista de strings</BaseQuizOption>
-<BaseQuizOption value="C">C. Uma tupla de strings</BaseQuizOption>
-<BaseQuizOption value="D">D. Um dicionário</BaseQuizOption>
-<BaseQuizAnswer>O método <code>split()</code> divide uma string em uma lista de substrings. Por padrão, ele divide em espaços em branco, mas você pode especificar um separador diferente.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Uma string
+- [x] Uma lista de strings
+- [ ] Uma tupla de strings
+- [ ] Um dicionário
+
+O método `split()` divide uma string em uma lista de substrings. Por padrão, ele divide em espaços em branco, mas você pode especificar um separador diferente.
+:::
 
 ## Justificando texto com rjust(), ljust() e center()
 
@@ -659,24 +651,23 @@ sentence.replace("apples", "oranges")
 'I like oranges, Apples are my favorite fruit'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-5" correct="C">
-<template #question>
-O que o método <code>replace()</code> retorna?
-</template>
+:::quiz cheatsheet-manipulating-strings-5
+O que o método `replace()` retorna?
 
-<BaseQuizOption value="A">A. Modifica a string original</BaseQuizOption>
-<BaseQuizOption value="B">B. Retorna <code>None</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Retorna uma nova string com as substituições feitas</BaseQuizOption>
-<BaseQuizOption value="D">D. Retorna uma lista de strings substituídas</BaseQuizOption>
-<BaseQuizAnswer>O método <code>replace()</code> retorna uma nova string com todas as ocorrências da substring antiga substituídas pela nova substring. A string original não é modificada.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Modifica a string original
+- [ ] Retorna `None`
+- [x] Retorna uma nova string com as substituições feitas
+- [ ] Retorna uma lista de strings substituídas
+
+O método `replace()` retorna uma nova string com todas as ocorrências da substring antiga substituídas pela nova substring. A string original não é modificada.
+:::
 
 ## Links Relevantes
 
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/cheatsheet/string-formatting">Formatação de Strings</router-link>
-- <router-link to="/cheatsheet/regular-expressions">Expressões Regulares</router-link>
+- [format()](/builtin/format)
+- [len()](/builtin/len)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [input()](/builtin/input)
+- [Formatação de Strings](/cheatsheet/string-formatting)
+- [Expressões Regulares](/cheatsheet/regular-expressions)

@@ -3,22 +3,16 @@ title: 'Модуль Python OS - Шпаргалка по Python'
 description: 'Этот модуль предоставляет переносимый способ использования функциональности, зависящей от операционной системы.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль OS Python
-</base-title>
+# Модуль OS Python
 
 Этот модуль предоставляет переносимый способ использования функциональности, зависящей от операционной системы.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib против модуля OS
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Модуль <router-link to="/modules/pathlib-module">pathlib</router-link> предоставляет гораздо больше функциональности, чем перечислено здесь, например, получение имени файла, получение расширения файла, чтение/запись файла без ручного открытия и т. д. См. <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">официальную документацию</a>, если вы хотите узнать больше.
-    <br>
-    Для более глубокого изучения обоих см. страницу <router-link to="/cheatsheet/file-directory-path">Пути к файлам и каталогам</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib против модуля OS**
+>
+> Модуль [pathlib](/modules/pathlib-module) предоставляет гораздо больше функциональности, чем перечислено здесь, например, получение имени файла, получение расширения файла, чтение/запись файла без ручного открытия и т. д. См. [официальную документацию](https://docs.python.org/3/library/pathlib.html), если вы хотите узнать больше.
+>
+>
+> Для более глубокого изучения обоих см. страницу [Пути к файлам и каталогам](/cheatsheet/file-directory-path).
 
 ## Пути в Linux и Windows
 
@@ -280,14 +274,9 @@ os.listdir('/usr/bin')
 
 ## Размеры файлов каталогов
 
-<base-warning>
-  <base-warning-title>
-    ПРЕДУПРЕЖДЕНИЕ
-  </base-warning-title>
-  <base-warning-content>
-    Сами по себе каталоги также имеют размер! Поэтому вам может понадобиться проверить, является ли путь файлом или каталогом, используя методы, обсуждавшиеся в предыдущем разделе.
-  </base-warning-content>
-</base-warning>
+> **ПРЕДУПРЕЖДЕНИЕ**
+>
+> Сами по себе каталоги также имеют размер! Поэтому вам может понадобиться проверить, является ли путь файлом или каталогом, используя методы, обсуждавшиеся в предыдущем разделе.
 
 ```python
 import os
@@ -346,9 +335,9 @@ for folder_name, subfolders, filenames in os.walk('/tmp/delicious'):
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/file-directory-path">Шпаргалка: Пути к файлам и каталогам</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Шпаргалка: Чтение и запись файлов</router-link>
-- <router-link to="/blog/python-pathlib-essentials">Блог: Основы Pathlib</router-link>
-- <router-link to="/modules/pathlib-module">Модуль: pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Шпаргалка: Пути к файлам и каталогам](/cheatsheet/file-directory-path)
+- [Шпаргалка: Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [Блог: Основы Pathlib](/blog/python-pathlib-essentials)
+- [Модуль: pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [str()](/builtin/str)

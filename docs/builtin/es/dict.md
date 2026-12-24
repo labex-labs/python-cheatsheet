@@ -3,22 +3,15 @@ title: 'Función incorporada dict() de Python - Hoja de trucos de Python'
 description: 'Crea un nuevo diccionario. El objeto dict es la clase de diccionario. Consulte dict y Tipos de mapeo — dict para obtener documentación sobre esta clase.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada dict() de Python
-</base-title>
+# Función incorporada dict() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/stdtypes.html#dict">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Crea un nuevo diccionario. El objeto `dict` es la clase de diccionario.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/stdtypes.html#dict)**
+>
+> Crea un nuevo diccionario. El objeto `dict` es la clase de diccionario.
 
 El constructor `dict()` en Python es una forma versátil de crear diccionarios.
 
-Puedes crear un diccionario vacío, o crear un diccionario a partir de argumentos de palabra clave o a partir de un <router-link to="/builtin/iter">iterable</router-link> de pares clave-valor.
+Puedes crear un diccionario vacío, o crear un diccionario a partir de argumentos de palabra clave o a partir de un [iterable](/builtin/iter) de pares clave-valor.
 
 ## Ejemplos
 
@@ -70,9 +63,9 @@ type(a)
 
 ## Enlaces relevantes
 
-- <router-link :to="'/builtin/iter'">`iter()`</router-link>
-- <router-link :to="'/cheatsheet/dictionaries'">Diccionarios</router-link>
-- <router-link :to="'/blog/python-data-types'">Tipos de datos de Python</router-link>
-- <router-link :to="'/builtin/len'">`len()`</router-link>
-- <router-link :to="'/builtin/list'">`list()`</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
+- [`iter()`](/builtin/iter)
+- [Diccionarios](/cheatsheet/dictionaries)
+- [Tipos de datos de Python](/blog/python-data-types)
+- [`len()`](/builtin/len)
+- [`list()`](/builtin/list)
+- [`tuple()`](/builtin/tuple)

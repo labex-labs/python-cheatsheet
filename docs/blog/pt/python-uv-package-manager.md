@@ -5,23 +5,11 @@ date: 'Jun 08, 2025'
 updated: 'Jun 08, 2025'
 tags: 'python, intermediate, packaging'
 socialImage: '/blog/python-uv-package-manager.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "UV: O Gerenciador de Pacotes Python Ultrarrápido"
-    description: "UV é um gerenciador de pacotes Python escrito em Rust que transforma a maneira como os desenvolvedores gerenciam seus ambientes e dependências Python."
-    date: "Jun 08, 2025"
-    updated: "Jun 08, 2025"
-    tags: "python, intermediate, packaging"
-    socialImage: "/blog/python-uv-package-manager.jpg"
-</route>
+# UV: O Gerenciador de Pacotes Python Ultrarrápido
 
-<blog-title-header :frontmatter="frontmatter" title="UV: O Gerenciador de Pacotes Python Ultrarrápido" />
-
-No ecossistema Python, o gerenciamento de pacotes tem sido um ponto de dor para os desenvolvedores há muito tempo. Ferramentas tradicionais como <router-link to="/cheatsheet/virtual-environments">pip</router-link>, <router-link to="/cheatsheet/virtual-environments#virtualenv">virtualenv</router-link> e pip-tools realizam o trabalho, mas muitas vezes com limitações frustrantes de desempenho e complexidades de fluxo de trabalho. Apresentamos o UV (pronuncia-se "you-vee"), um gerenciador de pacotes Python revolucionário escrito em Rust que está transformando a maneira como os desenvolvedores gerenciam seus ambientes e dependências Python.
+No ecossistema Python, o gerenciamento de pacotes tem sido um ponto de dor para os desenvolvedores há muito tempo. Ferramentas tradicionais como [pip](/cheatsheet/virtual-environments), [virtualenv](/cheatsheet/virtual-environments#virtualenv) e pip-tools realizam o trabalho, mas muitas vezes com limitações frustrantes de desempenho e complexidades de fluxo de trabalho. Apresentamos o UV (pronuncia-se "you-vee"), um gerenciador de pacotes Python revolucionário escrito em Rust que está transformando a maneira como os desenvolvedores gerenciam seus ambientes e dependências Python.
 
 ## O que é UV?
 
@@ -30,7 +18,7 @@ UV é um instalador e resolvedor de pacotes Python extremamente rápido, projeta
 Em sua essência, o UV é uma solução completa que combina a funcionalidade de várias ferramentas Python:
 
 - Instalação de pacotes e resolução de dependências (substituindo o pip)
-- Gerenciamento de <router-link to="/cheatsheet/virtual-environments">ambiente virtual</router-link> (substituindo o <router-link to="/cheatsheet/virtual-environments#virtualenv">virtualenv</router-link>)
+- Gerenciamento de [ambiente virtual](/cheatsheet/virtual-environments) (substituindo o [virtualenv](/cheatsheet/virtual-environments#virtualenv))
 - Bloqueio de dependências (substituindo o pip-tools)
 - Gerenciamento de versão Python (substituindo o pyenv)
 - Isolamento de ferramentas de linha de comando (substituindo o pipx)
@@ -40,16 +28,14 @@ Em sua essência, o UV é uma solução completa que combina a funcionalidade de
 
 ## Por que o UV se destaca: Desempenho que Muda Tudo
 
-  <base-disclaimer>
-  <base-disclaimer-title> Desempenho do UV </base-disclaimer-title>
-  <base-disclaimer-content>
-  A diferença mais imediatamente perceptível entre o UV e os gerenciadores de pacotes Python tradicionais é a velocidade. Os benchmarks mostram que o UV é:
-  <ul>
-  <li>8-10x mais rápido que o pip sem cache</li>
-  <li>80-115x mais rápido com um cache aquecido</li>
-  </ul>
-  </base-disclaimer-content>
-  </base-disclaimer>
+
+
+> **Desempenho do UV**
+>
+> A diferença mais imediatamente perceptível entre o UV e os gerenciadores de pacotes Python tradicionais é a velocidade. Os benchmarks mostram que o UV é:
+>
+> - 8-10x mais rápido que o pip sem cache
+> - 80-115x mais rápido com um cache aquecido
 
 Esta melhoria dramática de desempenho advém de várias decisões arquitetônicas chave:
 
@@ -162,7 +148,7 @@ $ uv run ruff check
 
 Quando você executa esses comandos, o UV automaticamente:
 
-1. Cria um <router-link to="/cheatsheet/virtual-environments">ambiente virtual</router-link> (.venv)
+1. Cria um [ambiente virtual](/cheatsheet/virtual-environments) (.venv)
 2. Gera um arquivo pyproject.toml
 3. Instala as dependências
 4. Cria um arquivo de bloqueio para reprodutibilidade
@@ -182,13 +168,13 @@ $ uv add --script example.py requests
 $ uv run example.py
 ```
 
-Essa abordagem elimina a necessidade de arquivos de requisitos separados ou configuração de <router-link to="/cheatsheet/virtual-environments">ambiente virtual</router-link> para scripts simples.
+Essa abordagem elimina a necessidade de arquivos de requisitos separados ou configuração de [ambiente virtual](/cheatsheet/virtual-environments) para scripts simples.
 
 ## UV vs. Gerenciadores de Pacotes Python Tradicionais
 
 ### UV vs. pip e virtualenv
 
-Embora <router-link to="/cheatsheet/virtual-environments">pip</router-link> e <router-link to="/cheatsheet/virtual-environments#virtualenv">virtualenv</router-link> tenham sido as ferramentas tradicionais para gerenciamento de pacotes Python, o UV oferece várias vantagens atraentes:
+Embora [pip](/cheatsheet/virtual-environments) e [virtualenv](/cheatsheet/virtual-environments#virtualenv) tenham sido as ferramentas tradicionais para gerenciamento de pacotes Python, o UV oferece várias vantagens atraentes:
 
 - **Velocidade**: A implementação em Rust do UV o torna significativamente mais rápido que o pip para instalação de pacotes e resolução de dependências.
 - **Gerenciamento de ambiente integrado**: Enquanto o virtualenv lida apenas com a criação de ambiente e o pip apenas com o gerenciamento de pacotes, o UV combina ambas as funcionalidades em uma única ferramenta.
@@ -198,14 +184,14 @@ Embora <router-link to="/cheatsheet/virtual-environments">pip</router-link> e <r
 
 ### UV vs. Poetry
 
-<router-link to="/cheatsheet/virtual-environments#poetry">Poetry</router-link> ganhou popularidade como um gerenciador de projetos Python abrangente, mas o UV oferece algumas vantagens distintas:
+[Poetry](/cheatsheet/virtual-environments#poetry) ganhou popularidade como um gerenciador de projetos Python abrangente, mas o UV oferece algumas vantagens distintas:
 
 - **Simplicidade de instalação**: O UV pode ser instalado como um binário autônomo sem exigir Python ou pipx.
-- **Desempenho**: A resolução de dependências e a instalação do UV são significativamente mais rápidas que as do <router-link to="/cheatsheet/virtual-environments#poetry">Poetry</router-link>.
+- **Desempenho**: A resolução de dependências e a instalação do UV são significativamente mais rápidas que as do [Poetry](/cheatsheet/virtual-environments#poetry).
 - **Gerenciamento de versão Python**: O UV pode baixar e usar automaticamente a versão correta do Python para um projeto sem exigir uma ferramenta separada como o pyenv.
 - **Fluxo de trabalho simplificado**: O comando `run` do UV garante automaticamente que as dependências estejam sincronizadas, eliminando a necessidade de comandos de instalação separados.
 
-No entanto, <router-link to="/cheatsheet/virtual-environments#poetry">Poetry</router-link> oferece suporte mais maduro para grupos de dependências, que o UV adicionou apenas recentemente na versão 0.4.7.
+No entanto, [Poetry](/cheatsheet/virtual-environments#poetry) oferece suporte mais maduro para grupos de dependências, que o UV adicionou apenas recentemente na versão 0.4.7.
 
 ## Adoção Empresarial e Melhores Práticas
 
@@ -241,7 +227,7 @@ O UV representa um salto significativo no gerenciamento de pacotes Python, ofere
 
 - Desempenho ultrarrápido com melhorias de velocidade de 10 a 100x em relação ao pip
 - Integração perfeita com os padrões de empacotamento Python existentes
-- Gerenciamento integrado de <router-link to="/cheatsheet/virtual-environments">ambiente virtual</router-link> e versão Python
+- Gerenciamento integrado de [ambiente virtual](/cheatsheet/virtual-environments) e versão Python
 - Resolução eficiente de dependências e suporte a arquivos de bloqueio
 - Baixa pegada de memória e uso de recursos
 

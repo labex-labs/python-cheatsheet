@@ -3,18 +3,11 @@ title: 'Python list() 内置函数 - Python 速查表'
 description: 'list 实际上是一个可变序列类型，而非函数，如“列表和序列类型 — list, tuple, range”中所述。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python list() 内置函数
-</base-title>
+# Python list() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#list">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   `list` 不是一个函数，而是一个可变序列类型，如 Lists and Sequence Types — <router-link to="/builtin/list">list</router-link>, <router-link to="/builtin/tuple">tuple</router-link>, <router-link to="/builtin/range">range</router-link> 中所述。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#list)**
+>
+> `list` 不是一个函数，而是一个可变序列类型，如 Lists and Sequence Types — [list](/builtin/list), [tuple](/builtin/tuple), [range](/builtin/range) 中所述。
 
 ## 简介
 
@@ -37,11 +30,11 @@ print(l)
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/lists-and-tuples">速查表：列表和元组</router-link>
-- <router-link to="/cheatsheet/comprehensions">速查表：推导式</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">博客：Python 推导式分步指南</router-link>
-- <router-link to="/blog/python-data-types">博客：Python 数据类型</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
+- [速查表：列表和元组](/cheatsheet/lists-and-tuples)
+- [速查表：推导式](/cheatsheet/comprehensions)
+- [博客：Python 推导式分步指南](/blog/python-comprehensions-step-by-step)
+- [博客：Python 数据类型](/blog/python-data-types)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)

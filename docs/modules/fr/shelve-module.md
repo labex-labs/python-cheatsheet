@@ -3,18 +3,11 @@ title: 'Module Shelve Python - Aide-mémoire Python'
 description: 'Une « étagère » (shelf) est un objet persistant, similaire à un dictionnaire. Une étagère peut contenir des objets Python arbitraires — tout ce que le module pickle peut gérer.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Shelve Python
-</base-title>
+# Module Shelve Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    À partir de la <a target="_blank" href="https://docs.python.org/3/library/shelve.html">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Une « étagère » (shelf) est un objet persistant ressemblant à un dictionnaire. La différence avec les bases de données « dbm » est que les valeurs (et non les clés !) dans une étagère peuvent être des objets Python essentiellement arbitraires — tout ce que le module pickle peut gérer. Cela inclut la plupart des instances de classe, les types de données récursifs et les objets contenant de nombreux sous-objets partagés. Les clés sont des chaînes de caractères ordinaires.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **À partir de la [documentation Python 3](https://docs.python.org/3/library/shelve.html)**
+>
+> Une « étagère » (shelf) est un objet persistant ressemblant à un dictionnaire. La différence avec les bases de données « dbm » est que les valeurs (et non les clés !) dans une étagère peuvent être des objets Python essentiellement arbitraires — tout ce que le module pickle peut gérer. Cela inclut la plupart des instances de classe, les types de données récursifs et les objets contenant de nombreux sous-objets partagés. Les clés sont des chaînes de caractères ordinaires.
 
 ## Sauvegarder des variables
 
@@ -58,8 +51,8 @@ with shelve.open('mydata') as shelf_file:
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet : Lecture et Écriture de Fichiers</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet : Dictionnaires</router-link>
-- <router-link to="/cheatsheet/context-manager">Cheat Sheet : Gestionnaires de Contexte</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Cheat Sheet : Lecture et Écriture de Fichiers](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet : Dictionnaires](/cheatsheet/dictionaries)
+- [Cheat Sheet : Gestionnaires de Contexte](/cheatsheet/context-manager)
+- [open()](/builtin/open)
+- [dict()](/builtin/dict)

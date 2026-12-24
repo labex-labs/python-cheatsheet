@@ -4,20 +4,11 @@ description: 'En programación informática y desarrollo de software, la depurac
 labUrl: 'https://labex.io/es/labs/python-python-debugging-633653?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Depuración de Python
-</base-title>
+# Depuración de Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Debugging">Encontrar y resolver errores</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    En la programación informática y el desarrollo de software, la depuración es el proceso de encontrar y resolver errores (defectos o problemas que impiden el funcionamiento correcto) dentro de programas informáticos, software o sistemas.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Encontrar y resolver errores](https://en.wikipedia.org/wiki/Debugging)**
+>
+> En la programación informática y el desarrollo de software, la depuración es el proceso de encontrar y resolver errores (defectos o problemas que impiden el funcionamiento correcto) dentro de programas informáticos, software o sistemas.
 
 ## Lanzar Excepciones
 
@@ -39,17 +30,16 @@ Traceback (most recent call last):
 Exception: This is the error message.
 ```
 
-<BaseQuiz id="cheatsheet-debugging-1" correct="B">
-<template #question>
+:::quiz cheatsheet-debugging-1
 ¿Qué palabra clave se utiliza para lanzar manualmente una excepción en Python?
-</template>
 
-<BaseQuizOption value="A">A. <code>throw</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>raise</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>error</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>exception</code></BaseQuizOption>
-<BaseQuizAnswer>La palabra clave <code>raise</code> se utiliza para lanzar manualmente una excepción en Python. Puedes lanzar excepciones integradas o excepciones personalizadas.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `throw`
+- [x] `raise`
+- [ ] `error`
+- [ ] `exception`
+
+La palabra clave `raise` se utiliza para lanzar manualmente una excepción en Python. Puedes lanzar excepciones integradas o excepciones personalizadas.
+:::
 
 Normalmente, es el código que llama a la función, no la función en sí, el que sabe cómo manejar una excepción. Por lo tanto, es común ver una sentencia `raise` dentro de una función y las sentencias `try` y `except` en el código que llama a la función.
 
@@ -143,17 +133,16 @@ Traceback (most recent call last):
 AssertionError: The pod bay doors need to be "open".
 ```
 
-<BaseQuiz id="cheatsheet-debugging-2" correct="C">
-<template #question>
-¿Qué sucede cuando falla una sentencia <code>assert</code>?
-</template>
+:::quiz cheatsheet-debugging-2
+¿Qué sucede cuando falla una sentencia `assert`?
 
-<BaseQuizOption value="A">A. El programa sigue ejecutándose</BaseQuizOption>
-<BaseQuizOption value="B">B. Se imprime una advertencia</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Se lanza una <code>AssertionError</code> y el programa debería fallar</BaseQuizOption>
-<BaseQuizOption value="D">D. La condición se corrige automáticamente</BaseQuizOption>
-<BaseQuizAnswer>Cuando falla una sentencia <code>assert</code>, lanza una <code>AssertionError</code>. A diferencia de las excepciones, las sentencias assert no deben capturarse con try-except; si una afirmación falla, su programa debería fallar para ayudarle a encontrar errores rápidamente.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] El programa sigue ejecutándose
+- [ ] Se imprime una advertencia
+- [x] Se lanza una `AssertionError` y el programa debería fallar
+- [ ] La condición se corrige automáticamente
+
+Cuando falla una sentencia `assert`, lanza una `AssertionError`. A diferencia de las excepciones, las sentencias assert no deben capturarse con try-except; si una afirmación falla, su programa debería fallar para ayudarle a encontrar errores rápidamente.
+:::
 
 En lenguaje sencillo, una sentencia `assert` dice: "Afirmo que esta condición es verdadera, y si no lo es, hay un error en algún lugar del programa". A diferencia de las excepciones, su código no debe manejar las sentencias `assert` con `try` y `except`; si una afirmación falla, su programa debe fallar. Al fallar rápidamente de esta manera, acorta el tiempo entre la causa original del error y la primera vez que nota el error. Esto reducirá la cantidad de código que tendrá que revisar antes de encontrar el código que está causando el error.
 
@@ -170,17 +159,16 @@ import logging
 logging.basicConfig(level=logging.DEBUG, format=' %(asctime)s - %(levelname)s- %(message)s')
 ```
 
-<BaseQuiz id="cheatsheet-debugging-3" correct="A">
-<template #question>
-¿Cuál es el propósito del módulo <code>logging</code> en Python?
-</template>
+:::quiz cheatsheet-debugging-3
+¿Cuál es el propósito del módulo `logging` en Python?
 
-<BaseQuizOption value="A" correct>A. Registrar información sobre la ejecución del programa para depuración y monitoreo</BaseQuizOption>
-<BaseQuizOption value="B">B. Prevenir que ocurran errores</BaseQuizOption>
-<BaseQuizOption value="C">C. Acelerar la ejecución del programa</BaseQuizOption>
-<BaseQuizOption value="D">D. Cifrar los mensajes de registro</BaseQuizOption>
-<BaseQuizAnswer>El módulo <code>logging</code> le permite registrar información sobre la ejecución de su programa en diferentes niveles (DEBUG, INFO, WARNING, ERROR, CRITICAL), lo cual es útil para la depuración y el monitoreo.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Registrar información sobre la ejecución del programa para depuración y monitoreo
+- [ ] Prevenir que ocurran errores
+- [ ] Acelerar la ejecución del programa
+- [ ] Cifrar los mensajes de registro
+
+El módulo `logging` le permite registrar información sobre la ejecución de su programa en diferentes niveles (DEBUG, INFO, WARNING, ERROR, CRITICAL), lo cual es útil para la depuración y el monitoreo.
+:::
 
 Supongamos que escribió una función para calcular el factorial de un número. En matemáticas, el factorial de 4 es 1 × 2 × 3 × 4, o 24. El factorial de 7 es 1 × 2 × 3 × 4 × 5 × 6 × 7, o 5,040. Abra una nueva ventana del editor de archivos e ingrese el siguiente código. Tiene un error, pero también ingresará varias sentencias de registro para ayudarse a descubrir qué está saliendo mal. Guarde el programa como factorialLog.py.
 
@@ -228,17 +216,16 @@ Los niveles de registro proporcionan una forma de categorizar sus mensajes de re
 | `ERROR`    | `logging.error()`    | Se utiliza para registrar un error que hizo que el programa no pudiera hacer algo.                                                                 |
 | `CRITICAL` | `logging.critical()` | El nivel más alto. Se utiliza para indicar un error fatal que ha causado o está a punto de causar que el programa deje de ejecutarse por completo. |
 
-<BaseQuiz id="cheatsheet-debugging-4" correct="D">
-<template #question>
+:::quiz cheatsheet-debugging-4
 ¿Cuál es el nivel de registro más bajo en Python?
-</template>
 
-<BaseQuizOption value="A">A. <code>INFO</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>WARNING</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>ERROR</code></BaseQuizOption>
-<BaseQuizOption value="D" correct>D. <code>DEBUG</code></BaseQuizOption>
-<BaseQuizAnswer>Los niveles de registro de menor a mayor son: <code>DEBUG</code>, <code>INFO</code>, <code>WARNING</code>, <code>ERROR</code>, <code>CRITICAL</code>. <code>DEBUG</code> es el nivel más bajo, utilizado para información de diagnóstico detallada.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `INFO`
+- [ ] `WARNING`
+- [ ] `ERROR`
+- [x] `DEBUG`
+
+Los niveles de registro de menor a mayor son: `DEBUG`, `INFO`, `WARNING`, `ERROR`, `CRITICAL`. `DEBUG` es el nivel más bajo, utilizado para información de diagnóstico detallada.
+:::
 
 ## Deshabilitar el Registro
 
@@ -270,19 +257,18 @@ import logging
 logging.basicConfig(filename='myProgramLog.txt', level=logging.DEBUG, format='%(asctime)s - %(levelname)s - %(message)s')
 ```
 
-<BaseQuiz id="cheatsheet-debugging-5" correct="B">
-<template #question>
+:::quiz cheatsheet-debugging-5
 ¿Cómo se escriben los mensajes de registro en un archivo en lugar de mostrarlos en pantalla?
-</template>
 
-<BaseQuizOption value="A">A. Usando <code>logging.file()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Pasando el parámetro <code>filename</code> a <code>logging.basicConfig()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Usando <code>logging.write()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Los registros siempre se escriben en archivos automáticamente</BaseQuizOption>
-<BaseQuizAnswer>Para escribir mensajes de registro en un archivo, pase el parámetro <code>filename</code> a <code>logging.basicConfig()</code>. Esto escribirá todos los mensajes de registro en el archivo especificado en lugar de mostrarlos en pantalla.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Usando `logging.file()`
+- [x] Pasando el parámetro `filename` a `logging.basicConfig()`
+- [ ] Usando `logging.write()`
+- [ ] Los registros siempre se escriben en archivos automáticamente
+
+Para escribir mensajes de registro en un archivo, pase el parámetro `filename` a `logging.basicConfig()`. Esto escribirá todos los mensajes de registro en el archivo especificado en lugar de mostrarlos en pantalla.
+:::
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/exception-handling">Manejo de Excepciones</router-link>
-- <router-link to="/builtin/breakpoint">breakpoint()</router-link>
+- [Manejo de Excepciones](/cheatsheet/exception-handling)
+- [breakpoint()](/builtin/breakpoint)

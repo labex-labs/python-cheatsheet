@@ -1,16 +1,19 @@
 ---
 title: 'Списки и Кортежи Python - Шпаргалка по Python'
-description: 'В Python списки — это один из 4 типов данных, используемых для хранения коллекций.'
+description: "Используйте список, чтобы добавлять, удалять или заменять элементы. Для фиксированной последовательности подойдёт кортеж. Оба типа поддерживают индексацию, срезы и распаковку."
 labUrl: 'https://labex.io/ru/labs/python-python-lists-and-tuples-633660?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Списки Python
-</base-title>
+# Списки и Кортежи Python
 
-<base-lab-url :url="frontmatter.labUrl" />
+Используйте список, чтобы добавлять, удалять или заменять элементы. Для фиксированной последовательности подойдёт кортеж. Оба типа поддерживают индексацию, срезы и распаковку.
 
-Списки — это один из 4 типов данных в Python, используемых для хранения коллекций данных.
+| Задача | Выражение | Результат |
+| --- | --- | --- |
+| Последний элемент | `[1, 2, 3][-1]` | `3` |
+| Первые два | `[1, 2, 3][:2]` | `[1, 2]` |
+| Обратить кортеж | `(1, 2)[::-1]` | `(2, 1)` |
+| Кортеж из одного элемента | `(1,)` | `(1,)` |
 
 ```python
 # Список: упорядоченная коллекция элементов, заключенных в квадратные скобки
@@ -83,17 +86,16 @@ f'The {furniture[-1]} is bigger than the {furniture[-3]}'
 'The shelf is bigger than the chair'
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-1" correct="B">
-<template #question>
-Что вернет <code>furniture[-1]</code>, если <code>furniture = ['table', 'chair', 'rack', 'shelf']</code>?
-</template>
+:::quiz cheatsheet-lists-and-tuples-1
+Что вернет `furniture[-1]`, если `furniture = ['table', 'chair', 'rack', 'shelf']`?
 
-<BaseQuizOption value="A">A. <code>'table'</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>'shelf'</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>['shelf']</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>IndexError</code></BaseQuizOption>
-<BaseQuizAnswer>Отрицательные индексы обращаются к элементам с конца списка. <code>-1</code> относится к последнему элементу, <code>-2</code> — к предпоследнему и так далее.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'table'`
+- [x] `'shelf'`
+- [ ] `['shelf']`
+- [ ] `IndexError`
+
+Отрицательные индексы обращаются к элементам с конца списка. `-1` относится к последнему элементу, `-2` — к предпоследнему и так далее.
+:::
 
 ## Получение подсписков с помощью срезов (Slices)
 
@@ -180,17 +182,16 @@ spam2
 ['cat', 'bat', 'rat', 'elephant']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-2" correct="C">
-<template #question>
-Что создает <code>spam[:]</code>, когда <code>spam</code> — это список?
-</template>
+:::quiz cheatsheet-lists-and-tuples-2
+Что создает `spam[:]`, когда `spam` — это список?
 
-<BaseQuizOption value="A">A. Ссылка на тот же список</BaseQuizOption>
-<BaseQuizOption value="B">B. Пустой список</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Неглубокая копия списка</BaseQuizOption>
-<BaseQuizOption value="D">D. Перевернутый список</BaseQuizOption>
-<BaseQuizAnswer>Создание среза всего списка с помощью <code>[:]</code> создает неглубокую копию. Изменение копии не повлияет на исходный список.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Ссылка на тот же список
+- [ ] Пустой список
+- [x] Неглубокая копия списка
+- [ ] Перевернутый список
+
+Создание среза всего списка с помощью `[:]` создает неглубокую копию. Изменение копии не повлияет на исходный список.
+:::
 
 ## Получение длины списка с помощью len()
 
@@ -452,17 +453,16 @@ furniture
 ['table', 'chair', 'rack', 'shelf', 'bed']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-3" correct="A">
-<template #question>
-Что делает метод <code>append()</code> со списком?
-</template>
+:::quiz cheatsheet-lists-and-tuples-3
+Что делает метод `append()` со списком?
 
-<BaseQuizOption value="A" correct>A. Добавляет элемент в конец списка</BaseQuizOption>
-<BaseQuizOption value="B">B. Добавляет элемент в начало списка</BaseQuizOption>
-<BaseQuizOption value="C">C. Заменяет последний элемент</BaseQuizOption>
-<BaseQuizOption value="D">D. Удаляет последний элемент</BaseQuizOption>
-<BaseQuizAnswer>Метод <code>append()</code> добавляет один элемент в конец списка. Чтобы добавить элемент в определенную позицию, используйте <code>insert()</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Добавляет элемент в конец списка
+- [ ] Добавляет элемент в начало списка
+- [ ] Заменяет последний элемент
+- [ ] Удаляет последний элемент
+
+Метод `append()` добавляет один элемент в конец списка. Чтобы добавить элемент в определенную позицию, используйте `insert()`.
+:::
 
 ### insert()
 
@@ -517,14 +517,9 @@ furniture
 ['table', 'rack', 'shelf']
 ```
 
-<base-warning>
-  <base-warning-title>
-    Удаление повторяющихся элементов
-  </base-warning-title>
-  <base-warning-content>
-    Если значение встречается в списке несколько раз, будет удален только первый экземпляр этого значения.
-  </base-warning-content>
-</base-warning>
+> **Удаление повторяющихся элементов**
+>
+> Если значение встречается в списке несколько раз, будет удален только первый экземпляр этого значения.
 
 ### pop()
 
@@ -564,17 +559,16 @@ animals
 ['bat', 'rat']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-4" correct="B">
-<template #question>
-Что делает <code>pop()</code> при вызове для списка?
-</template>
+:::quiz cheatsheet-lists-and-tuples-4
+Что делает `pop()` при вызове для списка?
 
-<BaseQuizOption value="A">A. Только удаляет последний элемент</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Удаляет и возвращает элемент (по умолчанию последний элемент или указанный индекс)</BaseQuizOption>
-<BaseQuizOption value="C">C. Только возвращает последний элемент, не удаляя его</BaseQuizOption>
-<BaseQuizOption value="D">D. Удаляет все элементы из списка</BaseQuizOption>
-<BaseQuizAnswer>Метод <code>pop()</code> удаляет и возвращает элемент. По умолчанию он удаляет последний элемент, но вы можете передать индекс, чтобы удалить определенный элемент.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Только удаляет последний элемент
+- [x] Удаляет и возвращает элемент (по умолчанию последний элемент или указанный индекс)
+- [ ] Только возвращает последний элемент, не удаляя его
+- [ ] Удаляет все элементы из списка
+
+Метод `pop()` удаляет и возвращает элемент. По умолчанию он удаляет последний элемент, но вы можете передать индекс, чтобы удалить определенный элемент.
+:::
 
 ## Сортировка значений с помощью sort()
 
@@ -634,14 +628,9 @@ sorted(furniture)
 
 ## Тип данных Tuple
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each">Кортежи против Списков</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Ключевое различие между кортежами и списками заключается в том, что, хотя <code>кортежи</code> являются <i>неизменяемыми</i> объектами, <code>списки</code> являются <i>изменяемыми</i>. Это означает, что кортежи нельзя изменять, в то время как списки можно изменять. Кортежи более эффективны по памяти, чем списки.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Кортежи против Списков](https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each)**
+>
+> Ключевое различие между кортежами и списками заключается в том, что, хотя `кортежи` являются *неизменяемыми* объектами, `списки` являются *изменяемыми*. Это означает, что кортежи нельзя изменять, в то время как списки можно изменять. Кортежи более эффективны по памяти, чем списки.
 
 ```python
 furniture = ('table', 'chair', 'rack', 'shelf')
@@ -697,24 +686,23 @@ list('hello')
 ['h', 'e', 'l', 'l', 'o']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-5" correct="C">
-<template #question>
+:::quiz cheatsheet-lists-and-tuples-5
 Каково основное различие между списками и кортежами в Python?
-</template>
 
-<BaseQuizOption value="A">A. Списки могут содержать только числа, кортежи могут содержать что угодно</BaseQuizOption>
-<BaseQuizOption value="B">B. Кортежи создаются быстрее</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Списки изменяемы (могут быть изменены), кортежи неизменяемы (не могут быть изменены)</BaseQuizOption>
-<BaseQuizOption value="D">D. Списки используют квадратные скобки, кортежи используют фигурные скобки</BaseQuizOption>
-<BaseQuizAnswer>Списки изменяемы, что означает, что вы можете изменять их после создания. Кортежи неизменяемы, что означает, что после создания их нельзя изменить. Оба могут содержать любые типы данных.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Списки могут содержать только числа, кортежи могут содержать что угодно
+- [ ] Кортежи создаются быстрее
+- [x] Списки изменяемы (могут быть изменены), кортежи неизменяемы (не могут быть изменены)
+- [ ] Списки используют квадратные скобки, кортежи используют фигурные скобки
+
+Списки изменяемы, что означает, что вы можете изменять их после создания. Кортежи неизменяемы, что означает, что после создания их нельзя изменить. Оба могут содержать любые типы данных.
+:::
 
 ## Связанные ссылки
 
-- <router-link to="/blog/python-data-types">Типы данных Python: Наглядное руководство для начинающих</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Понимание Python шаг за шагом</router-link>
-- <router-link to="/cheatsheet/comprehensions">Понимание Python</router-link>
-- <router-link to="/modules/itertools-module">Модуль itertools</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
+- [Типы данных Python: Наглядное руководство для начинающих](/blog/python-data-types)
+- [Понимание Python шаг за шагом](/blog/python-comprehensions-step-by-step)
+- [Понимание Python](/cheatsheet/comprehensions)
+- [Модуль itertools](/modules/itertools-module)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [len()](/builtin/len)

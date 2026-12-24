@@ -3,18 +3,11 @@ title: 'Função Embutida classmethod() em Python - Guia Rápido de Python'
 description: 'Transforma um método em um método de classe. Um método de classe recebe a classe como primeiro argumento implícito, assim como um método de instância recebe a instância.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in classmethod() do Python
-</base-title>
+# Função built-in classmethod() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#classmethod">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Transforma um método em um método de classe. Um método de classe recebe a classe como um primeiro argumento implícito, assim como um método de instância recebe a instância.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#classmethod)**
+>
+> Transforma um método em um método de classe. Um método de classe recebe a classe como um primeiro argumento implícito, assim como um método de instância recebe a instância.
 
 ## Introdução
 
@@ -55,9 +48,9 @@ Name: John, Age: 30
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: Noções Básicas de OOP</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: Decorators</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Funções</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
+- [Cheat Sheet: Noções Básicas de OOP](/cheatsheet/oop-basics)
+- [Cheat Sheet: Decorators](/cheatsheet/decorators)
+- [Cheat Sheet: Funções](/cheatsheet/functions)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [object()](/builtin/object)

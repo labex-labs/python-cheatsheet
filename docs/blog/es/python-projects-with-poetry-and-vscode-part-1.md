@@ -5,32 +5,15 @@ date: 'April 12, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-1.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Proyectos Python con Poetry y VSCode Parte 1 - Hoja de Trucos Python"
-    description: "Iniciaremos un proyecto simple con Poetry, gestionaremos dependencias y lo publicaremos en PyPI. Integraremos Pytest, Black y Flake8 en VSCode directamente desde un Entorno Virtual."
-    date: "April 12, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-1.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Proyectos Python con Poetry y VSCode Parte 1 - Hoja de Trucos Python" />
+# Proyectos Python con Poetry y VSCode Parte 1
 
 Un Entorno Virtual es una instalación de Python aislada diseñada para evitar llenar nuestra instalación base con librerías que podríamos usar solo para un proyecto. También nos permite gestionar múltiples versiones de la misma librería en diferentes proyectos. Podríamos, por ejemplo, necesitar Django 4.1 para uno y 1.9 para el otro.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python Poetry
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Poetry es una herramienta para manejar la instalación de dependencias, así como la construcción y empaquetado de paquetes de Python. Solo necesita un archivo para hacer todo eso: el nuevo <code>pyproject.toml</code>, <a target="_blank" href="https://www.python.org/dev/peps/pep-0518/">estandarizado</a>. En otras palabras, poetry usa <code>pyproject.toml</code> para reemplazar <code>setup.py</code>, <code>requirements.txt</code>, <code>setup.cfg</code>, <code>MANIFEST.in</code> y el recién añadido <code>Pipfile</code>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python Poetry**
+>
+> Poetry es una herramienta para manejar la instalación de dependencias, así como la construcción y empaquetado de paquetes de Python. Solo necesita un archivo para hacer todo eso: el nuevo `pyproject.toml`, [estandarizado](https://www.python.org/dev/peps/pep-0518/). En otras palabras, poetry usa `pyproject.toml` para reemplazar `setup.py`, `requirements.txt`, `setup.cfg`, `MANIFEST.in` y el recién añadido `Pipfile`.
 
 En esta serie de artículos, usaremos [Poetry](https://poetry.eustace.io/) para gestionar nuestras dependencias, construir un proyecto simple y, con un solo comando, publicarlo en [PyPI](https://pypi.org/).
 
@@ -40,7 +23,7 @@ En esta primera parte, haremos lo siguiente:
 - Crear un Entorno Virtual.
 - Gestionar dependencias.
 
-En el <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">segundo artículo</router-link>, haremos lo siguiente:
+En el [segundo artículo](/blog/python-projects-with-poetry-and-vscode-part-2), haremos lo siguiente:
 
 - Añadir nuestro Entorno Virtual a [VSCode](https://code.visualstudio.com/).
 - Integrar nuestras dependencias de desarrollo:
@@ -48,7 +31,7 @@ En el <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">segu
   - _Black_
   - _Pytest_
 
-Y finalmente, en un <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">tercer artículo</router-link> haremos lo siguiente:
+Y finalmente, en un [tercer artículo](/blog/python-projects-with-poetry-and-vscode-part-3) haremos lo siguiente:
 
 - Escribir una librería de ejemplo.
 - Construir nuestro proyecto con _Poetry_.
@@ -93,7 +76,7 @@ how-long
     └── test_how_long.py
 ```
 
-Para una guía completa sobre el manejo de rutas de archivos y directorios, lo cual es esencial para gestionar estructuras de proyectos, consulta la página de <router-link to="/cheatsheet/file-directory-path">Rutas de Archivos y Directorios</router-link>.
+Para una guía completa sobre el manejo de rutas de archivos y directorios, lo cual es esencial para gestionar estructuras de proyectos, consulta la página de [Rutas de Archivos y Directorios](/cheatsheet/file-directory-path).
 
 > Nota: Para poder publicar tu proyecto, necesitas un nombre disponible. Usa la búsqueda de [PyPI](https://pypi.org/) para esto.
 
@@ -225,6 +208,6 @@ En esta primera parte, hemos iniciado un nuevo proyecto, creado un Entorno Virtu
 | `poetry remove -D [nombre-paquete]` | Eliminar un paquete de desarrollo de un Entorno Virtual.   |
 | `poetry self:update`                | Actualizar poetry a la última versión estable.             |
 
-En un <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">segundo artículo</router-link>, veremos más comandos de _Poetry_, añadiremos nuestro Entorno Virtual a _VSCode_ y usaremos los paquetes de desarrollo que instalamos para hacer linting (Flake8), formateo (Black) y pruebas (Pytest) de nuestro código dentro del editor. Finalmente, en un tercero, escribiremos y publicaremos una librería de ejemplo en _PyPI_.
+En un [segundo artículo](/blog/python-projects-with-poetry-and-vscode-part-2), veremos más comandos de _Poetry_, añadiremos nuestro Entorno Virtual a _VSCode_ y usaremos los paquetes de desarrollo que instalamos para hacer linting (Flake8), formateo (Black) y pruebas (Pytest) de nuestro código dentro del editor. Finalmente, en un tercero, escribiremos y publicaremos una librería de ejemplo en _PyPI_.
 
 ¿Alguna duda o sugerencia? Por favor, deja un comentario.

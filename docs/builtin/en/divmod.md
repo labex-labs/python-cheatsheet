@@ -3,18 +3,11 @@ title: Python divmod() built-in function - Python Cheat Sheet
 description: Take two (non-complex) numbers as arguments and return a pair of numbers consisting of their quotient and remainder when using integer division. With mixed operand types, the rules for binary arithmetic operators apply.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python divmod() built-in function
-</base-title>
+# Python divmod() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#divmod">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Take two (non-complex) numbers as arguments and return a pair of numbers consisting of their quotient and remainder when using integer division. With mixed operand types, the rules for binary arithmetic operators apply.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#divmod)**
+>
+> Take two (non-complex) numbers as arguments and return a pair of numbers consisting of their quotient and remainder when using integer division. With mixed operand types, the rules for binary arithmetic operators apply.
 
 ## Introduction
 
@@ -42,8 +35,8 @@ print(divmod(7, 2))
 
 ## Relevant links
 
-- <router-link :to="'/cheatsheet/lists-and-tuples'">Lists and Tuples</router-link>
-- <router-link :to="'/blog/python-data-types'">Python Data Types</router-link>
-- <router-link :to="'/builtin/int'">`int()`</router-link>
-- <router-link :to="'/builtin/float'">`float()`</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
+- [Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [Python Data Types](/blog/python-data-types)
+- [`int()`](/builtin/int)
+- [`float()`](/builtin/float)
+- [`tuple()`](/builtin/tuple)

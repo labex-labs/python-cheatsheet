@@ -5,21 +5,9 @@ date: 'March 22, 2019'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/python-comprehensions.png'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Compréhensions Python : Introduction pas à pas - Fiche mémo Python"
-    description: "Dans cet article concis, nous allons transformer des boucles for, étape par étape, en compréhensions."
-    date: "March 22, 2019"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/python-comprehensions.png"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Compréhensions Python : Introduction pas à pas - Fiche mémo Python" />
+# Compréhensions Python : Introduction pas à pas
 
 Les _List Comprehensions_ sont un type de syntaxe spécial qui nous permet de créer des listes à partir d'autres listes ([Wikipedia](https://en.wikipedia.org/wiki/List_comprehension), [The Python Tutorial](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)). Elles sont incroyablement utiles lorsque l'on travaille avec des nombres et avec un ou deux niveaux de _for loops_ imbriqués, mais au-delà, elles peuvent devenir un peu trop difficiles à lire.
 
@@ -143,7 +131,7 @@ new_list = [
 
 ## Set et Dict Comprehensions
 
-Si vous avez appris les bases des _List Comprehensions_... Félicitations ! Vous venez de le faire avec les <router-link to="/cheatsheet/sets">Sets</router-link> et les <router-link to="/cheatsheet/dictionaries">Dictionaries</router-link>.
+Si vous avez appris les bases des _List Comprehensions_... Félicitations ! Vous venez de le faire avec les [Sets](/cheatsheet/sets) et les [Dictionaries](/cheatsheet/dictionaries).
 
 ### Set comprehension
 
@@ -181,7 +169,7 @@ Si vous avez appris les bases des _List Comprehensions_... Félicitations ! Vous
 # {'name': 'Christine', 'age': 98}
 ```
 
-> Article recommandé : [Python Sets: What, Why and How ](https://labex.io/pythoncheatsheet/fr/blog/python-sets-what-why-how).
+> Article recommandé : [Python Sets: What, Why and How ](/blog/python-sets-what-why-how).
 
 ## Conclusion
 

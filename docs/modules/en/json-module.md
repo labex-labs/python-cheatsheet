@@ -3,9 +3,7 @@ title: Python JSON Module - Python Cheat Sheet
 description: Python has the built-in module json, which allow us to work with JSON (JavaScript Object Notation) data.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python JSON Module
-</base-title>
+# Python JSON Module
 
 JSON stands for JavaScript Object Notation and is a lightweight format for storing and transporting data. JSON is often used when data is sent from a server to a web page.
 
@@ -142,10 +140,10 @@ with open("filename.json", "w") as f:
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/json-yaml">Cheat Sheet: JSON and YAML</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Dictionaries</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Reading and Writing Files</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Data Types</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Cheat Sheet: JSON and YAML](/cheatsheet/json-yaml)
+- [Cheat Sheet: Dictionaries](/cheatsheet/dictionaries)
+- [Cheat Sheet: Reading and Writing Files](/cheatsheet/reading-and-writing-files)
+- [Blog: Python Data Types](/blog/python-data-types)
+- [dict()](/builtin/dict)
+- [str()](/builtin/str)
+- [open()](/builtin/open)

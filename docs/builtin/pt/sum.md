@@ -3,18 +3,11 @@ title: 'Função Embutida sum() do Python - Folha de Dicas Python'
 description: 'Soma o valor inicial e os itens de um iterável da esquerda para a direita e retorna o total. Os itens do iterável são normalmente números, e o valor inicial não pode ser uma string.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in sum() do Python
-</base-title>
+# Função built-in sum() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#func-sum">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Soma o valor inicial e os itens de um iterável da esquerda para a direita e retorna o total. Os itens do iterável são normalmente números, e o valor inicial não pode ser uma string.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#func-sum)**
+>
+> Soma o valor inicial e os itens de um iterável da esquerda para a direita e retorna o total. Os itens do iterável são normalmente números, e o valor inicial não pode ser uma string.
 
 ## Introdução
 
@@ -46,12 +39,12 @@ print(sum(numbers, 10))  # 10 + 1 + 2 + 3
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas e Tuplas</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprehensions</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Dados do Python</router-link>
-- <router-link to="/modules/itertools-module">Módulo: itertools</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/max">max()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [Cheat Sheet: Listas e Tuplas](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
+- [Blog: Tipos de Dados do Python](/blog/python-data-types)
+- [Módulo: itertools](/modules/itertools-module)
+- [len()](/builtin/len)
+- [min()](/builtin/min)
+- [max()](/builtin/max)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

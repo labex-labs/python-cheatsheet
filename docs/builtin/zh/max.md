@@ -3,24 +3,17 @@ title: 'Python max() 内置函数 - Python 速查表'
 description: '返回可迭代对象中的最大项或两个或多个参数中的最大值。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python max() 内置函数
-</base-title>
+# Python max() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#max">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   返回可迭代对象中最大的项，或返回两个或多个参数中最大的一个。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#max)**
+>
+> 返回可迭代对象中最大的项，或返回两个或多个参数中最大的一个。
 
 ## 简介
 
 `max()` 函数有两种用法：
 
-1. 配合可迭代对象（如 <router-link to="/builtin/list">列表</router-link> 或 <router-link to="/builtin/tuple">元组</router-link>）使用时，它返回最大的项。
+1. 配合可迭代对象（如 [列表](/builtin/list) 或 [元组](/builtin/tuple)）使用时，它返回最大的项。
 2. 配合两个或多个参数使用时，它返回其中最大的那个。
 
 ### 示例
@@ -52,7 +45,7 @@ print(max(10, 20, 5))
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/lists-and-tuples">备忘单：列表和元组</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/sum">sum()</router-link>
+- [备忘单：列表和元组](/cheatsheet/lists-and-tuples)
+- [min()](/builtin/min)
+- [sorted()](/builtin/sorted)
+- [sum()](/builtin/sum)

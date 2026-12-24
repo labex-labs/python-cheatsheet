@@ -3,18 +3,11 @@ title: 'Python aiter() 内置函数 - Python 速查表'
 description: '返回异步可迭代对象的异步迭代器。等同于调用 x.__aiter__()。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python aiter() 内置函数
-</base-title>
+# Python aiter() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#aiter">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    返回一个异步可迭代对象的异步迭代器。等同于调用 x.__aiter__()。aiter() 是 iter() 的异步等价物
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#aiter)**
+>
+> 返回一个异步可迭代对象的异步迭代器。等同于调用 x.__aiter__()。aiter() 是 iter() 的异步等价物
 
 ## 简介
 
@@ -62,8 +55,8 @@ async def main():
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/control-flow">速查表：控制流 (async for)</router-link>
-- <router-link to="/cheatsheet/functions">速查表：函数 (async def)</router-link>
-- <router-link to="/modules/itertools-module">模块：itertools</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
+- [速查表：控制流 (async for)](/cheatsheet/control-flow)
+- [速查表：函数 (async def)](/cheatsheet/functions)
+- [模块：itertools](/modules/itertools-module)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)

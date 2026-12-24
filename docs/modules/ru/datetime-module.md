@@ -3,9 +3,7 @@ title: 'Модуль Python Datetime - Шпаргалка по Python'
 description: 'Модуль Datetime позволяет работать с датой и временем, предоставляя 3 дополнительных типа данных: date, time и datetime.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Python Datetime
-</base-title>
+# Модуль Python Datetime
 
 Модуль Datetime позволяет нам работать с объектами даты и времени. Он предоставляет три дополнительных типа данных: `date`, `time` и `datetime`.
 
@@ -438,8 +436,8 @@ datetime.datetime(2022, 7, 13, 21, 59, 41, 100883)
 
 ## Соответствующие ссылки
 
-- <router-link to="/cheatsheet/string-formatting">Шпаргалка: Форматирование строк</router-link>
-- <router-link to="/blog/python-data-types">Блог: Типы данных Python</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
+- [Шпаргалка: Форматирование строк](/cheatsheet/string-formatting)
+- [Блог: Типы данных Python](/blog/python-data-types)
+- [str()](/builtin/str)
+- [format()](/builtin/format)
+- [print()](/builtin/print)

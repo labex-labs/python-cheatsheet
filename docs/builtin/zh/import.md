@@ -3,18 +3,11 @@ title: 'Python 内置函数__import__() - Python 速查表'
 description: '此函数由 import 语句调用。它可以被替换[...]以更改 import 语句的语义，但不推荐这样做，因为使用 import 钩子通常更简单[...]。也不推荐直接使用__import__()，建议使用 importlib.import_module()。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 内置函数 `__import__`
-</base-title>
+# Python 内置函数 `__import__`
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#import__">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    此函数由 import 语句调用。它可以被替换 [...] 以更改 import 语句的语义，但这强烈不被推荐，因为通常使用 import hooks [...] 更简单。直接使用 __import__() 也不被推荐，应优先使用 importlib.import_module()。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#import__)**
+>
+> 此函数由 import 语句调用。它可以被替换 [...] 以更改 import 语句的语义，但这强烈不被推荐，因为通常使用 import hooks [...] 更简单。直接使用 __import__() 也不被推荐，应优先使用 importlib.import_module()。
 
 ## 简介
 
@@ -51,8 +44,8 @@ print(math_module.sqrt(4))
 
 ## 相关链接
 
-- <router-link :to="'/modules/importlib'">importlib 模块</router-link>
-- <router-link :to="'/cheatsheet/packaging'">打包</router-link>
-- <router-link :to="'/blog/python-projects-with-poetry-and-vscode-part-1'">使用 Poetry 和 VS Code 的 Python 项目（第 1 部分）</router-link>
-- <router-link :to="'/builtin/globals'">globals()</router-link>
-- <router-link :to="'/builtin/locals'">locals()</router-link>
+- [importlib 模块](https://docs.python.org/3/library/importlib.html)
+- [打包](/cheatsheet/packaging)
+- [使用 Poetry 和 VS Code 的 Python 项目（第 1 部分）](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

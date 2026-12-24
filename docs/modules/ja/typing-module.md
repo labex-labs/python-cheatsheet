@@ -3,9 +3,7 @@ title: "Python Typing モジュール - Python チートシート"
 description: "`typing` モジュールは、関数の引数、戻り値、データ構造に型ヒントを提供します。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Typing モジュール
-</base-title>
+# Python Typing モジュール
 
 `typing` モジュールは、関数の引数、戻り値、データ構造に型ヒントを提供します。
 
@@ -106,6 +104,6 @@ print(show_location((12.5, 35.8)))
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/functions">チートシート: 関数</router-link>
-- <router-link to="/cheatsheet/dictionaries">チートシート: 辞書</router-link>
-- <router-link to="/cheatsheet/dataclasses">チートシート: データクラス</router-link>
+- [チートシート: 関数](/cheatsheet/functions)
+- [チートシート: 辞書](/cheatsheet/dictionaries)
+- [チートシート: データクラス](/cheatsheet/dataclasses)

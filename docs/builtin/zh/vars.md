@@ -3,18 +3,11 @@ title: 'Python vars() 内置函数 - Python 速查表'
 description: '返回模块、类、实例或任何具有 __dict__ 属性的对象的 __dict__ 属性。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python vars() 内置函数
-</base-title>
+# Python vars() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#vars">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    返回模块、类、实例或任何其他具有 __dict__ 属性的对象的 __dict__ 属性。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#vars)**
+>
+> 返回模块、类、实例或任何其他具有 __dict__ 属性的对象的 __dict__ 属性。
 
 ## 简介
 
@@ -56,10 +49,10 @@ my_function()
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/oop-basics">备忘单：OOP 基础</router-link>
-- <router-link to="/cheatsheet/debugging">备忘单：调试</router-link>
-- <router-link to="/cheatsheet/dictionaries">备忘单：字典</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [备忘单：OOP 基础](/cheatsheet/oop-basics)
+- [备忘单：调试](/cheatsheet/debugging)
+- [备忘单：字典](/cheatsheet/dictionaries)
+- [dir()](/builtin/dir)
+- [object()](/builtin/object)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

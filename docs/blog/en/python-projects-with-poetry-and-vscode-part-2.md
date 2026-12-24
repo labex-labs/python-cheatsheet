@@ -7,20 +7,9 @@ tags: python, intermediate, vscode, packaging
 socialImage: /blog/poetry-2.jpg
 ---
 
-<route lang="yaml">
-meta:
-    layout: article
-    title: 'Python projects with Poetry and VSCode Part 2'
-    description: In this second part, we'll add our virtual Environment to VSCode, update our dependencies and integrate Flake8, Black and Pytest with the editor.
-    date: April 23, 2019
-    updated: July 3, 2022
-    tags: python, intermediate, vscode, packaging
-    socialImage: /blog/poetry-2.jpg
-</route>
+# Python projects with Poetry and VSCode Part 2
 
-<blog-title-header :frontmatter="frontmatter" title="Python projects with Poetry and VSCode Part 2" />
-
-In the <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">first article</router-link> we learned what the `pyproject.toml` file is and how to work with it, used [Poetry](https://poetry.eustace.io/) to start a new project, create a Virtual Environment and to add and remove dependencies. All of that with the following commands:
+In the [first article](/blog/python-projects-with-poetry-and-vscode-part-1) we learned what the `pyproject.toml` file is and how to work with it, used [Poetry](https://poetry.eustace.io/) to start a new project, create a Virtual Environment and to add and remove dependencies. All of that with the following commands:
 
 | Command                           | Description                                            |
 | --------------------------------- | ------------------------------------------------------ |
@@ -41,9 +30,9 @@ In this second part, we'll:
   - _Black_
   - _Pytest_
 
-And in a <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">third article</router-link> we will write a sample library, build our project with _Poetry_ and publish it on _PyPI_.
+And in a [third article](/blog/python-projects-with-poetry-and-vscode-part-3) we will write a sample library, build our project with _Poetry_ and publish it on _PyPI_.
 
-Before we start, make sure you have installed [VSCode](https://code.visualstudio.com/), added the Python extension and that you have followed and understood the <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">first article</router-link> of this series.
+Before we start, make sure you have installed [VSCode](https://code.visualstudio.com/), added the Python extension and that you have followed and understood the [first article](/blog/python-projects-with-poetry-and-vscode-part-1) of this series.
 
 ## Setting up Poetry on VSCode
 
@@ -126,7 +115,7 @@ Lastly, _Black_ defaults to 88 characters per line in contrast with the 80 allow
 
 If you are serious about programming, it is crucial for you to learn how to test your projects. It's an incredibly useful skill that allows you to write and deliver programs with confidence by reducing the possibility of catastrophic bugs appearing after shipping.
 
-[Pytest](https://docs.pytest.org/en/latest/) is a very popular and user-friendly framework for writing tests. We [already installed it](https://labex.io/pythoncheatsheet/blog/python-projects-with-poetry-and-vscode-part-1#Dependency-Management), so we will also integrate it with _VSCode_.
+[Pytest](https://docs.pytest.org/en/latest/) is a very popular and user-friendly framework for writing tests. We [already installed it](/blog/python-projects-with-poetry-and-vscode-part-1#dependency-management), so we will also integrate it with _VSCode_.
 
 Open the **tests** folder and select the `test_how_long.py` file. _Poetry_ already gives us our first test:
 
@@ -172,10 +161,10 @@ Three things happened:
 
 So far, we have:
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Started a new project</router-link>, created a Virtual Environment, and added, deleted and updated dependencies.
+- [Started a new project](/blog/python-projects-with-poetry-and-vscode-part-1), created a Virtual Environment, and added, deleted and updated dependencies.
 - Added our [Virtual Environment to VSCode](#setting-up-poetry-on-vscode), [Configured _Flake8_](#flake8) to _lint_ our code as we type, select [_Black_](#black) as the formatter and [included _Pytest_](#pytest) to run our tests visually.
 
-Finally, in the <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">third and last article</router-link>, we will:
+Finally, in the [third and last article](/blog/python-projects-with-poetry-and-vscode-part-3), we will:
 
 - Write a sample library.
 - Build our project with _Poetry_.

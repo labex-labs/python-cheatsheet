@@ -3,9 +3,7 @@ title: "Módulo Typing do Python - Folha de Referência Python"
 description: "O módulo `typing` fornece dicas de tipo para argumentos de função, valores de retorno e estruturas de dados."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Typing do Python
-</base-title>
+# Módulo Typing do Python
 
 O módulo `typing` fornece dicas de tipo para argumentos de função, valores de retorno e estruturas de dados.
 
@@ -106,6 +104,6 @@ print(show_location((12.5, 35.8)))
 
 ## Links relacionados
 
-- <router-link to="/cheatsheet/functions">Folha de Referência: Funções</router-link>
-- <router-link to="/cheatsheet/dictionaries">Folha de Referência: Dicionários</router-link>
-- <router-link to="/cheatsheet/dataclasses">Folha de Referência: Data classes</router-link>
+- [Folha de Referência: Funções](/cheatsheet/functions)
+- [Folha de Referência: Dicionários](/cheatsheet/dictionaries)
+- [Folha de Referência: Data classes](/cheatsheet/dataclasses)

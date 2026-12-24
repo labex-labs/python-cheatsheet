@@ -3,18 +3,11 @@ title: 'Función incorporada slice() de Python - Hoja de trucos de Python'
 description: 'Devuelve un objeto slice que representa el conjunto de índices especificados por range(start, stop, step). Los argumentos start y step tienen por defecto None. Los objetos slice tienen atributos de datos de solo lectura start, stop y step que simplemente devuelven los valores de los argumentos (o sus valores predeterminados).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada slice() de Python
-</base-title>
+# Función incorporada slice() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#slice">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Devuelve un objeto slice que representa el conjunto de índices especificado por range(start, stop, step). Los argumentos start y step tienen un valor predeterminado de None. Los objetos slice tienen atributos de datos de solo lectura start, stop y step que simplemente devuelven los valores de los argumentos (o sus valores predeterminados).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#slice)**
+>
+> Devuelve un objeto slice que representa el conjunto de índices especificado por range(start, stop, step). Los argumentos start y step tienen un valor predeterminado de None. Los objetos slice tienen atributos de datos de solo lectura start, stop y step que simplemente devuelven los valores de los argumentos (o sus valores predeterminados).
 
 ## Introducción
 
@@ -62,15 +55,15 @@ print(spam2)
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas y Tuplas</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: Manipulación de Cadenas</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprensiones</router-link>
-- <router-link to="/modules/itertools-module">Módulo: itertools (islice)</router-link>
-- <router-link to="/builtin/range">range()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
+- [Cheat Sheet: Listas y Tuplas](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Manipulación de Cadenas](/cheatsheet/manipulating-strings)
+- [Cheat Sheet: Comprensiones](/cheatsheet/comprehensions)
+- [Módulo: itertools (islice)](/modules/itertools-module)
+- [range()](/builtin/range)
+- [len()](/builtin/len)
+- [reversed()](/builtin/reversed)
+- [sorted()](/builtin/sorted)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)

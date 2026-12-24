@@ -3,24 +3,17 @@ title: 'Встроенная функция format() Python - Шпаргалка
 description: 'Преобразует значение в «форматированное» представление, управляемое format_spec. Интерпретация format_spec зависит от типа аргумента value. [...].'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python format()
-</base-title>
+# Встроенная функция Python format()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#format">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Преобразует значение в «отформатированное» представление, управляемое format_spec. Интерпретация format_spec будет зависеть от типа аргумента value. [...].
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#format)**
+>
+> Преобразует значение в «отформатированное» представление, управляемое format_spec. Интерпретация format_spec будет зависеть от типа аргумента value. [...].
 
 ## Introduction
 
 Функция `format()` в Python — это универсальная встроенная функция, которая позволяет создавать отформатированные строки. Она предоставляет способ встраивать значения в строку, контролировать их выравнивание и указывать их представление, например, количество десятичных знаков или заполнение.
 
-Функция <router-link to="/builtin/format">format()</router-link> форматирует указанное значение в указанный формат.
+Функция [format()](/builtin/format) форматирует указанное значение в указанный формат.
 
 ## Examples
 
@@ -41,7 +34,7 @@ My name is Micheal and I work for Dunder Mifflin.
 
 ## Relevant links
 
-- <router-link :to="'/builtin/str/'">str()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">String Formatting</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">Manipulating Strings</router-link>
-- <router-link :to="'/builtin/print'">print()</router-link>
+- [str()](/builtin/str/)
+- [String Formatting](/cheatsheet/string-formatting)
+- [Manipulating Strings](/cheatsheet/manipulating-strings)
+- [print()](/builtin/print)

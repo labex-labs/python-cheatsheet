@@ -3,9 +3,7 @@ title: "Python Typing 模块 - Python 速查表"
 description: "`typing` 模块为函数参数、返回值和数据结构提供类型提示。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Typing 模块
-</base-title>
+# Python Typing 模块
 
 `typing` 模块为函数参数、返回值和数据结构提供类型提示。
 
@@ -106,6 +104,6 @@ print(show_location((12.5, 35.8)))
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/functions">速查表：函数</router-link>
-- <router-link to="/cheatsheet/dictionaries">速查表：字典</router-link>
-- <router-link to="/cheatsheet/dataclasses">速查表：数据类</router-link>
+- [速查表：函数](/cheatsheet/functions)
+- [速查表：字典](/cheatsheet/dictionaries)
+- [速查表：数据类](/cheatsheet/dataclasses)

@@ -3,9 +3,7 @@ title: "Python urllib.request Modul - Python Spickzettel"
 description: "Das `urllib.request`-Modul erlaubt dir, Daten von URLs mit der Python-Standardbibliothek abzurufen."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python urllib.request Modul
-</base-title>
+# Python urllib.request Modul
 
 Das `urllib.request`-Modul erlaubt dir, Daten von URLs mit der Python-Standardbibliothek abzurufen.
 
@@ -63,17 +61,12 @@ print(response.read().decode('utf-8'))
 ok
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Netzwerkaufrufe können aus vielen Gründen fehlschlagen. Behandle Ausnahmen wie <code>urllib.error.URLError</code> und sei vorsichtig beim Abrufen nicht vertrauenswürdiger URLs.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Netzwerkaufrufe können aus vielen Gründen fehlschlagen. Behandle Ausnahmen wie `urllib.error.URLError` und sei vorsichtig beim Abrufen nicht vertrauenswürdiger URLs.
 
 ## Relevante Links
 
-- <router-link to="/modules/json-module">Modul: json</router-link>
-- <router-link to="/cheatsheet/exception-handling">Spickzettel: Fehlerbehandlung</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Spickzettel: Lesen und Schreiben von Dateien</router-link>
+- [Modul: json](/modules/json-module)
+- [Spickzettel: Fehlerbehandlung](/cheatsheet/exception-handling)
+- [Spickzettel: Lesen und Schreiben von Dateien](/cheatsheet/reading-and-writing-files)

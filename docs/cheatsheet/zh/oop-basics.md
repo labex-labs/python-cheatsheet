@@ -4,20 +4,11 @@ description: '面向对象编程 (OOP) 是一种围绕对象（类实例）概�
 labUrl: 'https://labex.io/zh/labs/python-python-oop-basics-633662?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python OOP 基础
-</base-title>
+# Python OOP 基础
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://en.wikipedia.org/wiki/Object-oriented_programming">面向对象编程</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    面向对象编程（OOP）是一种基于“对象”概念的编程范例，对象可以包含数据和代码。数据以字段（通常称为属性或特性）的形式存在，代码以过程（通常称为方法）的形式存在。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[面向对象编程](https://en.wikipedia.org/wiki/Object-oriented_programming)**
+>
+> 面向对象编程（OOP）是一种基于“对象”概念的编程范例，对象可以包含数据和代码。数据以字段（通常称为属性或特性）的形式存在，代码以过程（通常称为方法）的形式存在。
 
 ## 封装 (Encapsulation)
 
@@ -61,17 +52,16 @@ print(obj.__private_var)    # AttributeError: 'MyClass' object has no attribute 
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-1" correct="B">
-<template #question>
+:::quiz cheatsheet-oop-basics-1
 如何在 Python 中指示一个受保护的变量？
-</template>
 
-<BaseQuizOption value="A">A. 双下划线前缀：<code>**variable</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 单下划线前缀：<code>_variable</code></BaseQuizOption>
-<BaseQuizOption value="C">C. 不需要下划线</BaseQuizOption>
-<BaseQuizOption value="D">D. 三下划线前缀：<code>_**variable</code></BaseQuizOption>
-<BaseQuizAnswer>在 Python 中，单个下划线前缀 (<code>\_variable</code>) 表示一个受保护的变量，这是一种约定，意味着它应该在类或其子类中使用。双下划线 (<code>\_\_variable</code>) 表示一个私有变量。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 双下划线前缀：`**variable`
+- [x] 单下划线前缀：`_variable`
+- [ ] 不需要下划线
+- [ ] 三下划线前缀：`_**variable`
+
+在 Python 中，单个下划线前缀 (`_variable`) 表示一个受保护的变量，这是一种约定，意味着它应该在类或其子类中使用。双下划线 (`__variable`) 表示一个私有变量。
+:::
 
 ## 继承 (Inheritance)
 
@@ -128,17 +118,16 @@ cat.speak()   # 输出：Meow!
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-2" correct="A">
-<template #question>
+:::quiz cheatsheet-oop-basics-2
 Python 中的继承是什么？
-</template>
 
-<BaseQuizOption value="A" correct>A. 一个类可以从另一个类继承属性和方法的机制</BaseQuizOption>
-<BaseQuizOption value="B">B. 复制对象的方式</BaseQuizOption>
-<BaseQuizOption value="C">C. 删除类的方法</BaseQuizOption>
-<BaseQuizOption value="D">D. 一个内置函数</BaseQuizOption>
-<BaseQuizAnswer>继承允许一个类（子类/派生类）从另一个类（父类/基类）继承属性和方法。这促进了代码重用，并允许您创建类层次结构。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 一个类可以从另一个类继承属性和方法的机制
+- [ ] 复制对象的方式
+- [ ] 删除类的方法
+- [ ] 一个内置函数
+
+继承允许一个类（子类/派生类）从另一个类（父类/基类）继承属性和方法。这促进了代码重用，并允许您创建类层次结构。
+:::
 
 ## 多态性 (Polymorphism)
 
@@ -189,17 +178,16 @@ for shape in shapes:
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-3" correct="C">
-<template #question>
+:::quiz cheatsheet-oop-basics-3
 Python 中的多态性是什么？
-</template>
 
-<BaseQuizOption value="A">A. 创建多个同名类</BaseQuizOption>
-<BaseQuizOption value="B">B. 隐藏实现细节</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 能够通过通用接口以统一的方式使用不同类的对象</BaseQuizOption>
-<BaseQuizOption value="D">D. 复制对象</BaseQuizOption>
-<BaseQuizAnswer>多态性允许您以统一的方式处理不同类的对象。不同的类可以实现相同的**方法名称**，Python 会根据对象的类型调用适当的实现。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 创建多个同名类
+- [ ] 隐藏实现细节
+- [x] 能够通过通用接口以统一的方式使用不同类的对象
+- [ ] 复制对象
+
+多态性允许您以统一的方式处理不同类的对象。不同的类可以实现相同的**方法名称**，Python 会根据对象的类型调用适当的实现。
+:::
 
 ## 抽象 (Abstraction)
 
@@ -255,14 +243,14 @@ for shape in shapes:
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/functions">函数 (Functions)</router-link>
-- <router-link to="/cheatsheet/decorators">装饰器 (Decorators)</router-link>
-- <router-link to="/cheatsheet/exception-handling">异常处理 (Exception Handling)</router-link>
-- <router-link to="/cheatsheet/dataclasses">数据类 (Dataclasses)</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/super">super()</router-link>
+- [函数 (Functions)](/cheatsheet/functions)
+- [装饰器 (Decorators)](/cheatsheet/decorators)
+- [异常处理 (Exception Handling)](/cheatsheet/exception-handling)
+- [数据类 (Dataclasses)](/cheatsheet/dataclasses)
+- [object()](/builtin/object)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [super()](/builtin/super)

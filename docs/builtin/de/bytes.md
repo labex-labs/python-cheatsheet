@@ -3,18 +3,11 @@ title: 'Python bytes()-Funktion – Python Spickzettel'
 description: 'Gibt ein neues „bytes“-Objekt zurück, eine unveränderliche Sequenz von Ganzzahlen im Bereich [...]. bytes ist eine unveränderliche Version von bytearray – sie hat dieselben nicht-mutierenden Methoden sowie dasselbe Indexierungs- und Slicing-Verhalten.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python bytes() eingebaute Funktion
-</base-title>
+# Python bytes() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#bytes">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Gibt ein neues „bytes“-Objekt zurück, das eine unveränderliche Sequenz von ganzen Zahlen im Bereich [...] ist. bytes ist eine unveränderliche Version von bytearray – es hat dieselben nicht-mutierenden Methoden und dasselbe Indexierungs- und Slicing-Verhalten.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#bytes)**
+>
+> Gibt ein neues „bytes“-Objekt zurück, das eine unveränderliche Sequenz von ganzen Zahlen im Bereich [...] ist. bytes ist eine unveränderliche Version von bytearray – es hat dieselben nicht-mutierenden Methoden und dasselbe Indexierungs- und Slicing-Verhalten.
 
 ## Einführung
 
@@ -45,7 +38,7 @@ b'Hello, World!'
 
 ## Relevante Links
 
-- <router-link :to="'/builtin/bytearray'">bytearray()</router-link>
-- <router-link :to="'/builtin/memoryview'">memoryview()</router-link>
-- <router-link :to="'/cheatsheet/reading-and-writing-files'">Dateien lesen und schreiben</router-link>
-- <router-link :to="'/blog/python-data-types'">Python Datentypen</router-link>
+- [bytearray()](/builtin/bytearray)
+- [memoryview()](/builtin/memoryview)
+- [Dateien lesen und schreiben](/cheatsheet/reading-and-writing-files)
+- [Python Datentypen](/blog/python-data-types)

@@ -1,0 +1,57 @@
+---
+import type { loadSheet } from '../lib/content'
+import { type Locale } from '../../shared/site'
+import { href, translations } from '../lib/site'
+import Contents from './Contents.astro'
+import Pdf from './Pdf.astro'
+import Icon from './Icon.astro'
+import Quiz from './Quiz.astro'
+interface Props {
+  lang: Locale
+  topic: string
+  label: string
+  sheet: ReturnType<typeof loadSheet>
+  toc: { id: string; title: string }[]
+}
+const { lang, topic, label, sheet, toc } = Astro.props
+const t = translations(lang)
+const { meta } = sheet
+---
+<article>
+  <nav aria-label={t.common.breadcrumb} class="crumbs">
+    <a href={href(lang)}>{t.home.title}</a>
+    <span aria-hidden="true">/</span>
+    {topic.startsWith('blog/') ? <a href={href(lang, 'blog')}>{t.sidebar.categories.blog}</a> : <span aria-current="page">{label}</span>}
+  </nav>
+  <h1 class="display-title sheet-title">{sheet.heading}</h1>
+  {meta.date && <p class="post-meta">
+    <time datetime={new Date(meta.date).toISOString()}>{new Date(meta.date).toLocaleDateString(lang, { dateStyle: 'long' })}</time>
+    {meta.updated && meta.updated !== meta.date && <span> · {new Date(meta.updated).toLocaleDateString(lang, { dateStyle: 'long' })}</span>}
+    {meta.tags && <span> · {meta.tags}</span>}
+  </p>}
+  <div class="article-tools">
+    <Pdf {lang} />
+    {meta.labUrl && <a href={meta.labUrl} target="_blank" rel="noopener noreferrer" class="practice">
+      {t.common.practice}<Icon name="external" size={15}/>
+    </a>}
+    <div>
+      <button data-reader class="icon-button inline-reader" title={t.tools.reader} aria-label={t.tools.reader}><Icon name="reader" /></button>
+      <button data-print class="icon-button" aria-label={t.tools.print} title={t.tools.print}><Icon name="print"/></button>
+      <button id="share" class="icon-button" aria-label={t.common.share} title={t.common.share}><Icon name="link"/></button>
+    </div>
+  </div>
+  {toc.length > 1 && (
+    <details id="mobile-toc">
+      <summary>
+        <span>{t.common.contents}</span><span class="toc-current" aria-hidden="true"></span><Icon name="down" size={16}/>
+      </summary>
+      <nav aria-label={t.common.contents}>
+        <Contents entries={toc} />
+      </nav>
+    </details>
+  )}
+  <div class="prose prose-slate max-w-none dark:prose-invert prose-a:font-medium prose-a:underline-offset-4">
+    {sheet.blocks.map(block => typeof block === 'string' ? <Fragment set:html={block} /> : <Quiz quiz={block} {t} />)}
+  </div>
+  <a class="practice mt-6" href={'https://github.com/labex-labs/python-cheatsheet/edit/master/' + sheet.file}>{t.common.edit}<Icon name="external" size={14}/></a>
+</article>

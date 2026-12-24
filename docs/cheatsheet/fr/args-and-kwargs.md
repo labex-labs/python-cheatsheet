@@ -4,22 +4,13 @@ description: 'args et kwargs peuvent sembler intimidants, mais ils sont faciles 
 labUrl: 'https://labex.io/fr/labs/python-python-args-and-kwargs-633646?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Arguments et Mots-clés Python
-</base-title>
+# Arguments et Mots-clés Python
 
-<base-lab-url :url="frontmatter.labUrl" />
+> **[Arguments et mots-clés Python expliqués simplement](https://docs.python.org/3/tutorial/index.html)**
+>
+> `*args` et `**kwargs` peuvent sembler effrayants, mais la vérité est qu'ils ne sont pas si difficiles à comprendre et ont le pouvoir de donner beaucoup de flexibilité à vos fonctions.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://docs.python.org/3/tutorial/index.html">Arguments et mots-clés Python expliqués simplement</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>*args</code> et <code>**kwargs</code> peuvent sembler effrayants, mais la vérité est qu'ils ne sont pas si difficiles à comprendre et ont le pouvoir de donner beaucoup de flexibilité à vos fonctions.
-  </base-disclaimer-content>
-</base-disclaimer>
-
-Lisez l'article <router-link to="/blog/python-easy-args-kwargs">Python \*args et \*\*kwargs expliqués simplement</router-link> pour une introduction plus approfondie.
+Lisez l'article [Python \*args et \*\*kwargs expliqués simplement](/blog/python-easy-args-kwargs) pour une introduction plus approfondie.
 
 ## Args et Kwargs
 
@@ -43,14 +34,9 @@ some_function(arg, key1=arg1)
 some_function()
 ```
 
-<base-warning>
-  <base-warning-title>
-    Conventions Python
-  </base-warning-title>
-  <base-warning-content>
-    Les mots <code>*args</code> et <code>**kwargs</code> sont des conventions. Ils ne sont pas imposés par l'interpréteur, mais considérés comme une bonne pratique par la communauté Python.
-  </base-warning-content>
-</base-warning>
+> **Conventions Python**
+>
+> Les mots `*args` et `**kwargs` sont des conventions. Ils ne sont pas imposés par l'interpréteur, mais considérés comme une bonne pratique par la communauté Python.
 
 ## Args
 
@@ -69,17 +55,16 @@ some_function('arg1', 'arg2', 'arg3')
 Arguments passés: ('arg1', 'arg2', 'arg3') en tant que <class 'tuple'>
 ```
 
-<BaseQuiz id="cheatsheet-args-and-kwargs-1" correct="B">
-<template #question>
-Quel type de données <code>*args</code> utilise pour collecter les arguments ?
-</template>
+:::quiz cheatsheet-args-and-kwargs-1
+Quel type de données `*args` utilise pour collecter les arguments ?
 
-<BaseQuizOption value="A">A. Une liste</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Un tuple</BaseQuizOption>
-<BaseQuizOption value="C">C. Un dictionnaire</BaseQuizOption>
-<BaseQuizOption value="D">D. Un ensemble (set)</BaseQuizOption>
-<BaseQuizAnswer>Le paramètre <code>\*args</code> collecte les arguments positionnels dans un tuple. Cela permet à une fonction d'accepter un nombre quelconque d'arguments positionnels.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Une liste
+- [x] Un tuple
+- [ ] Un dictionnaire
+- [ ] Un ensemble (set)
+
+Le paramètre `*args` collecte les arguments positionnels dans un tuple. Cela permet à une fonction d'accepter un nombre quelconque d'arguments positionnels.
+:::
 
 ## Kwargs
 
@@ -98,23 +83,22 @@ some_function(key1='arg1', key2='arg2')
 Mots-clés: {'key1': 'arg1', 'key2': 'arg2'} en tant que <class 'dict'>
 ```
 
-<BaseQuiz id="cheatsheet-args-and-kwargs-2" correct="C">
-<template #question>
-Quel type de données <code>**kwargs</code> utilise pour collecter les arguments ?
-</template>
+:::quiz cheatsheet-args-and-kwargs-2
+Quel type de données `**kwargs` utilise pour collecter les arguments ?
 
-<BaseQuizOption value="A">A. Une liste</BaseQuizOption>
-<BaseQuizOption value="B">B. Un tuple</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Un dictionnaire</BaseQuizOption>
-<BaseQuizOption value="D">D. Un ensemble (set)</BaseQuizOption>
-<BaseQuizAnswer>Le paramètre <code>\*\*kwargs</code> collecte les arguments de mots-clés dans un dictionnaire. Cela permet à une fonction d'accepter un nombre quelconque d'arguments de mots-clés.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Une liste
+- [ ] Un tuple
+- [x] Un dictionnaire
+- [ ] Un ensemble (set)
+
+Le paramètre `**kwargs` collecte les arguments de mots-clés dans un dictionnaire. Cela permet à une fonction d'accepter un nombre quelconque d'arguments de mots-clés.
+:::
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/functions">Fonctions</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Listes et Tuples</router-link>
-- <router-link to="/cheatsheet/dictionaries">Dictionnaires Python</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args et \*\*kwargs expliqués simplement</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Fonctions](/cheatsheet/functions)
+- [Listes et Tuples](/cheatsheet/lists-and-tuples)
+- [Dictionnaires Python](/cheatsheet/dictionaries)
+- [Python \*args et \*\*kwargs expliqués simplement](/blog/python-easy-args-kwargs)
+- [tuple()](/builtin/tuple)
+- [dict()](/builtin/dict)

@@ -4,22 +4,13 @@ description: 'Args и kwargs могут показаться сложными, �
 labUrl: 'https://labex.io/ru/labs/python-python-args-and-kwargs-633646?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Аргументы и Kwargs Python
-</base-title>
+# Аргументы и Kwargs Python
 
-<base-lab-url :url="frontmatter.labUrl" />
+> **[Python args and kwargs Made Easy](https://docs.python.org/3/tutorial/index.html)**
+>
+> `*args` и `**kwargs` могут показаться пугающими, но правда в том, что их не так уж сложно понять, и они могут наделить ваши функции большой гибкостью.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://docs.python.org/3/tutorial/index.html">Python args and kwargs Made Easy</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>*args</code> и <code>**kwargs</code> могут показаться пугающими, но правда в том, что их не так уж сложно понять, и они могут наделить ваши функции большой гибкостью.
-  </base-disclaimer-content>
-</base-disclaimer>
-
-Прочтите статью <router-link to="/blog/python-easy-args-kwargs">Python \*args и \*\*kwargs Made Easy</router-link> для более глубокого введения.
+Прочтите статью [Python \*args и \*\*kwargs Made Easy](/blog/python-easy-args-kwargs) для более глубокого введения.
 
 ## Args и Kwargs
 
@@ -43,14 +34,9 @@ some_function(arg, key1=arg1)
 some_function()
 ```
 
-<base-warning>
-  <base-warning-title>
-    Python conventions
-  </base-warning-title>
-  <base-warning-content>
-    Слова <code>*args</code> и <code>**kwargs</code> являются соглашениями. Они не навязываются интерпретатором, но считаются хорошей практикой в сообществе Python.
-  </base-warning-content>
-</base-warning>
+> **Python conventions**
+>
+> Слова `*args` и `**kwargs` являются соглашениями. Они не навязываются интерпретатором, но считаются хорошей практикой в сообществе Python.
 
 ## args
 
@@ -69,17 +55,16 @@ some_function('arg1', 'arg2', 'arg3')
 Arguments passed: ('arg1', 'arg2', 'arg3') as <class 'tuple'>
 ```
 
-<BaseQuiz id="cheatsheet-args-and-kwargs-1" correct="B">
-<template #question>
-В какой тип данных собираются аргументы <code>*args</code>?
-</template>
+:::quiz cheatsheet-args-and-kwargs-1
+В какой тип данных собираются аргументы `*args`?
 
-<BaseQuizOption value="A">A. Список</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Кортеж (tuple)</BaseQuizOption>
-<BaseQuizOption value="C">C. Словарь</BaseQuizOption>
-<BaseQuizOption value="D">D. Множество (set)</BaseQuizOption>
-<BaseQuizAnswer>Параметр <code>\*args</code> собирает позиционные аргументы в кортеж. Это позволяет функции принимать любое количество позиционных аргументов.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Список
+- [x] Кортеж (tuple)
+- [ ] Словарь
+- [ ] Множество (set)
+
+Параметр `*args` собирает позиционные аргументы в кортеж. Это позволяет функции принимать любое количество позиционных аргументов.
+:::
 
 ## kwargs
 
@@ -98,23 +83,22 @@ some_function(key1='arg1', key2='arg2')
 keywords: {'key1': 'arg1', 'key2': 'arg2'} as <class 'dict'>
 ```
 
-<BaseQuiz id="cheatsheet-args-and-kwargs-2" correct="C">
-<template #question>
-В какой тип данных собираются аргументы <code>**kwargs</code>?
-</template>
+:::quiz cheatsheet-args-and-kwargs-2
+В какой тип данных собираются аргументы `**kwargs`?
 
-<BaseQuizOption value="A">A. Список</BaseQuizOption>
-<BaseQuizOption value="B">B. Кортеж (tuple)</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Словарь</BaseQuizOption>
-<BaseQuizOption value="D">D. Множество (set)</BaseQuizOption>
-<BaseQuizAnswer>Параметр <code>\*\*kwargs</code> собирает именованные аргументы в словарь. Это позволяет функции принимать любое количество именованных аргументов.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Список
+- [ ] Кортеж (tuple)
+- [x] Словарь
+- [ ] Множество (set)
+
+Параметр `**kwargs` собирает именованные аргументы в словарь. Это позволяет функции принимать любое количество именованных аргументов.
+:::
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/functions">Функции</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Списки и Кортежи</router-link>
-- <router-link to="/cheatsheet/dictionaries">Словари Python</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args и \*\*kwargs Made Easy</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Функции](/cheatsheet/functions)
+- [Списки и Кортежи](/cheatsheet/lists-and-tuples)
+- [Словари Python](/cheatsheet/dictionaries)
+- [Python \*args и \*\*kwargs Made Easy](/blog/python-easy-args-kwargs)
+- [tuple()](/builtin/tuple)
+- [dict()](/builtin/dict)

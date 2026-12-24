@@ -1,25 +1,16 @@
 ---
 title: 'Python Dictionaries – Python Spickzettel'
-description: 'In Python ist ein Dictionary eine (ab Python > 3.7) in der Einfügereihenfolge geordnete Sammlung von Schlüssel-Wert-Paaren.'
+description: 'In Python ist ein Dictionary eine (ab Python 3.7) in der Einfügereihenfolge geordnete Sammlung von Schlüssel-Wert-Paaren.'
 labUrl: 'https://labex.io/de/labs/python-python-dictionaries-633655?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Dictionaries
-</base-title>
+# Python Dictionaries
 
-<base-lab-url :url="frontmatter.labUrl" />
+In Python ist ein Dictionary eine _geordnete_ (ab Python 3.7) Sammlung von `key`: `value`-Paaren.
 
-In Python ist ein Dictionary eine _geordnete_ (ab Python > 3.7) Sammlung von `key`: `value`-Paaren.
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der Python 3 <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#dictionaries">Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Die Hauptoperationen für ein Dictionary sind das Speichern eines Wertes mit einem bestimmten Schlüssel und das Extrahieren des Wertes anhand des Schlüssels. Es ist auch möglich, ein Schlüssel:Wert-Paar mit <code>del</code> zu löschen.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der Python 3 [Dokumentation](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)**
+>
+> Die Hauptoperationen für ein Dictionary sind das Speichern eines Wertes mit einem bestimmten Schlüssel und das Extrahieren des Wertes anhand des Schlüssels. Es ist auch möglich, ein Schlüssel:Wert-Paar mit `del` zu löschen.
 
 Beispiel-Dictionary:
 
@@ -51,7 +42,7 @@ print(my_cat)
 
 ## Wert mit dem Subskriptoperator `[]` abrufen
 
-Falls der Schlüssel nicht im Dictionary vorhanden ist, wird <a target="_blank" href="https://docs.python.org/3/library/exceptions.html#KeyError">`KeyError`</a> ausgelöst.
+Falls der Schlüssel nicht im Dictionary vorhanden ist, wird [`KeyError`](https://docs.python.org/3/library/exceptions.html#KeyError) ausgelöst.
 
 ```python
 my_cat = {
@@ -124,7 +115,7 @@ age
 
 ## items()
 
-Die Methode `items()` gibt die **Elemente** eines Dictionaries zurück und liefert sie als <router-link to=/cheatsheet/lists-and-tuples#the-tuple-data-type>Tupel</router-link>:
+Die Methode `items()` gibt die **Elemente** eines Dictionaries zurück und liefert sie als [Tupel](/cheatsheet/lists-and-tuples#der-tupel-datentyp):
 
 ```python
 pet = {'color': 'red', 'age': 42}
@@ -239,17 +230,16 @@ wife
 {'name': 'Rose', 'hair': 'brown'}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-1" correct="B">
-<template #question>
-Was bewirkt <code>pop()</code>, wenn es auf einem Dictionary aufgerufen wird?
-</template>
+:::quiz cheatsheet-dictionaries-1
+Was bewirkt `pop()`, wenn es auf einem Dictionary aufgerufen wird?
 
-<BaseQuizOption value="A">A. Entfernt nur das Schlüssel-Wert-Paar</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Entfernt und gibt den Wert für den angegebenen Schlüssel zurück</BaseQuizOption>
-<BaseQuizOption value="C">C. Gibt nur den Wert zurück, ohne ihn zu entfernen</BaseQuizOption>
-<BaseQuizOption value="D">D. Entfernt alle Elemente aus dem Dictionary</BaseQuizOption>
-<BaseQuizAnswer>Die Methode <code>pop()</code> entfernt das Schlüssel-Wert-Paar für den angegebenen Schlüssel und gibt den Wert zurück. Wenn der Schlüssel nicht existiert, wird ein <code>KeyError</code> ausgelöst (es sei denn, Sie geben einen Standardwert an).</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Entfernt nur das Schlüssel-Wert-Paar
+- [x] Entfernt und gibt den Wert für den angegebenen Schlüssel zurück
+- [ ] Gibt nur den Wert zurück, ohne ihn zu entfernen
+- [ ] Entfernt alle Elemente aus dem Dictionary
+
+Die Methode `pop()` entfernt das Schlüssel-Wert-Paar für den angegebenen Schlüssel und gibt den Wert zurück. Wenn der Schlüssel nicht existiert, wird ein `KeyError` ausgelöst (es sei denn, Sie geben einen Standardwert an).
+:::
 
 ### popitem()
 
@@ -383,26 +373,25 @@ dict_c
 {'b': 2, 'c': 4, 'a': 1}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-2" correct="B">
-<template #question>
-Was passiert beim Zusammenführen von zwei Dictionaries mit <code>{**dict_b, **dict_a}</code>, wenn beide Dictionaries denselben Schlüssel haben?
-</template>
+:::quiz cheatsheet-dictionaries-2
+Was passiert beim Zusammenführen von zwei Dictionaries mit `{**dict_b, **dict_a}`, wenn beide Dictionaries denselben Schlüssel haben?
 
-<BaseQuizOption value="A">A. Der Wert von <code>dict_b</code> überschreibt den Wert von <code>dict_a</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Der Wert von <code>dict_a</code> überschreibt den Wert von <code>dict_b</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Beide Werte werden in einer Liste beibehalten</BaseQuizOption>
-<BaseQuizOption value="D">D. Es wird ein Fehler ausgelöst</BaseQuizOption>
-<BaseQuizAnswer>Beim Zusammenführen von Dictionaries mit dem Entpackungsoperator <code>\*\*</code> überschreibt der Wert des Dictionaries, das später kommt (in diesem Fall <code>dict_a</code>), den Wert des früheren Dictionaries, falls beide denselben Schlüssel haben.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Der Wert von `dict_b` überschreibt den Wert von `dict_a`
+- [x] Der Wert von `dict_a` überschreibt den Wert von `dict_b`
+- [ ] Beide Werte werden in einer Liste beibehalten
+- [ ] Es wird ein Fehler ausgelöst
+
+Beim Zusammenführen von Dictionaries mit dem Entpackungsoperator `**` überschreibt der Wert des Dictionaries, das später kommt (in diesem Fall `dict_a`), den Wert des früheren Dictionaries, falls beide denselben Schlüssel haben.
+:::
 
 ## Relevante Links
 
-- <router-link to="/blog/python-data-types">Python Datentypen Blogbeitrag</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args und \*\*kwargs leicht gemacht</router-link>
-- <router-link to="/cheatsheet/comprehensions">Comprehensions</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args und Kwargs</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python Comprehensions Schritt für Schritt</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
+- [Python Datentypen Blogbeitrag](/blog/python-data-types)
+- [Python \*args und \*\*kwargs leicht gemacht](/blog/python-easy-args-kwargs)
+- [Comprehensions](/cheatsheet/comprehensions)
+- [Args und Kwargs](/cheatsheet/args-and-kwargs)
+- [Python Comprehensions Schritt für Schritt](/blog/python-comprehensions-step-by-step)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)
+- [iter()](/builtin/iter)
+- [zip()](/builtin/zip)

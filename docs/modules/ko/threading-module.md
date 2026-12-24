@@ -3,9 +3,7 @@ title: "Python Threading 모듈 - Python 치트시트"
 description: "`threading` 모듈은 같은 프로세스에서 여러 스레드를 실행하고 락으로 조정할 수 있게 해줍니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Threading 모듈
-</base-title>
+# Python Threading 모듈
 
 `threading` 모듈은 같은 프로세스에서 여러 스레드를 실행하고 락으로 조정할 수 있게 해줍니다.
 
@@ -105,6 +103,6 @@ print(sorted(results))
 
 ## 관련 링크
 
-- <router-link to="/modules/subprocess-module">모듈: subprocess</router-link>
-- <router-link to="/cheatsheet/functions">치트시트: 함수</router-link>
-- <router-link to="/cheatsheet/context-manager">치트시트: 컨텍스트 매니저</router-link>
+- [모듈: subprocess](/modules/subprocess-module)
+- [치트시트: 함수](/cheatsheet/functions)
+- [치트시트: 컨텍스트 매니저](/cheatsheet/context-manager)

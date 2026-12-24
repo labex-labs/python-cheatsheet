@@ -3,18 +3,11 @@ title: Python sum() built-in function - Python Cheat Sheet
 description: Sums start and the items of an iterable from left to right and returns the total. The iterable’s items are normally numbers, and the start value is not allowed to be a string.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python sum() built-in function
-</base-title>
+# Python sum() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#func-sum">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Sums start and the items of an iterable from left to right and returns the total. The iterable’s items are normally numbers, and the start value is not allowed to be a string.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#func-sum)**
+>
+> Sums start and the items of an iterable from left to right and returns the total. The iterable’s items are normally numbers, and the start value is not allowed to be a string.
 
 ## Introduction
 
@@ -46,12 +39,12 @@ print(sum(numbers, 10))  # 10 + 1 + 2 + 3
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Lists and Tuples</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprehensions</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Data Types</router-link>
-- <router-link to="/modules/itertools-module">Module: itertools</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/max">max()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [Cheat Sheet: Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
+- [Blog: Python Data Types](/blog/python-data-types)
+- [Module: itertools](/modules/itertools-module)
+- [len()](/builtin/len)
+- [min()](/builtin/min)
+- [max()](/builtin/max)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

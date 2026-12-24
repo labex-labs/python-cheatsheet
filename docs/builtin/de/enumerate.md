@@ -3,18 +3,11 @@ title: 'Python enumerate()-Funktion – Python Spickzettel'
 description: 'Gibt ein enumerate-Objekt zurück. Das Iterable muss eine Sequenz, ein Iterator oder ein anderes Objekt sein, das Iteration unterstützt. Die __next__()-Methode des von enumerate() zurückgegebenen Iterators gibt ein Tupel zurück, das einen Zähler (beginnend bei start, standardmäßig 0) und die Werte aus der Iteration über das Iterable enthält.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python enumerate() eingebaute Funktion
-</base-title>
+# Python enumerate() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#enumerate">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt ein enumerate-Objekt zurück. iterable muss eine Sequenz, ein Iterator oder ein anderes Objekt sein, das Iteration unterstützt. Die __next__() Methode des von enumerate() zurückgegebenen Iterators gibt ein Tupel zurück, das einen Zähler (beginnend bei start, standardmäßig 0) und die Werte enthält, die durch Iteration über iterable erhalten wurden.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#enumerate)**
+>
+> Gibt ein enumerate-Objekt zurück. iterable muss eine Sequenz, ein Iterator oder ein anderes Objekt sein, das Iteration unterstützt. Die __next__() Methode des von enumerate() zurückgegebenen Iterators gibt ein Tupel zurück, das einen Zähler (beginnend bei start, standardmäßig 0) und die Werte enthält, die durch Iteration über iterable erhalten wurden.
 
 ## Einführung
 
@@ -58,9 +51,9 @@ Index: 4, Item: 5
 
 ## Relevante Links
 
-- <router-link :to="'/cheatsheet/control-flow'">Kontrollfluss</router-link>
-- <router-link :to="'/builtin/iter'">iter()</router-link>
-- <router-link :to="'/builtin/next'">next()</router-link>
-- <router-link :to="'/cheatsheet/lists-and-tuples'">Listen und Tupel</router-link>
-- <router-link :to="'/builtin/zip'">zip()</router-link>
-- <router-link :to="'/builtin/range'">range()</router-link>
+- [Kontrollfluss](/cheatsheet/control-flow)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [Listen und Tupel](/cheatsheet/lists-and-tuples)
+- [zip()](/builtin/zip)
+- [range()](/builtin/range)

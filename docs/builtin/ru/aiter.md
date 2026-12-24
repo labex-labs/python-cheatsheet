@@ -3,18 +3,11 @@ title: 'Встроенная функция Python aiter() - Шпаргалка 
 description: 'Возвращает асинхронный итератор для асинхронного итерируемого объекта. Эквивалентно вызову x.__aiter__().'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python aiter()
-</base-title>
+# Встроенная функция Python aiter()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#aiter">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Возвращает асинхронный итератор для асинхронного итерируемого объекта. Эквивалентно вызову x.__aiter__(). aiter() — это асинхронный эквивалент iter()
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#aiter)**
+>
+> Возвращает асинхронный итератор для асинхронного итерируемого объекта. Эквивалентно вызову x.__aiter__(). aiter() — это асинхронный эквивалент iter()
 
 ## Введение
 
@@ -62,8 +55,8 @@ async def main():
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/control-flow">Шпаргалка: Управление потоком (async for)</router-link>
-- <router-link to="/cheatsheet/functions">Шпаргалка: Функции (async def)</router-link>
-- <router-link to="/modules/itertools-module">Модуль: itertools</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
+- [Шпаргалка: Управление потоком (async for)](/cheatsheet/control-flow)
+- [Шпаргалка: Функции (async def)](/cheatsheet/functions)
+- [Модуль: itertools](/modules/itertools-module)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)

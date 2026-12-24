@@ -5,23 +5,11 @@ date: 'April 23, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-2.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Poetry と VSCode を使った Python プロジェクト 第 2 部 - Python チートシート"
-    description: "パート 2 では、VSCode に仮想環境を追加し、依存関係を更新し、Flake8、Black、Pytest をエディタに統合します。"
-    date: "April 23, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-2.jpg"
-</route>
+# PoetryとVSCodeを使ったPythonプロジェクト 第2部
 
-<blog-title-header :frontmatter="frontmatter" title="PoetryとVSCodeを使ったPythonプロジェクト 第2部 - Pythonチートシート" />
-
-<router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">最初の記事</router-link>では、`pyproject.toml`ファイルとは何か、それとの連携方法、[Poetry](https://poetry.eustace.io/)を使用して新しいプロジェクトを開始する方法、仮想環境の作成方法、依存関係の追加と削除について学習しました。これらはすべて次のコマンドで行いました。
+[最初の記事](/blog/python-projects-with-poetry-and-vscode-part-1)では、`pyproject.toml`ファイルとは何か、それとの連携方法、[Poetry](https://poetry.eustace.io/)を使用して新しいプロジェクトを開始する方法、仮想環境の作成方法、依存関係の追加と削除について学習しました。これらはすべて次のコマンドで行いました。
 
 | Command                           | Description                                                   |
 | :-------------------------------- | :------------------------------------------------------------ |
@@ -42,9 +30,9 @@ meta:
   - _Black_
   - _Pytest_
 
-そして、<router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">3 番目の記事</router-link>では、サンプルライブラリを作成し、*Poetry*でプロジェクトをビルドし、*PyPI*に公開します。
+そして、[3 番目の記事](/blog/python-projects-with-poetry-and-vscode-part-3)では、サンプルライブラリを作成し、*Poetry*でプロジェクトをビルドし、*PyPI*に公開します。
 
-始める前に、[VSCode](https://code.visualstudio.com/)がインストールされており、Python拡張機能が追加されており、このシリーズの<router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">最初の記事</router-link>をフォローし、理解していることを確認してください。
+始める前に、[VSCode](https://code.visualstudio.com/)がインストールされており、Python拡張機能が追加されており、このシリーズの[最初の記事](/blog/python-projects-with-poetry-and-vscode-part-1)をフォローし、理解していることを確認してください。
 
 ## VSCode での Poetry の設定
 
@@ -127,7 +115,7 @@ for i in range(5):         # this comment has too many spaces
 
 プログラミングに真剣に取り組んでいるなら、プロジェクトのテスト方法を学ぶことは非常に重要です。これは、出荷後に壊滅的なバグが出現する可能性を減らすことで、自信を持ってプログラムを作成し提供できるようにする、信じられないほど役立つスキルです。
 
-[Pytest](https://docs.pytest.org/en/latest/)は、テストの記述に非常に人気があり、ユーザーフレンドリーなフレームワークです。私たちはすでに[インストールしています](https://labex.io/pythoncheatsheet/ja/blog/python-projects-with-poetry-and-vscode-part-1#Dependency-Management)。そのため、*VSCode*との統合も行います。
+[Pytest](https://docs.pytest.org/en/latest/)は、テストの記述に非常に人気があり、ユーザーフレンドリーなフレームワークです。私たちはすでに[インストールしています](/blog/python-projects-with-poetry-and-vscode-part-1#依存関係の管理)。そのため、*VSCode*との統合も行います。
 
 **tests**フォルダーを開き、`test_how_long.py`ファイルを選択します。*Poetry*はすでに最初のテストを提供してくれています。
 
@@ -173,10 +161,10 @@ OK、すべて順調です。`shift + cmd/ctrl + p`でコマンドパレット�
 
 これまでに、次のことを行いました。
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">新しいプロジェクトを開始</router-link>し、仮想環境を作成し、依存関係を追加、削除、更新しました。
-- 仮想環境を[VSCode に](#setting-up-poetry-on-vscode)追加し、コードを*リンティング*するために[*Flake8*を構成](#flake8)し、フォーマッタとして[*Black*を選択](#black)し、テストを視覚的に実行するために[*Pytest*を組み込みました](#pytest)。
+- [新しいプロジェクトを開始](/blog/python-projects-with-poetry-and-vscode-part-1)し、仮想環境を作成し、依存関係を追加、削除、更新しました。
+- 仮想環境を[VSCode に](#vscode-poetry)追加し、コードを*リンティング*するために[*Flake8*を構成](#flake8)し、フォーマッタとして[*Black*を選択](#black)し、テストを視覚的に実行するために[*Pytest*を組み込みました](#pytest)。
 
-最後に、<router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">3 番目にして最後の記事</router-link>では、次のことを行います。
+最後に、[3 番目にして最後の記事](/blog/python-projects-with-poetry-and-vscode-part-3)では、次のことを行います。
 
 - サンプルライブラリを作成します。
 - *Poetry*でプロジェクトをビルドします。

@@ -3,9 +3,7 @@ title: "Módulo Typing de Python - Hoja de trucos de Python"
 description: "El módulo `typing` proporciona anotaciones de tipo para argumentos de funciones, valores de retorno y estructuras de datos."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Typing de Python
-</base-title>
+# Módulo Typing de Python
 
 El módulo `typing` proporciona anotaciones de tipo para argumentos de funciones, valores de retorno y estructuras de datos.
 
@@ -106,6 +104,6 @@ print(show_location((12.5, 35.8)))
 
 ## Enlaces relacionados
 
-- <router-link to="/cheatsheet/functions">Hoja de trucos: Funciones</router-link>
-- <router-link to="/cheatsheet/dictionaries">Hoja de trucos: Diccionarios</router-link>
-- <router-link to="/cheatsheet/dataclasses">Hoja de trucos: Data classes</router-link>
+- [Hoja de trucos: Funciones](/cheatsheet/functions)
+- [Hoja de trucos: Diccionarios](/cheatsheet/dictionaries)
+- [Hoja de trucos: Data classes](/cheatsheet/dataclasses)

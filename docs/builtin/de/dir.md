@@ -3,18 +3,11 @@ title: 'Python dir()-Funktion – Python Spickzettel'
 description: 'Ohne Argumente: Gibt die Namen im aktuellen lokalen Gültigkeitsbereich zurück. Mit Argument: Versucht, eine Liste gültiger Attribute für das Objekt zurückzugeben.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python dir() eingebaute Funktion
-</base-title>
+# Python dir() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#dir">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Ohne Argumente gibt die Liste der Namen im aktuellen lokalen Gültigkeitsbereich zurück. Mit einem Argument wird versucht, eine Liste gültiger Attribute für dieses Objekt zurückzugeben.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#dir)**
+>
+> Ohne Argumente gibt die Liste der Namen im aktuellen lokalen Gültigkeitsbereich zurück. Mit einem Argument wird versucht, eine Liste gültiger Attribute für dieses Objekt zurückzugeben.
 
 ## Einführung
 
@@ -94,9 +87,9 @@ print([name for name in dir(math) if not name.startswith("__")])
 
 ## Relevante Links
 
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/getattr'">`getattr()`</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Debugging</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Basics</router-link>
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [`hasattr()`](/builtin/hasattr)
+- [`getattr()`](/builtin/getattr)
+- [Debugging](/cheatsheet/debugging)
+- [OOP Basics](/cheatsheet/oop-basics)

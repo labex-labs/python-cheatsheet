@@ -3,24 +3,17 @@ title: 'Python max() 내장 함수 - Python 치트 시트'
 description: '반복 가능한 객체 내의 가장 큰 항목 또는 두 개 이상의 인자 중 가장 큰 값을 반환합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python max() 내장 함수
-</base-title>
+# Python max() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#max">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   반복 가능한 (iterable) 객체 내의 가장 큰 항목 또는 두 개 이상의 인자 중 가장 큰 것을 반환합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#max)에서 발췌**
+>
+> 반복 가능한 (iterable) 객체 내의 가장 큰 항목 또는 두 개 이상의 인자 중 가장 큰 것을 반환합니다.
 
 ## 소개
 
 `max()` 함수는 두 가지 방식으로 사용될 수 있습니다.
 
-1. 반복 가능한 객체 (예: <router-link to="/builtin/list">리스트</router-link> 또는 <router-link to="/builtin/tuple">튜플</router-link>) 와 함께 사용하면 가장 큰 항목을 반환합니다.
+1. 반복 가능한 객체 (예: [리스트](/builtin/list) 또는 [튜플](/builtin/tuple)) 와 함께 사용하면 가장 큰 항목을 반환합니다.
 2. 두 개 이상의 인자와 함께 사용하면 그중 가장 큰 것을 반환합니다.
 
 ### 예시
@@ -52,7 +45,7 @@ print(max(10, 20, 5))
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/lists-and-tuples">치트 시트: 리스트와 튜플</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/sum">sum()</router-link>
+- [치트 시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
+- [min()](/builtin/min)
+- [sorted()](/builtin/sorted)
+- [sum()](/builtin/sum)

@@ -3,18 +3,11 @@ title: 'Python abs() 内置函数 - Python 速查表'
 description: '返回数字的绝对值。参数可以是整数、浮点数或实现了 __abs__() 的对象。如果参数是复数，则返回其模。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python abs() 内置函数
-</base-title>
+# Python abs() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#abs">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    返回一个数的绝对值。参数可以是整数、浮点数或实现了 <code>__abs__()</code> 的对象。如果参数是复数，则返回其模（magnitude）。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#abs)**
+>
+> 返回一个数的绝对值。参数可以是整数、浮点数或实现了 `__abs__()` 的对象。如果参数是复数，则返回其模（magnitude）。
 
 ## 简介
 
@@ -51,9 +44,9 @@ abs(0o20)  # 八进制
 
 ## 相关链接
 
-- <router-link to="/blog/python-data-types">博客：Python 数据类型</router-link>
-- <router-link to="/builtin/pow">pow()</router-link>
-- <router-link to="/builtin/round">round()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/complex">complex()</router-link>
+- [博客：Python 数据类型](/blog/python-data-types)
+- [pow()](/builtin/pow)
+- [round()](/builtin/round)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [complex()](/builtin/complex)

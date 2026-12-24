@@ -4,11 +4,7 @@ description: 'Las clases de datos son clases de Python adecuadas para almacenar 
 labUrl: 'https://labex.io/es/labs/python-python-dataclasses-633652?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Dataclasses de Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Dataclasses de Python
 
 Las `Dataclasses` son clases de python, pero son adecuadas para almacenar objetos de datos.
 Este módulo proporciona un decorador y funciones para añadir automáticamente métodos especiales generados como `__init__()` y `__repr__()` a las clases definidas por el usuario.
@@ -88,17 +84,16 @@ obj.price
 0.0
 ```
 
-<BaseQuiz id="cheatsheet-dataclasses-1" correct="B">
-<template #question>
+:::quiz cheatsheet-dataclasses-1
 En una dataclass, ¿dónde deben colocarse los campos con valores por defecto?
-</template>
 
-<BaseQuizOption value="A">A. Antes de los campos sin valores por defecto</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Después de los campos sin valores por defecto</BaseQuizOption>
-<BaseQuizOption value="C">C. No importa</BaseQuizOption>
-<BaseQuizOption value="D">D. En una sección separada</BaseQuizOption>
-<BaseQuizAnswer>En las dataclasses, los campos con valores por defecto deben ir después de los campos sin valores por defecto. Esto se debe a que Python necesita conocer el orden de los parámetros requeridos frente a los opcionales para el método <code>**init**</code> generado.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Antes de los campos sin valores por defecto
+- [x] Después de los campos sin valores por defecto
+- [ ] No importa
+- [ ] En una sección separada
+
+En las dataclasses, los campos con valores por defecto deben ir después de los campos sin valores por defecto. Esto se debe a que Python necesita conocer el orden de los parámetros requeridos frente a los opcionales para el método `__init__` generado.
+:::
 
 ## Pistas de tipo (Type hints)
 
@@ -116,9 +111,9 @@ class WithoutExplicitTypes:
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/oop-basics">Conceptos básicos de OOP</router-link>
-- <router-link to="/cheatsheet/decorators">Decoradores</router-link>
-- <router-link to="/blog/python-data-types">Publicación del Blog sobre Tipos de Datos de Python</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/type">type()</router-link>
+- [Conceptos básicos de OOP](/cheatsheet/oop-basics)
+- [Decoradores](/cheatsheet/decorators)
+- [Publicación del Blog sobre Tipos de Datos de Python](/blog/python-data-types)
+- [object()](/builtin/object)
+- [repr()](/builtin/repr)
+- [type()](/builtin/type)

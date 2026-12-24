@@ -3,18 +3,11 @@ title: Python locals() built-in function - Python Cheat Sheet
 description: Update and return a dictionary representing the current local symbol table. Free variables are returned by locals() when it is called in function blocks, but not in class blocks. Note that at the module level, locals() and globals() are the same dictionary.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python locals() built-in function
-</base-title>
+# Python locals() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#locals">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Update and return a dictionary representing the current local symbol table. Free variables are returned by locals() when it is called in function blocks, but not in class blocks. Note that at the module level, locals() and <router-link to="/builtin/globals">globals()</router-link> are the same dictionary.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#locals)**
+>
+> Update and return a dictionary representing the current local symbol table. Free variables are returned by locals() when it is called in function blocks, but not in class blocks. Note that at the module level, locals() and [globals()](/builtin/globals) are the same dictionary.
 
 ## Introduction
 
@@ -38,8 +31,8 @@ my_function("hello", "world")
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Debugging</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Functions</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Dictionaries</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
+- [Cheat Sheet: Debugging](/cheatsheet/debugging)
+- [Cheat Sheet: Functions](/cheatsheet/functions)
+- [Cheat Sheet: Dictionaries](/cheatsheet/dictionaries)
+- [globals()](/builtin/globals)
+- [dir()](/builtin/dir)

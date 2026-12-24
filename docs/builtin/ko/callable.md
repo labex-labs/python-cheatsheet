@@ -3,18 +3,11 @@ title: 'Python 내장 함수 callable() - 파이썬 치트 시트'
 description: '객체 인수가 호출 가능한지 여부를 나타내는 True 를 반환하고, 그렇지 않으면 False 를 반환합니다. True 를 반환하더라도 호출 시 오류가 발생할 수 있지만, False 인 경우 객체 호출은 절대 성공하지 않습니다. 클래스는 호출 가능하며 (클래스 호출은 새 인스턴스를 반환), 인스턴스는 해당 클래스에 __call__() 메서드가 있는 경우 호출 가능합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python callable() 내장 함수
-</base-title>
+# Python callable() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#callable">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    object 인수가 호출 가능한지 여부를 True 로 반환하고, 그렇지 않으면 False 를 반환합니다. 이것이 True 를 반환하더라도 호출이 실패할 수 있지만, False 인 경우 object 를 호출하는 것은 절대로 성공하지 않습니다. 클래스는 호출 가능하다는 점에 유의하십시오 (클래스를 호출하면 새 인스턴스가 반환됨). 인스턴스는 클래스에 __call__() 메서드가 있는 경우 호출 가능합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#callable)에서 발췌**
+>
+> object 인수가 호출 가능한지 여부를 True 로 반환하고, 그렇지 않으면 False 를 반환합니다. 이것이 True 를 반환하더라도 호출이 실패할 수 있지만, False 인 경우 object 를 호출하는 것은 절대로 성공하지 않습니다. 클래스는 호출 가능하다는 점에 유의하십시오 (클래스를 호출하면 새 인스턴스가 반환됨). 인스턴스는 클래스에 __call__() 메서드가 있는 경우 호출 가능합니다.
 
 ## 소개
 
@@ -56,8 +49,8 @@ True
 
 ## 관련 링크
 
-- <router-link :to="'/builtin/hasattr'">hasattr()</router-link>
-- <router-link :to="'/cheatsheet/functions'">함수</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP 기본 사항</router-link>
-- <router-link :to="'/builtin/getattr'">getattr()</router-link>
-- <router-link :to="'/builtin/isinstance'">isinstance()</router-link>
+- [hasattr()](/builtin/hasattr)
+- [함수](/cheatsheet/functions)
+- [OOP 기본 사항](/cheatsheet/oop-basics)
+- [getattr()](/builtin/getattr)
+- [isinstance()](/builtin/isinstance)

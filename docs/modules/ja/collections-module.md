@@ -3,9 +3,7 @@ title: "Python Collections モジュール - Python チートシート"
 description: "`collections` モジュールは、`Counter`、`defaultdict`、`deque` のような特化したコンテナ型を提供します。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Collections モジュール
-</base-title>
+# Python Collections モジュール
 
 `collections` モジュールは、`Counter`、`defaultdict`、`deque` のような特化したコンテナ型を提供します。
 
@@ -122,7 +120,7 @@ deque(['docs', 'blog', 'contact'], maxlen=3)
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/lists-and-tuples">チートシート: リストとタプル</router-link>
-- <router-link to="/cheatsheet/dictionaries">チートシート: 辞書</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [チートシート: リストとタプル](/cheatsheet/lists-and-tuples)
+- [チートシート: 辞書](/cheatsheet/dictionaries)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)

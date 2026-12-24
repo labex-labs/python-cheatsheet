@@ -3,18 +3,11 @@ title: 'Python dir() 내장 함수 - Python 치트 시트'
 description: '인수 없이 호출하면 현재 로컬 범위의 이름 목록을 반환합니다. 인수가 있으면 해당 객체의 유효한 속성 목록을 반환하려고 시도합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python dir() 내장 함수
-</base-title>
+# Python dir() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#dir">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   인수 없이 호출하면 현재 로컬 범위의 이름 목록을 반환합니다. 인수가 있으면 해당 객체에 대한 유효한 속성 목록을 반환하려고 시도합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#dir)에서 발췌**
+>
+> 인수 없이 호출하면 현재 로컬 범위의 이름 목록을 반환합니다. 인수가 있으면 해당 객체에 대한 유효한 속성 목록을 반환하려고 시도합니다.
 
 ## Introduction
 
@@ -94,9 +87,9 @@ print([name for name in dir(math) if not name.startswith("__")])
 
 ## 관련 링크
 
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/getattr'">`getattr()`</router-link>
-- <router-link :to="'/cheatsheet/debugging'">디버깅</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP 기본 사항</router-link>
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [`hasattr()`](/builtin/hasattr)
+- [`getattr()`](/builtin/getattr)
+- [디버깅](/cheatsheet/debugging)
+- [OOP 기본 사항](/cheatsheet/oop-basics)

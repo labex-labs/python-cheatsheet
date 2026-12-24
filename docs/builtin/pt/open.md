@@ -3,18 +3,11 @@ title: 'Função Embutida Python open() - Folha de Dicas Python'
 description: 'Abre um arquivo e retorna um objeto de arquivo correspondente. Se o arquivo não puder ser aberto, um OSError é levantado. Veja Leitura e Escrita de Arquivos para mais exemplos de como usar esta função.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in open() do Python
-</base-title>
+# Função built-in open() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#open">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Abre o arquivo e retorna um objeto de arquivo correspondente. Se o arquivo não puder ser aberto, um OSError é levantado. Veja <router-link to="/cheatsheet/file-directory-path">Leitura e Escrita de Arquivos</router-link> para mais exemplos de como usar esta função.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#open)**
+>
+> Abre o arquivo e retorna um objeto de arquivo correspondente. Se o arquivo não puder ser aberto, um OSError é levantado. Veja [Leitura e Escrita de Arquivos](/cheatsheet/file-directory-path) para mais exemplos de como usar esta função.
 
 ## Introdução
 
@@ -49,9 +42,9 @@ Minha segunda linha
 
 ## Links Relevantes
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Leitura e Escrita de Arquivos</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Cheat Sheet: Caminho de Arquivo e Diretório</router-link>
-- <router-link to="/cheatsheet/context-manager">Cheat Sheet: Gerenciadores de Contexto (instrução with)</router-link>
-- <router-link to="/blog/python-pathlib-essentials">Blog: Essenciais do Pathlib</router-link>
-- <router-link to="/modules/os-module">Módulo: os</router-link>
-- <router-link to="/modules/pathlib-module">Módulo: pathlib</router-link>
+- [Cheat Sheet: Leitura e Escrita de Arquivos](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: Caminho de Arquivo e Diretório](/cheatsheet/file-directory-path)
+- [Cheat Sheet: Gerenciadores de Contexto (instrução with)](/cheatsheet/context-manager)
+- [Blog: Essenciais do Pathlib](/blog/python-pathlib-essentials)
+- [Módulo: os](/modules/os-module)
+- [Módulo: pathlib](/modules/pathlib-module)

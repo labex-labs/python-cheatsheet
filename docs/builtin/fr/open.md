@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python open() - Aide-mémoire Python'
 description: "Ouvre un fichier et retourne un objet fichier correspondant. Si le fichier ne peut être ouvert, une OSError est levée. Consultez Lecture et écriture de fichiers pour plus d'exemples d'utilisation de cette fonction."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python open()
-</base-title>
+# Fonction intégrée Python open()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Extrait de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#open">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Ouvre un fichier et retourne un objet fichier correspondant. Si le fichier ne peut pas être ouvert, une OSError est levée. Consultez <router-link to="/cheatsheet/file-directory-path">Lecture et écriture de fichiers</router-link> pour plus d'exemples sur l'utilisation de cette fonction.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Extrait de la [documentation Python 3](https://docs.python.org/3/library/functions.html#open)**
+>
+> Ouvre un fichier et retourne un objet fichier correspondant. Si le fichier ne peut pas être ouvert, une OSError est levée. Consultez [Lecture et écriture de fichiers](/cheatsheet/file-directory-path) pour plus d'exemples sur l'utilisation de cette fonction.
 
 ## Introduction
 
@@ -49,9 +42,9 @@ Ma deuxième ligne
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet : Lecture et écriture de fichiers</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Cheat Sheet : Chemin de fichier et de répertoire</router-link>
-- <router-link to="/cheatsheet/context-manager">Cheat Sheet : Gestionnaires de contexte (instruction with)</router-link>
-- <router-link to="/blog/python-pathlib-essentials">Blog : Essentiels de Pathlib</router-link>
-- <router-link to="/modules/os-module">Module : os</router-link>
-- <router-link to="/modules/pathlib-module">Module : pathlib</router-link>
+- [Cheat Sheet : Lecture et écriture de fichiers](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet : Chemin de fichier et de répertoire](/cheatsheet/file-directory-path)
+- [Cheat Sheet : Gestionnaires de contexte (instruction with)](/cheatsheet/context-manager)
+- [Blog : Essentiels de Pathlib](/blog/python-pathlib-essentials)
+- [Module : os](/modules/os-module)
+- [Module : pathlib](/modules/pathlib-module)

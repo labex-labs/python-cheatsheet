@@ -5,23 +5,11 @@ date: 'Aug 16, 2025'
 updated: 'Aug 16, 2025'
 tags: 'python, intermediate, decorators'
 socialImage: '/blog/python-decorators.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "파이썬 데코레이터 - 코드를 향상시키는 간단한 패턴 - 파이썬 치트 시트"
-    description: "함수를 작성할 수 있다면 데코레이터도 작성할 수 있습니다. 타이머 및 로거와 같은 기능을 코드를 추가하는 방법을 이 쉽고 초보자 친화적인 패턴으로 배우세요."
-    date: "Aug 16, 2025"
-    updated: "Aug 16, 2025"
-    tags: "python, intermediate, decorators"
-    socialImage: "/blog/python-decorators.jpg"
-</route>
+# 파이썬 데코레이터 - 코드를 향상시키는 간단한 패턴
 
-<blog-title-header :frontmatter="frontmatter" title="파이썬 데코레이터 - 코드를 향상시키는 간단한 패턴 - 파이썬 치트 시트" />
-
-함수 위에 `@something`을 볼 때 어떤 마법이 일어나고 있는지 궁금했던 적이 있나요? 저도 그랬습니다. 데코레이터는 처음에는 위협적으로 보일 수 있지만, 기본 사항을 이해하면 Python 의 가장 우아한 기능 중 하나입니다. 간결한 참조는 <router-link to="/cheatsheet/decorators">데코레이터 (치트 시트)</router-link>를 참조하세요.
+함수 위에 `@something`을 볼 때 어떤 마법이 일어나고 있는지 궁금했던 적이 있나요? 저도 그랬습니다. 데코레이터는 처음에는 위협적으로 보일 수 있지만, 기본 사항을 이해하면 Python 의 가장 우아한 기능 중 하나입니다. 간결한 참조는 [데코레이터 (치트 시트)](/cheatsheet/decorators)를 참조하세요.
 
 데코레이터를 함수의 선물 포장이라고 생각하세요. 안의 함수는 그대로이지만, 데코레이터가 위에 멋진 리본을 추가해 줍니다. 즉, 원본 코드를 변경하지 않고 추가 기능을 제공하는 것입니다.
 
@@ -77,13 +65,13 @@ result = slow_function()
 print(result)  # Done!
 ```
 
-추가 데코레이터 템플릿 및 일반적인 패턴은 <router-link to="/cheatsheet/decorators">데코레이터 (치트 시트)</router-link>를 참조하세요.
+추가 데코레이터 템플릿 및 일반적인 패턴은 [데코레이터 (치트 시트)](/cheatsheet/decorators)를 참조하세요.
 
-`*args`와 `**kwargs`( <router-link to="/cheatsheet/args-and-kwargs">인수 & 키워드 인수</router-link> 참조) 를 사용하는 것을 확인하세요. 이렇게 하면 데코레이터가 함수가 몇 개의 인수를 받는지에 관계없이 모든 함수에서 작동하도록 만들 수 있습니다.
+`*args`와 `**kwargs`( [인수 & 키워드 인수](/cheatsheet/args-and-kwargs) 참조) 를 사용하는 것을 확인하세요. 이렇게 하면 데코레이터가 함수가 몇 개의 인수를 받는지에 관계없이 모든 함수에서 작동하도록 만들 수 있습니다.
 
 ## 코드 디버깅: 로거 데코레이터
 
-무엇이 잘못되고 있는지 파악하려고 할 때 이 데코레이터는 매우 유용합니다. 보완적인 팁과 기술은 <router-link to="/cheatsheet/debugging">디버깅 (치트 시트)</router-link>도 확인하세요.
+무엇이 잘못되고 있는지 파악하려고 할 때 이 데코레이터는 매우 유용합니다. 보완적인 팁과 기술은 [디버깅 (치트 시트)](/cheatsheet/debugging)도 확인하세요.
 
 ```python
 def debug(func):
@@ -309,7 +297,7 @@ except TypeError as e:
 
 ## 데코레이터 사용 팁
 
-**항상 `@functools.wraps`를 사용하세요** – 이렇게 하면 원본 함수의 이름과 설명서가 보존되어 디버깅이 쉬워집니다 (예제는 <router-link to="/cheatsheet/decorators">데코레이터 치트 시트</router-link> 참조).
+**항상 `@functools.wraps`를 사용하세요** – 이렇게 하면 원본 함수의 이름과 설명서가 보존되어 디버깅이 쉬워집니다 (예제는 [데코레이터 치트 시트](/cheatsheet/decorators) 참조).
 
 **단순하게 유지하세요** – 데코레이터가 복잡해지고 있다면 클래스나 별도의 함수로 분리해야 하는지 고려해 보세요.
 
@@ -339,12 +327,12 @@ def my_function():
 
 추가적인 읽을 거리를 위해 아래에 관련 내부 문서 링크를 추가합니다.
 
-- <router-link to="/cheatsheet/decorators">데코레이터 (치트 시트)</router-link>
-- <router-link to="/cheatsheet/functions">함수 (치트 시트)</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">인수 & 키워드 인수 (치트 시트)</router-link>
-- <router-link to="/cheatsheet/debugging">디버깅 (치트 시트)</router-link>
-- <router-link to="/cheatsheet/oop-basics">OOP 기본 사항 (치트 시트)</router-link>
-- <router-link to="/builtin/callable">callable() (내장 함수)</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod (내장 함수)</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python: 쉬운 인수 & 키워드 인수 (블로그)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python 컴프리헨션 (블로그)</router-link>
+- [데코레이터 (치트 시트)](/cheatsheet/decorators)
+- [함수 (치트 시트)](/cheatsheet/functions)
+- [인수 & 키워드 인수 (치트 시트)](/cheatsheet/args-and-kwargs)
+- [디버깅 (치트 시트)](/cheatsheet/debugging)
+- [OOP 기본 사항 (치트 시트)](/cheatsheet/oop-basics)
+- [callable() (내장 함수)](/builtin/callable)
+- [staticmethod (내장 함수)](/builtin/staticmethod)
+- [Python: 쉬운 인수 & 키워드 인수 (블로그)](/blog/python-easy-args-kwargs)
+- [Python 컴프리헨션 (블로그)](/blog/python-comprehensions-step-by-step)

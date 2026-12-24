@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 callable() - Python チートシート'
 description: 'オブジェクト引数が呼び出し可能であれば True を返します。呼び出し可能でない場合は False を返します。True の場合でも呼び出しが失敗する可能性はありますが、False の場合はオブジェクトを呼び出すことは決して成功しません。クラスは呼び出し可能であり（クラスを呼び出すと新しいインスタンスが返されます）、クラスに__call__() メソッドがある場合、インスタンスも呼び出し可能です。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python callable() ビルトイン関数
-</base-title>
+# Python callable() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#callable">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    オブジェクト引数が呼び出し可能（callable）であれば True を、そうでなければ False を返します。これが True を返す場合でも、呼び出しが失敗する可能性はありますが、False の場合は object を呼び出しても決して成功しません。クラスは呼び出し可能であること（クラスを呼び出すと新しいインスタンスが返されます）、インスタンスはクラスに __call__() メソッドがある場合に呼び出し可能であることに注意してください。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#callable)より**
+>
+> オブジェクト引数が呼び出し可能（callable）であれば True を、そうでなければ False を返します。これが True を返す場合でも、呼び出しが失敗する可能性はありますが、False の場合は object を呼び出しても決して成功しません。クラスは呼び出し可能であること（クラスを呼び出すと新しいインスタンスが返されます）、インスタンスはクラスに __call__() メソッドがある場合に呼び出し可能であることに注意してください。
 
 ## Introduction
 
@@ -56,8 +49,8 @@ True
 
 ## Relevant links
 
-- <router-link :to="'/builtin/hasattr'">hasattr()</router-link>
-- <router-link :to="'/cheatsheet/functions'">Functions</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Basics</router-link>
-- <router-link :to="'/builtin/getattr'">getattr()</router-link>
-- <router-link :to="'/builtin/isinstance'">isinstance()</router-link>
+- [hasattr()](/builtin/hasattr)
+- [Functions](/cheatsheet/functions)
+- [OOP Basics](/cheatsheet/oop-basics)
+- [getattr()](/builtin/getattr)
+- [isinstance()](/builtin/isinstance)

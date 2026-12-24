@@ -3,18 +3,11 @@ title: Python open() built-in function - Python Cheat Sheet
 description: Open file and return a corresponding file object. If the file cannot be opened, an OSError is raised. See Reading and Writing Files for more examples of how to use this function.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python open() built-in function
-</base-title>
+# Python open() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#open">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Open file and return a corresponding file object. If the file cannot be opened, an OSError is raised. See <router-link to="/cheatsheet/file-directory-path">Reading and Writing Files</router-link> for more examples of how to use this function.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#open)**
+>
+> Open file and return a corresponding file object. If the file cannot be opened, an OSError is raised. See [Reading and Writing Files](/cheatsheet/file-directory-path) for more examples of how to use this function.
 
 ## Introduction
 
@@ -49,9 +42,9 @@ My second line
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Reading and Writing Files</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Cheat Sheet: File & Directory Path</router-link>
-- <router-link to="/cheatsheet/context-manager">Cheat Sheet: Context Managers (with statement)</router-link>
-- <router-link to="/blog/python-pathlib-essentials">Blog: Pathlib Essentials</router-link>
-- <router-link to="/modules/os-module">Module: os</router-link>
-- <router-link to="/modules/pathlib-module">Module: pathlib</router-link>
+- [Cheat Sheet: Reading and Writing Files](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: File & Directory Path](/cheatsheet/file-directory-path)
+- [Cheat Sheet: Context Managers (with statement)](/cheatsheet/context-manager)
+- [Blog: Pathlib Essentials](/blog/python-pathlib-essentials)
+- [Module: os](/modules/os-module)
+- [Module: pathlib](/modules/pathlib-module)

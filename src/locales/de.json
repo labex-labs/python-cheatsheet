@@ -1,19 +1,16 @@
 {
   "sidebar": {
-    "introduction": "Einführung",
-    "cheatsheet": "Spickzettel",
-    "standardLibrary": "Standardbibliothek",
-    "builtinFunctions": "Integrierte Funktionen",
-    "gettingStarted": "Erste Schritte"
+    "all": "Python Spickzettel",
+    "categories": {
+      "cheatsheet": "Spickzettel",
+      "modules": "Standardbibliothek",
+      "builtin": "Integrierte Funktionen",
+      "blog": "Blog"
+    }
   },
   "navbar": {
-    "blog": "Blog",
-    "pythonCheatsheetPdf": "Python Spickzettel PDF",
-    "repositoryLink": "Python Spickzettel Repository",
+    "cheatsheets": "Python Spickzettel",
     "login": "Anmelden"
-  },
-  "footer": {
-    "moreCheatsheets": "Weitere Spickzettel"
   },
   "mobile": {
     "openNavigation": "Navigation öffnen",
@@ -22,7 +19,7 @@
   },
   "common": {
     "language": "Sprache",
-    "practiceInLabexVm": "In LabEx VM üben",
+    "downloadPdf": "PDF herunterladen",
     "previousPage": "Vorherige Seite",
     "nextPage": "Nächste Seite",
     "localeNames": {
@@ -35,7 +32,14 @@
       "ru": "Русский",
       "ko": "한국어",
       "pt": "Português"
-    }
+    },
+    "contents": "Auf dieser Seite",
+    "practice": "In LabEx VM üben",
+    "share": "Teilen",
+    "breadcrumb": "Brotkrumennavigation",
+    "edit": "Auf GitHub bearbeiten",
+    "onePage": "1 Seite",
+    "ninePages": "9 Seiten"
   },
   "error404": {
     "title": "404 Nicht gefunden",
@@ -46,88 +50,31 @@
   },
   "home": {
     "title": "Python Spickzettel",
-    "anyoneCanForget": "Jeder kann vergessen, wie man",
-    "makeCharacterClasses": "Zeichenklassen erstellt",
-    "forRegex": "für einen regulären Ausdruck,",
-    "sliceAList": "eine Liste schneidet",
-    "orDoA": "oder eine",
-    "forLoop": "for-Schleife macht",
-    "description": "Dieser Python-Spickzettel versucht, eine grundlegende Referenz für Anfänger und fortgeschrittene Entwickler bereitzustellen, die Einstiegshürde für Neuankömmlinge zu senken und Veteranen zu helfen, alte Tricks aufzufrischen. Alle",
-    "contributors": "Mitwirkenden",
-    "onGithub": "auf GitHub anzeigen.",
-    "cardLinks": {
-      "viewOnGithub": "Auf GitHub anzeigen",
-      "viewOnGithubDesc": "Hinterlassen Sie einen Stern auf GitHub, wenn Sie dieses Projekt nützlich finden.",
-      "pythonPlayground": "Python Playground",
-      "pythonPlaygroundDesc": "Probieren Sie Python-Code in einer interaktiven Online-Umgebung aus.",
-      "pythonCourse": "Python-Kurs",
-      "pythonCourseDesc": "Lernen Sie Python mit interaktiven praktischen Laboren und meistern Sie die Python-Programmierung.",
-      "contribute": "Mitwirken",
-      "contributeDesc": "Erfahren Sie, wie einfach es ist, zum Python-Spickzettel beizutragen.",
-      "blog": "Blog",
-      "blogDesc": "Lesen Sie detaillierte Artikel über Python und sein Ökosystem.",
-      "changelog": "Änderungsprotokoll",
-      "changelogDesc": "Sehen Sie, was neu ist, was behoben wurde und was kommt."
-    },
-    "disclaimer": {
-      "title": "Python Cheat Sheet ist jetzt Teil von LabEx!",
-      "content": "Jetzt mit interaktiven Laboren, PDF-Downloads, Modul für eingebaute Funktionen, Quiz-Fragen und mehrsprachiger Unterstützung (🇨🇳 🇯🇵 🇪🇸 🇩🇪 🇫🇷 🇵🇹 🇰🇷 🇷🇺), während es weiterhin Open Source und kostenlos bleibt wie immer."
-    }
-  },
-  "blog": {
-    "previous": "Vorherige",
-    "newerPosts": "Neuere Beiträge",
-    "next": "Nächste",
-    "olderPosts": "Ältere Beiträge",
-    "readArticle": "Artikel lesen",
-    "title": "Blog - Python Spickzettel",
-    "description": "Diese Artikel bieten einen tieferen Einblick in die Inhalte des Python-Spickzettels."
-  },
-  "navigation": {
-    "cheatsheet": {
-      "basics": "Grundlagen",
-      "built-in-functions": "Integrierte Funktionen",
-      "control-flow": "Kontrollfluss",
-      "functions": "Funktionen",
-      "lists-and-tuples": "Listen und Tupel",
-      "dictionaries": "Wörterbücher",
-      "sets": "Mengen",
-      "comprehensions": "List-Comprehensions",
-      "manipulating-strings": "Zeichenketten-Manipulation",
-      "string-formatting": "Zeichenketten-Formatierung",
-      "regular-expressions": "Reguläre Ausdrücke",
-      "file-directory-path": "Dateien und Verzeichnispfade",
-      "reading-and-writing-files": "Lesen und Schreiben von Dateien",
-      "json-yaml": "JSON und YAML",
-      "exception-handling": "Ausnahmebehandlung",
-      "debugging": "Debugging",
-      "args-and-kwargs": "Args und kwargs",
-      "decorators": "Dekoratoren",
-      "context-manager": "Kontext-Manager",
-      "oop-basics": "OOP",
-      "dataclasses": "Datenklassen",
-      "setup-py": "setup.py",
-      "main": "Hauptprogramm: Top-Level-Skript",
-      "virtual-environments": "Virtuelle Umgebungen"
-    },
-    "modules": {
-      "copy-module": "Copy",
-      "csv-module": "CSV",
-      "datetime-module": "Datetime",
-      "itertools-module": "Itertools",
-      "json-module": "JSON",
-      "os-module": "OS",
-      "pathlib-module": "Pathlib",
-      "random-module": "Random",
-      "shelve-module": "Shelve",
-      "zipfile-module": "Zipfile"
-    }
+    "metaTitle": "Python Spickzettel – Python 3 – Syntax, Beispiele und PDF | LabEx",
+    "description": "Python-Syntax nachschlagen, ausführbare Beispiele kopieren oder das einseitige PDF herunterladen.",
+    "viewOnGithub": "Auf GitHub anzeigen",
+    "directory": "Python-Referenz",
+    "cards": [
+      "Zahlen",
+      "Strings",
+      "Listen",
+      "Dictionaries",
+      "Mengen",
+      "Kontrollfluss",
+      "Funktionen",
+      "Comprehensions",
+      "Dateien und Pfade"
+    ],
+    "playground": "Python Playground",
+    "course": "Python-Kurs",
+    "contribute": "Mitwirken",
+    "changelog": "Änderungsprotokoll",
+    "more": "Weitere Spickzettel",
+    "contributors": "Mitwirkende"
   },
   "codeBlock": {
     "copy": "Kopieren",
-    "copied": "Kopiert",
-    "expand": "Erweitern",
-    "collapse": "Einklappen"
+    "copied": "Kopiert"
   },
   "quiz": {
     "label": "Quiz",
@@ -143,9 +90,88 @@
     "loginRefreshDesc": "Bitte aktualisieren Sie diese Seite nach der Anmeldung, um fortzufahren",
     "refresh": "Aktualisieren"
   },
-  "meta": {
-    "title": "Python Spickzettel – Python-Grundlagen für Anfänger",
-    "description": "Der vollständigste Python-Spickzettel online. Lernen Sie Schritt für Schritt mit interaktiven Labs, laden Sie kostenlose PDF-Spickzettel herunter und erkunden Sie anfängerfreundliche Python-Anleitungen.",
-    "keywords": "python spickzettel, python cheat sheet, python grundlagen, python syntax leitfaden, python referenz, python lernen, python pdf spickzettel"
+  "footer": {
+    "learn": "Lernen",
+    "playgrounds": "Online-Umgebungen",
+    "paths": "Lernpfade",
+    "resources": "Ressourcen",
+    "challenges": "Challenges",
+    "pythonLab": "Python online",
+    "gitLab": "Git online",
+    "blog": "Blog",
+    "teams": "Teams",
+    "pricing": "Preise",
+    "terminal": "Online-Linux-Terminal",
+    "kali": "Kali Linux online",
+    "dockerLab": "Docker online",
+    "kubernetesLab": "Kubernetes online",
+    "security": "Cybersicherheit",
+    "allPaths": "Alle Lernpfade",
+    "labs": "Kostenlose Labs",
+    "tutorials": "Tutorials",
+    "exercises": "Übungen",
+    "flashcards": "Lernkarten",
+    "forum": "Forum",
+    "support": "Hilfezentrum",
+    "slogan": "Lernen Sie Linux, DevOps & Cybersecurity mit Praktischen Laboren",
+    "explore": "LabEx entdecken"
+  },
+  "tools": {
+    "quick": "Schnellreferenz",
+    "search": "Suche",
+    "find": "Python-Themen und Funktionen suchen",
+    "nothing": "Keine Treffer. Anderen Suchbegriff versuchen.",
+    "error": "Suche konnte nicht geladen werden. Bitte erneut öffnen.",
+    "close": "Schließen",
+    "theme": "Dunkler Modus",
+    "reader": "Lesemodus",
+    "exit": "Lesemodus beenden",
+    "smaller": "Kleinere Schrift",
+    "larger": "Größere Schrift",
+    "top": "Nach oben",
+    "link": "Link kopiert",
+    "failed": "Kopieren fehlgeschlagen",
+    "section": "Zum Abschnitt",
+    "skip": "Zum Inhalt",
+    "task": "Aufgabe",
+    "example": "Beispiel",
+    "copyLink": "Link kopieren",
+    "print": "Drucken",
+    "output": "Ausgabe"
+  },
+  "blog": {
+    "previous": "Vorherige",
+    "newerPosts": "Neuere Beiträge",
+    "next": "Nächste",
+    "olderPosts": "Ältere Beiträge",
+    "readArticle": "Artikel lesen",
+    "title": "Blog - Python Spickzettel",
+    "description": "Diese Artikel bieten einen tieferen Einblick in die Inhalte des Python-Spickzettels."
+  },
+  "navigation": {
+    "basics": "Grundlagen",
+    "built-in-functions": "Integrierte Funktionen",
+    "control-flow": "Kontrollfluss",
+    "functions": "Funktionen",
+    "lists-and-tuples": "Listen und Tupel",
+    "dictionaries": "Wörterbücher",
+    "sets": "Mengen",
+    "comprehensions": "List-Comprehensions",
+    "manipulating-strings": "Zeichenketten-Manipulation",
+    "string-formatting": "Zeichenketten-Formatierung",
+    "regular-expressions": "Reguläre Ausdrücke",
+    "file-directory-path": "Dateien und Verzeichnispfade",
+    "reading-and-writing-files": "Lesen und Schreiben von Dateien",
+    "json-yaml": "JSON und YAML",
+    "exception-handling": "Ausnahmebehandlung",
+    "debugging": "Debugging",
+    "args-and-kwargs": "Args und kwargs",
+    "decorators": "Dekoratoren",
+    "context-manager": "Kontext-Manager",
+    "oop-basics": "OOP",
+    "dataclasses": "Datenklassen",
+    "packaging": "Paketierung",
+    "main": "Hauptprogramm: Top-Level-Skript",
+    "virtual-environments": "Virtuelle Umgebungen"
   }
 }

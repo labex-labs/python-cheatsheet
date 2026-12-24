@@ -3,18 +3,11 @@ title: 'Fonction intégrée hex() de Python - Aide-mémoire Python'
 description: "Convertit un nombre entier en une chaîne hexadécimale en minuscules préfixée par « 0x ». Si x n'est pas un objet int Python, il doit définir une méthode __index__() qui retourne un entier."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée hex() de Python
-</base-title>
+# Fonction intégrée hex() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#hex">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Convertit un nombre entier en une chaîne hexadécimale en minuscules préfixée par « 0x ». Si x n'est pas un objet Python int, il doit définir une méthode __index__() qui retourne un entier.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#hex)**
+>
+> Convertit un nombre entier en une chaîne hexadécimale en minuscules préfixée par « 0x ». Si x n'est pas un objet Python int, il doit définir une méthode __index__() qui retourne un entier.
 
 ## Introduction
 
@@ -38,9 +31,9 @@ hex(1000)
 
 ## Liens pertinents
 
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">Formatage de chaînes</router-link>
-- <router-link :to="'/blog/python-data-types'">Types de données Python</router-link>
-- <router-link :to="'/builtin/format'">format()</router-link>
+- [bin()](/builtin/bin)
+- [int()](/builtin/int)
+- [oct()](/builtin/oct)
+- [Formatage de chaînes](/cheatsheet/string-formatting)
+- [Types de données Python](/blog/python-data-types)
+- [format()](/builtin/format)

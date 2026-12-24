@@ -4,20 +4,11 @@ description: '制御フローとは、個々の文、命令、または関数呼
 labUrl: 'https://labex.io/ja/labs/python-python-control-flow-633651?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 制御フロー
-</base-title>
+# Python 制御フロー
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python 制御フロー
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  制御フローとは、個々のステートメント、命令、または関数呼び出しが実行または評価される順序のことです。Python プログラムの制御フローは、条件文、ループ、および関数呼び出しによって制御されます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python 制御フロー**
+>
+> 制御フローとは、個々のステートメント、命令、または関数呼び出しが実行または評価される順序のことです。Python プログラムの制御フローは、条件文、ループ、および関数呼び出しによって制御されます。
 
 ## 比較演算子
 
@@ -90,17 +81,16 @@ True
 False
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-1" correct="B">
-<template #question>
-<code>'hello' == 'Hello'</code> は何と評価されますか？
-</template>
+:::quiz cheatsheet-control-flow-1
+`'hello' == 'Hello'` は何と評価されますか？
 
-<BaseQuizOption value="A">A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. エラーを発生させる</BaseQuizOption>
-<BaseQuizAnswer>Python での文字列比較は大文字と小文字を区別します。<code>'hello'</code> と <code>'Hello'</code> は異なる文字列であるため、比較結果は <code>False</code> になります。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `True`
+- [x] `False`
+- [ ] `None`
+- [ ] エラーを発生させる
+
+Python での文字列比較は大文字と小文字を区別します。`'hello'` と `'Hello'` は異なる文字列であるため、比較結果は `False` になります。
+:::
 
 ## ブール演算子
 
@@ -230,17 +220,16 @@ else:  # if 条件が False の場合に実行
 You are not George
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-2" correct="B">
-<template #question>
-if-else ステートメントで <code>else</code> ブロックはいつ実行されますか？
-</template>
+:::quiz cheatsheet-control-flow-2
+if-else ステートメントで `else` ブロックはいつ実行されますか？
 
-<BaseQuizOption value="A">A. 常に</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>if</code> 条件（および存在するすべての <code>elif</code> 条件）が <code>False</code> の場合のみ</BaseQuizOption>
-<BaseQuizOption value="C">C. <code>if</code> 条件が <code>True</code> の場合のみ</BaseQuizOption>
-<BaseQuizOption value="D">D. 実行されない</BaseQuizOption>
-<BaseQuizAnswer><code>else</code> ブロックは、<code>if</code> 条件および（存在するならば）すべての <code>elif</code> 条件が <code>False</code> と評価された場合にのみ実行されます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 常に
+- [x] `if` 条件（および存在するすべての `elif` 条件）が `False` の場合のみ
+- [ ] `if` 条件が `True` の場合のみ
+- [ ] 実行されない
+
+`else` ブロックは、`if` 条件および（存在するならば）すべての `elif` 条件が `False` と評価された場合にのみ実行されます。
+:::
 
 `if` 文の式が `False` になった後にのみ、`elif` 文が評価され実行されます：
 
@@ -339,25 +328,15 @@ teen
 
 ## Switch-Case ステートメント
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Switch-Case ステートメント
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  コンピュータプログラミング言語において、switch ステートメントは、検索とマッピングを通じてプログラム実行の制御フローを変更できるようにするために使用される、選択制御メカニズムの一種です。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Switch-Case ステートメント**
+>
+> コンピュータプログラミング言語において、switch ステートメントは、検索とマッピングを通じてプログラム実行の制御フローを変更できるようにするために使用される、選択制御メカニズムの一種です。
 
 **構造的パターンマッチング**としての*Switch-Case ステートメント*は、2020 年に[PEP 622](https://peps.python.org/pep-0622/)を通じて初めて導入され、2022 年 9 月に**Python 3.10**で正式にリリースされました。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    公式チュートリアル
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  <a href="https://peps.python.org/pep-0636/" target="_blank">PEP 636</a>は、Python のパターンマッチングまたは Switch-Case ステートメントの公式チュートリアルを提供します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **公式チュートリアル**
+>
+> [PEP 636](https://peps.python.org/pep-0636/)は、Python のパターンマッチングまたは Switch-Case ステートメントの公式チュートリアルを提供します。
 
 ### 単一値のマッチング
 
@@ -497,17 +476,16 @@ Hello, world.
 Hello, world.
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-3" correct="A">
-<template #question>
-<code>while</code> ループは何をしますか？
-</template>
+:::quiz cheatsheet-control-flow-3
+`while` ループは何をしますか？
 
-<BaseQuizOption value="A" correct>A. 条件が <code>True</code> である限りコードを繰り返す</BaseQuizOption>
-<BaseQuizOption value="B">B. コードを正確に 1 回実行する</BaseQuizOption>
-<BaseQuizOption value="C">C. コードを固定回数実行する</BaseQuizOption>
-<BaseQuizOption value="D">D. コードの実行をスキップする</BaseQuizOption>
-<BaseQuizAnswer><code>while</code> ループは、条件が <code>True</code> と評価されている限り、コードブロックを繰り返し実行します。条件が <code>False</code> になると、ループは停止します。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 条件が `True` である限りコードを繰り返す
+- [ ] コードを正確に 1 回実行する
+- [ ] コードを固定回数実行する
+- [ ] コードの実行をスキップする
+
+`while` ループは、条件が `True` と評価されている限り、コードブロックを繰り返し実行します。条件が `False` になると、ループは停止します。
+:::
 
 ## break ステートメント
 
@@ -570,17 +548,16 @@ Milo
 Loki
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-4" correct="C">
-<template #question>
-<code>for</code> ループは何を反復処理しますか？
-</template>
+:::quiz cheatsheet-control-flow-4
+`for` ループは何を反復処理しますか？
 
-<BaseQuizOption value="A">A. 数値のみ</BaseQuizOption>
-<BaseQuizOption value="B">B. 文字列のみ</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. すべての反復可能なシーケンス（リスト、タプル、辞書、セット、文字列など）</BaseQuizOption>
-<BaseQuizOption value="D">D. リストのみ</BaseQuizOption>
-<BaseQuizAnswer><code>for</code> ループは、リスト、タプル、辞書、セット、文字列、その他の反復可能なオブジェクトを含む、あらゆる反復可能なシーケンスを反復処理できます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 数値のみ
+- [ ] 文字列のみ
+- [x] すべての反復可能なシーケンス（リスト、タプル、辞書、セット、文字列など）
+- [ ] リストのみ
+
+`for` ループは、リスト、タプル、辞書、セット、文字列、その他の反復可能なオブジェクトを含む、あらゆる反復可能なシーケンスを反復処理できます。
+:::
 
 ## range() 関数
 
@@ -599,17 +576,16 @@ Will stop at 5! or 4? (3)
 Will stop at 5! or 4? (4)
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-5" correct="B">
-<template #question>
-<code>range(5)</code> は何を生成しますか？
-</template>
+:::quiz cheatsheet-control-flow-5
+`range(5)` は何を生成しますか？
 
-<BaseQuizOption value="A">A. 1 から 5 までの数値</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 0 から 4 までの数値</BaseQuizOption>
-<BaseQuizOption value="C">C. 0 から 5 までの数値</BaseQuizOption>
-<BaseQuizOption value="D">D. 5 つのランダムな数値</BaseQuizOption>
-<BaseQuizAnswer><code>range(5)</code> 関数は、0 から 4 までの数値を生成します（合計 5 個の数値）。停止値は排他的であるため、5 に達する前に停止します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 1 から 5 までの数値
+- [x] 0 から 4 までの数値
+- [ ] 0 から 5 までの数値
+- [ ] 5 つのランダムな数値
+
+`range(5)` 関数は、0 から 4 までの数値を生成します（合計 5 個の数値）。停止値は排他的であるため、5 に達する前に停止します。
+:::
 
 `range()` 関数は、3 つのデフォルト引数（`start`、`stop`、`step`）を変更することもできます。最初の 2 つが `start` と `stop` 値になり、3 番目が `step` 引数になります。ステップは、各イテレーション後に変数がどれだけ増加するかを示す量です。
 
@@ -678,10 +654,10 @@ You typed exit.
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/basics">基本</router-link>
-- <router-link to="/cheatsheet/functions">関数</router-link>
-- <router-link to="/cheatsheet/exception-handling">例外処理</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">リストとタプル</router-link>
-- <router-link to="/cheatsheet/sets">セット</router-link>
-- <router-link to="/cheatsheet/dictionaries">辞書</router-link>
-- <router-link to="/cheatsheet/comprehensions">内包表記</router-link>
+- [基本](/cheatsheet/basics)
+- [関数](/cheatsheet/functions)
+- [例外処理](/cheatsheet/exception-handling)
+- [リストとタプル](/cheatsheet/lists-and-tuples)
+- [セット](/cheatsheet/sets)
+- [辞書](/cheatsheet/dictionaries)
+- [内包表記](/cheatsheet/comprehensions)

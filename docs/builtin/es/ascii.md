@@ -3,18 +3,11 @@ title: 'Función incorporada ascii() de Python - Hoja de trucos de Python'
 description: "Al igual que repr(), devuelve una cadena que contiene una representación imprimible de un objeto, pero escapa los caracteres no ASCII en la cadena devuelta por repr() usando escapes \\x, \\u o \\U."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada ascii() de Python
-</base-title>
+# Función incorporada ascii() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#ascii">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Al igual que <code>repr()</code>, devuelve una cadena que contiene una representación imprimible de un objeto, pero escapa los caracteres que no son ASCII en la cadena devuelta por <code>repr()</code> usando secuencias de escape <code>\x</code>, <code>\u</code> o <code>\U</code>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#ascii)**
+>
+> Al igual que `repr()`, devuelve una cadena que contiene una representación imprimible de un objeto, pero escapa los caracteres que no son ASCII en la cadena devuelta por `repr()` usando secuencias de escape `\x`, `\u` o `\U`.
 
 ## Introducción
 
@@ -45,10 +38,10 @@ ascii(['A', 'ë'])
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: Manipulación de Cadenas</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Datos de Python</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/chr">chr()</router-link>
-- <router-link to="/builtin/ord">ord()</router-link>
+- [Cheat Sheet: Manipulación de Cadenas](/cheatsheet/manipulating-strings)
+- [Blog: Tipos de Datos de Python](/blog/python-data-types)
+- [repr()](/builtin/repr)
+- [str()](/builtin/str)
+- [bytes()](/builtin/bytes)
+- [chr()](/builtin/chr)
+- [ord()](/builtin/ord)

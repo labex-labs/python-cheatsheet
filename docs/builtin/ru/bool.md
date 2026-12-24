@@ -3,18 +3,11 @@ title: 'Встроенная функция Python bool() - Шпаргалка �
 description: 'Возвращает логическое значение (True или False). x преобразуется с использованием стандартной процедуры проверки истинности. Если x ложно или опущено, возвращается False; в противном случае возвращается True. Класс bool является подклассом int. Его нельзя наследовать далее. Его единственные экземпляры — False и True.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python bool()
-</base-title>
+# Встроенная функция Python bool()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#bool">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Возвращает логическое значение True или False. x преобразуется с использованием стандартной процедуры проверки истинности. Если x ложно или опущено, возвращается False; в противном случае возвращается True. Класс bool является подклассом int. Он не может быть далее подклассифицирован. Его единственными экземплярами являются False и True.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#bool)**
+>
+> Возвращает логическое значение True или False. x преобразуется с использованием стандартной процедуры проверки истинности. Если x ложно или опущено, возвращается False; в противном случае возвращается True. Класс bool является подклассом int. Он не может быть далее подклассифицирован. Его единственными экземплярами являются False и True.
 
 ## Introduction
 
@@ -72,13 +65,13 @@ True
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/control-flow">Шпаргалка: Управление потоком</router-link>
-- <router-link to="/blog/python-data-types">Блог: Типы данных Python</router-link>
-- <router-link to="/builtin/all">all()</router-link>
-- <router-link to="/builtin/any">any()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Шпаргалка: Управление потоком](/cheatsheet/control-flow)
+- [Блог: Типы данных Python](/blog/python-data-types)
+- [all()](/builtin/all)
+- [any()](/builtin/any)
+- [int()](/builtin/int)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)
+- [str()](/builtin/str)

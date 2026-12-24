@@ -3,9 +3,7 @@ title: "Module Zoneinfo Python - Aide-mémoire Python"
 description: "Le module `zoneinfo` fournit la prise en charge des fuseaux horaires IANA pour les objets `datetime`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Zoneinfo Python
-</base-title>
+# Module Zoneinfo Python
 
 Le module `zoneinfo` fournit la prise en charge des fuseaux horaires IANA pour les objets `datetime`.
 
@@ -72,5 +70,5 @@ Asia/Shanghai
 
 ## Liens pertinents
 
-- <router-link to="/modules/datetime-module">Module : datetime</router-link>
-- <router-link to="/cheatsheet/basics">Aide-mémoire : Bases</router-link>
+- [Module : datetime](/modules/datetime-module)
+- [Aide-mémoire : Bases](/cheatsheet/basics)

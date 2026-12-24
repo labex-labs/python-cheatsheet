@@ -3,21 +3,14 @@ title: 'Python Itertools Modul - Python Spickzettel'
 description: 'Das Itertools-Modul bietet schnelle und speichereffiziente Werkzeuge für die Arbeit mit Iteratoren (wie Listen oder Dictionaries).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Itertools-Modul
-</base-title>
+# Python Itertools-Modul
 
-Das Modul _itertools_ ist eine Sammlung von Werkzeugen, die darauf abzielen, schnell und speichereffizient zu sein, wenn mit Iteratoren (wie <router-link to="/cheatsheet/lists-and-tuples">Listen</router-link> oder <router-link to="/cheatsheet/dictionaries">Dictionaries</router-link>) gearbeitet wird.
+Das Modul _itertools_ ist eine Sammlung von Werkzeugen, die darauf abzielen, schnell und speichereffizient zu sein, wenn mit Iteratoren (wie [Listen](/cheatsheet/lists-and-tuples) oder [Dictionaries](/cheatsheet/dictionaries)) gearbeitet wird.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a href="https://docs.python.org/3/library/itertools.html">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Das Modul standardisiert einen Kernsatz schneller, speichereffizienter Werkzeuge, die für sich allein oder in Kombination nützlich sind.
-    Zusammen bilden sie eine „Iterator-Algebra“, die es ermöglicht, spezialisierte Werkzeuge prägnant und effizient in reinem Python zu konstruieren.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/itertools.html)**
+>
+> Das Modul standardisiert einen Kernsatz schneller, speichereffizienter Werkzeuge, die für sich allein oder in Kombination nützlich sind.
+> Zusammen bilden sie eine „Iterator-Algebra“, die es ermöglicht, spezialisierte Werkzeuge prägnant und effizient in reinem Python zu konstruieren.
 
 Das Modul _itertools_ ist Teil der Standardbibliothek und muss importiert werden. Einige Beispiele verwenden auch das `operator`-Modul.
 
@@ -571,15 +564,15 @@ for each in itertools.zip_longest(colors, data, fillvalue=None):
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/control-flow">Spickzettel: Kontrollfluss (for-Schleifen)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Spickzettel: Listen und Tupel</router-link>
-- <router-link to="/cheatsheet/comprehensions">Spickzettel: Comprehensions</router-link>
-- <router-link to="/cheatsheet/functions">Spickzettel: Funktionen (Generatoren)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Blog: Python Comprehensions Schritt für Schritt</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/range">range()</router-link>
+- [Spickzettel: Kontrollfluss (for-Schleifen)](/cheatsheet/control-flow)
+- [Spickzettel: Listen und Tupel](/cheatsheet/lists-and-tuples)
+- [Spickzettel: Comprehensions](/cheatsheet/comprehensions)
+- [Spickzettel: Funktionen (Generatoren)](/cheatsheet/functions)
+- [Blog: Python Comprehensions Schritt für Schritt](/blog/python-comprehensions-step-by-step)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)
+- [enumerate()](/builtin/enumerate)
+- [range()](/builtin/range)

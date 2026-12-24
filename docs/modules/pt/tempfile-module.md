@@ -3,9 +3,7 @@ title: "Módulo Tempfile do Python - Folha de Referência Python"
 description: "O módulo `tempfile` cria arquivos e diretórios temporários com segurança."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Tempfile do Python
-</base-title>
+# Módulo Tempfile do Python
 
 O módulo `tempfile` cria arquivos e diretórios temporários com segurança.
 
@@ -87,6 +85,6 @@ True
 
 ## Links relacionados
 
-- <router-link to="/modules/pathlib-module">Módulo: pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Folha de Referência: Leitura e escrita de arquivos</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Módulo: pathlib](/modules/pathlib-module)
+- [Folha de Referência: Leitura e escrita de arquivos](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

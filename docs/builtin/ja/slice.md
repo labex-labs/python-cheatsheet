@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 slice() - Python チートシート'
 description: 'range(start, stop, step) で指定されたインデックスのセットを表すスライスオブジェクトを返します。start と step 引数はデフォルトで None になります。スライスオブジェクトは、引数の値（またはそのデフォルト値）を返す読み取り専用のデータ属性 start、stop、step を持ちます。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python slice() 組み込み関数
-</base-title>
+# Python slice() 組み込み関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#slice">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   range(start, stop, step) によって指定されたインデックスのセットを表す slice オブジェクトを返します。start および step 引数は None でデフォルトされます。Slice オブジェクトは、引数の値（またはそのデフォルト値）を単に返す、読み取り専用のデータ属性 start、stop、および step を持ちます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#slice)より**
+>
+> range(start, stop, step) によって指定されたインデックスのセットを表す slice オブジェクトを返します。start および step 引数は None でデフォルトされます。Slice オブジェクトは、引数の値（またはそのデフォルト値）を単に返す、読み取り専用のデータ属性 start、stop、および step を持ちます。
 
 ## Introduction
 
@@ -62,15 +55,15 @@ print(spam2)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: リストとタプル</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: 文字列の操作</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: 内包表記</router-link>
-- <router-link to="/modules/itertools-module">Module: itertools (islice)</router-link>
-- <router-link to="/builtin/range">range()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
+- [Cheat Sheet: リストとタプル](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: 文字列の操作](/cheatsheet/manipulating-strings)
+- [Cheat Sheet: 内包表記](/cheatsheet/comprehensions)
+- [Module: itertools (islice)](/modules/itertools-module)
+- [range()](/builtin/range)
+- [len()](/builtin/len)
+- [reversed()](/builtin/reversed)
+- [sorted()](/builtin/sorted)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)

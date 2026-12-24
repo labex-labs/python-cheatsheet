@@ -3,9 +3,7 @@ title: "Python Typing 모듈 - Python 치트시트"
 description: "`typing` 모듈은 함수 인자, 반환값, 데이터 구조에 대한 타입 힌트를 제공합니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Typing 모듈
-</base-title>
+# Python Typing 모듈
 
 `typing` 모듈은 함수 인자, 반환값, 데이터 구조에 대한 타입 힌트를 제공합니다.
 
@@ -106,6 +104,6 @@ print(show_location((12.5, 35.8)))
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/functions">치트시트: 함수</router-link>
-- <router-link to="/cheatsheet/dictionaries">치트시트: 딕셔너리</router-link>
-- <router-link to="/cheatsheet/dataclasses">치트시트: 데이터 클래스</router-link>
+- [치트시트: 함수](/cheatsheet/functions)
+- [치트시트: 딕셔너리](/cheatsheet/dictionaries)
+- [치트시트: 데이터 클래스](/cheatsheet/dataclasses)

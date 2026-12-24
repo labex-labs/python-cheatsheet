@@ -3,9 +3,7 @@ title: "Модуль Typing Python - Шпаргалка Python"
 description: "Модуль `typing` предоставляет подсказки типов для аргументов функций, значений возврата и структур данных."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Typing Python
-</base-title>
+# Модуль Typing Python
 
 Модуль `typing` предоставляет подсказки типов для аргументов функций, значений возврата и структур данных.
 
@@ -106,6 +104,6 @@ print(show_location((12.5, 35.8)))
 
 ## Ссылки по теме
 
-- <router-link to="/cheatsheet/functions">Шпаргалка: функции</router-link>
-- <router-link to="/cheatsheet/dictionaries">Шпаргалка: словари</router-link>
-- <router-link to="/cheatsheet/dataclasses">Шпаргалка: dataclasses</router-link>
+- [Шпаргалка: функции](/cheatsheet/functions)
+- [Шпаргалка: словари](/cheatsheet/dictionaries)
+- [Шпаргалка: dataclasses](/cheatsheet/dataclasses)

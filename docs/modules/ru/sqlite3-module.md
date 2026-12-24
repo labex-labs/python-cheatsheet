@@ -3,9 +3,7 @@ title: "Модуль SQLite3 Python - Шпаргалка Python"
 description: "Модуль `sqlite3` позволяет использовать базы данных SQLite прямо из Python без отдельного сервера баз данных."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль SQLite3 Python
-</base-title>
+# Модуль SQLite3 Python
 
 Модуль `sqlite3` позволяет использовать базы данных SQLite прямо из Python без отдельного сервера баз данных.
 
@@ -46,14 +44,9 @@ connection.commit()
 
 Используйте placeholders вместо ручного форматирования SQL-строк.
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Не собирайте SQL-запросы, склеивая ввод пользователя. Используйте placeholders вроде <code>?</code>, чтобы избежать SQL injection.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Не собирайте SQL-запросы, склеивая ввод пользователя. Используйте placeholders вроде `?`, чтобы избежать SQL injection.
 
 ## Запрос строк
 
@@ -105,6 +98,6 @@ print(rows)
 
 ## Ссылки по теме
 
-- <router-link to="/modules/json-module">Модуль: json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Шпаргалка: чтение и запись файлов</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Модуль: json](/modules/json-module)
+- [Шпаргалка: чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

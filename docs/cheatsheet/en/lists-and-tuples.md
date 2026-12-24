@@ -1,16 +1,19 @@
 ---
 title: Python Lists and Tuples - Python Cheat Sheet
-description: In python, Lists are are one of the 4 data types in Python used to store collections of data.
+description: "Index, slice, sort and update Python lists. Use enumerate() and zip() in loops, unpack values and convert between lists and tuples."
 labUrl: https://labex.io/labs/python-python-lists-and-tuples-633660?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Lists
-</base-title>
+# Python Lists and Tuples
 
-<base-lab-url :url="frontmatter.labUrl" />
+Use a list when you need to add, remove or replace items. Use a tuple for a fixed sequence. Both support indexing, slicing and unpacking.
 
-Lists are one of the 4 data types in Python used to store collections of data.
+| Task | Expression | Result |
+| --- | --- | --- |
+| Last item | `[1, 2, 3][-1]` | `3` |
+| First two | `[1, 2, 3][:2]` | `[1, 2]` |
+| Reverse a tuple | `(1, 2)[::-1]` | `(2, 1)` |
+| One-item tuple | `(1,)` | `(1,)` |
 
 ```python
 # List: ordered collection of items enclosed in square brackets
@@ -83,17 +86,16 @@ f'The {furniture[-1]} is bigger than the {furniture[-3]}'
 'The shelf is bigger than the chair'
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-1" correct="B">
-<template #question>
-What does <code>furniture[-1]</code> return if <code>furniture = ['table', 'chair', 'rack', 'shelf']</code>?
-</template>
+:::quiz cheatsheet-lists-and-tuples-1
+What does `furniture[-1]` return if `furniture = ['table', 'chair', 'rack', 'shelf']`?
 
-<BaseQuizOption value="A">A. <code>'table'</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>'shelf'</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>['shelf']</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>IndexError</code></BaseQuizOption>
-<BaseQuizAnswer>Negative indices access elements from the end of the list. <code>-1</code> refers to the last element, <code>-2</code> to the second-to-last, and so on.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'table'`
+- [x] `'shelf'`
+- [ ] `['shelf']`
+- [ ] `IndexError`
+
+Negative indices access elements from the end of the list. `-1` refers to the last element, `-2` to the second-to-last, and so on.
+:::
 
 ## Getting sublists with Slices
 
@@ -180,17 +182,16 @@ spam2
 ['cat', 'bat', 'rat', 'elephant']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-2" correct="C">
-<template #question>
-What does <code>spam[:]</code> create when <code>spam</code> is a list?
-</template>
+:::quiz cheatsheet-lists-and-tuples-2
+What does `spam[:]` create when `spam` is a list?
 
-<BaseQuizOption value="A">A. A reference to the same list</BaseQuizOption>
-<BaseQuizOption value="B">B. An empty list</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. A shallow copy of the list</BaseQuizOption>
-<BaseQuizOption value="D">D. A reversed list</BaseQuizOption>
-<BaseQuizAnswer>Slicing the complete list with <code>[:]</code> creates a shallow copy. Modifying the copy won't affect the original list.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] A reference to the same list
+- [ ] An empty list
+- [x] A shallow copy of the list
+- [ ] A reversed list
+
+Slicing the complete list with `[:]` creates a shallow copy. Modifying the copy won't affect the original list.
+:::
 
 ## Getting a list length with len()
 
@@ -452,17 +453,16 @@ furniture
 ['table', 'chair', 'rack', 'shelf', 'bed']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-3" correct="A">
-<template #question>
-What does the <code>append()</code> method do to a list?
-</template>
+:::quiz cheatsheet-lists-and-tuples-3
+What does the `append()` method do to a list?
 
-<BaseQuizOption value="A" correct>A. Adds an element to the end of the list</BaseQuizOption>
-<BaseQuizOption value="B">B. Adds an element to the beginning of the list</BaseQuizOption>
-<BaseQuizOption value="C">C. Replaces the last element</BaseQuizOption>
-<BaseQuizOption value="D">D. Removes the last element</BaseQuizOption>
-<BaseQuizAnswer>The <code>append()</code> method adds a single element to the end of a list. To add an element at a specific position, use <code>insert()</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Adds an element to the end of the list
+- [ ] Adds an element to the beginning of the list
+- [ ] Replaces the last element
+- [ ] Removes the last element
+
+The `append()` method adds a single element to the end of a list. To add an element at a specific position, use `insert()`.
+:::
 
 ### insert()
 
@@ -517,14 +517,9 @@ furniture
 ['table', 'rack', 'shelf']
 ```
 
-<base-warning>
-  <base-warning-title>
-    Removing repeated items
-  </base-warning-title>
-  <base-warning-content>
-    If the value appears multiple times in the list, only the first instance of the value will be removed.
-  </base-warning-content>
-</base-warning>
+> **Removing repeated items**
+>
+> If the value appears multiple times in the list, only the first instance of the value will be removed.
 
 ### pop()
 
@@ -564,17 +559,16 @@ animals
 ['bat', 'rat']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-4" correct="B">
-<template #question>
-What does <code>pop()</code> do when called on a list?
-</template>
+:::quiz cheatsheet-lists-and-tuples-4
+What does `pop()` do when called on a list?
 
-<BaseQuizOption value="A">A. Only removes the last item</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Removes and returns an item (last item by default, or specified index)</BaseQuizOption>
-<BaseQuizOption value="C">C. Only returns the last item without removing it</BaseQuizOption>
-<BaseQuizOption value="D">D. Removes all items from the list</BaseQuizOption>
-<BaseQuizAnswer>The <code>pop()</code> method removes and returns an item. By default it removes the last item, but you can pass an index to remove a specific item.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Only removes the last item
+- [x] Removes and returns an item (last item by default, or specified index)
+- [ ] Only returns the last item without removing it
+- [ ] Removes all items from the list
+
+The `pop()` method removes and returns an item. By default it removes the last item, but you can pass an index to remove a specific item.
+:::
 
 ## Sorting values with sort()
 
@@ -634,14 +628,9 @@ sorted(furniture)
 
 ## The Tuple data type
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each">Tuples vs Lists</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    The key difference between tuples and lists is that, while <code>tuples</code> are <i>immutable</i> objects, <code>lists</code> are <i>mutable</i>. This means that tuples cannot be changed while the lists can be modified. Tuples are more memory efficient than the lists.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Tuples vs Lists](https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each)**
+>
+> The key difference between tuples and lists is that, while `tuples` are *immutable* objects, `lists` are *mutable*. This means that tuples cannot be changed while the lists can be modified. Tuples are more memory efficient than the lists.
 
 ```python
 furniture = ('table', 'chair', 'rack', 'shelf')
@@ -697,24 +686,23 @@ list('hello')
 ['h', 'e', 'l', 'l', 'o']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-5" correct="C">
-<template #question>
+:::quiz cheatsheet-lists-and-tuples-5
 What is the main difference between lists and tuples in Python?
-</template>
 
-<BaseQuizOption value="A">A. Lists can only contain numbers, tuples can contain anything</BaseQuizOption>
-<BaseQuizOption value="B">B. Tuples are faster to create</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Lists are mutable (can be changed), tuples are immutable (cannot be changed)</BaseQuizOption>
-<BaseQuizOption value="D">D. Lists use square brackets, tuples use curly braces</BaseQuizOption>
-<BaseQuizAnswer>Lists are mutable, meaning you can modify them after creation. Tuples are immutable, meaning once created, they cannot be changed. Both can contain any type of data.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Lists can only contain numbers, tuples can contain anything
+- [ ] Tuples are faster to create
+- [x] Lists are mutable (can be changed), tuples are immutable (cannot be changed)
+- [ ] Lists use square brackets, tuples use curly braces
+
+Lists are mutable, meaning you can modify them after creation. Tuples are immutable, meaning once created, they cannot be changed. Both can contain any type of data.
+:::
 
 ## Relevant links
 
-- <router-link to="/blog/python-data-types">Python Data Types: A Visual Guide for Beginners</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python Comprehensions Step-by-Step</router-link>
-- <router-link to="/cheatsheet/comprehensions">Python Comprehensions</router-link>
-- <router-link to="/modules/itertools-module">The itertools Module</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
+- [Python Data Types: A Visual Guide for Beginners](/blog/python-data-types)
+- [Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [Python Comprehensions](/cheatsheet/comprehensions)
+- [The itertools Module](/modules/itertools-module)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [len()](/builtin/len)

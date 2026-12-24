@@ -3,18 +3,11 @@ title: 'Python Shelve Modul - Python Spickzettel'
 description: "Ein 'Shelf' ist ein persistentes, wörterbuchähnliches Objekt. In einem Shelf können beliebige Python-Objekte gespeichert werden – alles, was das Pickle-Modul verarbeiten kann."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Shelve Modul
-</base-title>
+# Python Shelve Modul
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/shelve.html">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Ein „Shelf“ ist ein persistentes, wörterbuchähnliches Objekt. Der Unterschied zu „dbm“-Datenbanken besteht darin, dass die Werte (nicht die Schlüssel!) in einem Shelf im Wesentlichen beliebige Python-Objekte sein können – alles, was das pickle-Modul verarbeiten kann. Dazu gehören die meisten Klasseninstanzen, rekursive Datentypen und Objekte, die viele gemeinsam genutzte Unterobjekte enthalten. Die Schlüssel sind gewöhnliche Strings.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/shelve.html)**
+>
+> Ein „Shelf“ ist ein persistentes, wörterbuchähnliches Objekt. Der Unterschied zu „dbm“-Datenbanken besteht darin, dass die Werte (nicht die Schlüssel!) in einem Shelf im Wesentlichen beliebige Python-Objekte sein können – alles, was das pickle-Modul verarbeiten kann. Dazu gehören die meisten Klasseninstanzen, rekursive Datentypen und Objekte, die viele gemeinsam genutzte Unterobjekte enthalten. Die Schlüssel sind gewöhnliche Strings.
 
 ## Variablen speichern
 
@@ -58,8 +51,8 @@ with shelve.open('mydata') as shelf_file:
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Dateien lesen und schreiben</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Wörterbücher</router-link>
-- <router-link to="/cheatsheet/context-manager">Cheat Sheet: Kontextmanager</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Cheat Sheet: Dateien lesen und schreiben](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: Wörterbücher](/cheatsheet/dictionaries)
+- [Cheat Sheet: Kontextmanager](/cheatsheet/context-manager)
+- [open()](/builtin/open)
+- [dict()](/builtin/dict)

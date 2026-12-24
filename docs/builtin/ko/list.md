@@ -3,18 +3,11 @@ title: 'Python list() 내장 함수 - Python 치트 시트'
 description: 'list 는 함수라기보다는 리스트 및 시퀀스 유형 (list, tuple, range) 에 설명된 대로 변경 가능한 시퀀스 유형입니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python list() 내장 함수
-</base-title>
+# Python list() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#list">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   list 는 함수라기보다는 변경 가능한 시퀀스 타입입니다. 이는 Lists and Sequence Types — <router-link to="/builtin/list">list</router-link>, <router-link to="/builtin/tuple">tuple</router-link>, <router-link to="/builtin/range">range</router-link>에서 설명하는 내용입니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#list)에서 발췌**
+>
+> list 는 함수라기보다는 변경 가능한 시퀀스 타입입니다. 이는 Lists and Sequence Types — [list](/builtin/list), [tuple](/builtin/tuple), [range](/builtin/range)에서 설명하는 내용입니다.
 
 ## 소개
 
@@ -37,11 +30,11 @@ print(l)
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/lists-and-tuples">치트 시트: 리스트와 튜플</router-link>
-- <router-link to="/cheatsheet/comprehensions">치트 시트: 컴프리헨션</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">블로그: Python 컴프리헨션 단계별 가이드</router-link>
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 타입</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
+- [치트 시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
+- [치트 시트: 컴프리헨션](/cheatsheet/comprehensions)
+- [블로그: Python 컴프리헨션 단계별 가이드](/blog/python-comprehensions-step-by-step)
+- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)

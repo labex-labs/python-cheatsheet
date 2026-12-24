@@ -3,22 +3,16 @@ title: 'Python OS 模块 - Python 速查表'
 description: '此模块提供了一种可移植的方式来使用依赖于操作系统的功能。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python OS 模块
-</base-title>
+# Python OS 模块
 
 此模块提供了一种可移植的方式来使用操作系统依赖的功能。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib 与 OS 模块
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <router-link to="/modules/pathlib-module">pathlib</router-link> 模块提供了比此处列出的更多的功能，例如获取文件名、获取文件扩展名、在不手动打开文件的情况下读取/写入文件等。如果您想了解更多信息，请参阅<a target="_blank" href="https://docs.python.org/3/library/pathlib.html">官方文档</a>。
-    <br>
-    要深入了解两者，请参阅<router-link to="/cheatsheet/file-directory-path">文件和目录路径</router-link>页面。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib 与 OS 模块**
+>
+> [pathlib](/modules/pathlib-module) 模块提供了比此处列出的更多的功能，例如获取文件名、获取文件扩展名、在不手动打开文件的情况下读取/写入文件等。如果您想了解更多信息，请参阅[官方文档](https://docs.python.org/3/library/pathlib.html)。
+>
+>
+> 要深入了解两者，请参阅[文件和目录路径](/cheatsheet/file-directory-path)页面。
 
 ## Linux 和 Windows 路径
 
@@ -280,14 +274,9 @@ os.listdir('/usr/bin')
 
 ## 目录文件大小
 
-<base-warning>
-  <base-warning-title>
-    警告
-  </base-warning-title>
-  <base-warning-content>
-    目录本身也有大小！因此，您可能希望使用上面讨论的方法检查路径是文件还是目录。
-  </base-warning-content>
-</base-warning>
+> **警告**
+>
+> 目录本身也有大小！因此，您可能希望使用上面讨论的方法检查路径是文件还是目录。
 
 ```python
 import os
@@ -346,9 +335,9 @@ for folder_name, subfolders, filenames in os.walk('/tmp/delicious'):
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/file-directory-path">速查表：文件和目录路径</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">速查表：读取和写入文件</router-link>
-- <router-link to="/blog/python-pathlib-essentials">博客：Pathlib 基础知识</router-link>
-- <router-link to="/modules/pathlib-module">模块：pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [速查表：文件和目录路径](/cheatsheet/file-directory-path)
+- [速查表：读取和写入文件](/cheatsheet/reading-and-writing-files)
+- [博客：Pathlib 基础知识](/blog/python-pathlib-essentials)
+- [模块：pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [str()](/builtin/str)

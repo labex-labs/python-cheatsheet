@@ -3,18 +3,11 @@ title: 'Função Embutida vars() do Python - Folha de Dicas Python'
 description: 'Retorna o atributo __dict__ de um módulo, classe, instância ou qualquer outro objeto com um atributo __dict__.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in vars() do Python
-</base-title>
+# Função built-in vars() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#vars">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Retorna o atributo __dict__ de um módulo, classe, instância ou qualquer outro objeto com um atributo __dict__.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#vars)**
+>
+> Retorna o atributo __dict__ de um módulo, classe, instância ou qualquer outro objeto com um atributo __dict__.
 
 ## Introdução
 
@@ -56,10 +49,10 @@ my_function()
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: Noções Básicas de OOP</router-link>
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Debugging</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Dicionários</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [Cheat Sheet: Noções Básicas de OOP](/cheatsheet/oop-basics)
+- [Cheat Sheet: Debugging](/cheatsheet/debugging)
+- [Cheat Sheet: Dicionários](/cheatsheet/dictionaries)
+- [dir()](/builtin/dir)
+- [object()](/builtin/object)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

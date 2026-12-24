@@ -3,24 +3,18 @@ title: 'Python Pathlib 模块 - Python 速查表'
 description: 'pathlib 模块于 Python 3.4 引入，提供面向对象的文件系统路径处理方式。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Pathlib 模块
-</base-title>
+# Python Pathlib 模块
 
-有关实用文件系统操作的深入探讨，请参阅我们的博客文章：<router-link to="/blog/python-pathlib-essentials">每位开发者都应知道的 10 个基本文件系统操作</router-link>。
+有关实用文件系统操作的深入探讨，请参阅我们的博客文章：[每位开发者都应知道的 10 个基本文件系统操作](/blog/python-pathlib-essentials)。
 
 `pathlib` 模块在 Python 3.4 中添加，提供了一种面向对象的方式来处理文件系统路径。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib 与 OS 模块
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>pathlib</code> 提供了比此处列出的 <code>os</code> 模块多得多的功能，例如获取文件名、获取文件扩展名、在不手动打开文件的情况下读取/写入文件等。如果您想了解更多信息，请参阅<a target="_blank" href="https://docs.python.org/3/library/pathlib.html">官方文档</a>。
-    <br>
-    要更深入地了解两者，请参阅<router-link to="/cheatsheet/file-directory-path">文件和目录路径</router-link>页面。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib 与 OS 模块**
+>
+> `pathlib` 提供了比此处列出的 `os` 模块多得多的功能，例如获取文件名、获取文件扩展名、在不手动打开文件的情况下读取/写入文件等。如果您想了解更多信息，请参阅[官方文档](https://docs.python.org/3/library/pathlib.html)。
+>
+>
+> 要更深入地了解两者，请参阅[文件和目录路径](/cheatsheet/file-directory-path)页面。
 
 ## Linux 和 Windows 路径
 
@@ -337,14 +331,9 @@ for f in Path('/usr/bin').iterdir():
 
 ## 目录文件大小
 
-<base-warning>
-  <base-warning-title>
-    警告
-  </base-warning-title>
-  <base-warning-content>
-    目录本身也有大小！因此，您可能希望使用上面讨论的方法检查路径是文件还是目录。
-  </base-warning-content>
-</base-warning>
+> **警告**
+>
+> 目录本身也有大小！因此，您可能希望使用上面讨论的方法检查路径是文件还是目录。
 
 ```python
 from pathlib import Path
@@ -368,7 +357,7 @@ print(total_size)
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/reading-and-writing-files">速查表：读取和写入文件</router-link>
-- <router-link to="/modules/os-module">模块：os</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [速查表：读取和写入文件](/cheatsheet/reading-and-writing-files)
+- [模块：os](/modules/os-module)
+- [open()](/builtin/open)
+- [str()](/builtin/str)

@@ -3,9 +3,7 @@ title: "Python Tomllib 모듈 - Python 치트시트"
 description: "`tomllib` 모듈은 Python에서 TOML 설정 파일을 파싱합니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Tomllib 모듈
-</base-title>
+# Python Tomllib 모듈
 
 `tomllib` 모듈은 Python에서 TOML 설정 파일을 파싱합니다.
 
@@ -87,6 +85,6 @@ with open('pyproject.toml', 'rb') as file:
 
 ## 관련 링크
 
-- <router-link to="/modules/json-module">모듈: json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">치트시트: 파일 읽기와 쓰기</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [모듈: json](/modules/json-module)
+- [치트시트: 파일 읽기와 쓰기](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

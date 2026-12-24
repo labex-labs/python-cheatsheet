@@ -5,21 +5,9 @@ date: 'March 22, 2019'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/python-comprehensions.png'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Python 列表推导式：分步入门指南 - Python 速查表"
-    description: "本文将逐步演示如何将 for 循环重写为 Python 推导式。"
-    date: "March 22, 2019"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/python-comprehensions.png"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Python 列表推导式：分步入门指南 - Python 速查表" />
+# Python 列表推导式：分步入门指南
 
 _列表推导式_ (List Comprehensions) 是一种特殊的语法，它允许我们从其他列表中创建列表（[维基百科](https://en.wikipedia.org/wiki/List_comprehension)，[Python 教程](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)）。当处理数字以及一到两个嵌套的 _for 循环_ 时，它们非常有用，但超出这个范围，它们可能会变得有点难以阅读。
 
@@ -143,7 +131,7 @@ new_list = [
 
 ## 集合和字典推导式
 
-如果您学习了 _列表推导式_ 的基础知识……恭喜！您刚刚用 <router-link to="/cheatsheet/sets">集合</router-link> 和 <router-link to="/cheatsheet/dictionaries">字典</router-link> 掌握了它。
+如果您学习了 _列表推导式_ 的基础知识……恭喜！您刚刚用 [集合](/cheatsheet/sets) 和 [字典](/cheatsheet/dictionaries) 掌握了它。
 
 ### 集合推导式
 
@@ -181,7 +169,7 @@ new_list = [
 # {'name': 'Christine', 'age': 98}
 ```
 
-> 推荐文章：[Python 集合：是什么、为什么以及如何操作 ](https://labex.io/pythoncheatsheet/zh/blog/python-sets-what-why-how)。
+> 推荐文章：[Python 集合：是什么、为什么以及如何操作 ](/blog/python-sets-what-why-how)。
 
 ## 结论
 

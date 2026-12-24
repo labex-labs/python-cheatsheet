@@ -3,9 +3,7 @@ title: "Python SQLite3 Modul - Python Spickzettel"
 description: "Das `sqlite3`-Modul erlaubt dir, SQLite-Datenbanken direkt aus Python zu verwenden, ohne einen separaten Datenbankserver."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python SQLite3 Modul
-</base-title>
+# Python SQLite3 Modul
 
 Das `sqlite3`-Modul erlaubt dir, SQLite-Datenbanken direkt aus Python zu verwenden, ohne einen separaten Datenbankserver.
 
@@ -46,14 +44,9 @@ connection.commit()
 
 Verwende Platzhalter statt SQL-Strings manuell zusammenzusetzen.
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Baue SQL-Abfragen nicht durch das Verketten von Benutzereingaben. Verwende Platzhalter wie <code>?</code>, um SQL-Injection-Fehler zu vermeiden.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Baue SQL-Abfragen nicht durch das Verketten von Benutzereingaben. Verwende Platzhalter wie `?`, um SQL-Injection-Fehler zu vermeiden.
 
 ## Zeilen abfragen
 
@@ -105,6 +98,6 @@ print(rows)
 
 ## Relevante Links
 
-- <router-link to="/modules/json-module">Modul: json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Spickzettel: Dateien lesen und schreiben</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Modul: json](/modules/json-module)
+- [Spickzettel: Dateien lesen und schreiben](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

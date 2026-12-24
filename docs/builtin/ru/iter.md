@@ -3,18 +3,11 @@ title: 'Встроенная функция Python iter() - Шпаргалка �
 description: 'Возвращает итератор. Первый аргумент интерпретируется по-разному в зависимости от наличия второго аргумента. Без второго аргумента объект должен поддерживать протокол итерируемых объектов или протокол последовательности. Если ни один из протоколов не поддерживается, вызывается TypeError.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python iter()
-</base-title>
+# Встроенная функция Python iter()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#iter">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает объект итератора. Первый аргумент интерпретируется совершенно по-разному в зависимости от наличия второго аргумента. Без второго аргумента объект должен быть коллекцией, поддерживающей протокол итерируемых объектов, или он должен поддерживать протокол последовательности. Если он не поддерживает ни один из этих протоколов, вызывается TypeError.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#iter)**
+>
+> Возвращает объект итератора. Первый аргумент интерпретируется совершенно по-разному в зависимости от наличия второго аргумента. Без второго аргумента объект должен быть коллекцией, поддерживающей протокол итерируемых объектов, или он должен поддерживать протокол последовательности. Если он не поддерживает ни один из этих протоколов, вызывается TypeError.
 
 ## Введение
 
@@ -58,10 +51,10 @@ print(i.__next__())
 
 ## Связанные ссылки
 
-- <router-link :to="'/builtin/next'">`next()`</router-link>
-- <router-link :to="'/cheatsheet/control-flow'">Управление потоком</router-link>
-- <router-link :to="'/cheatsheet/lists-and-tuples'">Списки и кортежи</router-link>
-- <router-link :to="'/builtin/enumerate'">`enumerate()`</router-link>
-- <router-link :to="'/builtin/zip'">`zip()`</router-link>
-- <router-link :to="'/builtin/map'">`map()`</router-link>
-- <router-link :to="'/builtin/filter'">`filter()`</router-link>
+- [`next()`](/builtin/next)
+- [Управление потоком](/cheatsheet/control-flow)
+- [Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [`enumerate()`](/builtin/enumerate)
+- [`zip()`](/builtin/zip)
+- [`map()`](/builtin/map)
+- [`filter()`](/builtin/filter)

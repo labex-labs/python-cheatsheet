@@ -3,24 +3,17 @@ title: 'Função Embutida Python min() - Folha de Dicas Python'
 description: 'Retorna o menor item em um iterável ou o menor de dois ou mais argumentos.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in min() do Python
-</base-title>
+# Função built-in min() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#min">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retorna o menor item em um iterável ou o menor de dois ou mais argumentos.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#min)**
+>
+> Retorna o menor item em um iterável ou o menor de dois ou mais argumentos.
 
 ## Introdução
 
-A função `min()` é o oposto de <router-link to="/builtin/max">max()</router-link>. Ela pode ser usada de duas maneiras:
+A função `min()` é o oposto de [max()](/builtin/max). Ela pode ser usada de duas maneiras:
 
-1. Com um iterável (como uma <router-link to="/builtin/list">list</router-link> ou <router-link to="/builtin/tuple">tuple</router-link>), ela retorna o menor item.
+1. Com um iterável (como uma [list](/builtin/list) ou [tuple](/builtin/tuple)), ela retorna o menor item.
 2. Com dois ou mais argumentos, ela retorna o menor entre eles.
 
 ### Exemplos
@@ -52,7 +45,7 @@ print(min(10, 20, 5))
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas e Tuplas</router-link>
-- <router-link to="/builtin/max">max()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/sum">sum()</router-link>
+- [Cheat Sheet: Listas e Tuplas](/cheatsheet/lists-and-tuples)
+- [max()](/builtin/max)
+- [sorted()](/builtin/sorted)
+- [sum()](/builtin/sum)

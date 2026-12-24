@@ -5,23 +5,11 @@ date: 'Aug 16, 2025'
 updated: 'Aug 16, 2025'
 tags: 'python, intermediate, decorators'
 socialImage: '/blog/python-decorators.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Python 装饰器：提升代码的简单模式 - Python 速查表"
-    description: "会写函数就能写装饰器。通过这些简单、适合初学者的模式，学习为代码添加计时器和日志记录等功能。"
-    date: "Aug 16, 2025"
-    updated: "Aug 16, 2025"
-    tags: "python, intermediate, decorators"
-    socialImage: "/blog/python-decorators.jpg"
-</route>
+# Python 装饰器：提升代码的简单模式
 
-<blog-title-header :frontmatter="frontmatter" title="Python 装饰器：提升代码的简单模式 - Python 速查表" />
-
-当你在函数上方看到 `@something` 时，是否会好奇其中隐藏着什么魔法？我也有过同样的感受。装饰器（Decorators）可能看起来令人生畏，但一旦你理解了基础知识，它们实际上是 Python 最优雅的特性之一——请参阅 <router-link to="/cheatsheet/decorators">装饰器（速查表）</router-link> 获取简洁参考。
+当你在函数上方看到 `@something` 时，是否会好奇其中隐藏着什么魔法？我也有过同样的感受。装饰器（Decorators）可能看起来令人生畏，但一旦你理解了基础知识，它们实际上是 Python 最优雅的特性之一——请参阅 [装饰器（速查表）](/cheatsheet/decorators) 获取简洁参考。
 
 将装饰器想象成给你的函数进行礼品包装。里面的函数保持不变，但装饰器在顶部加了一个漂亮的蝴蝶结——在不改变原始代码的情况下增加了额外功能。
 
@@ -77,13 +65,13 @@ result = slow_function()
 print(result)  # Done!
 ```
 
-请参阅 <router-link to="/cheatsheet/decorators">装饰器（速查表）</router-link> 以获取额外的装饰器模板和常见模式。
+请参阅 [装饰器（速查表）](/cheatsheet/decorators) 以获取额外的装饰器模板和常见模式。
 
-注意我们如何使用 `*args` 和 `**kwargs`（参见 <router-link to="/cheatsheet/args-and-kwargs">Args & kwargs（速查表）</router-link>）？这使得我们的装饰器可以与任何函数配合使用，无论它接受多少参数。
+注意我们如何使用 `*args` 和 `**kwargs`（参见 [Args & kwargs（速查表）](/cheatsheet/args-and-kwargs)）？这使得我们的装饰器可以与任何函数配合使用，无论它接受多少参数。
 
 ## 调试你的代码：日志记录装饰器
 
-当你想弄清楚哪里出了问题时，这个装饰器非常方便——另请查看 <router-link to="/cheatsheet/debugging">调试（速查表）</router-link> 以获取补充技巧和技术：
+当你想弄清楚哪里出了问题时，这个装饰器非常方便——另请查看 [调试（速查表）](/cheatsheet/debugging) 以获取补充技巧和技术：
 
 ```python
 def debug(func):
@@ -309,7 +297,7 @@ except TypeError as e:
 
 ## 使用装饰器的技巧
 
-**始终使用 `@functools.wraps`**——这会保留原始函数的名称和文档，使调试更容易（参见 <router-link to="/cheatsheet/decorators">装饰器速查表</router-link> 中的示例）。
+**始终使用 `@functools.wraps`**——这会保留原始函数的名称和文档，使调试更容易（参见 [装饰器速查表](/cheatsheet/decorators) 中的示例）。
 
 **保持简洁**——如果你的装饰器变得复杂，请考虑它是否应该是一个类或单独的函数。
 
@@ -339,12 +327,12 @@ def my_function():
 
 在下方添加相关的内部文档链接以供进一步阅读：
 
-- <router-link to="/cheatsheet/decorators">装饰器（速查表）</router-link>
-- <router-link to="/cheatsheet/functions">函数（速查表）</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args & kwargs（速查表）</router-link>
-- <router-link to="/cheatsheet/debugging">调试（速查表）</router-link>
-- <router-link to="/cheatsheet/oop-basics">OOP 基础（速查表）</router-link>
-- <router-link to="/builtin/callable">callable() (内置)</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod (内置)</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python: 简单的 args & kwargs (博客)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python 推导式（分步指南） (博客)</router-link>
+- [装饰器（速查表）](/cheatsheet/decorators)
+- [函数（速查表）](/cheatsheet/functions)
+- [Args & kwargs（速查表）](/cheatsheet/args-and-kwargs)
+- [调试（速查表）](/cheatsheet/debugging)
+- [OOP 基础（速查表）](/cheatsheet/oop-basics)
+- [callable() (内置)](/builtin/callable)
+- [staticmethod (内置)](/builtin/staticmethod)
+- [Python: 简单的 args & kwargs (博客)](/blog/python-easy-args-kwargs)
+- [Python 推导式（分步指南） (博客)](/blog/python-comprehensions-step-by-step)

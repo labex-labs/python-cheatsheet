@@ -4,11 +4,7 @@ description: "Un caractère d'échappement est créé en tapant une barre obliqu
 labUrl: 'https://labex.io/fr/labs/python-python-string-manipulation-633668?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Manipulation des Chaînes de Caractères
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Manipulation des Chaînes de Caractères
 
 ## Caractères d'échappement
 
@@ -50,19 +46,18 @@ print(r"Hello there!\nHow are you?\nI\'m doing fine.")  # \n affiché littérale
 Hello there!\nHow are you?\nI\'m doing fine.
 ```
 
-Les chaînes brutes sont principalement utilisées pour la définition des <router-link to="/cheatsheet/regular-expressions">expressions régulières</router-link>.
+Les chaînes brutes sont principalement utilisées pour la définition des [expressions régulières](/cheatsheet/regular-expressions).
 
-<BaseQuiz id="cheatsheet-manipulating-strings-1" correct="B">
-<template #question>
-Que fait une chaîne brute (précédée de <code>r</code>) en Python ?
-</template>
+:::quiz cheatsheet-manipulating-strings-1
+Que fait une chaîne brute (précédée de `r`) en Python ?
 
-<BaseQuizOption value="A">A. Convertit tous les caractères en majuscules</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Traite les barres obliques inverses comme des caractères littéraux, ignorant les séquences d'échappement</BaseQuizOption>
-<BaseQuizOption value="C">C. Supprime tous les espaces</BaseQuizOption>
-<BaseQuizOption value="D">D. Inverse la chaîne</BaseQuizOption>
-<BaseQuizAnswer>Les chaînes brutes (précédées de <code>r</code>) traitent les barres obliques inverses comme des caractères littéraux, de sorte que les séquences d'échappement telles que <code>\n</code> ne sont pas interprétées.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Convertit tous les caractères en majuscules
+- [x] Traite les barres obliques inverses comme des caractères littéraux, ignorant les séquences d'échappement
+- [ ] Supprime tous les espaces
+- [ ] Inverse la chaîne
+
+Les chaînes brutes (précédées de `r`) traitent les barres obliques inverses comme des caractères littéraux, de sorte que les séquences d'échappement telles que `\n` ne sont pas interprétées.
+:::
 
 ## Chaînes multilignes
 
@@ -175,17 +170,16 @@ spam[::-1]
 '!dlrow olleH'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-2" correct="C">
-<template #question>
-Que fait <code>spam[::-1]</code> sur une chaîne ?
-</template>
+:::quiz cheatsheet-manipulating-strings-2
+Que fait `spam[::-1]` sur une chaîne ?
 
-<BaseQuizOption value="A">A. Retourne le premier caractère</BaseQuizOption>
-<BaseQuizOption value="B">B. Retourne le dernier caractère</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Inverse la chaîne</BaseQuizOption>
-<BaseQuizOption value="D">D. Supprime tous les caractères</BaseQuizOption>
-<BaseQuizAnswer>La tranche <code>[::-1]</code> inverse une chaîne en parcourant tous les caractères à rebours. La valeur de pas <code>-1</code> signifie "revenir en arrière".</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Retourne le premier caractère
+- [ ] Retourne le dernier caractère
+- [x] Inverse la chaîne
+- [ ] Supprime tous les caractères
+
+La tranche `[::-1]` inverse une chaîne en parcourant tous les caractères à rebours. La valeur de pas `-1` signifie "revenir en arrière".
+:::
 
 ```python
 fizz = spam[0:5]
@@ -380,23 +374,22 @@ True
 True
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-3" correct="A">
-<template #question>
-Que retourne <code>startswith()</code> ?
-</template>
+:::quiz cheatsheet-manipulating-strings-3
+Que retourne `startswith()` ?
 
-<BaseQuizOption value="A" correct>A. <code>True</code> si la chaîne commence par la sous-chaîne spécifiée, <code>False</code> sinon</BaseQuizOption>
-<BaseQuizOption value="B">B. La sous-chaîne qui correspond au début</BaseQuizOption>
-<BaseQuizOption value="C">C. L'index où la sous-chaîne commence</BaseQuizOption>
-<BaseQuizOption value="D">D. Une nouvelle chaîne sans le préfixe</BaseQuizOption>
-<BaseQuizAnswer>La méthode <code>startswith()</code> retourne une valeur booléenne : <code>True</code> si la chaîne commence par la sous-chaîne spécifiée, <code>False</code> sinon.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `True` si la chaîne commence par la sous-chaîne spécifiée, `False` sinon
+- [ ] La sous-chaîne qui correspond au début
+- [ ] L'index où la sous-chaîne commence
+- [ ] Une nouvelle chaîne sans le préfixe
+
+La méthode `startswith()` retourne une valeur booléenne : `True` si la chaîne commence par la sous-chaîne spécifiée, `False` sinon.
+:::
 
 ## join() et split()
 
 ### join()
 
-La méthode `join()` prend tous les éléments d'un itérable, comme une <router-link to="/cheatsheet/lists-and-tuples">liste</router-link>, un <router-link to="/cheatsheet/dictionaries">dictionnaire</router-link>, un <router-link to="/cheatsheet/lists-and-tuples#the-tuple-data-type">tuple</router-link> ou un <router-link to="/cheatsheet/sets">ensemble</router-link>, et les joint en une seule chaîne. Vous pouvez également spécifier un séparateur.
+La méthode `join()` prend tous les éléments d'un itérable, comme une [liste](/cheatsheet/lists-and-tuples), un [dictionnaire](/cheatsheet/dictionaries), un [tuple](/cheatsheet/lists-and-tuples#le-type-de-donnees-tuple) ou un [ensemble](/cheatsheet/sets), et les joint en une seule chaîne. Vous pouvez également spécifier un séparateur.
 
 ```python
 ''.join(['My', 'name', 'is', 'Simon'])
@@ -474,17 +467,16 @@ La méthode `split()` divise une `chaîne` en une `liste`. Par défaut, elle uti
 ['', 'My', '', 'name', 'is', '', 'Simon']
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-4" correct="B">
-<template #question>
-Que retourne <code>split()</code> lorsqu'il est appelé sur une chaîne ?
-</template>
+:::quiz cheatsheet-manipulating-strings-4
+Que retourne `split()` lorsqu'il est appelé sur une chaîne ?
 
-<BaseQuizOption value="A">A. Une chaîne</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Une liste de chaînes</BaseQuizOption>
-<BaseQuizOption value="C">C. Un tuple de chaînes</BaseQuizOption>
-<BaseQuizOption value="D">D. Un dictionnaire</BaseQuizOption>
-<BaseQuizAnswer>La méthode <code>split()</code> divise une chaîne en une liste de sous-chaînes. Par défaut, elle divise sur les espaces, mais vous pouvez spécifier un séparateur différent.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Une chaîne
+- [x] Une liste de chaînes
+- [ ] Un tuple de chaînes
+- [ ] Un dictionnaire
+
+La méthode `split()` divise une chaîne en une liste de sous-chaînes. Par défaut, elle divise sur les espaces, mais vous pouvez spécifier un séparateur différent.
+:::
 
 ## Justification du texte avec rjust(), ljust() et center()
 
@@ -659,24 +651,23 @@ sentence.replace("apples", "oranges")
 'I like oranges, Apples are my favorite fruit'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-5" correct="C">
-<template #question>
-Que retourne la méthode <code>replace()</code> ?
-</template>
+:::quiz cheatsheet-manipulating-strings-5
+Que retourne la méthode `replace()` ?
 
-<BaseQuizOption value="A">A. Modifie la chaîne d'origine</BaseQuizOption>
-<BaseQuizOption value="B">B. Retourne <code>None</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Retourne une nouvelle chaîne avec les remplacements effectués</BaseQuizOption>
-<BaseQuizOption value="D">D. Retourne une liste des chaînes remplacées</BaseQuizOption>
-<BaseQuizAnswer>La méthode <code>replace()</code> retourne une nouvelle chaîne avec toutes les occurrences de l'ancienne sous-chaîne remplacées par la nouvelle sous-chaîne. La chaîne d'origine n'est pas modifiée.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Modifie la chaîne d'origine
+- [ ] Retourne `None`
+- [x] Retourne une nouvelle chaîne avec les remplacements effectués
+- [ ] Retourne une liste des chaînes remplacées
+
+La méthode `replace()` retourne une nouvelle chaîne avec toutes les occurrences de l'ancienne sous-chaîne remplacées par la nouvelle sous-chaîne. La chaîne d'origine n'est pas modifiée.
+:::
 
 ## Liens pertinents
 
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/cheatsheet/string-formatting">Formatage de Chaînes</router-link>
-- <router-link to="/cheatsheet/regular-expressions">Expressions Régulières</router-link>
+- [format()](/builtin/format)
+- [len()](/builtin/len)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [input()](/builtin/input)
+- [Formatage de Chaînes](/cheatsheet/string-formatting)
+- [Expressions Régulières](/cheatsheet/regular-expressions)

@@ -4,13 +4,9 @@ description: "Para ler/escrever em um arquivo no Python, utilize a instrução '
 labUrl: 'https://labex.io/pt/labs/python-python-reading-and-writing-files-633663?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Leitura e Escrita de Arquivos
-</base-title>
+# Leitura e Escrita de Arquivos
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-Para um olhar mais aprofundado sobre a manipulação de caminhos de arquivos e diretórios, consulte a página <router-link to="/cheatsheet/file-directory-path">Caminhos de Arquivos e Diretórios</router-link>.
+Para um olhar mais aprofundado sobre a manipulação de caminhos de arquivos e diretórios, consulte a página [Caminhos de Arquivos e Diretórios](/cheatsheet/file-directory-path).
 
 ## O processo de Leitura/Escrita de arquivos
 
@@ -32,17 +28,16 @@ hello_content
 'Hello World!'
 ```
 
-<BaseQuiz id="cheatsheet-reading-and-writing-files-1" correct="A">
-<template #question>
-What is the main advantage of using the <code>with</code> statement when opening files?
-</template>
+:::quiz cheatsheet-reading-and-writing-files-1
+What is the main advantage of using the `with` statement when opening files?
 
-<BaseQuizOption value="A" correct>A. O arquivo é fechado automaticamente quando terminado, mesmo que ocorra um erro</BaseQuizOption>
-<BaseQuizOption value="B">B. Arquivos abrem mais rápido</BaseQuizOption>
-<BaseQuizOption value="C">C. Arquivos podem ser abertos em modo de leitura e escrita simultaneamente</BaseQuizOption>
-<BaseQuizOption value="D">D. Arquivos são automaticamente compactados</BaseQuizOption>
-<BaseQuizAnswer>A instrução <code>with</code> garante que o arquivo seja fechado automaticamente quando o bloco for encerrado, mesmo que ocorra uma exceção. Isso ajuda a gerenciar os recursos adequadamente.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] O arquivo é fechado automaticamente quando terminado, mesmo que ocorra um erro
+- [ ] Arquivos abrem mais rápido
+- [ ] Arquivos podem ser abertos em modo de leitura e escrita simultaneamente
+- [ ] Arquivos são automaticamente compactados
+
+A instrução `with` garante que o arquivo seja fechado automaticamente quando o bloco for encerrado, mesmo que ocorra uma exceção. Isso ajuda a gerenciar os recursos adequadamente.
+:::
 
 Alternativamente, você pode usar o método _readlines()_ para obter uma lista de valores de string do arquivo, uma string para cada linha de texto:
 
@@ -109,22 +104,21 @@ Hello world!
 Bacon is not a vegetable.
 ```
 
-<BaseQuiz id="cheatsheet-reading-and-writing-files-2" correct="B">
-<template #question>
-What is the difference between opening a file with mode <code>'w'</code> and mode <code>'a'</code>?
-</template>
+:::quiz cheatsheet-reading-and-writing-files-2
+What is the difference between opening a file with mode `'w'` and mode `'a'`?
 
-<BaseQuizOption value="A">A. <code>'w'</code> é para leitura, <code>'a'</code> é para escrita</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>'w'</code> sobrescreve o arquivo, <code>'a'</code> anexa ao arquivo</BaseQuizOption>
-<BaseQuizOption value="C">C. <code>'w'</code> é para Windows, <code>'a'</code> é para Apple</BaseQuizOption>
-<BaseQuizOption value="D">D. Não há diferença</BaseQuizOption>
-<BaseQuizAnswer>O modo <code>'w'</code> abre o arquivo para escrita e sobrescreve qualquer conteúdo existente. O modo <code>'a'</code> abre o arquivo para anexar, adicionando novo conteúdo ao final do arquivo.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'w'` é para leitura, `'a'` é para escrita
+- [x] `'w'` sobrescreve o arquivo, `'a'` anexa ao arquivo
+- [ ] `'w'` é para Windows, `'a'` é para Apple
+- [ ] Não há diferença
+
+O modo `'w'` abre o arquivo para escrita e sobrescreve qualquer conteúdo existente. O modo `'a'` abre o arquivo para anexar, adicionando novo conteúdo ao final do arquivo.
+:::
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/file-directory-path">Caminhos de Arquivos e Diretórios</router-link>
-- <router-link to="/cheatsheet/json-yaml">JSON e YAML</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 Operações Essenciais do Sistema de Arquivos que Todo Desenvolvedor Deve Conhecer</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
+- [Caminhos de Arquivos e Diretórios](/cheatsheet/file-directory-path)
+- [JSON e YAML](/cheatsheet/json-yaml)
+- [10 Operações Essenciais do Sistema de Arquivos que Todo Desenvolvedor Deve Conhecer](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)
+- [print()](/builtin/print)

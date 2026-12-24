@@ -3,18 +3,11 @@ title: 'Função Embutida hasattr() do Python - Folha de Dicas Python'
 description: 'Os argumentos são um objeto e uma string. O resultado é Verdadeiro se a string for o nome de um dos atributos do objeto, Falso caso contrário. (Isso é implementado chamando getattr(objeto, nome) e verificando se levanta um AttributeError ou não.)'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in Python hasattr()
-</base-title>
+# Função built-in Python hasattr()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#hasattr">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Os argumentos são um objeto e uma string. O resultado é `True` se a string for o nome de um dos atributos do objeto, `False` caso contrário. (Isto é implementado chamando <router-link to="/builtin/getattr">getattr(object, name)</router-link> e verificando se levanta um AttributeError ou não.)
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#hasattr)**
+>
+> Os argumentos são um objeto e uma string. O resultado é `True` se a string for o nome de um dos atributos do objeto, `False` caso contrário. (Isto é implementado chamando [getattr(object, name)](/builtin/getattr) e verificando se levanta um AttributeError ou não.)
 
 ## Introdução
 
@@ -42,8 +35,8 @@ False
 
 ## Links relevantes
 
-- <router-link :to="'/builtin/getattr'">`getattr()`</router-link>
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/builtin/delattr'">`delattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Noções Básicas de OOP</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
+- [`getattr()`](/builtin/getattr)
+- [`setattr()`](/builtin/setattr)
+- [`delattr()`](/builtin/delattr)
+- [Noções Básicas de OOP](/cheatsheet/oop-basics)
+- [`dir()`](/builtin/dir)

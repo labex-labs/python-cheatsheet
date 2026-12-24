@@ -3,9 +3,7 @@ title: 'Python 서브프로세스 모듈 - Python 치트 시트'
 description: 'subprocess 모듈은 시스템 프로세스를 시작하고 관리할 수 있게 해줍니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Subprocess 모듈
-</base-title>
+# Python Subprocess 모듈
 
 [Subprocess](https://docs.python.org/3/library/subprocess.html)는 새로운 시스템 프로세스를 생성하고, 해당 프로세스의 입력/출력/오류 스트림에 연결하며, 반환 코드를 얻을 수 있게 해주는 내장 모듈입니다.
 
@@ -37,14 +35,9 @@ Hello World!
 
 두 방법 모두 자동으로 출력을 터미널에 인쇄합니다.
 
-<base-warning>
-  <base-warning-title>
-    경고
-  </base-warning-title>
-  <base-warning-content>
-    신뢰할 수 없는 입력에는 `shell=True` 사용을 피하십시오 (쉘 인젝션 위험).
-  </base-warning-content>
-</base-warning>
+> **경고**
+>
+> 신뢰할 수 없는 입력에는 `shell=True` 사용을 피하십시오 (쉘 인젝션 위험).
 
 ## 출력 캡처하기
 
@@ -123,8 +116,8 @@ with open('output.txt', 'w') as f:
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/reading-and-writing-files">치트시트: 파일 읽기 및 쓰기</router-link>
-- <router-link to="/cheatsheet/file-directory-path">치트시트: 파일 및 디렉토리 경로</router-link>
-- <router-link to="/cheatsheet/exception-handling">치트시트: 예외 처리</router-link>
-- <router-link to="/modules/os-module">모듈: os</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [치트시트: 파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
+- [치트시트: 파일 및 디렉토리 경로](/cheatsheet/file-directory-path)
+- [치트시트: 예외 처리](/cheatsheet/exception-handling)
+- [모듈: os](/modules/os-module)
+- [open()](/builtin/open)

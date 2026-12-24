@@ -3,9 +3,7 @@ title: "Модуль Tempfile Python - Шпаргалка Python"
 description: "Модуль `tempfile` безопасно создает временные файлы и каталоги."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Tempfile Python
-</base-title>
+# Модуль Tempfile Python
 
 Модуль `tempfile` безопасно создает временные файлы и каталоги.
 
@@ -87,6 +85,6 @@ True
 
 ## Ссылки по теме
 
-- <router-link to="/modules/pathlib-module">Модуль: pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Шпаргалка: чтение и запись файлов</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Модуль: pathlib](/modules/pathlib-module)
+- [Шпаргалка: чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

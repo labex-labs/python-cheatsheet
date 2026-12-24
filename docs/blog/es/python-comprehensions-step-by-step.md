@@ -5,21 +5,9 @@ date: 'March 22, 2019'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/python-comprehensions.png'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Comprensiones de Python: Introducción paso a paso - Hoja de trucos de Python"
-    description: "En este breve artículo, transformaremos bucles for, paso a paso, en comprensiones."
-    date: "March 22, 2019"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/python-comprehensions.png"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Comprensiones de Python: Introducción paso a paso - Hoja de trucos de Python" />
+# Comprensiones de Python: Introducción paso a paso
 
 _List Comprehensions_ son un tipo especial de sintaxis que nos permite crear listas a partir de otras listas ([Wikipedia](https://en.wikipedia.org/wiki/List_comprehension), [The Python Tutorial](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)). Son increíblemente útiles cuando se trabaja con números y con uno o dos niveles de _for loops_ anidados, pero más allá de eso, pueden volverse un poco difíciles de leer.
 
@@ -143,7 +131,7 @@ new_list = [
 
 ## Comprensiones de set y dict
 
-Si aprendiste los conceptos básicos de las _List Comprehensions_... ¡Felicidades! Acabas de hacerlo con <router-link to="/cheatsheet/sets">Sets</router-link> y <router-link to="/cheatsheet/dictionaries">Dictionaries</router-link>.
+Si aprendiste los conceptos básicos de las _List Comprehensions_... ¡Felicidades! Acabas de hacerlo con [Sets](/cheatsheet/sets) y [Dictionaries](/cheatsheet/dictionaries).
 
 ### Comprensión de set
 
@@ -181,7 +169,7 @@ Si aprendiste los conceptos básicos de las _List Comprehensions_... ¡Felicidad
 # {'name': 'Christine', 'age': 98}
 ```
 
-> Artículo recomendado: [Python Sets: What, Why and How ](https://labex.io/pythoncheatsheet/es/blog/python-sets-what-why-how).
+> Artículo recomendado: [Python Sets: What, Why and How ](/blog/python-sets-what-why-how).
 
 ## Conclusión
 

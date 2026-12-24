@@ -3,9 +3,7 @@ title: "Módulo Statistics de Python - Hoja de trucos de Python"
 description: "El módulo `statistics` proporciona herramientas simples para calcular medias, medianas y otras estadísticas descriptivas."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Statistics de Python
-</base-title>
+# Módulo Statistics de Python
 
 El módulo `statistics` proporciona herramientas simples para calcular medias, medianas y otras estadísticas descriptivas.
 
@@ -114,6 +112,6 @@ StatisticsError
 
 ## Enlaces relacionados
 
-- <router-link to="/modules/math-module">Módulo: math</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Hoja de trucos: Listas y tuplas</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [Módulo: math](/modules/math-module)
+- [Hoja de trucos: Listas y tuplas](/cheatsheet/lists-and-tuples)
+- [round()](/builtin/round)

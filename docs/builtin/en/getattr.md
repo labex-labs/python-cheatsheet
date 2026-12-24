@@ -3,18 +3,11 @@ title: Python getattr() built-in function - Python Cheat Sheet
 description: Return the value of the named attribute of object. name must be a string. If the string is the name of one of the object’s attributes, the result is the value of that attribute.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python getattr() built-in function
-</base-title>
+# Python getattr() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#getattr">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Return the value of the named attribute of object. name must be a string. If the string is the name of one of the object’s attributes, the result is the value of that attribute.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#getattr)**
+>
+> Return the value of the named attribute of object. name must be a string. If the string is the name of one of the object’s attributes, the result is the value of that attribute.
 
 ## Introduction
 
@@ -61,8 +54,8 @@ Note: If the 'attribute' does not exist then 'Nothing found' will be printed.
 
 ## Relevant links
 
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/delattr'">`delattr()`</router-link>
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Basics</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
+- [`hasattr()`](/builtin/hasattr)
+- [`delattr()`](/builtin/delattr)
+- [`setattr()`](/builtin/setattr)
+- [OOP Basics](/cheatsheet/oop-basics)
+- [`dir()`](/builtin/dir)

@@ -3,9 +3,7 @@ title: "Python Tempfile 模块 - Python 速查表"
 description: "`tempfile` 模块可以安全地创建临时文件和目录。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Tempfile 模块
-</base-title>
+# Python Tempfile 模块
 
 `tempfile` 模块可以安全地创建临时文件和目录。
 
@@ -87,6 +85,6 @@ True
 
 ## 相关链接
 
-- <router-link to="/modules/pathlib-module">模块：pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">速查表：读写文件</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [模块：pathlib](/modules/pathlib-module)
+- [速查表：读写文件](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

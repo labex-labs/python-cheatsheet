@@ -4,11 +4,7 @@ description: 'É o nome do escopo em que o código de nível superior é executa
 labUrl: 'https://labex.io/pt/labs/python-python-main-function-633661?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Ambiente de script de nível superior principal
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Ambiente de script de nível superior principal
 
 ## O que é
 
@@ -37,17 +33,16 @@ if __name__ == "__main__":  # Só é executado quando o arquivo é executado, n�
     add(3, 5)
 ```
 
-<BaseQuiz id="cheatsheet-main-1" correct="B">
-<template #question>
-Qual é o valor de <code>__name__</code> quando um arquivo Python é executado diretamente como um script?
-</template>
+:::quiz cheatsheet-main-1
+Qual é o valor de `__name__` quando um arquivo Python é executado diretamente como um script?
 
-<BaseQuizOption value="A">A. O nome do arquivo</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>"**main**"</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>True</code></BaseQuizOption>
-<BaseQuizAnswer>Quando um arquivo Python é executado diretamente como um script, <code>**name**</code> é definido como <code>"**main**"</code>. Quando o arquivo é importado como um módulo, <code>**name**</code> é definido como o nome do módulo.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] O nome do arquivo
+- [x] `"__main__"`
+- [ ] `None`
+- [ ] `True`
+
+Quando um arquivo Python é executado diretamente como um script, `__name__` é definido como `"__main__"`. Quando o arquivo é importado como um módulo, `__name__` é definido como o nome do módulo.
+:::
 
 ## Vantagens
 
@@ -56,21 +51,20 @@ Qual é o valor de <code>__name__</code> quando um arquivo Python é executado d
 3. Arquivos Python podem funcionar como módulos reutilizáveis ou como programas autônomos.
 4. `if __name__ == "__main__":` é usado para executar algum código somente se o arquivo for executado diretamente e não estiver sendo importado.
 
-<BaseQuiz id="cheatsheet-main-2" correct="A">
-<template #question>
-Qual é o principal objetivo de usar <code>if __name__ == "__main__":</code>?
-</template>
+:::quiz cheatsheet-main-2
+Qual é o principal objetivo de usar `if __name__ == "__main__":`?
 
-<BaseQuizOption value="A" correct>A. Executar código somente quando o arquivo é executado diretamente, não quando importado</BaseQuizOption>
-<BaseQuizOption value="B">B. Impedir que o arquivo seja importado</BaseQuizOption>
-<BaseQuizOption value="C">C. Fazer o arquivo executar mais rápido</BaseQuizOption>
-<BaseQuizOption value="D">D. Ocultar código de outros módulos</BaseQuizOption>
-<BaseQuizAnswer>O idioma <code>if **name** == "**main**":</code> permite que um arquivo Python funcione tanto como um módulo reutilizável quanto como um programa autônomo. O código dentro deste bloco só é executado quando o arquivo é executado diretamente, não quando é importado.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Executar código somente quando o arquivo é executado diretamente, não quando importado
+- [ ] Impedir que o arquivo seja importado
+- [ ] Fazer o arquivo executar mais rápido
+- [ ] Ocultar código de outros módulos
+
+O idioma `if __name__ == "__main__":` permite que um arquivo Python funcione tanto como um módulo reutilizável quanto como um programa autônomo. O código dentro deste bloco só é executado quando o arquivo é executado diretamente, não quando é importado.
+:::
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/functions">Funções</router-link>
-- <router-link to="/cheatsheet/packaging">Empacotamento</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Projetos Python com Poetry e VSCode. Parte 1</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [Funções](/cheatsheet/functions)
+- [Empacotamento](/cheatsheet/packaging)
+- [Projetos Python com Poetry e VSCode. Parte 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [import()](/builtin/import)

@@ -3,9 +3,7 @@ title: "Python Tempfile 모듈 - Python 치트시트"
 description: "`tempfile` 모듈은 임시 파일과 디렉터리를 안전하게 만듭니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Tempfile 모듈
-</base-title>
+# Python Tempfile 모듈
 
 `tempfile` 모듈은 임시 파일과 디렉터리를 안전하게 만듭니다.
 
@@ -87,6 +85,6 @@ True
 
 ## 관련 링크
 
-- <router-link to="/modules/pathlib-module">모듈: pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">치트시트: 파일 읽기와 쓰기</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [모듈: pathlib](/modules/pathlib-module)
+- [치트시트: 파일 읽기와 쓰기](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

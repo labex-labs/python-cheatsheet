@@ -3,18 +3,11 @@ title: 'Función incorporada getattr() de Python - Hoja de trucos de Python'
 description: 'Devuelve el valor del atributo con nombre del objeto. name debe ser una cadena. Si la cadena es el nombre de uno de los atributos del objeto, el resultado es el valor de ese atributo.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada getattr() de Python
-</base-title>
+# Función incorporada getattr() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#getattr">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Devuelve el valor del atributo con nombre del objeto. name debe ser una cadena. Si la cadena es el nombre de uno de los atributos del objeto, el resultado es el valor de ese atributo.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#getattr)**
+>
+> Devuelve el valor del atributo con nombre del objeto. name debe ser una cadena. Si la cadena es el nombre de uno de los atributos del objeto, el resultado es el valor de ese atributo.
 
 ## Introducción
 
@@ -61,8 +54,8 @@ Nota: Si el 'attribute' no existe, se imprimirá 'Nothing found'.
 
 ## Enlaces relevantes
 
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/delattr'">`delattr()`</router-link>
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Conceptos básicos de OOP</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
+- [`hasattr()`](/builtin/hasattr)
+- [`delattr()`](/builtin/delattr)
+- [`setattr()`](/builtin/setattr)
+- [Conceptos básicos de OOP](/cheatsheet/oop-basics)
+- [`dir()`](/builtin/dir)

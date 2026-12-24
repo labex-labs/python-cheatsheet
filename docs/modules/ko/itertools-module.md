@@ -3,21 +3,14 @@ title: 'Python itertools 모듈 - 파이썬 치트 시트'
 description: 'itertools 모듈은 반복자 (리스트, 딕셔너리 등) 를 효율적으로 처리하기 위한 빠르고 메모리 절약적인 도구 모음입니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Itertools 모듈
-</base-title>
+# Python Itertools 모듈
 
-_itertools_ 모듈은 반복자 (예: <router-link to="/cheatsheet/lists-and-tuples">리스트</router-link> 또는 <router-link to="/cheatsheet/dictionaries">딕셔너리</router-link>) 를 처리할 때 빠르고 메모리 효율적으로 작동하도록 설계된 도구 모음입니다.
+_itertools_ 모듈은 반복자 (예: [리스트](/cheatsheet/lists-and-tuples) 또는 [딕셔너리](/cheatsheet/dictionaries)) 를 처리할 때 빠르고 메모리 효율적으로 작동하도록 설계된 도구 모음입니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://docs.python.org/3/library/itertools.html">Python 3 문서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    이 모듈은 그 자체로 또는 조합하여 유용한 빠르고 메모리 효율적인 도구들의 핵심 세트를 표준화합니다.
-    이 도구들은 함께 "반복자 대수 (iterator algebra)"를 구성하여 순수 Python 에서 특수화된 도구를 간결하고 효율적으로 만들 수 있게 합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 문서](https://docs.python.org/3/library/itertools.html)에서 발췌**
+>
+> 이 모듈은 그 자체로 또는 조합하여 유용한 빠르고 메모리 효율적인 도구들의 핵심 세트를 표준화합니다.
+> 이 도구들은 함께 "반복자 대수 (iterator algebra)"를 구성하여 순수 Python 에서 특수화된 도구를 간결하고 효율적으로 만들 수 있게 합니다.
 
 _itertools_ 모듈은 표준 라이브러리에 포함되어 있으므로 가져와야 합니다. 일부 예제에서는 `operator` 모듈도 사용합니다.
 
@@ -571,15 +564,15 @@ for each in itertools.zip_longest(colors, data, fillvalue=None):
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/control-flow">치트시트: 제어 흐름 (for 루프)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">치트시트: 리스트와 튜플</router-link>
-- <router-link to="/cheatsheet/comprehensions">치트시트: 컴프리헨션</router-link>
-- <router-link to="/cheatsheet/functions">치트시트: 함수 (제너레이터)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">블로그: Python 컴프리헨션 단계별 가이드</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/range">range()</router-link>
+- [치트시트: 제어 흐름 (for 루프)](/cheatsheet/control-flow)
+- [치트시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
+- [치트시트: 컴프리헨션](/cheatsheet/comprehensions)
+- [치트시트: 함수 (제너레이터)](/cheatsheet/functions)
+- [블로그: Python 컴프리헨션 단계별 가이드](/blog/python-comprehensions-step-by-step)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)
+- [enumerate()](/builtin/enumerate)
+- [range()](/builtin/range)

@@ -4,22 +4,13 @@ description: 'Args e kwargs podem parecer assustadores, mas a verdade é que nã
 labUrl: 'https://labex.io/pt/labs/python-python-args-and-kwargs-633646?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Args e Kwargs do Python
-</base-title>
+# Args e Kwargs do Python
 
-<base-lab-url :url="frontmatter.labUrl" />
+> **[Python args and kwargs Made Easy](https://docs.python.org/3/tutorial/index.html)**
+>
+> `*args` e `**kwargs` podem parecer assustadores, mas a verdade é que não são tão difíceis de entender e têm o poder de conceder muita flexibilidade às suas funções.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://docs.python.org/3/tutorial/index.html">Python args and kwargs Made Easy</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>*args</code> e <code>**kwargs</code> podem parecer assustadores, mas a verdade é que não são tão difíceis de entender e têm o poder de conceder muita flexibilidade às suas funções.
-  </base-disclaimer-content>
-</base-disclaimer>
-
-Leia o artigo <router-link to="/blog/python-easy-args-kwargs">Python \*args and \*\*kwargs Made Easy</router-link> para uma introdução mais aprofundada.
+Leia o artigo [Python \*args and \*\*kwargs Made Easy](/blog/python-easy-args-kwargs) para uma introdução mais aprofundada.
 
 ## Args e Kwargs
 
@@ -43,14 +34,9 @@ some_function(arg, key1=arg1)
 some_function()
 ```
 
-<base-warning>
-  <base-warning-title>
-    Convenções do Python
-  </base-warning-title>
-  <base-warning-content>
-    As palavras <code>*args</code> e <code>**kwargs</code> são convenções. Elas não são impostas pelo interpretador, mas são consideradas boas práticas pela comunidade Python.
-  </base-warning-content>
-</base-warning>
+> **Convenções do Python**
+>
+> As palavras `*args` e `**kwargs` são convenções. Elas não são impostas pelo interpretador, mas são consideradas boas práticas pela comunidade Python.
 
 ## Args
 
@@ -69,17 +55,16 @@ some_function('arg1', 'arg2', 'arg3')
 Arguments passed: ('arg1', 'arg2', 'arg3') as <class 'tuple'>
 ```
 
-<BaseQuiz id="cheatsheet-args-and-kwargs-1" correct="B">
-<template #question>
-Em que tipo de dado o <code>*args</code> coleta os argumentos?
-</template>
+:::quiz cheatsheet-args-and-kwargs-1
+Em que tipo de dado o `*args` coleta os argumentos?
 
-<BaseQuizOption value="A">A. Uma lista</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Uma tupla</BaseQuizOption>
-<BaseQuizOption value="C">C. Um dicionário</BaseQuizOption>
-<BaseQuizOption value="D">D. Um conjunto (set)</BaseQuizOption>
-<BaseQuizAnswer>O parâmetro <code>\*args</code> coleta argumentos posicionais em uma tupla. Isso permite que uma função aceite qualquer número de argumentos posicionais.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Uma lista
+- [x] Uma tupla
+- [ ] Um dicionário
+- [ ] Um conjunto (set)
+
+O parâmetro `*args` coleta argumentos posicionais em uma tupla. Isso permite que uma função aceite qualquer número de argumentos posicionais.
+:::
 
 ## Kwargs
 
@@ -98,23 +83,22 @@ some_function(key1='arg1', key2='arg2')
 keywords: {'key1': 'arg1', 'key2': 'arg2'} as <class 'dict'>
 ```
 
-<BaseQuiz id="cheatsheet-args-and-kwargs-2" correct="C">
-<template #question>
-Em que tipo de dado o <code>**kwargs</code> coleta os argumentos?
-</template>
+:::quiz cheatsheet-args-and-kwargs-2
+Em que tipo de dado o `**kwargs` coleta os argumentos?
 
-<BaseQuizOption value="A">A. Uma lista</BaseQuizOption>
-<BaseQuizOption value="B">B. Uma tupla</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Um dicionário</BaseQuizOption>
-<BaseQuizOption value="D">D. Um conjunto (set)</BaseQuizOption>
-<BaseQuizAnswer>O parâmetro <code>\*\*kwargs</code> coleta argumentos de palavra-chave em um dicionário. Isso permite que uma função aceite qualquer número de argumentos de palavra-chave.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Uma lista
+- [ ] Uma tupla
+- [x] Um dicionário
+- [ ] Um conjunto (set)
+
+O parâmetro `**kwargs` coleta argumentos de palavra-chave em um dicionário. Isso permite que uma função aceite qualquer número de argumentos de palavra-chave.
+:::
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/functions">Funções</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Listas e Tuplas</router-link>
-- <router-link to="/cheatsheet/dictionaries">Dicionários Python</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args and \*\*kwargs Made Easy</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Funções](/cheatsheet/functions)
+- [Listas e Tuplas](/cheatsheet/lists-and-tuples)
+- [Dicionários Python](/cheatsheet/dictionaries)
+- [Python \*args and \*\*kwargs Made Easy](/blog/python-easy-args-kwargs)
+- [tuple()](/builtin/tuple)
+- [dict()](/builtin/dict)

@@ -4,20 +4,11 @@ description: '제어 흐름은 개별 명령문, 지침 또는 함수 호출이 
 labUrl: 'https://labex.io/ko/labs/python-python-control-flow-633651?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 제어 흐름
-</base-title>
+# Python 제어 흐름
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python 제어 흐름
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  제어 흐름은 개별 명령문, 지침 또는 함수 호출이 실행되거나 평가되는 순서입니다. Python 프로그램의 제어 흐름은 조건문, 루프 및 함수 호출에 의해 규제됩니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python 제어 흐름**
+>
+> 제어 흐름은 개별 명령문, 지침 또는 함수 호출이 실행되거나 평가되는 순서입니다. Python 프로그램의 제어 흐름은 조건문, 루프 및 함수 호출에 의해 규제됩니다.
 
 ## 비교 연산자
 
@@ -90,17 +81,16 @@ True
 False
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-1" correct="B">
-<template #question>
-<code>'hello' == 'Hello'</code>는 무엇으로 평가됩니까?
-</template>
+:::quiz cheatsheet-control-flow-1
+`'hello' == 'Hello'`는 무엇으로 평가됩니까?
 
-<BaseQuizOption value="A">A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. 오류 발생</BaseQuizOption>
-<BaseQuizAnswer>Python 에서 문자열 비교는 대소문자를 구분합니다. <code>'hello'</code>와 <code>'Hello'</code>는 다른 문자열이므로 비교 결과는 <code>False</code>를 반환합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `True`
+- [x] `False`
+- [ ] `None`
+- [ ] 오류 발생
+
+Python 에서 문자열 비교는 대소문자를 구분합니다. `'hello'`와 `'Hello'`는 다른 문자열이므로 비교 결과는 `False`를 반환합니다.
+:::
 
 ## 불리언 연산자
 
@@ -230,17 +220,16 @@ else:  # if 조건이 False 일 때 실행
 You are not George
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-2" correct="B">
-<template #question>
-if-else 문에서 <code>else</code> 블록은 언제 실행됩니까?
-</template>
+:::quiz cheatsheet-control-flow-2
+if-else 문에서 `else` 블록은 언제 실행됩니까?
 
-<BaseQuizOption value="A">A. 항상</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>if</code> 조건 (및 존재하는 경우 모든 <code>elif</code> 조건) 이 <code>False</code>일 때만</BaseQuizOption>
-<BaseQuizOption value="C">C. <code>if</code> 조건이 <code>True</code>일 때만</BaseQuizOption>
-<BaseQuizOption value="D">D. 실행되지 않음</BaseQuizOption>
-<BaseQuizAnswer><code>else</code> 블록은 <code>if</code> 조건과 모든 <code>elif</code> 조건 (있는 경우) 이 <code>False</code>로 평가될 때만 실행됩니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 항상
+- [x] `if` 조건 (및 존재하는 경우 모든 `elif` 조건) 이 `False`일 때만
+- [ ] `if` 조건이 `True`일 때만
+- [ ] 실행되지 않음
+
+`else` 블록은 `if` 조건과 모든 `elif` 조건 (있는 경우) 이 `False`로 평가될 때만 실행됩니다.
+:::
 
 `if` 문 표현식이 `False`인 경우에만 `elif` 문이 평가되고 실행됩니다:
 
@@ -339,25 +328,15 @@ teen
 
 ## Switch-Case 문
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Switch-Case 문
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  컴퓨터 프로그래밍 언어에서 switch 문은 검색 및 매핑을 통해 프로그램 실행의 제어 흐름을 변경하는 데 사용되는 일종의 선택 제어 메커니즘입니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Switch-Case 문**
+>
+> 컴퓨터 프로그래밍 언어에서 switch 문은 검색 및 매핑을 통해 프로그램 실행의 제어 흐름을 변경하는 데 사용되는 일종의 선택 제어 메커니즘입니다.
 
 _Switch-Case 문_, 즉 **구조적 패턴 매칭**은 2020 년에 [PEP 622](https://peps.python.org/pep-0622/)를 통해 처음 도입되었으며, 2022 년 9 월 **Python 3.10**과 함께 공식적으로 출시되었습니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    공식 튜토리얼
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  <a href="https://peps.python.org/pep-0636/" target="_blank">PEP 636</a>은 Python 패턴 매칭 또는 Switch-Case 문에 대한 공식 튜토리얼을 제공합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **공식 튜토리얼**
+>
+> [PEP 636](https://peps.python.org/pep-0636/)은 Python 패턴 매칭 또는 Switch-Case 문에 대한 공식 튜토리얼을 제공합니다.
 
 ### 단일 값 매칭
 
@@ -497,17 +476,16 @@ Hello, world.
 Hello, world.
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-3" correct="A">
-<template #question>
-<code>while</code> 루프는 무엇을 합니까?
-</template>
+:::quiz cheatsheet-control-flow-3
+`while` 루프는 무엇을 합니까?
 
-<BaseQuizOption value="A" correct>A. 조건이 <code>True</code>인 동안 코드를 반복합니다</BaseQuizOption>
-<BaseQuizOption value="B">B. 코드를 정확히 한 번 실행합니다</BaseQuizOption>
-<BaseQuizOption value="C">C. 코드를 고정된 횟수만큼 실행합니다</BaseQuizOption>
-<BaseQuizOption value="D">D. 코드 실행을 건너뜁니다</BaseQuizOption>
-<BaseQuizAnswer><code>while</code> 루프는 조건이 <code>True</code>로 평가되는 동안 코드 블록을 반복적으로 실행합니다. 조건이 <code>False</code>가 되면 루프가 중지됩니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 조건이 `True`인 동안 코드를 반복합니다
+- [ ] 코드를 정확히 한 번 실행합니다
+- [ ] 코드를 고정된 횟수만큼 실행합니다
+- [ ] 코드 실행을 건너뜁니다
+
+`while` 루프는 조건이 `True`로 평가되는 동안 코드 블록을 반복적으로 실행합니다. 조건이 `False`가 되면 루프가 중지됩니다.
+:::
 
 ## break 문
 
@@ -570,17 +548,16 @@ Milo
 Loki
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-4" correct="C">
-<template #question>
-<code>for</code> 루프는 무엇을 반복합니까?
-</template>
+:::quiz cheatsheet-control-flow-4
+`for` 루프는 무엇을 반복합니까?
 
-<BaseQuizOption value="A">A. 숫자만</BaseQuizOption>
-<BaseQuizOption value="B">B. 문자열만</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 모든 이터러블 시퀀스 (리스트, 튜플, 딕셔너리, 세트 등)</BaseQuizOption>
-<BaseQuizOption value="D">D. 리스트만</BaseQuizOption>
-<BaseQuizAnswer><code>for</code> 루프는 리스트, 튜플, 딕셔너리, 세트, 문자열 및 기타 이터러블 객체를 포함하여 모든 이터러블 시퀀스를 반복할 수 있습니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 숫자만
+- [ ] 문자열만
+- [x] 모든 이터러블 시퀀스 (리스트, 튜플, 딕셔너리, 세트 등)
+- [ ] 리스트만
+
+`for` 루프는 리스트, 튜플, 딕셔너리, 세트, 문자열 및 기타 이터러블 객체를 포함하여 모든 이터러블 시퀀스를 반복할 수 있습니다.
+:::
 
 ## range() 함수
 
@@ -599,17 +576,16 @@ Will stop at 5! or 4? (3)
 Will stop at 5! or 4? (4)
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-5" correct="B">
-<template #question>
-<code>range(5)</code>는 무엇을 생성합니까?
-</template>
+:::quiz cheatsheet-control-flow-5
+`range(5)`는 무엇을 생성합니까?
 
-<BaseQuizOption value="A">A. 1 부터 5 까지의 숫자</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 0 부터 4 까지의 숫자</BaseQuizOption>
-<BaseQuizOption value="C">C. 0 부터 5 까지의 숫자</BaseQuizOption>
-<BaseQuizOption value="D">D. 다섯 개의 무작위 숫자</BaseQuizOption>
-<BaseQuizAnswer><code>range(5)</code> 함수는 0 부터 4 까지의 숫자를 생성합니다 (총 5 개). 중지 값은 배타적이므로 5 에 도달하기 전에 멈춥니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 1 부터 5 까지의 숫자
+- [x] 0 부터 4 까지의 숫자
+- [ ] 0 부터 5 까지의 숫자
+- [ ] 다섯 개의 무작위 숫자
+
+`range(5)` 함수는 0 부터 4 까지의 숫자를 생성합니다 (총 5 개). 중지 값은 배타적이므로 5 에 도달하기 전에 멈춥니다.
+:::
 
 `range()` 함수는 3 가지 기본 인수를 수정할 수도 있습니다. 처음 두 개는 `start` 및 `stop` 값이 되고 세 번째는 `step` 인수가 됩니다. step 은 각 반복 후 변수가 증가하는 양입니다.
 
@@ -678,10 +654,10 @@ You typed exit.
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/basics">기초</router-link>
-- <router-link to="/cheatsheet/functions">함수</router-link>
-- <router-link to="/cheatsheet/exception-handling">예외 처리</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">리스트와 튜플</router-link>
-- <router-link to="/cheatsheet/sets">세트</router-link>
-- <router-link to="/cheatsheet/dictionaries">딕셔너리</router-link>
-- <router-link to="/cheatsheet/comprehensions">컴프리헨션</router-link>
+- [기초](/cheatsheet/basics)
+- [함수](/cheatsheet/functions)
+- [예외 처리](/cheatsheet/exception-handling)
+- [리스트와 튜플](/cheatsheet/lists-and-tuples)
+- [세트](/cheatsheet/sets)
+- [딕셔너리](/cheatsheet/dictionaries)
+- [컴프리헨션](/cheatsheet/comprehensions)

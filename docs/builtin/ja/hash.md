@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 hash() - Python チートシート'
 description: 'オブジェクトのハッシュ値（持っている場合）を返します。ハッシュ値は整数であり、辞書検索時にキーを素早く比較するために使用されます。値が等しい数値は、型が異なっても（例：1 と 1.0）、同じハッシュ値を持つ必要があります。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python の組み込み関数 hash()
-</base-title>
+# Python の組み込み関数 hash()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#hash">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   オブジェクトのハッシュ値（持っている場合）を返します。ハッシュ値は整数です。これらは、辞書ルックアップ中に辞書のキーをすばやく比較するために使用されます。比較して等しい数値値は、同じハッシュ値を持つようになります（1 と 1.0 のように型が異なる場合でも）。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#hash)より**
+>
+> オブジェクトのハッシュ値（持っている場合）を返します。ハッシュ値は整数です。これらは、辞書ルックアップ中に辞書のキーをすばやく比較するために使用されます。比較して等しい数値値は、同じハッシュ値を持つようになります（1 と 1.0 のように型が異なる場合でも）。
 
 ## 導入
 
@@ -52,9 +45,9 @@ unhashable type: 'list'
 
 ## 関連リンク
 
-- <router-link :to="'/cheatsheet/dictionaries'">辞書 (Dictionaries)</router-link>
-- <router-link :to="'/builtin/id'">id()</router-link>
-- <router-link :to="'/cheatsheet/sets'">セット (Sets)</router-link>
-- <router-link :to="'/blog/python-sets-what-why-how'">Python セット：何を、なぜ、どのように</router-link>
-- <router-link :to="'/builtin/frozenset'">frozenset()</router-link>
-- <router-link :to="'/builtin/object'">object()</router-link>
+- [辞書 (Dictionaries)](/cheatsheet/dictionaries)
+- [id()](/builtin/id)
+- [セット (Sets)](/cheatsheet/sets)
+- [Python セット：何を、なぜ、どのように](/blog/python-sets-what-why-how)
+- [frozenset()](/builtin/frozenset)
+- [object()](/builtin/object)

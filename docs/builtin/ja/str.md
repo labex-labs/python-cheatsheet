@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 str() - Python チートシート'
 description: 'オブジェクトの文字列バージョンを返します。オブジェクトが指定されていない場合は、空文字列を返します。それ以外の場合、str() の動作はエンコーディングまたはエラーが指定されているかによって異なります。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python str() ビルトイン関数
-</base-title>
+# Python str() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#func-str">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    オブジェクトの文字列バージョンを返します。オブジェクトが指定されていない場合、空の文字列を返します。それ以外の場合、str() の動作はエンコーディングまたは errors が指定されているかどうかに依存します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#func-str)より**
+>
+> オブジェクトの文字列バージョンを返します。オブジェクトが指定されていない場合、空の文字列を返します。それ以外の場合、str() の動作はエンコーディングまたは errors が指定されているかどうかに依存します。
 
 ## Introduction
 
@@ -57,16 +50,16 @@ str()
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: 文字列の操作</router-link>
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: 文字列のフォーマット</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python データ型</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
+- [Cheat Sheet: 文字列の操作](/cheatsheet/manipulating-strings)
+- [Cheat Sheet: 文字列のフォーマット](/cheatsheet/string-formatting)
+- [Blog: Python データ型](/blog/python-data-types)
+- [repr()](/builtin/repr)
+- [ascii()](/builtin/ascii)
+- [bytes()](/builtin/bytes)
+- [format()](/builtin/format)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [dict()](/builtin/dict)
+- [set()](/builtin/set)

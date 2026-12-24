@@ -3,18 +3,11 @@ title: 'Python callable() 内置函数 - Python 速查表'
 description: '判断对象参数是否可调用。如果返回 True，调用仍可能失败；如果返回 False，调用对象将永远不会成功。类是可调用的（调用类会返回一个新实例）；如果实例的类具有 __call__() 方法，则实例是可调用的。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python callable() 内置函数
-</base-title>
+# Python callable() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#callable">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    如果对象参数似乎是可调用的，则返回 True，否则返回 False。如果返回 True，调用对象仍有可能失败，但如果返回 False，调用 object 将永远不会成功。请注意，类是可调用的（调用一个类会返回一个新实例）；如果其实例的类具有 `__call__()` 方法，则该实例是可调用的。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#callable)**
+>
+> 如果对象参数似乎是可调用的，则返回 True，否则返回 False。如果返回 True，调用对象仍有可能失败，但如果返回 False，调用 object 将永远不会成功。请注意，类是可调用的（调用一个类会返回一个新实例）；如果其实例的类具有 `__call__()` 方法，则该实例是可调用的。
 
 ## 简介
 
@@ -56,8 +49,8 @@ True
 
 ## 相关链接
 
-- <router-link :to="'/builtin/hasattr'">hasattr()</router-link>
-- <router-link :to="'/cheatsheet/functions'">函数</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP 基础</router-link>
-- <router-link :to="'/builtin/getattr'">getattr()</router-link>
-- <router-link :to="'/builtin/isinstance'">isinstance()</router-link>
+- [hasattr()](/builtin/hasattr)
+- [函数](/cheatsheet/functions)
+- [OOP 基础](/cheatsheet/oop-basics)
+- [getattr()](/builtin/getattr)
+- [isinstance()](/builtin/isinstance)

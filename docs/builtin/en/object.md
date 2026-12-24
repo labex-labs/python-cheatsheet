@@ -3,18 +3,11 @@ title: Python object() built-in function - Python Cheat Sheet
 description: Return a new featureless object. object is a base for all classes. It has methods that are common to all instances of Python classes. This function does not accept any arguments.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python object() built-in function
-</base-title>
+# Python object() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#object">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Return a new featureless object. object is a base for all classes. It has methods that are common to all instances of Python classes. This function does not accept any arguments.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#object)**
+>
+> Return a new featureless object. object is a base for all classes. It has methods that are common to all instances of Python classes. This function does not accept any arguments.
 
 ## Introduction
 
@@ -40,11 +33,11 @@ Note: It has no attributes you can set. `o.name = "test"` would raise an Attribu
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP Basics</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Data Types</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/hasattr">hasattr()</router-link>
-- <router-link to="/builtin/getattr">getattr()</router-link>
-- <router-link to="/builtin/delattr">delattr()</router-link>
+- [Cheat Sheet: OOP Basics](/cheatsheet/oop-basics)
+- [Blog: Python Data Types](/blog/python-data-types)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [dir()](/builtin/dir)
+- [hasattr()](/builtin/hasattr)
+- [getattr()](/builtin/getattr)
+- [delattr()](/builtin/delattr)

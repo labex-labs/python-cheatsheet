@@ -3,18 +3,11 @@ title: 'Python 내장 함수 object() - Python 치트 시트'
 description: '새로운 특징 없는 객체를 반환합니다. object 는 모든 클래스의 기본입니다. 모든 Python 클래스 인스턴스에 공통적인 메서드를 가집니다. 이 함수는 인수를 받지 않습니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python object() 내장 함수
-</base-title>
+# Python object() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#object">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   새로운 특징 없는 객체를 반환합니다. object 는 모든 클래스의 기본입니다. 이 객체는 Python 클래스의 모든 인스턴스에 공통적인 메서드를 가집니다. 이 함수는 인수를 받지 않습니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#object)에서 발췌**
+>
+> 새로운 특징 없는 객체를 반환합니다. object 는 모든 클래스의 기본입니다. 이 객체는 Python 클래스의 모든 인스턴스에 공통적인 메서드를 가집니다. 이 함수는 인수를 받지 않습니다.
 
 ## 소개
 
@@ -40,11 +33,11 @@ print(type(o))
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/oop-basics">치트 시트: OOP 기본 사항</router-link>
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 유형</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/hasattr">hasattr()</router-link>
-- <router-link to="/builtin/getattr">getattr()</router-link>
-- <router-link to="/builtin/delattr">delattr()</router-link>
+- [치트 시트: OOP 기본 사항](/cheatsheet/oop-basics)
+- [블로그: Python 데이터 유형](/blog/python-data-types)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [dir()](/builtin/dir)
+- [hasattr()](/builtin/hasattr)
+- [getattr()](/builtin/getattr)
+- [delattr()](/builtin/delattr)

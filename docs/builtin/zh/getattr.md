@@ -3,18 +3,11 @@ title: 'Python getattr() 内置函数 - Python 速查表'
 description: '返回对象命名属性的值。name 必须是字符串。如果该字符串是对象某个属性的名称，则结果为该属性的值。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python getattr() 内置函数
-</base-title>
+# Python getattr() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#getattr">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   返回对象命名属性的值。name 必须是一个字符串。如果该字符串是对象某个属性的名称，则结果是该属性的值。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#getattr)**
+>
+> 返回对象命名属性的值。name 必须是一个字符串。如果该字符串是对象某个属性的名称，则结果是该属性的值。
 
 ## 简介
 
@@ -61,8 +54,8 @@ Hello, World!
 
 ## 相关链接
 
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/delattr'">`delattr()`</router-link>
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP 基础</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
+- [`hasattr()`](/builtin/hasattr)
+- [`delattr()`](/builtin/delattr)
+- [`setattr()`](/builtin/setattr)
+- [OOP 基础](/cheatsheet/oop-basics)
+- [`dir()`](/builtin/dir)

@@ -3,18 +3,11 @@ title: 'Встроенная функция property() Python - Шпаргалк
 description: 'Возвращает атрибут свойства.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python property()
-</base-title>
+# Встроенная функция Python property()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#property">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает атрибут свойства.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#property)**
+>
+> Возвращает атрибут свойства.
 
 ## Introduction
 
@@ -72,9 +65,9 @@ John
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: Основы ООП</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: Декораторы</router-link>
-- <router-link to="/cheatsheet/dataclasses">Cheat Sheet: Датаклассы</router-link>
-- <router-link to="/builtin/getattr">getattr()</router-link>
-- <router-link to="/builtin/setattr">setattr()</router-link>
-- <router-link to="/builtin/delattr">delattr()</router-link>
+- [Cheat Sheet: Основы ООП](/cheatsheet/oop-basics)
+- [Cheat Sheet: Декораторы](/cheatsheet/decorators)
+- [Cheat Sheet: Датаклассы](/cheatsheet/dataclasses)
+- [getattr()](/builtin/getattr)
+- [setattr()](/builtin/setattr)
+- [delattr()](/builtin/delattr)

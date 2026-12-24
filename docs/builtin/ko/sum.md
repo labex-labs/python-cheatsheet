@@ -3,18 +3,11 @@ title: 'Python sum() 내장 함수 - 파이썬 치트 시트'
 description: '왼쪽에서 오른쪽으로 합계 시작 값과 반복 가능한 항목들을 더하여 총합을 반환합니다. 반복 가능한 항목은 일반적으로 숫자여야 하며, 시작 값으로는 문자열을 사용할 수 없습니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python sum() 내장 함수
-</base-title>
+# Python sum() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#func-sum">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    합계는 start 값과 반복 가능한 (iterable) 항목들을 왼쪽에서 오른쪽으로 더하여 총합을 반환합니다. 반복 가능한 항목들은 보통 숫자이며, start 값으로는 문자열을 사용할 수 없습니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#func-sum)에서 발췌**
+>
+> 합계는 start 값과 반복 가능한 (iterable) 항목들을 왼쪽에서 오른쪽으로 더하여 총합을 반환합니다. 반복 가능한 항목들은 보통 숫자이며, start 값으로는 문자열을 사용할 수 없습니다.
 
 ## 소개
 
@@ -46,12 +39,12 @@ print(sum(numbers, 10))  # 10 + 1 + 2 + 3
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/lists-and-tuples">치트시트: 리스트와 튜플</router-link>
-- <router-link to="/cheatsheet/comprehensions">치트시트: 컴프리헨션</router-link>
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 타입</router-link>
-- <router-link to="/modules/itertools-module">모듈: itertools</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/max">max()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [치트시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
+- [치트시트: 컴프리헨션](/cheatsheet/comprehensions)
+- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [모듈: itertools](/modules/itertools-module)
+- [len()](/builtin/len)
+- [min()](/builtin/min)
+- [max()](/builtin/max)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

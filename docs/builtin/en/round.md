@@ -3,18 +3,11 @@ title: Python round() built-in function - Python Cheat Sheet
 description: Return number rounded to ndigits precision after the decimal point. If ndigits is omitted or is None, it returns the nearest integer to its input.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python round() built-in function
-</base-title>
+# Python round() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#round">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Return number rounded to ndigits precision after the decimal point. If ndigits is omitted or is None, it returns the nearest integer to its input.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#round)**
+>
+> Return number rounded to ndigits precision after the decimal point. If ndigits is omitted or is None, it returns the nearest integer to its input.
 
 ## Introduction
 
@@ -47,9 +40,9 @@ print(round(3.5))
 
 ## Relevant links
 
-- <router-link to="/blog/python-data-types">Blog: Python Data Types</router-link>
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: String Formatting</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/abs">abs()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Blog: Python Data Types](/blog/python-data-types)
+- [Cheat Sheet: String Formatting](/cheatsheet/string-formatting)
+- [format()](/builtin/format)
+- [abs()](/builtin/abs)
+- [float()](/builtin/float)
+- [int()](/builtin/int)

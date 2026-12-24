@@ -3,18 +3,11 @@ title: '파이썬 Shelve 모듈 - 파이썬 치트 시트'
 description: '‘선반 (shelf)’은 영구적인 딕셔너리형 객체입니다. 선반에는 피클 (pickle) 모듈이 처리할 수 있는 임의의 파이썬 객체를 저장할 수 있습니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Shelve 모듈
-</base-title>
+# Python Shelve 모듈
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/shelve.html">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   "선반 (shelf)"은 영구적인, 딕셔너리 같은 객체입니다. "dbm" 데이터베이스와의 차이점은 선반의 값 (키가 아님!) 은 본질적으로 임의의 Python 객체일 수 있다는 것입니다. 이는 pickle 모듈이 처리할 수 있는 모든 것입니다. 여기에는 대부분의 클래스 인스턴스, 재귀적 데이터 유형 및 많은 공유 하위 객체를 포함하는 객체가 포함됩니다. 키는 일반적인 문자열입니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/shelve.html)에서 발췌**
+>
+> "선반 (shelf)"은 영구적인, 딕셔너리 같은 객체입니다. "dbm" 데이터베이스와의 차이점은 선반의 값 (키가 아님!) 은 본질적으로 임의의 Python 객체일 수 있다는 것입니다. 이는 pickle 모듈이 처리할 수 있는 모든 것입니다. 여기에는 대부분의 클래스 인스턴스, 재귀적 데이터 유형 및 많은 공유 하위 객체를 포함하는 객체가 포함됩니다. 키는 일반적인 문자열입니다.
 
 ## 변수 저장
 
@@ -58,8 +51,8 @@ with shelve.open('mydata') as shelf_file:
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/reading-and-writing-files">치트시트: 파일 읽기 및 쓰기</router-link>
-- <router-link to="/cheatsheet/dictionaries">치트시트: 딕셔너리</router-link>
-- <router-link to="/cheatsheet/context-manager">치트시트: 컨텍스트 관리자</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [치트시트: 파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
+- [치트시트: 딕셔너리](/cheatsheet/dictionaries)
+- [치트시트: 컨텍스트 관리자](/cheatsheet/context-manager)
+- [open()](/builtin/open)
+- [dict()](/builtin/dict)

@@ -3,9 +3,7 @@ title: "Module Typing Python - Aide-mémoire Python"
 description: "Le module `typing` fournit des annotations de type pour les arguments de fonctions, les valeurs de retour et les structures de données."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Typing Python
-</base-title>
+# Module Typing Python
 
 Le module `typing` fournit des annotations de type pour les arguments de fonctions, les valeurs de retour et les structures de données.
 
@@ -106,6 +104,6 @@ print(show_location((12.5, 35.8)))
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/functions">Aide-mémoire : Fonctions</router-link>
-- <router-link to="/cheatsheet/dictionaries">Aide-mémoire : Dictionnaires</router-link>
-- <router-link to="/cheatsheet/dataclasses">Aide-mémoire : Data classes</router-link>
+- [Aide-mémoire : Fonctions](/cheatsheet/functions)
+- [Aide-mémoire : Dictionnaires](/cheatsheet/dictionaries)
+- [Aide-mémoire : Data classes](/cheatsheet/dataclasses)

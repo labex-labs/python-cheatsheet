@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python id() - Aide-mémoire Python'
 description: "Retourne « l'identité » d'un objet. Il s'agit d'un entier garanti unique et constant pour cet objet durant son cycle de vie. Deux objets avec des cycles de vie non chevauchants peuvent avoir la même valeur id()."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python id()
-</base-title>
+# Fonction intégrée Python id()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#id">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retourne « l'identité » d'un objet. Il s'agit d'un entier garanti d'être unique et constant pour cet objet pendant toute sa durée de vie. Deux objets avec des durées de vie qui ne se chevauchent pas peuvent avoir la même valeur id().
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#id)**
+>
+> Retourne « l'identité » d'un objet. Il s'agit d'un entier garanti d'être unique et constant pour cet objet pendant toute sa durée de vie. Deux objets avec des durées de vie qui ne se chevauchent pas peuvent avoir la même valeur id().
 
 ## Introduction
 
@@ -46,8 +39,8 @@ print(id([1, 2]))
 
 ## Liens pertinents
 
-- <router-link :to="'/builtin/hash'">hash()</router-link>
-- <router-link :to="'/builtin/object'">object()</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Bases de l'OOP</router-link>
-- <router-link :to="'/blog/python-data-types'">Types de données Python</router-link>
-- <router-link :to="'/builtin/type'">type()</router-link>
+- [hash()](/builtin/hash)
+- [object()](/builtin/object)
+- [Bases de l'OOP](/cheatsheet/oop-basics)
+- [Types de données Python](/blog/python-data-types)
+- [type()](/builtin/type)

@@ -3,21 +3,14 @@ title: 'Python 組み込み関数 pow() - Python チートシート'
 description: 'pow() 関数は数値の累乗を返します。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python pow() 組み込み関数
-</base-title>
+# Python pow() 組み込み関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#pow">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-      pow() 関数は数値のべき乗を返します。2 つまたは 3 つの引数を取ります：
-      pow(base, exp): base の exp 乗を返します (base ** exp)。
-      pow(base, exp, mod): (base ** exp) % mod を返します (モジュラ演算の場合)。
-      mod 引数が指定されている場合、Result は base ** exp % mod よりも効率的に計算されます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#pow)より**
+>
+> pow() 関数は数値のべき乗を返します。2 つまたは 3 つの引数を取ります：
+> pow(base, exp): base の exp 乗を返します (base ** exp)。
+> pow(base, exp, mod): (base ** exp) % mod を返します (モジュラ演算の場合)。
+> mod 引数が指定されている場合、Result は base ** exp % mod よりも効率的に計算されます。
 
 ## Introduction
 
@@ -49,8 +42,8 @@ print(pow(2, 3, 5))  # 2**3 は 8 であり、8 % 5 は 3 です
 
 ## Relevant links
 
-- <router-link to="/blog/python-data-types">ブログ：Python データ型</router-link>
-- <router-link to="/builtin/divmod">divmod()</router-link>
-- <router-link to="/builtin/abs">abs()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [ブログ：Python データ型](/blog/python-data-types)
+- [divmod()](/builtin/divmod)
+- [abs()](/builtin/abs)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

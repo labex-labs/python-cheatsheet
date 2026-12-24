@@ -4,11 +4,7 @@ description: 'Дата-классы — это классы Python, предна
 labUrl: 'https://labex.io/ru/labs/python-python-dataclasses-633652?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Dataclasses Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Dataclasses Python
 
 `Dataclasses` — это классы Python, но они подходят для хранения объектов данных.
 Этот модуль предоставляет декоратор и функции для автоматического добавления сгенерированных специальных методов, таких как `__init__()` и `__repr__()`, в пользовательские классы.
@@ -88,17 +84,16 @@ obj.price
 0.0
 ```
 
-<BaseQuiz id="cheatsheet-dataclasses-1" correct="B">
-<template #question>
+:::quiz cheatsheet-dataclasses-1
 В dataclass, где должны располагаться поля со значениями по умолчанию?
-</template>
 
-<BaseQuizOption value="A">A. Перед полями без значений по умолчанию</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. После полей без значений по умолчанию</BaseQuizOption>
-<BaseQuizOption value="C">C. Это не имеет значения</BaseQuizOption>
-<BaseQuizOption value="D">D. В отдельном разделе</BaseQuizOption>
-<BaseQuizAnswer>В dataclasses поля со значениями по умолчанию должны следовать за полями без значений по умолчанию. Это связано с тем, что Python должен знать порядок обязательных и необязательных параметров для сгенерированного метода <code>**init**</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Перед полями без значений по умолчанию
+- [x] После полей без значений по умолчанию
+- [ ] Это не имеет значения
+- [ ] В отдельном разделе
+
+В dataclasses поля со значениями по умолчанию должны следовать за полями без значений по умолчанию. Это связано с тем, что Python должен знать порядок обязательных и необязательных параметров для сгенерированного метода `__init__`.
+:::
 
 ## Подсказки типов (Type hints)
 
@@ -116,9 +111,9 @@ class WithoutExplicitTypes:
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/oop-basics">Основы ООП</router-link>
-- <router-link to="/cheatsheet/decorators">Декораторы</router-link>
-- <router-link to="/blog/python-data-types">Статья в блоге о типах данных Python</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/type">type()</router-link>
+- [Основы ООП](/cheatsheet/oop-basics)
+- [Декораторы](/cheatsheet/decorators)
+- [Статья в блоге о типах данных Python](/blog/python-data-types)
+- [object()](/builtin/object)
+- [repr()](/builtin/repr)
+- [type()](/builtin/type)

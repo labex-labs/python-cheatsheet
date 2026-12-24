@@ -3,18 +3,11 @@ title: Python int() built-in function - Python Cheat Sheet
 description: Return an integer object constructed from a number or string x, or return 0 if no arguments are given.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python int() built-in function
-</base-title>
+# Python int() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#int">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Return an integer object constructed from a number or string x, or return 0 if no arguments are given.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#int)**
+>
+> Return an integer object constructed from a number or string x, or return 0 if no arguments are given.
 
 ## Introduction
 
@@ -57,11 +50,11 @@ int()
 
 ## Relevant links
 
-- <router-link :to="'/builtin/float'">float()</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/hex'">hex()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/blog/python-data-types'">Python Data Types</router-link>
-- <router-link :to="'/builtin/bool'">bool()</router-link>
-- <router-link :to="'/builtin/complex'">complex()</router-link>
+- [float()](/builtin/float)
+- [str()](/builtin/str)
+- [hex()](/builtin/hex)
+- [oct()](/builtin/oct)
+- [bin()](/builtin/bin)
+- [Python Data Types](/blog/python-data-types)
+- [bool()](/builtin/bool)
+- [complex()](/builtin/complex)

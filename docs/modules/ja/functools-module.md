@@ -3,9 +3,7 @@ title: "Python Functools モジュール - Python チートシート"
 description: "`functools` モジュールには、`partial`、`reduce`、`lru_cache` などの高階関数向けのツールがあります。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Functools モジュール
-</base-title>
+# Python Functools モジュール
 
 `functools` モジュールには、`partial`、`reduce`、`lru_cache` などの高階関数向けのツールがあります。
 
@@ -110,6 +108,6 @@ True
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/functions">チートシート: 関数</router-link>
-- <router-link to="/cheatsheet/decorators">チートシート: デコレータ</router-link>
-- <router-link to="/modules/itertools-module">モジュール: itertools</router-link>
+- [チートシート: 関数](/cheatsheet/functions)
+- [チートシート: デコレータ](/cheatsheet/decorators)
+- [モジュール: itertools](/modules/itertools-module)

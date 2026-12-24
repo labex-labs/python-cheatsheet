@@ -3,9 +3,7 @@ title: "Python Sys モジュール - Python チートシート"
 description: "`sys` モジュールは、コマンドライン引数、インポートパス、現在のインタープリターのバージョンなど、Python の実行時情報にアクセスできます。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Sys モジュール
-</base-title>
+# Python Sys モジュール
 
 `sys` モジュールは、コマンドライン引数、インポートパス、現在のインタープリターのバージョンなど、Python の実行時情報にアクセスできます。
 
@@ -32,7 +30,7 @@ main.py
 ['--debug', 'app']
 ```
 
-本格的なコマンドラインアプリケーションでは <router-link to="/modules/argparse-module">argparse</router-link> を使う方がよいです。同じ考え方をベースにしつつ、検証やヘルプメッセージを提供します。
+本格的なコマンドラインアプリケーションでは [argparse](/modules/argparse-module) を使う方がよいです。同じ考え方をベースにしつつ、検証やヘルプメッセージを提供します。
 
 ## Python のバージョン
 
@@ -99,6 +97,6 @@ except SystemExit as exc:
 
 ## 関連リンク
 
-- <router-link to="/modules/argparse-module">モジュール: argparse</router-link>
-- <router-link to="/modules/subprocess-module">モジュール: subprocess</router-link>
-- <router-link to="/cheatsheet/main">チートシート: Main: トップレベルスクリプト</router-link>
+- [モジュール: argparse](/modules/argparse-module)
+- [モジュール: subprocess](/modules/subprocess-module)
+- [チートシート: Main: トップレベルスクリプト](/cheatsheet/main)

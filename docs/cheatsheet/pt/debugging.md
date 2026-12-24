@@ -4,20 +4,11 @@ description: 'Em programação de computadores e desenvolvimento de software, de
 labUrl: 'https://labex.io/pt/labs/python-python-debugging-633653?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Depuração Python
-</base-title>
+# Depuração Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Debugging">Encontrar e resolver bugs</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Em programação de computadores e desenvolvimento de software, depuração é o processo de encontrar e resolver bugs (defeitos ou problemas que impedem a operação correta) em programas de computador, software ou sistemas.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Encontrar e resolver bugs](https://en.wikipedia.org/wiki/Debugging)**
+>
+> Em programação de computadores e desenvolvimento de software, depuração é o processo de encontrar e resolver bugs (defeitos ou problemas que impedem a operação correta) em programas de computador, software ou sistemas.
 
 ## Levantando Exceções
 
@@ -39,17 +30,16 @@ Traceback (most recent call last):
 Exception: This is the error message.
 ```
 
-<BaseQuiz id="cheatsheet-debugging-1" correct="B">
-<template #question>
+:::quiz cheatsheet-debugging-1
 Qual palavra-chave é usada para levantar manualmente uma exceção em Python?
-</template>
 
-<BaseQuizOption value="A">A. <code>throw</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>raise</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>error</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>exception</code></BaseQuizOption>
-<BaseQuizAnswer>A palavra-chave <code>raise</code> é usada para levantar manualmente uma exceção em Python. Você pode levantar exceções embutidas ou exceções personalizadas.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `throw`
+- [x] `raise`
+- [ ] `error`
+- [ ] `exception`
+
+A palavra-chave `raise` é usada para levantar manualmente uma exceção em Python. Você pode levantar exceções embutidas ou exceções personalizadas.
+:::
 
 Tipicamente, é o código que chama a função, e não a função em si, que sabe como lidar com uma exceção. Assim, você verá comumente uma instrução `raise` dentro de uma função e as instruções `try` e `except` no código que chama a função.
 
@@ -143,17 +133,16 @@ Traceback (most recent call last):
 AssertionError: The pod bay doors need to be "open".
 ```
 
-<BaseQuiz id="cheatsheet-debugging-2" correct="C">
-<template #question>
-O que acontece quando uma instrução <code>assert</code> falha?
-</template>
+:::quiz cheatsheet-debugging-2
+O que acontece quando uma instrução `assert` falha?
 
-<BaseQuizOption value="A">A. O programa continua a ser executado</BaseQuizOption>
-<BaseQuizOption value="B">B. Um aviso é impresso</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Uma <code>AssertionError</code> é levantada e o programa deve travar</BaseQuizOption>
-<BaseQuizOption value="D">D. A condição é corrigida automaticamente</BaseQuizOption>
-<BaseQuizAnswer>Quando uma instrução <code>assert</code> falha, ela levanta uma <code>AssertionError</code>. Ao contrário das exceções, as instruções assert não devem ser capturadas com try-except; se uma asserção falhar, seu programa deve travar para ajudá-lo a encontrar bugs rapidamente.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] O programa continua a ser executado
+- [ ] Um aviso é impresso
+- [x] Uma `AssertionError` é levantada e o programa deve travar
+- [ ] A condição é corrigida automaticamente
+
+Quando uma instrução `assert` falha, ela levanta uma `AssertionError`. Ao contrário das exceções, as instruções assert não devem ser capturadas com try-except; se uma asserção falhar, seu programa deve travar para ajudá-lo a encontrar bugs rapidamente.
+:::
 
 Em linguagem simples, uma instrução assert diz: "Eu assserto que esta condição é verdadeira, e se não for, há um bug em algum lugar do programa." Ao contrário das exceções, seu código não deve lidar com instruções assert com try e except; se uma asserção falhar, seu programa deve travar. Ao falhar rapidamente assim, você encurta o tempo entre a causa original do bug e quando você percebe o bug pela primeira vez. Isso reduzirá a quantidade de código que você terá que verificar antes de encontrar o código que está causando o bug.
 
@@ -170,17 +159,16 @@ import logging
 logging.basicConfig(level=logging.DEBUG, format=' %(asctime)s - %(levelname)s- %(message)s')
 ```
 
-<BaseQuiz id="cheatsheet-debugging-3" correct="A">
-<template #question>
-Qual é o propósito do módulo <code>logging</code> em Python?
-</template>
+:::quiz cheatsheet-debugging-3
+Qual é o propósito do módulo `logging` em Python?
 
-<BaseQuizOption value="A" correct>A. Registrar informações sobre a execução do programa para depuração e monitoramento</BaseQuizOption>
-<BaseQuizOption value="B">B. Prevenir que erros ocorram</BaseQuizOption>
-<BaseQuizOption value="C">C. Acelerar a execução do programa</BaseQuizOption>
-<BaseQuizOption value="D">D. Criptografar mensagens de log</BaseQuizOption>
-<BaseQuizAnswer>O módulo <code>logging</code> permite registrar informações sobre a execução do seu programa em diferentes níveis (DEBUG, INFO, WARNING, ERROR, CRITICAL), o que é útil para depuração e monitoramento.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Registrar informações sobre a execução do programa para depuração e monitoramento
+- [ ] Prevenir que erros ocorram
+- [ ] Acelerar a execução do programa
+- [ ] Criptografar mensagens de log
+
+O módulo `logging` permite registrar informações sobre a execução do seu programa em diferentes níveis (DEBUG, INFO, WARNING, ERROR, CRITICAL), o que é útil para depuração e monitoramento.
+:::
 
 Digamos que você escreveu uma função para calcular o fatorial de um número. Em matemática, fatorial 4 é 1 × 2 × 3 × 4, ou 24. Fatorial 7 é 1 × 2 × 3 × 4 × 5 × 6 × 7, ou 5.040. Abra uma nova janela de editor de arquivos e insira o seguinte código. Ele tem um bug, mas você também inserirá várias mensagens de log para se ajudar a descobrir o que está dando errado. Salve o programa como factorialLog.py.
 
@@ -228,17 +216,16 @@ Os níveis de logging fornecem uma maneira de categorizar suas mensagens de log 
 | `ERROR`    | `logging.error()`    | Usado para registrar um erro que fez o programa falhar ao fazer algo.                                                                    |
 | `CRITICAL` | `logging.critical()` | O nível mais alto. Usado para indicar um erro fatal que causou ou está prestes a causar a parada total da execução do programa.          |
 
-<BaseQuiz id="cheatsheet-debugging-4" correct="D">
-<template #question>
+:::quiz cheatsheet-debugging-4
 Qual é o nível de logging mais baixo em Python?
-</template>
 
-<BaseQuizOption value="A">A. <code>INFO</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>WARNING</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>ERROR</code></BaseQuizOption>
-<BaseQuizOption value="D" correct>D. <code>DEBUG</code></BaseQuizOption>
-<BaseQuizAnswer>Os níveis de logging do mais baixo para o mais alto são: <code>DEBUG</code>, <code>INFO</code>, <code>WARNING</code>, <code>ERROR</code>, <code>CRITICAL</code>. <code>DEBUG</code> é o nível mais baixo, usado para informações detalhadas de diagnóstico.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `INFO`
+- [ ] `WARNING`
+- [ ] `ERROR`
+- [x] `DEBUG`
+
+Os níveis de logging do mais baixo para o mais alto são: `DEBUG`, `INFO`, `WARNING`, `ERROR`, `CRITICAL`. `DEBUG` é o nível mais baixo, usado para informações detalhadas de diagnóstico.
+:::
 
 ## Desabilitando Logging
 
@@ -270,19 +257,18 @@ import logging
 logging.basicConfig(filename='myProgramLog.txt', level=logging.DEBUG, format='%(asctime)s - %(levelname)s - %(message)s')
 ```
 
-<BaseQuiz id="cheatsheet-debugging-5" correct="B">
-<template #question>
+:::quiz cheatsheet-debugging-5
 Como você escreve mensagens de log em um arquivo em vez de exibi-las na tela?
-</template>
 
-<BaseQuizOption value="A">A. Usando <code>logging.file()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Passando o parâmetro <code>filename</code> para <code>logging.basicConfig()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Usando <code>logging.write()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Logs são sempre escritos em arquivos automaticamente</BaseQuizOption>
-<BaseQuizAnswer>Para escrever mensagens de log em um arquivo, passe o parâmetro <code>filename</code> para <code>logging.basicConfig()</code>. Isso escreverá todas as mensagens de log no arquivo especificado em vez de exibi-las na tela.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Usando `logging.file()`
+- [x] Passando o parâmetro `filename` para `logging.basicConfig()`
+- [ ] Usando `logging.write()`
+- [ ] Logs são sempre escritos em arquivos automaticamente
+
+Para escrever mensagens de log em um arquivo, passe o parâmetro `filename` para `logging.basicConfig()`. Isso escreverá todas as mensagens de log no arquivo especificado em vez de exibi-las na tela.
+:::
 
 ## Links Relevantes
 
-- <router-link to="/cheatsheet/exception-handling">Tratamento de Exceções</router-link>
-- <router-link to="/builtin/breakpoint">breakpoint()</router-link>
+- [Tratamento de Exceções](/cheatsheet/exception-handling)
+- [breakpoint()](/builtin/breakpoint)

@@ -3,18 +3,11 @@ title: 'Python globals() 内置函数 - Python 速查表'
 description: '返回实现当前模块命名空间的字典。对于函数内的代码，此字典在函数定义时设置，无论函数在哪里被调用，它都保持不变。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 内置函数 globals()
-</base-title>
+# Python 内置函数 globals()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#globals">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   返回实现当前模块命名空间的字典。对于函数内的代码，它在函数定义时设置，并且无论函数在哪里被调用都保持不变。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#globals)**
+>
+> 返回实现当前模块命名空间的字典。对于函数内的代码，它在函数定义时设置，并且无论函数在哪里被调用都保持不变。
 
 ## 简介
 
@@ -61,8 +54,8 @@ This was created dynamically
 
 ## 相关链接
 
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/eval'">`eval()`</router-link>
-- <router-link :to="'/cheatsheet/functions'">函数 (Functions)</router-link>
+- [`locals()`](/builtin/locals)
+- [`dir()`](/builtin/dir)
+- [`exec()`](/builtin/exec)
+- [`eval()`](/builtin/eval)
+- [函数 (Functions)](/cheatsheet/functions)

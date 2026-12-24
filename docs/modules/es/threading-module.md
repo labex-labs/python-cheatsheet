@@ -3,9 +3,7 @@ title: "Módulo Threading de Python - Hoja de trucos de Python"
 description: "El módulo `threading` te permite ejecutar varios hilos en el mismo proceso y coordinarlos con bloqueos."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Threading de Python
-</base-title>
+# Módulo Threading de Python
 
 El módulo `threading` te permite ejecutar varios hilos en el mismo proceso y coordinarlos con bloqueos.
 
@@ -105,6 +103,6 @@ El orden real de finalización puede variar porque los hilos se ejecutan concurr
 
 ## Enlaces relacionados
 
-- <router-link to="/modules/subprocess-module">Módulo: subprocess</router-link>
-- <router-link to="/cheatsheet/functions">Hoja de trucos: Funciones</router-link>
-- <router-link to="/cheatsheet/context-manager">Hoja de trucos: Gestor de contexto</router-link>
+- [Módulo: subprocess](/modules/subprocess-module)
+- [Hoja de trucos: Funciones](/cheatsheet/functions)
+- [Hoja de trucos: Gestor de contexto](/cheatsheet/context-manager)

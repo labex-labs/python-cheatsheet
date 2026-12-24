@@ -4,11 +4,7 @@ description: 'Хотя менеджеры контекста Python широко
 labUrl: 'https://labex.io/ru/labs/python-python-context-manager-633650?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Менеджер контекста Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Менеджер контекста Python
 
 Хотя менеджеры контекста Python широко используются, немногие понимают цель их использования. Эти операторы, обычно используемые при чтении и записи файлов, помогают приложению сохранять системную память и улучшать управление ресурсами, гарантируя, что определенные ресурсы используются только для конкретных процессов.
 
@@ -27,17 +23,16 @@ with open(filename) as f:  # 'f' — это файловый объект
 # Файл автоматически закрыт здесь, даже если произошла ошибка
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-1" correct="A">
-<template #question>
-Каково основное преимущество использования менеджера контекста (оператора <code>with</code>)?
-</template>
+:::quiz cheatsheet-context-manager-1
+Каково основное преимущество использования менеджера контекста (оператора `with`)?
 
-<BaseQuizOption value="A" correct>A. Автоматически обрабатывает очистку ресурсов, даже если возникает ошибка</BaseQuizOption>
-<BaseQuizOption value="B">B. Ускоряет выполнение кода</BaseQuizOption>
-<BaseQuizOption value="C">C. Позволяет одновременно открывать несколько файлов</BaseQuizOption>
-<BaseQuizOption value="D">D. Предотвращает все ошибки</BaseQuizOption>
-<BaseQuizAnswer>Менеджеры контекста гарантируют, что ресурсы (например, файлы) будут должным образом очищены при выходе из блока, даже если возникает исключение. Это предотвращает утечки ресурсов и потерю данных.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Автоматически обрабатывает очистку ресурсов, даже если возникает ошибка
+- [ ] Ускоряет выполнение кода
+- [ ] Позволяет одновременно открывать несколько файлов
+- [ ] Предотвращает все ошибки
+
+Менеджеры контекста гарантируют, что ресурсы (например, файлы) будут должным образом очищены при выходе из блока, даже если возникает исключение. Это предотвращает утечки ресурсов и потерю данных.
+:::
 
 Все, что приводит к завершению выполнения блока, вызывает вызов метода выхода менеджера контекста. Это включает исключения и может быть полезно, когда ошибка приводит к преждевременному выходу из открытого файла или соединения. Завершение работы скрипта без надлежащего закрытия файлов/соединений — плохая идея, которая может привести к потере данных или другим проблемам. Используя менеджер контекста, вы можете гарантировать, что меры предосторожности всегда принимаются для предотвращения повреждения или потерь таким образом.
 
@@ -90,22 +85,21 @@ test
 --exit--
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-2" correct="B">
-<template #question>
+:::quiz cheatsheet-context-manager-2
 Какие методы должен реализовать класс, чтобы использоваться в качестве менеджера контекста?
-</template>
 
-<BaseQuizOption value="A">A. <code>**init**</code> и <code>**del**</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>**enter**</code> и <code>**exit**</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>open</code> и <code>close</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>start</code> и <code>stop</code></BaseQuizOption>
-<BaseQuizAnswer>Менеджер контекста на основе класса должен реализовать <code>**enter**</code> (вызывается при входе в блок <code>with</code>) и <code>**exit**</code> (вызывается при выходе из блока).</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `__init__` и `__del__`
+- [x] `__enter__` и `__exit__`
+- [ ] `open` и `close`
+- [ ] `start` и `stop`
+
+Менеджер контекста на основе класса должен реализовать `__enter__` (вызывается при входе в блок `with`) и `__exit__` (вызывается при выходе из блока).
+:::
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Чтение и запись файлов</router-link>
-- <router-link to="/cheatsheet/exception-handling">Обработка исключений</router-link>
-- <router-link to="/cheatsheet/decorators">Декораторы</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 основных операций с файловой системой, которые должен знать каждый разработчик</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [Обработка исключений](/cheatsheet/exception-handling)
+- [Декораторы](/cheatsheet/decorators)
+- [10 основных операций с файловой системой, которые должен знать каждый разработчик](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)

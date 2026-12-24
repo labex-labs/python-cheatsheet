@@ -5,32 +5,15 @@ date: 'July 27, 2018'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/sets.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "파이썬 세트: 정의, 필요성 및 사용법 - 파이썬 치트 시트"
-    description: "코드를 작성할 때 여러 가지 방법이 있습니다. 어떤 방법은 나쁘다고 여겨지고, 어떤 방법은 명확하고 간결하며 유지보수가 용이합니다. 즉, 파이썬다운 방식입니다. 이 글에서는 파이썬 세트가 코드 가독성을 높이는 것뿐만 아니라 프로그램 실행 속도를 높이는 데 어떻게 도움이 되는지 살펴보겠습니다."
-    date: "July 27, 2018"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/sets.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="파이썬 세트: 정의, 필요성 및 사용법 - 파이썬 치트 시트" />
+# 파이썬 세트: 정의, 필요성 및 사용법
 
 Python 은 데이터를 구성하는 데 도움이 되는 여러 내장 데이터 유형을 갖추고 있습니다. 이러한 구조에는 `lists`, `dictionaries`, `tuples` 및 `sets`가 포함됩니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#sets">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>set</code>은 <b>중복 요소</b>가 없는 <b>순서가 없는 컬렉션</b>입니다. 기본 용도는 <b>멤버십 테스트</b> 및 <b>중복 항목 제거</b>입니다. 집합 객체는 <b>합집합</b>, <b>교집합</b>, <b>차집합</b> 및 <b>대칭 차집합</b>과 같은 수학적 연산도 지원합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/tutorial/datastructures.html#sets)에서 발췌**
+>
+> `set`은 **중복 요소**가 없는 **순서가 없는 컬렉션**입니다. 기본 용도는 **멤버십 테스트** 및 **중복 항목 제거**입니다. 집합 객체는 **합집합**, **교집합**, **차집합** 및 **대칭 차집합**과 같은 수학적 연산도 지원합니다.
 
 이 글에서는 위 정의에 나열된 모든 요소를 검토할 것입니다. 바로 시작하여 생성 방법을 살펴보겠습니다.
 
@@ -59,14 +42,9 @@ Python 은 데이터를 구성하는 데 도움이 되는 여러 내장 데이�
 >>>
 ```
 
-<base-warning>
-  <base-warning-title>
-    빈 집합
-  </base-warning-title>
-  <base-warning-content>
-    집합을 생성할 때 빈 중괄호 <code>{}</code>를 사용하지 않도록 주의하십시오. 그렇지 않으면 빈 딕셔너리가 생성됩니다.
-  </base-warning-content>
-</base-warning>
+> **빈 집합**
+>
+> 집합을 생성할 때 빈 중괄호 `{}`를 사용하지 않도록 주의하십시오. 그렇지 않으면 빈 딕셔너리가 생성됩니다.
 
 ```python
 >>> s = {}
@@ -89,14 +67,9 @@ TypeError: unhashable type: 'list'
 
 코드를 한 가지 이상의 방식으로 작성할 수 있습니다. 일부는 꽤 나쁘다고 간주되고, 다른 일부는 _명확하고, 간결하며 유지 관리가 용이합니다_. 또는 "[_파이썬다운 (pythonic)_](http://docs.python-guide.org/en/latest/writing/style/)" 방식입니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="http://docs.python-guide.org/en/latest/">The Hitchhiker’s Guide to Python</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    숙련된 Python 개발자 (Pythonista) 가 코드의 일부를 "파이썬답지 않다"고 말할 때, 그들은 일반적으로 해당 코드 줄이 일반적인 지침을 따르지 않으며 의도를 가장 좋은 (즉, 가장 읽기 쉬운) 방식으로 표현하지 못한다는 의미입니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[The Hitchhiker’s Guide to Python](http://docs.python-guide.org/en/latest/)에서 발췌**
+>
+> 숙련된 Python 개발자 (Pythonista) 가 코드의 일부를 "파이썬답지 않다"고 말할 때, 그들은 일반적으로 해당 코드 줄이 일반적인 지침을 따르지 않으며 의도를 가장 좋은 (즉, 가장 읽기 쉬운) 방식으로 표현하지 못한다는 의미입니다.
 
 가독성뿐만 아니라 프로그램의 실행 시간 측면에서도 Python 집합이 어떻게 도움이 될 수 있는지 탐색해 보겠습니다.
 
@@ -191,20 +164,18 @@ TypeError: 'set' object is not subscriptable
 
 집합을 사용하면 리스트 컴프리헨션보다 _작성하는 코드가 적을_ 뿐만 아니라 _더 읽기 쉽고_ _성능이 더 좋은_ 코드를 얻을 수 있습니다.
 
-<base-warning>
-  <base-warning-title>
-    집합은 순서가 없다는 것을 기억하세요
-  </base-warning-title>
-  <base-warning-content>
-    다시 리스트로 변환할 때 요소의 순서가 유지된다는 보장은 없습니다.
-  </base-warning-content>
-</base-warning>
+> **집합은 순서가 없다는 것을 기억하세요**
+>
+> 다시 리스트로 변환할 때 요소의 순서가 유지된다는 보장은 없습니다.
 
 [Zen of Python](https://www.python.org/dev/peps/pep-0020/)에서 발췌:
 
-> 아름다운 것이 추한 것보다 낫다. <br>
-> 명시적인 것이 암시적인 것보다 낫다.<br>
-> 단순한 것이 복잡한 것보다 낫다.<br>
+> 아름다운 것이 추한 것보다 낫다.
+
+> 명시적인 것이 암시적인 것보다 낫다.
+
+> 단순한 것이 복잡한 것보다 낫다.
+
 > 평면적인 것이 중첩된 것보다 낫다.
 
 집합은 아름답고, 명시적이며, 단순하고, 평면적이지 않습니까?

@@ -3,24 +3,18 @@ title: 'Python Pathlib 모듈 - Python 치트 시트'
 description: 'pathlib 모듈은 Python 3.4 에 추가되었으며 파일 시스템 경로를 객체 지향 방식으로 처리하는 방법을 제공합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Pathlib 모듈
-</base-title>
+# Python Pathlib 모듈
 
-실용적인 파일 시스템 작업에 대한 심층적인 내용은 블로그 게시물을 확인하세요: <router-link to="/blog/python-pathlib-essentials">모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업</router-link>.
+실용적인 파일 시스템 작업에 대한 심층적인 내용은 블로그 게시물을 확인하세요: [모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업](/blog/python-pathlib-essentials).
 
 `pathlib` 모듈은 Python 3.4 에 추가되었으며 파일 시스템 경로를 처리하는 객체 지향적인 방법을 제공합니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib 대 OS 모듈
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>pathlib</code>은 파일 이름 가져오기, 파일 확장자 가져오기, 파일을 수동으로 열지 않고 읽기/쓰기 등 여기에 나열된 <code>os</code>의 기능보다 훨씬 더 많은 기능을 제공합니다. 더 자세히 알고 싶다면 <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">공식 문서</a>를 참조하세요.
-    <br>
-    두 가지를 더 자세히 살펴보려면 <router-link to="/cheatsheet/file-directory-path">파일 및 디렉터리 경로</router-link> 페이지를 참조하세요.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib 대 OS 모듈**
+>
+> `pathlib`은 파일 이름 가져오기, 파일 확장자 가져오기, 파일을 수동으로 열지 않고 읽기/쓰기 등 여기에 나열된 `os`의 기능보다 훨씬 더 많은 기능을 제공합니다. 더 자세히 알고 싶다면 [공식 문서](https://docs.python.org/3/library/pathlib.html)를 참조하세요.
+>
+>
+> 두 가지를 더 자세히 살펴보려면 [파일 및 디렉터리 경로](/cheatsheet/file-directory-path) 페이지를 참조하세요.
 
 ## Linux 및 Windows 경로
 
@@ -337,14 +331,9 @@ for f in Path('/usr/bin').iterdir():
 
 ## 디렉터리 파일 크기
 
-<base-warning>
-  <base-warning-title>
-    경고
-  </base-warning-title>
-  <base-warning-content>
-    디렉터리 자체에도 크기가 있습니다! 따라서 위 섹션에서 논의된 메서드를 사용하여 경로가 파일인지 디렉터리인지 확인하는 것이 좋습니다.
-  </base-warning-content>
-</base-warning>
+> **경고**
+>
+> 디렉터리 자체에도 크기가 있습니다! 따라서 위 섹션에서 논의된 메서드를 사용하여 경로가 파일인지 디렉터리인지 확인하는 것이 좋습니다.
 
 ```python
 from pathlib import Path
@@ -368,7 +357,7 @@ print(total_size)
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/reading-and-writing-files">치트 시트: 파일 읽기 및 쓰기</router-link>
-- <router-link to="/modules/os-module">모듈: os</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [치트 시트: 파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
+- [모듈: os](/modules/os-module)
+- [open()](/builtin/open)
+- [str()](/builtin/str)

@@ -4,24 +4,15 @@ description: 'Compreensões de lista oferecem uma maneira concisa de criar lista
 labUrl: 'https://labex.io/pt/labs/python-python-comprehensions-633649?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Compreensões Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Compreensões Python
 
 As List Comprehensions (Compreensões de Lista) são um tipo especial de sintaxe que nos permite criar listas a partir de outras listas, e são incrivelmente úteis ao lidar com números e com um ou dois níveis de loops `for` aninhados.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Do tutorial do Python 3 <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions">aqui</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    List comprehensions provide a concise way to create lists. [...] or to create a subsequence of those elements that satisfy a certain condition.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Do tutorial do Python 3 [aqui](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)**
+>
+> List comprehensions provide a concise way to create lists. [...] or to create a subsequence of those elements that satisfy a certain condition.
 
-Leia <router-link to="/blog/python-comprehensions-step-by-step">Python Comprehensions: A step by step Introduction</router-link> para uma introdução mais aprofundada.
+Leia [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step) para uma introdução mais aprofundada.
 
 ## List comprehension
 
@@ -57,17 +48,16 @@ new_list
 ['Charles', 'Susan', 'Patrick', 'George']
 ```
 
-<BaseQuiz id="cheatsheet-comprehensions-1" correct="A">
-<template #question>
+:::quiz cheatsheet-comprehensions-1
 What is the basic syntax of a list comprehension?
-</template>
 
-<BaseQuizOption value="A" correct>A. <code>[expression for item in iterable]</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>(expression for item in iterable)</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>{expression for item in iterable}</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>expression for item in iterable</code></BaseQuizOption>
-<BaseQuizAnswer>List comprehensions use square brackets <code>[]</code> with the syntax <code>[expression for item in iterable]</code>. This creates a new list by applying the expression to each item.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `[expression for item in iterable]`
+- [ ] `(expression for item in iterable)`
+- [ ] `{expression for item in iterable}`
+- [ ] `expression for item in iterable`
+
+List comprehensions use square brackets `[]` with the syntax `[expression for item in iterable]`. This creates a new list by applying the expression to each item.
+:::
 
 Podemos fazer o mesmo com números:
 
@@ -115,17 +105,16 @@ print(new_list)
 ['Charles', 'Carol']
 ```
 
-<BaseQuiz id="cheatsheet-comprehensions-2" correct="B">
-<template #question>
-Where does the <code>if</code> condition go in a list comprehension?
-</template>
+:::quiz cheatsheet-comprehensions-2
+Where does the `if` condition go in a list comprehension?
 
-<BaseQuizOption value="A">A. Before the <code>for</code> keyword</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. After the <code>for</code> clause</BaseQuizOption>
-<BaseQuizOption value="C">C. Inside the expression</BaseQuizOption>
-<BaseQuizOption value="D">D. Before the square brackets</BaseQuizOption>
-<BaseQuizAnswer>In a list comprehension, the <code>if</code> condition comes after the <code>for</code> clause: <code>[expression for item in iterable if condition]</code>. This filters items based on the condition.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Before the `for` keyword
+- [x] After the `for` clause
+- [ ] Inside the expression
+- [ ] Before the square brackets
+
+In a list comprehension, the `if` condition comes after the `for` clause: `[expression for item in iterable if condition]`. This filters items based on the condition.
+:::
 
 Para usar uma instrução `if-else` em uma List Comprehension:
 
@@ -141,14 +130,9 @@ print(new_list)
 [1, 4, 3, 8, 5, 12]
 ```
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Set and Dict comprehensions
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    The basics of `list` comprehensions also apply to <b>sets</b> and <b>dictionaries</b>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Set and Dict comprehensions**
+>
+> The basics of `list` comprehensions also apply to **sets** and **dictionaries**.
 
 ## Set comprehension
 
@@ -176,17 +160,16 @@ c = {'name': 'Pooka', 'age': 5}
 {'Pooka': 'name', 5: 'age'}
 ```
 
-<BaseQuiz id="cheatsheet-comprehensions-3" correct="C">
-<template #question>
+:::quiz cheatsheet-comprehensions-3
 What syntax is used for dictionary comprehensions?
-</template>
 
-<BaseQuizOption value="A">A. <code>[key: value for item in iterable]</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>(key: value for item in iterable)</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>{key_expression: value_expression for item in iterable}</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>{key, value for item in iterable}</code></BaseQuizOption>
-<BaseQuizAnswer>Dictionary comprehensions use curly braces <code>{}</code> with the syntax <code>{key_expression: value_expression for item in iterable}</code>, similar to list comprehensions but with key-value pairs.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `[key: value for item in iterable]`
+- [ ] `(key: value for item in iterable)`
+- [x] `{key_expression: value_expression for item in iterable}`
+- [ ] `{key, value for item in iterable}`
+
+Dictionary comprehensions use curly braces `{}` with the syntax `{key_expression: value_expression for item in iterable}`, similar to list comprehensions but with key-value pairs.
+:::
 
 Uma List comprehension pode ser gerada a partir de um dicionário:
 
@@ -202,9 +185,9 @@ c = {'name': 'Pooka', 'age': 5}
 
 ## Relevant links
 
-- <router-link to="/blog/python-comprehensions-step-by-step">Python Comprehensions: A step by step Introduction</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Python Lists and Tuples</router-link>
-- <router-link to="/cheatsheet/sets">Python Sets</router-link>
-- <router-link to="/cheatsheet/dictionaries">Python Dictionaries</router-link>
-- <router-link to="/blog/python-sets-what-why-how">Python Sets: What, Why and How</router-link>
-- <router-link to="/blog/python-data-types">Python Data Types Blog Post</router-link>
+- [Python Comprehensions: A step by step Introduction](/blog/python-comprehensions-step-by-step)
+- [Python Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [Python Sets](/cheatsheet/sets)
+- [Python Dictionaries](/cheatsheet/dictionaries)
+- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
+- [Python Data Types Blog Post](/blog/python-data-types)

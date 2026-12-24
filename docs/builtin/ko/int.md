@@ -3,18 +3,11 @@ title: 'Python int() 내장 함수 - 파이썬 치트 시트'
 description: '숫자 또는 문자열 x 로 구성된 정수 객체를 반환하거나, 인수가 없으면 0 을 반환합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python int() 내장 함수
-</base-title>
+# Python int() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#int">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   숫자 또는 문자열 x 로 구성된 정수 객체를 반환하거나, 인수가 제공되지 않으면 0 을 반환합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#int)에서 발췌**
+>
+> 숫자 또는 문자열 x 로 구성된 정수 객체를 반환하거나, 인수가 제공되지 않으면 0 을 반환합니다.
 
 ## 소개
 
@@ -57,11 +50,11 @@ int()
 
 ## 관련 링크
 
-- <router-link :to="'/builtin/float'">float()</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/hex'">hex()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/blog/python-data-types'">Python 데이터 타입</router-link>
-- <router-link :to="'/builtin/bool'">bool()</router-link>
-- <router-link :to="'/builtin/complex'">complex()</router-link>
+- [float()](/builtin/float)
+- [str()](/builtin/str)
+- [hex()](/builtin/hex)
+- [oct()](/builtin/oct)
+- [bin()](/builtin/bin)
+- [Python 데이터 타입](/blog/python-data-types)
+- [bool()](/builtin/bool)
+- [complex()](/builtin/complex)

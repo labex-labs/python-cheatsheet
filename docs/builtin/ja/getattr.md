@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 getattr() - Python チートシート'
 description: 'オブジェクトの指定された名前の属性の値を返します。name は文字列である必要があります。文字列がオブジェクトの属性名である場合、結果はその属性の値になります。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python getattr() ビルトイン関数
-</base-title>
+# Python getattr() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#getattr">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   オブジェクトの指定された名前の属性の値を返します。name は文字列でなければなりません。文字列がオブジェクトの属性の 1 つの名前である場合、結果はその属性の値になります。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#getattr)より**
+>
+> オブジェクトの指定された名前の属性の値を返します。name は文字列でなければなりません。文字列がオブジェクトの属性の 1 つの名前である場合、結果はその属性の値になります。
 
 ## Introduction
 
@@ -61,8 +54,8 @@ Note: 'attribute' が存在しない場合、'Nothing found' が出力されま�
 
 ## Relevant links
 
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/delattr'">`delattr()`</router-link>
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Basics</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
+- [`hasattr()`](/builtin/hasattr)
+- [`delattr()`](/builtin/delattr)
+- [`setattr()`](/builtin/setattr)
+- [OOP Basics](/cheatsheet/oop-basics)
+- [`dir()`](/builtin/dir)

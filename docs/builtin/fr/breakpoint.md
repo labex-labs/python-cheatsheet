@@ -3,20 +3,14 @@ title: 'Fonction intégrée Python breakpoint() - Aide-mémoire Python'
 description: "Cette fonction vous plonge dans le débogueur au point d'appel. Elle appelle spécifiquement sys.breakpointhook(), en transmettant les arguments et mots-clés directement. Par défaut, sys.breakpointhook() appelle pdb.set_trace() sans arguments. C'est une fonction de commodité pour éviter d'importer pdb explicitement. Cependant, sys.breakpointhook() peut être configuré pour appeler le débogueur de votre choix."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python breakpoint()
-</base-title>
+# Fonction intégrée Python breakpoint()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#breakpoint">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Cette fonction vous fait entrer dans le débogueur Python au point d'appel [...].
-    <br/>
-    Python breakpoint() appelle le débogueur Python à une ligne donnée
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#breakpoint)**
+>
+> Cette fonction vous fait entrer dans le débogueur Python au point d'appel [...].
+>
+>
+> Python breakpoint() appelle le débogueur Python à une ligne donnée
 
 ## Introduction
 
@@ -49,11 +43,11 @@ print(final_sum)
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/debugging">Cheat Sheet : Débogage</router-link>
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet : Flux de contrôle</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/exec">exec()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [Cheat Sheet : Débogage](/cheatsheet/debugging)
+- [Cheat Sheet : Flux de contrôle](/cheatsheet/control-flow)
+- [print()](/builtin/print)
+- [input()](/builtin/input)
+- [eval()](/builtin/eval)
+- [exec()](/builtin/exec)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

@@ -1,0 +1,41 @@
+---
+import Icon from './Icon.astro'
+import type { Quiz } from '../lib/content'
+import type { Messages } from '../lib/site'
+interface Props { quiz: Quiz; t: Messages }
+const { quiz, t } = Astro.props
+---
+<details data-quiz={quiz.id} data-correct={quiz.correct} class="quiz my-7 rounded-2xl border border-line bg-surface px-4">
+  <summary>
+    <span class="quiz-label">{t.quiz.label}</span>
+    <div class="quiz-question" set:html={quiz.question} />
+    <Icon name="down" size={17} />
+  </summary>
+  <div class="mb-4 flex flex-wrap items-center gap-2 text-xs font-medium" aria-live="polite">
+    <span hidden data-status class="rounded-full px-3 py-1"></span>
+    <span hidden data-count title={t.quiz.totalCompletions} class="rounded-full bg-slate-100 px-3 py-1 text-slate-700 shadow-sm dark:bg-slate-700 dark:text-slate-300"></span>
+  </div>
+  <div data-lock class="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl bg-soft px-4 py-3">
+    <div class="flex min-w-0 flex-1 basis-48 items-center gap-3">
+      <svg class="h-5 w-5 shrink-0 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+      </svg>
+      <p class="!m-0 text-sm text-body">{t.quiz.loginToUnlockDesc}</p>
+    </div>
+    <a data-login href="https://labex.io/register" target="_blank" rel="noopener" class="not-prose pill shrink-0">{t.navbar.login} →</a>
+    <button hidden data-refresh class="pill shrink-0">{t.quiz.refresh}</button>
+  </div>
+  <div class="space-y-2">
+    {quiz.options.map((option, i) => (
+      <button disabled value={'ABCD'[i]} class="choice flex w-full items-start gap-3 rounded-lg border-2 p-3 text-left transition-colors duration-200">
+        <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 border-slate-300 dark:border-slate-600" aria-hidden="true"></span>
+        <span class="prose prose-sm min-w-0 flex-1 dark:prose-invert prose-code:text-primary-900 dark:prose-code:text-slate-300" set:html={option} />
+        <span class="max-w-[30%] text-sm font-medium" aria-live="polite"></span>
+      </button>
+    ))}
+  </div>
+  <div hidden data-answer role="status" class="mt-4 rounded-xl bg-soft p-4">
+    <p class="m-0 font-medium text-primary-900 dark:text-primary-300">✓ {t.quiz.correctAnswer}: <strong>{quiz.correct}</strong></p>
+    <div class="prose mt-2 text-primary-800 dark:text-slate-300 dark:prose-code:!text-slate-300" set:html={quiz.explanation} />
+  </div>
+</details>

@@ -3,18 +3,11 @@ title: 'Python 내장 함수 help() - Python 치트 시트'
 description: '내장 도움말 시스템을 호출합니다. (이 함수는 대화형 사용을 위해 설계되었습니다.) 인수가 제공되지 않으면 인터프리터 콘솔에서 대화형 도움말 시스템이 시작됩니다. 인수가 문자열인 경우, 해당 문자열은 모듈, 함수, 클래스, 메서드, 키워드 또는 문서 주제의 이름으로 조회되어 콘솔에 도움말 페이지가 인쇄됩니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python help() 내장 함수
-</base-title>
+# Python help() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#help">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   내장 도움말 시스템을 호출합니다. (이 함수는 대화형 사용을 위해 고안되었습니다.) 인수가 제공되지 않으면 인터프리터 콘솔에서 대화형 도움말 시스템이 시작됩니다. 인수가 문자열인 경우, 해당 문자열은 모듈, 함수, 클래스, 메서드, 키워드 또는 문서 주제의 이름으로 조회되며 도움말 페이지가 콘솔에 인쇄됩니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#help)에서 발췌**
+>
+> 내장 도움말 시스템을 호출합니다. (이 함수는 대화형 사용을 위해 고안되었습니다.) 인수가 제공되지 않으면 인터프리터 콘솔에서 대화형 도움말 시스템이 시작됩니다. 인수가 문자열인 경우, 해당 문자열은 모듈, 함수, 클래스, 메서드, 키워드 또는 문서 주제의 이름으로 조회되며 도움말 페이지가 콘솔에 인쇄됩니다.
 
 ## Introduction
 
@@ -97,10 +90,10 @@ class _Helper(builtins.object)
 
 ## Relevant links
 
-- <router-link :to="'/builtin/dir'">dir()</router-link>
-- <router-link :to="'/builtin/globals'">globals()</router-link>
-- <router-link :to="'/builtin/locals'">locals()</router-link>
-- <router-link :to="'/builtin/type'">type()</router-link>
-- <router-link :to="'/builtin/vars'">vars()</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Debugging</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Basics</router-link>
+- [dir()](/builtin/dir)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)
+- [type()](/builtin/type)
+- [vars()](/builtin/vars)
+- [Debugging](/cheatsheet/debugging)
+- [OOP Basics](/cheatsheet/oop-basics)

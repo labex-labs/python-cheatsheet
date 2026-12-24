@@ -3,20 +3,13 @@ title: 'Python コピーモジュール - Python チートシート'
 description: 'コピーモジュールは、リスト、オブジェクト、配列などの異なる要素のコピーに関連する一連の関数です。浅いコピーと深いコピーの両方を作成するために使用できます。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Copy モジュール
-</base-title>
+# Python Copy モジュール
 
 Copy モジュールは、リスト、オブジェクト、配列などのさまざまな要素のコピーに関連する関数のセットです。浅いコピーと深いコピーの両方を作成するために使用できます。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python 3 の <a target="_blank" href="https://docs.python.org/3/library/copy.html">ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Python の代入文はオブジェクトをコピーせず、ターゲットとオブジェクトの間にバインディングを作成します。ミュータブルなコレクション、またはミュータブルなアイテムを含むコレクションの場合、一方のコピーを変更しても他方に影響を与えないように、コピーが必要になることがあります。このモジュールは、一般的な<b>浅い</b>コピー操作と<b>深い</b>コピー操作を提供します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python 3 の [ドキュメント](https://docs.python.org/3/library/copy.html)より**
+>
+> Python の代入文はオブジェクトをコピーせず、ターゲットとオブジェクトの間にバインディングを作成します。ミュータブルなコレクション、またはミュータブルなアイテムを含むコレクションの場合、一方のコピーを変更しても他方に影響を与えないように、コピーが必要になることがあります。このモジュールは、一般的な**浅い**コピー操作と**深い**コピー操作を提供します。
 
 ## 浅いコピー操作 (Shallow copy operations)
 
@@ -88,11 +81,11 @@ b
 
 ## 関連リンク (Relevant links)
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP の基本</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: リストとタプル</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: 辞書</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python のデータ型</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/slice">slice()</router-link>
+- [Cheat Sheet: OOP の基本](/cheatsheet/oop-basics)
+- [Cheat Sheet: リストとタプル](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: 辞書](/cheatsheet/dictionaries)
+- [Blog: Python のデータ型](/blog/python-data-types)
+- [object()](/builtin/object)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)
+- [slice()](/builtin/slice)

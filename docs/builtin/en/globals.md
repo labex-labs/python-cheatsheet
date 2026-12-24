@@ -3,18 +3,11 @@ title: Python globals() built-in function - Python Cheat Sheet
 description: Return the dictionary implementing the current module namespace. For code within functions, this is set when the function is defined and remains the same regardless of where the function is called.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python globals() built-in function
-</base-title>
+# Python globals() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#globals">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Return the dictionary implementing the current module namespace. For code within functions, this is set when the function is defined and remains the same regardless of where the function is called.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#globals)**
+>
+> Return the dictionary implementing the current module namespace. For code within functions, this is set when the function is defined and remains the same regardless of where the function is called.
 
 ## Introduction
 
@@ -61,8 +54,8 @@ This was created dynamically
 
 ## Relevant links
 
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/eval'">`eval()`</router-link>
-- <router-link :to="'/cheatsheet/functions'">Functions</router-link>
+- [`locals()`](/builtin/locals)
+- [`dir()`](/builtin/dir)
+- [`exec()`](/builtin/exec)
+- [`eval()`](/builtin/eval)
+- [Functions](/cheatsheet/functions)

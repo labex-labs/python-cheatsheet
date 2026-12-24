@@ -3,9 +3,7 @@ title: "Модуль Hashlib Python - Шпаргалка Python"
 description: "Модуль `hashlib` предоставляет безопасные хеш-функции, такие как SHA-256 и MD5."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Hashlib Python
-</base-title>
+# Модуль Hashlib Python
 
 Модуль `hashlib` предоставляет безопасные хеш-функции, такие как SHA-256 и MD5.
 
@@ -99,17 +97,12 @@ path.unlink()
 b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Для нового кода лучше выбирать современные алгоритмы, такие как SHA-256 или SHA-512. MD5 и SHA-1 все еще полезны для контрольных сумм, но не подходят для задач, чувствительных к безопасности.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Для нового кода лучше выбирать современные алгоритмы, такие как SHA-256 или SHA-512. MD5 и SHA-1 все еще полезны для контрольных сумм, но не подходят для задач, чувствительных к безопасности.
 
 ## Ссылки по теме
 
-- <router-link to="/modules/pathlib-module">Module: pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Шпаргалка: чтение и запись файлов</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Module: pathlib](/modules/pathlib-module)
+- [Шпаргалка: чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

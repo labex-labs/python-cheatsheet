@@ -3,9 +3,7 @@ title: "Python Functools 모듈 - Python 치트시트"
 description: "`functools` 모듈에는 `partial`, `reduce`, `lru_cache` 같은 고차 함수용 도구가 들어 있습니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Functools 모듈
-</base-title>
+# Python Functools 모듈
 
 `functools` 모듈에는 `partial`, `reduce`, `lru_cache` 같은 고차 함수용 도구가 들어 있습니다.
 
@@ -110,6 +108,6 @@ True
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/functions">치트시트: 함수</router-link>
-- <router-link to="/cheatsheet/decorators">치트시트: 데코레이터</router-link>
-- <router-link to="/modules/itertools-module">모듈: itertools</router-link>
+- [치트시트: 함수](/cheatsheet/functions)
+- [치트시트: 데코레이터](/cheatsheet/decorators)
+- [모듈: itertools](/modules/itertools-module)

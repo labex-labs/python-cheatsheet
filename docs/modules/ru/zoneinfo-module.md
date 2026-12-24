@@ -3,9 +3,7 @@ title: "Модуль Zoneinfo Python - Шпаргалка Python"
 description: "Модуль `zoneinfo` предоставляет поддержку часовых поясов IANA для объектов `datetime`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Zoneinfo Python
-</base-title>
+# Модуль Zoneinfo Python
 
 Модуль `zoneinfo` предоставляет поддержку часовых поясов IANA для объектов `datetime`.
 
@@ -72,5 +70,5 @@ Asia/Shanghai
 
 ## Ссылки по теме
 
-- <router-link to="/modules/datetime-module">Модуль: datetime</router-link>
-- <router-link to="/cheatsheet/basics">Шпаргалка: основы</router-link>
+- [Модуль: datetime](/modules/datetime-module)
+- [Шпаргалка: основы](/cheatsheet/basics)

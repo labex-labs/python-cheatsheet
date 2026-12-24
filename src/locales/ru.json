@@ -1,19 +1,16 @@
 {
   "sidebar": {
-    "introduction": "Введение",
-    "cheatsheet": "Шпаргалка",
-    "standardLibrary": "Стандартная библиотека",
-    "builtinFunctions": "Встроенные функции",
-    "gettingStarted": "Начало работы"
+    "all": "Шпаргалка Python",
+    "categories": {
+      "cheatsheet": "Шпаргалка",
+      "modules": "Стандартная библиотека",
+      "builtin": "Встроенные функции",
+      "blog": "Блог"
+    }
   },
   "navbar": {
-    "blog": "Блог",
-    "pythonCheatsheetPdf": "Шпаргалка Python PDF",
-    "repositoryLink": "репозиторий шпаргалки Python",
+    "cheatsheets": "Шпаргалка Python",
     "login": "Войти"
-  },
-  "footer": {
-    "moreCheatsheets": "Больше шпаргалок"
   },
   "mobile": {
     "openNavigation": "Открыть навигацию",
@@ -22,7 +19,7 @@
   },
   "common": {
     "language": "Язык",
-    "practiceInLabexVm": "Практиковаться в LabEx VM",
+    "downloadPdf": "Скачать PDF",
     "previousPage": "Предыдущая страница",
     "nextPage": "Следующая страница",
     "localeNames": {
@@ -35,7 +32,14 @@
       "ru": "Русский",
       "ko": "한국어",
       "pt": "Português"
-    }
+    },
+    "contents": "На этой странице",
+    "practice": "Практиковаться в LabEx VM",
+    "share": "Поделиться",
+    "breadcrumb": "Путь к странице",
+    "edit": "Изменить на GitHub",
+    "onePage": "1 страница",
+    "ninePages": "9 страниц"
   },
   "error404": {
     "title": "404 Не найдено",
@@ -46,88 +50,31 @@
   },
   "home": {
     "title": "Шпаргалка Python",
-    "anyoneCanForget": "Любой может забыть, как",
-    "makeCharacterClasses": "создать классы символов",
-    "forRegex": "для регулярного выражения,",
-    "sliceAList": "нарезать список",
-    "orDoA": "или выполнить",
-    "forLoop": "цикл for",
-    "description": "Эта шпаргалка Python пытается предоставить базовую справку для начинающих и продвинутых разработчиков, снизить барьер входа для новичков и помочь ветеранам освежить старые трюки. Просмотреть всех",
-    "contributors": "участников",
-    "onGithub": "на GitHub.",
-    "cardLinks": {
-      "viewOnGithub": "Посмотреть на GitHub",
-      "viewOnGithubDesc": "Поставьте звезду на GitHub, если вы считаете этот проект полезным.",
-      "pythonPlayground": "Python Playground",
-      "pythonPlaygroundDesc": "Попробуйте код Python в интерактивной онлайн-среде.",
-      "pythonCourse": "Курс Python",
-      "pythonCourseDesc": "Изучайте Python с помощью интерактивных практических лабораторий и освойте программирование на Python.",
-      "contribute": "Внести вклад",
-      "contributeDesc": "Узнайте, насколько легко внести вклад в шпаргалку Python.",
-      "blog": "Блог",
-      "blogDesc": "Читайте подробные статьи о Python и его экосистеме.",
-      "changelog": "Журнал изменений",
-      "changelogDesc": "Посмотрите, что нового, что исправлено и что грядет."
-    },
-    "disclaimer": {
-      "title": "Python Cheat Sheet теперь часть LabEx!",
-      "content": "Теперь включает интерактивные лаборатории, загрузки PDF, модуль встроенных функций, вопросы викторины и многоязычную поддержку (🇨🇳 🇯🇵 🇪🇸 🇩🇪 🇫🇷 🇵🇹 🇰🇷 🇷🇺), оставаясь открытым исходным кодом и бесплатным, как всегда."
-    }
-  },
-  "blog": {
-    "previous": "Предыдущая",
-    "newerPosts": "Новые записи",
-    "next": "Следующая",
-    "olderPosts": "Старые записи",
-    "readArticle": "Читать статью",
-    "title": "Блог - Шпаргалка Python",
-    "description": "Эти статьи предоставляют более глубокий взгляд на содержание шпаргалки Python."
-  },
-  "navigation": {
-    "cheatsheet": {
-      "basics": "Основы",
-      "built-in-functions": "Встроенные функции",
-      "control-flow": "Управление потоком",
-      "functions": "Функции",
-      "lists-and-tuples": "Списки и кортежи",
-      "dictionaries": "Словари",
-      "sets": "Множества",
-      "comprehensions": "Генераторы",
-      "manipulating-strings": "Работа со строками",
-      "string-formatting": "Форматирование строк",
-      "regular-expressions": "Регулярные выражения",
-      "file-directory-path": "Файлы и пути к директориям",
-      "reading-and-writing-files": "Чтение и запись файлов",
-      "json-yaml": "JSON и YAML",
-      "exception-handling": "Обработка исключений",
-      "debugging": "Отладка",
-      "args-and-kwargs": "Args и kwargs",
-      "decorators": "Декораторы",
-      "context-manager": "Менеджер контекста",
-      "oop-basics": "ООП",
-      "dataclasses": "Классы данных",
-      "setup-py": "setup.py",
-      "main": "Главный: Скрипт верхнего уровня",
-      "virtual-environments": "Виртуальные окружения"
-    },
-    "modules": {
-      "copy-module": "Copy",
-      "csv-module": "CSV",
-      "datetime-module": "Datetime",
-      "itertools-module": "Itertools",
-      "json-module": "JSON",
-      "os-module": "OS",
-      "pathlib-module": "Pathlib",
-      "random-module": "Random",
-      "shelve-module": "Shelve",
-      "zipfile-module": "Zipfile"
-    }
+    "metaTitle": "Шпаргалка Python – Синтаксис Python 3, примеры и PDF | LabEx",
+    "description": "Сверьтесь с синтаксисом Python, скопируйте готовый пример или скачайте PDF на одной странице.",
+    "viewOnGithub": "Посмотреть на GitHub",
+    "directory": "Справочник Python",
+    "cards": [
+      "Числа",
+      "Строки",
+      "Списки",
+      "Словари",
+      "Множества",
+      "Управление потоком",
+      "Функции",
+      "Включения",
+      "Файлы и пути"
+    ],
+    "playground": "Python Playground",
+    "course": "Курс Python",
+    "contribute": "Внести вклад",
+    "changelog": "Журнал изменений",
+    "more": "Больше шпаргалок",
+    "contributors": "Участники"
   },
   "codeBlock": {
     "copy": "Копировать",
-    "copied": "Скопировано",
-    "expand": "Развернуть",
-    "collapse": "Свернуть"
+    "copied": "Скопировано"
   },
   "quiz": {
     "label": "Викторина",
@@ -143,9 +90,88 @@
     "loginRefreshDesc": "Пожалуйста, обновите эту страницу после входа в систему, чтобы продолжить",
     "refresh": "Обновить"
   },
-  "meta": {
-    "title": "Шпаргалка Python – Основы Python для начинающих",
-    "description": "Самая полная онлайн-шпаргалка по Python. Изучайте шаг за шагом с интерактивными лабораториями, скачивайте бесплатные PDF-шпаргалки и изучайте руководства по Python для начинающих.",
-    "keywords": "шпаргалка python, python cheat sheet, основы python, руководство по синтаксису python, справочник python, изучить python, шпаргалка pdf python"
+  "footer": {
+    "learn": "Обучение",
+    "playgrounds": "Онлайн-среды",
+    "paths": "Направления",
+    "resources": "Ресурсы",
+    "challenges": "Задания",
+    "pythonLab": "Python онлайн",
+    "gitLab": "Git онлайн",
+    "blog": "Блог",
+    "teams": "Для команд",
+    "pricing": "Тарифы",
+    "terminal": "Терминал Linux онлайн",
+    "kali": "Kali Linux онлайн",
+    "dockerLab": "Docker онлайн",
+    "kubernetesLab": "Kubernetes онлайн",
+    "security": "Кибербезопасность",
+    "allPaths": "Все направления",
+    "labs": "Бесплатные лаборатории",
+    "tutorials": "Руководства",
+    "exercises": "Упражнения",
+    "flashcards": "Карточки",
+    "forum": "Форум",
+    "support": "Центр помощи",
+    "slogan": "Изучайте Linux, DevOps и кибербезопасность с помощью практических лабораторий",
+    "explore": "Открыть LabEx"
+  },
+  "tools": {
+    "quick": "Краткая справка",
+    "search": "Поиск",
+    "find": "Поиск тем и функций Python",
+    "nothing": "Ничего не найдено. Измените запрос.",
+    "error": "Не удалось загрузить поиск. Откройте его заново.",
+    "close": "Закрыть",
+    "theme": "Тёмная тема",
+    "reader": "Режим чтения",
+    "exit": "Выйти из режима чтения",
+    "smaller": "Уменьшить текст",
+    "larger": "Увеличить текст",
+    "top": "Наверх",
+    "link": "Ссылка скопирована",
+    "failed": "Не удалось скопировать",
+    "section": "К разделу",
+    "skip": "К содержанию",
+    "task": "Задача",
+    "example": "Пример",
+    "copyLink": "Копировать ссылку",
+    "print": "Печать",
+    "output": "Результат"
+  },
+  "blog": {
+    "previous": "Предыдущая",
+    "newerPosts": "Новые записи",
+    "next": "Следующая",
+    "olderPosts": "Старые записи",
+    "readArticle": "Читать статью",
+    "title": "Блог - Шпаргалка Python",
+    "description": "Эти статьи предоставляют более глубокий взгляд на содержание шпаргалки Python."
+  },
+  "navigation": {
+    "basics": "Основы",
+    "built-in-functions": "Встроенные функции",
+    "control-flow": "Управление потоком",
+    "functions": "Функции",
+    "lists-and-tuples": "Списки и кортежи",
+    "dictionaries": "Словари",
+    "sets": "Множества",
+    "comprehensions": "Генераторы",
+    "manipulating-strings": "Работа со строками",
+    "string-formatting": "Форматирование строк",
+    "regular-expressions": "Регулярные выражения",
+    "file-directory-path": "Файлы и пути к директориям",
+    "reading-and-writing-files": "Чтение и запись файлов",
+    "json-yaml": "JSON и YAML",
+    "exception-handling": "Обработка исключений",
+    "debugging": "Отладка",
+    "args-and-kwargs": "Args и kwargs",
+    "decorators": "Декораторы",
+    "context-manager": "Менеджер контекста",
+    "oop-basics": "ООП",
+    "dataclasses": "Классы данных",
+    "packaging": "Создание пакетов",
+    "main": "Главный: Скрипт верхнего уровня",
+    "virtual-environments": "Виртуальные окружения"
   }
 }

@@ -3,9 +3,7 @@ title: "Module re Python - Aide-mémoire Python"
 description: "Le module `re` vous permet de rechercher, faire correspondre, découper et remplacer du texte à l’aide d’expressions régulières."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module re Python
-</base-title>
+# Module re Python
 
 Le module `re` vous permet de rechercher, faire correspondre, découper et remplacer du texte à l’aide d’expressions régulières.
 
@@ -112,6 +110,6 @@ No match
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/regular-expressions">Aide-mémoire : Expressions régulières</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Aide-mémoire : Manipulation de chaînes</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Aide-mémoire : Expressions régulières](/cheatsheet/regular-expressions)
+- [Aide-mémoire : Manipulation de chaînes](/cheatsheet/manipulating-strings)
+- [str()](/builtin/str)

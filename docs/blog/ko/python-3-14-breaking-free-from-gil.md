@@ -5,21 +5,9 @@ date: 'July 8, 2025'
 updated: 'July 8, 2025'
 tags: 'python, intermediate, beta'
 socialImage: '/blog/python-gil.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "GIL 장벽을 깨다: 파이썬 3.14 출시 - 파이썬 치트 시트"
-    description: "파이썬 3.10 이후 가장 흥미로운 업데이트에 대한 심층 분석"
-    date: "July 8, 2025"
-    updated: "July 8, 2025"
-    tags: "python, intermediate, beta"
-    socialImage: "/blog/python-gil.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="GIL 장벽을 깨다: 파이썬 3.14 출시 - 파이썬 치트 시트" />
+# GIL 장벽을 깨다: 파이썬 3.14 출시
 
 Python 3.14 은 언어에 대한 상당한 개선 사항을 가져오면서도 Python 의 특징인 단순성을 유지하는 흥미로운 릴리스가 될 것으로 보입니다. **공식 릴리스는 2025 년 10 월 7 일로 예정**되어 있지만, 현재 사용 가능한 베타 버전을 이미 사용해 볼 수 있습니다. Python 3.14 를 특별하게 만드는 요소와 이것이 신규 및 숙련된 Python 개발자 모두에게 중요한 이유를 살펴보겠습니다.
 
@@ -35,7 +23,7 @@ Python 3.14 에서 가장 획기적인 변경 사항 중 하나는 **Free-Thread
 
 ### 2. **템플릿 문자열 (T-Strings): 더 안전한 문자열 처리**
 
-Python 3.14 는 **<router-link to="/cheatsheet/string-formatting#template-strings">템플릿 문자열</router-link>** 또는 "t-strings"를 도입합니다. 이는 <router-link to="/cheatsheet/string-formatting#formatted-string-literals-or-f-strings">f-strings</router-link>와 유사하지만 중요한 차이점이 있습니다. 즉, 즉시 문자열로 평가되지 않는다는 것입니다. 대신 안전하게 처리될 수 있는 `Template` 객체를 생성합니다.
+Python 3.14 는 **[템플릿 문자열](/cheatsheet/string-formatting#template-strings)** 또는 "t-strings"를 도입합니다. 이는 [f-strings](/cheatsheet/string-formatting#formatted-string-literals-or-f-strings)와 유사하지만 중요한 차이점이 있습니다. 즉, 즉시 문자열로 평가되지 않는다는 것입니다. 대신 안전하게 처리될 수 있는 `Template` 객체를 생성합니다.
 
 ```python
 # 기존 f-string (즉시 평가)
@@ -50,7 +38,7 @@ template = t"Hello {name}"  # 결과: Template object
 
 ### 3. **더 스마트해진 타입 주석**
 
-Python 3.14 는 **주석의 지연 평가**를 도입하여 타입 힌트와 관련된 오랜 문제를 해결합니다. 이전에는 타입 주석이 <router-link to="/cheatsheet/functions">함수</router-link>가 정의될 때 즉시 평가되어 순방향 참조 (forward references) 에 문제가 발생했습니다.
+Python 3.14 는 **주석의 지연 평가**를 도입하여 타입 힌트와 관련된 오랜 문제를 해결합니다. 이전에는 타입 주석이 [함수](/cheatsheet/functions)가 정의될 때 즉시 평가되어 순방향 참조 (forward references) 에 문제가 발생했습니다.
 
 ```python
 # Python 3.14 이전 - 순방향 참조를 위해 따옴표 필요
@@ -77,7 +65,7 @@ Python 3.14 에는 경우에 따라 최대 30% 더 나은 성능을 제공할 �
 
 ### 5. **새로운 압축 지원**
 
-Python 3.14 는 새로운 `compression.zstd` 모듈을 통해 **Zstandard 압축**에 대한 기본 지원을 추가합니다. Zstandard 는 전통적인 알고리즘인 <router-link to="/modules/zipfile-module">zlib</router-link>보다 더 나은 압축률과 빠른 압축 해제를 제공하는 최신 압축 알고리즘입니다.
+Python 3.14 는 새로운 `compression.zstd` 모듈을 통해 **Zstandard 압축**에 대한 기본 지원을 추가합니다. Zstandard 는 전통적인 알고리즘인 [zlib](/modules/zipfile-module)보다 더 나은 압축률과 빠른 압축 해제를 제공하는 최신 압축 알고리즘입니다.
 
 ```python
 from compression import zstd
@@ -102,7 +90,7 @@ Python 3.14 에는 언어를 더욱 사용자 친화적으로 만드는 많은 �
 
 오류 메시지가 더 명확하고 유용해져서 무엇이 잘못되었고 어떻게 수정해야 하는지 이해하기가 더 쉬워졌습니다.
 
-### **더 깔끔한 <router-link to="/cheatsheet/exception-handling">예외 처리</router-link>**
+### **더 깔끔한 [예외 처리](/cheatsheet/exception-handling)**
 
 `as` 절을 사용하지 않는 경우 괄호 없이 `except` 및 `except*` 문을 작성할 수 있습니다.
 
@@ -122,11 +110,11 @@ except ValueError:
 
 ### **REPL 의 구문 강조 표시**
 
-Python 대화형 셸에 <router-link to="/cheatsheet/basics">구문</router-link> 강조 표시 기능이 포함되어 대화형으로 코드를 읽고 작성하기가 더 쉬워졌습니다.
+Python 대화형 셸에 [구문](/cheatsheet/basics) 강조 표시 기능이 포함되어 대화형으로 코드를 읽고 작성하기가 더 쉬워졌습니다.
 
 ### **더 엄격해진 Finally 블록**
 
-Python 3.14 는 혼란스러운 동작을 유발할 수 있으므로 <router-link to="/cheatsheet/exception-handling#finally-code-in-exception-handling">`finally`</router-link> 블록 내에서 <router-link to="/cheatsheet/functions#return-values">`return`</router-link>, <router-link to="/cheatsheet/control-flow#break-statements">`break`</router-link> 또는 <router-link to="/cheatsheet/control-flow#continue-statements">`continue`</router-link> 문을 사용하는 것에 대해 경고하고 결국에는 금지할 것입니다.
+Python 3.14 는 혼란스러운 동작을 유발할 수 있으므로 [`finally`](/cheatsheet/exception-handling#finally) 블록 내에서 [`return`](/cheatsheet/functions#return-values), [`break`](/cheatsheet/control-flow#break) 또는 [`continue`](/cheatsheet/control-flow#continue) 문을 사용하는 것에 대해 경고하고 결국에는 금지할 것입니다.
 
 ## Python 3.14 를 지금 사용해 보는 방법
 
@@ -158,8 +146,8 @@ python.org 에서 소스 코드를 다운로드하여 직접 컴파일하거나 
 Python 3.14 는 언어에 있어 중요한 진전을 나타냅니다.
 
 1. **성능**: 새로운 인터프리터와 Free-Threaded 지원은 Python 애플리케이션을 더 빠르게 만들 수 있습니다.
-2. **안전성**: <router-link to="/cheatsheet/string-formatting#template-strings">템플릿 문자열</router-link>은 보안 취약성을 방지하는 데 도움이 됩니다.
-3. **<router-link to="/cheatsheet/debugging">개발자 경험</router-link>**: 더 나은 오류 메시지와 더 깔끔한 <router-link to="/cheatsheet/basics">구문</router-link>은 Python 을 더 즐겁게 사용할 수 있도록 합니다.
+2. **안전성**: [템플릿 문자열](/cheatsheet/string-formatting#template-strings)은 보안 취약성을 방지하는 데 도움이 됩니다.
+3. **[개발자 경험](/cheatsheet/debugging)**: 더 나은 오류 메시지와 더 깔끔한 [구문](/cheatsheet/basics)은 Python 을 더 즐겁게 사용할 수 있도록 합니다.
 4. **현대적 기능**: 지연된 주석 및 다중 인터프리터는 새로운 프로그래밍 패턴을 가능하게 합니다.
 
 ## Python 3.14 는 언제 사용할 수 있나요?
@@ -176,7 +164,7 @@ Python 3.14 는 구조화된 릴리스 일정을 따릅니다.
 
 **Python 을 처음 접하는 경우**: Python 3.14 는 더 나은 오류 메시지와 더 깔끔한 구문으로 인해 배우고 사용하기가 더 쉬워질 것입니다. 개선 사항은 Python 을 더욱 직관적으로 만들기 위해 설계되었습니다.
 
-**숙련된 개발자인 경우**: 성능 향상과 Free-Threaded 실행과 같은 새로운 기능은 애플리케이션에 새로운 가능성을 열어줍니다. <router-link to="/cheatsheet/string-formatting#template-strings">템플릿 문자열</router-link>은 특히 웹 애플리케이션에서 더 안전한 코드를 작성하는 데 도움이 될 수 있습니다.
+**숙련된 개발자인 경우**: 성능 향상과 Free-Threaded 실행과 같은 새로운 기능은 애플리케이션에 새로운 가능성을 열어줍니다. [템플릿 문자열](/cheatsheet/string-formatting#template-strings)은 특히 웹 애플리케이션에서 더 안전한 코드를 작성하는 데 도움이 될 수 있습니다.
 
 **Python 코드를 유지 관리하는 경우**: 대부분의 기존 코드는 Python 3.14 에서도 계속 작동하지만, 더 나은 성능과 향상된 디버깅 기능의 이점을 누릴 수 있습니다.
 

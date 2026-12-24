@@ -1,23 +1,14 @@
 ---
 title: Python Functions - Python Cheat Sheet
-description: In Python, A function is a block of organized code that is used to perform a single task.
+description: "Define Python functions with def, pass positional and keyword arguments, and return a result. See how local scope, global names and lambdas work."
 labUrl: https://labex.io/labs/python-python-functions-633658?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Functions
-</base-title>
+# Python Functions
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikiversity.org/wiki/Programming_Fundamentals/Functions">Programming Functions</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    A function is a block of organized code that is used to perform a single task. They provide better modularity for your application and reuse-ability.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Programming Functions](https://en.wikiversity.org/wiki/Programming_Fundamentals/Functions)**
+>
+> A function is a block of organized code that is used to perform a single task. They provide better modularity for your application and reuse-ability.
 
 ## Function Arguments
 
@@ -80,17 +71,16 @@ say_hi(name='Anna', greeting='Hi')
 Hi Anna
 ```
 
-<BaseQuiz id="cheatsheet-functions-1" correct="C">
-<template #question>
+:::quiz cheatsheet-functions-1
 What is the main advantage of using keyword arguments in Python functions?
-</template>
 
-<BaseQuizOption value="A">A. They execute faster</BaseQuizOption>
-<BaseQuizOption value="B">B. They use less memory</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. They improve code readability and order doesn't matter</BaseQuizOption>
-<BaseQuizOption value="D">D. They prevent errors</BaseQuizOption>
-<BaseQuizAnswer>Keyword arguments improve code readability by making it clear what each argument represents, and they allow you to pass arguments in any order.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] They execute faster
+- [ ] They use less memory
+- [x] They improve code readability and order doesn't matter
+- [ ] They prevent errors
+
+Keyword arguments improve code readability by making it clear what each argument represents, and they allow you to pass arguments in any order.
+:::
 
 ## Return Values
 
@@ -114,17 +104,16 @@ print(result)
 15
 ```
 
-<BaseQuiz id="cheatsheet-functions-2" correct="A">
-<template #question>
+:::quiz cheatsheet-functions-2
 What keyword is used to return a value from a function in Python?
-</template>
 
-<BaseQuizOption value="A" correct>A. <code>return</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>output</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>yield</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>exit</code></BaseQuizOption>
-<BaseQuizAnswer>The <code>return</code> keyword is used to return a value from a function. If no return statement is used, the function returns <code>None</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `return`
+- [ ] `output`
+- [ ] `yield`
+- [ ] `exit`
+
+The `return` keyword is used to return a value from a function. If no return statement is used, the function returns `None`.
+:::
 
 ## Local and Global Scope
 
@@ -175,17 +164,16 @@ print(eggs)  # Prints 'spam', not 'global'
 spam
 ```
 
-<BaseQuiz id="cheatsheet-functions-3" correct="B">
-<template #question>
+:::quiz cheatsheet-functions-3
 What keyword must you use inside a function to modify a global variable?
-</template>
 
-<BaseQuizOption value="A">A. <code>nonlocal</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>global</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>extern</code></BaseQuizOption>
-<BaseQuizOption value="D">D. No keyword needed</BaseQuizOption>
-<BaseQuizAnswer>The <code>global</code> keyword must be used inside a function to modify a global variable. Without it, Python will create a local variable instead.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `nonlocal`
+- [x] `global`
+- [ ] `extern`
+- [ ] No keyword needed
+
+The `global` keyword must be used inside a function to modify a global variable. Without it, Python will create a local variable instead.
+:::
 
 There are four rules to tell whether a variable is in a local scope or global scope:
 
@@ -201,23 +189,13 @@ There are four rules to tell whether a variable is in a local scope or global sc
 
 In Python, a lambda function is a single-line, anonymous function, which can have any number of arguments, but it can only have one expression.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/ast.html?highlight=lambda#function-and-class-definitions">Python 3 Tutorial</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    lambda is a minimal function definition that can be used inside an expression. Unlike FunctionDef, body holds a single node.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 Tutorial](https://docs.python.org/3/library/ast.html?highlight=lambda#function-and-class-definitions)**
+>
+> lambda is a minimal function definition that can be used inside an expression. Unlike FunctionDef, body holds a single node.
 
-<base-warning>
-  <base-warning-title>
-    Single line expression
-  </base-warning-title>
-  <base-warning-content>
-    Lambda functions can only evaluate an expression, like a single line of code.
-  </base-warning-content>
-</base-warning>
+> **Single line expression**
+>
+> Lambda functions can only evaluate an expression, like a single line of code.
 
 This function:
 
@@ -246,17 +224,16 @@ add(5, 3)
 8
 ```
 
-<BaseQuiz id="cheatsheet-functions-4" correct="D">
-<template #question>
+:::quiz cheatsheet-functions-4
 What is a lambda function in Python?
-</template>
 
-<BaseQuizOption value="A">A. A function that can only be called once</BaseQuizOption>
-<BaseQuizOption value="B">B. A function that takes no arguments</BaseQuizOption>
-<BaseQuizOption value="C">C. A function that returns multiple values</BaseQuizOption>
-<BaseQuizOption value="D" correct>D. A single-line anonymous function that can have any number of arguments but only one expression</BaseQuizOption>
-<BaseQuizAnswer>A lambda function is an anonymous, single-line function defined using the <code>lambda</code> keyword. It can take any number of arguments but can only contain a single expression.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] A function that can only be called once
+- [ ] A function that takes no arguments
+- [ ] A function that returns multiple values
+- [x] A single-line anonymous function that can have any number of arguments but only one expression
+
+A lambda function is an anonymous, single-line function defined using the `lambda` keyword. It can take any number of arguments but can only contain a single expression.
+:::
 
 Like regular nested functions, lambdas also work as lexical closures:
 
@@ -284,23 +261,22 @@ plus_5(4)
 9
 ```
 
-<BaseQuiz id="cheatsheet-functions-5" correct="A">
-<template #question>
+:::quiz cheatsheet-functions-5
 What does a lambda closure allow you to do?
-</template>
 
-<BaseQuizOption value="A" correct>A. Capture variables from the outer scope</BaseQuizOption>
-<BaseQuizOption value="B">B. Modify global variables without the global keyword</BaseQuizOption>
-<BaseQuizOption value="C">C. Return multiple values</BaseQuizOption>
-<BaseQuizOption value="D">D. Execute code asynchronously</BaseQuizOption>
-<BaseQuizAnswer>Lambda closures allow lambda functions to capture and use variables from their enclosing scope, similar to regular nested functions.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Capture variables from the outer scope
+- [ ] Modify global variables without the global keyword
+- [ ] Return multiple values
+- [ ] Execute code asynchronously
+
+Lambda closures allow lambda functions to capture and use variables from their enclosing scope, similar to regular nested functions.
+:::
 
 ## Relevant links
 
-- <router-link to="/blog/python-easy-args-kwargs">\*args and \*\*kwargs explained</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args and Kwargs</router-link>
-- <router-link to="/cheatsheet/decorators">Decorators</router-link>
-- <router-link to="/cheatsheet/control-flow">Control Flow</router-link>
-- <router-link to="/cheatsheet/basics">Basics</router-link>
-- <router-link to="/builtin">Built-in Functions</router-link>
+- [\*args and \*\*kwargs explained](/blog/python-easy-args-kwargs)
+- [Args and Kwargs](/cheatsheet/args-and-kwargs)
+- [Decorators](/cheatsheet/decorators)
+- [Control Flow](/cheatsheet/control-flow)
+- [Basics](/cheatsheet/basics)
+- [Built-in Functions](/cheatsheet/built-in-functions)

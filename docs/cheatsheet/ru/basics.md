@@ -4,44 +4,34 @@ description: 'Изучите основы Python с помощью нашего 
 labUrl: 'https://labex.io/ru/labs/python-python-basics-633647?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Основы Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Основы Python
 
 Всем нам нужно с чего-то начинать, так почему бы не начать здесь. Это руководство охватывает фундаментальные основы Python, включая операторы, типы данных, переменные и основные функции.
 
-<base-disclaimer>
-<base-disclaimer-title>
-Обзор основ Python
-</base-disclaimer-title>
-<base-disclaimer-content>
-Основные основы Python, которые должен знать каждый новичок:
-
-- Переменные и базовые типы
-- Операторы и выражения
-- Строки и общие методы
-- Списки, кортежи и словари
-- Базовый поток управления (if, for, while)
-- Простые функции
-
-</base-disclaimer-content>
-</base-disclaimer>
+> **Обзор основ Python**
+>
+> Основные основы Python, которые должен знать каждый новичок:
+>
+> - Переменные и базовые типы
+> - Операторы и выражения
+> - Строки и общие методы
+> - Списки, кортежи и словари
+> - Базовый поток управления (if, for, while)
+> - Простые функции
 
 ## Математические операторы
 
-От **наивысшего** к **низшему** приоритету:
+Сначала выполняется возведение в степень, затем умножение, деление, деление с округлением вниз и взятие остатка, в конце — сложение и вычитание. Порядок можно изменить скобками.
 
 | Операторы | Операция              | Пример          |
 | --------- | --------------------- | --------------- |
-| \*\*      | Возведение в степень  | `2 ** 3 = 8`    |
-| %         | Остаток от деления    | `22 % 8 = 6`    |
-| //        | Целочисленное деление | `22 // 8 = 2`   |
-| /         | Деление               | `22 / 8 = 2.75` |
-| \*        | Умножение             | `3 * 3 = 9`     |
-| -         | Вычитание             | `5 - 2 = 3`     |
-| +         | Сложение              | `2 + 2 = 4`     |
+| \*\*      | Возведение в степень  | `2 ** 3 → 8`    |
+| %         | Остаток от деления    | `22 % 8 → 6`    |
+| //        | Целочисленное деление | `-7 // 2 → -4`   |
+| /         | Деление               | `22 / 8 → 2.75` |
+| \*        | Умножение             | `3 * 3 → 9`     |
+| -         | Вычитание             | `5 - 2 → 3`     |
+| +         | Сложение              | `2 + 2 → 4`     |
 
 Примеры выражений:
 
@@ -97,22 +87,20 @@ labUrl: 'https://labex.io/ru/labs/python-python-basics-633647?course=python-chea
 16.0
 ```
 
-<BaseQuiz id="cheatsheet-basics-1" correct="A">
-<template #question>
+:::quiz cheatsheet-basics-1
 Каков результат этого выражения Python?
 
 ```python
 4 + 2 * 3
 ```
 
-</template>
+- [x] 10
+- [ ] 18
+- [ ] 12
+- [ ] 20
 
-<BaseQuizOption value="A" correct>A. 10</BaseQuizOption>
-<BaseQuizOption value="B">B. 18</BaseQuizOption>
-<BaseQuizOption value="C">C. 12</BaseQuizOption>
-<BaseQuizOption value="D">D. 20</BaseQuizOption>
-<BaseQuizAnswer>Умножение имеет более высокий приоритет, чем сложение, поэтому это вычисляется как: 4 + (2 \* 3) = 4 + 6 = 10</BaseQuizAnswer>
-</BaseQuiz>
+Умножение имеет более высокий приоритет, чем сложение, поэтому это вычисляется как: 4 + (2 \* 3) = 4 + 6 = 10
+:::
 
 ## Операторы присваивания с расширением
 
@@ -161,23 +149,21 @@ my_list
 ['item', 'item', 'item']
 ```
 
-<BaseQuiz id="cheatsheet-basics-2" correct="B">
-<template #question>
-Каково значение <code>x</code> после выполнения этого кода?
+:::quiz cheatsheet-basics-2
+Каково значение `x` после выполнения этого кода?
 
 ```python
 x = 5
 x += 3
 ```
 
-</template>
+- [ ] 3
+- [x] 8
+- [ ] 5
+- [ ] 15
 
-<BaseQuizOption value="A">A. 3</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 8</BaseQuizOption>
-<BaseQuizOption value="C">C. 5</BaseQuizOption>
-<BaseQuizOption value="D">D. 15</BaseQuizOption>
-<BaseQuizAnswer>Оператор присваивания с расширением <code>+=</code> эквивалентен <code>x = x + 3</code>. Таким образом, <code>x</code> начинается с 5, а затем становится 5 + 3 = 8.</BaseQuizAnswer>
-</BaseQuiz>
+Оператор присваивания с расширением `+=` эквивалентен `x = x + 3`. Таким образом, `x` начинается с 5, а затем становится 5 + 3 = 8.
+:::
 
 ## Оператор "Морж" (Walrus Operator)
 
@@ -214,14 +200,9 @@ Hello
 
 Оператор _"Морж"_, или **Оператор выражения присваивания**, был впервые представлен в 2018 году через [PEP 572](https://peps.python.org/pep-0572/), а затем официально выпущен с **Python 3.8** в октябре 2019 года.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Синтаксическая семантика и примеры
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  [PEP 572](https://peps.python.org/pep-0572/) предоставляет синтаксис, семантику и примеры для оператора "Морж".
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Синтаксическая семантика и примеры**
+>
+> [PEP 572](https://peps.python.org/pep-0572/) предоставляет синтаксис, семантику и примеры для оператора "Морж".
 
 ## Типы данных
 
@@ -230,20 +211,20 @@ Hello
 | Тип данных                                                 | Примеры                                  | Описание                                       |
 | ---------------------------------------------------------- | ---------------------------------------- | ---------------------------------------------- |
 | **Числа**                                                  |                                          |                                                |
-| <router-link to='/builtin/int'>`int`</router-link>         | `-2, -1, 0, 1, 2, 3, 4, 5`               | Целые числа                                    |
-| <router-link to='/builtin/float'>`float`</router-link>     | `-1.25, -1.0, -0.5, 0.0, 0.5, 1.0, 1.25` | Числа с десятичной точкой                      |
-| <router-link to='/builtin/complex'>`complex`</router-link> | `2+3j, complex(1, 4)`                    | Числа с действительной и мнимой частями        |
+| [`int`](/builtin/int)         | `-2, -1, 0, 1, 2, 3, 4, 5`               | Целые числа                                    |
+| [`float`](/builtin/float)     | `-1.25, -1.0, -0.5, 0.0, 0.5, 1.0, 1.25` | Числа с десятичной точкой                      |
+| [`complex`](/builtin/complex) | `2+3j, complex(1, 4)`                    | Числа с действительной и мнимой частями        |
 | **Текст**                                                  |                                          |                                                |
-| <router-link to='/builtin/str'>`str`</router-link>         | `'a', 'Hello!', "Python"`                | Текст и символы                                |
+| [`str`](/builtin/str)         | `'a', 'Hello!', "Python"`                | Текст и символы                                |
 | **Булевы**                                                 |                                          |                                                |
-| <router-link to='/builtin/bool'>`bool`</router-link>       | `True, False`                            | Значения Истина или Ложь                       |
+| [`bool`](/builtin/bool)       | `True, False`                            | Значения Истина или Ложь                       |
 | **None**                                                   |                                          |                                                |
 | `NoneType`                                                 | `None`                                   | Обозначает "нет значения" или "ничего"         |
 | **Коллекции**                                              |                                          |                                                |
-| <router-link to='/builtin/list'>`list`</router-link>       | `[1, 2, 3], ['a', 'b', 'c']`             | Упорядоченные, изменяемые коллекции            |
-| <router-link to='/builtin/dict'>`dict`</router-link>       | `{'name': 'Alice', 'age': 30}`           | Пары ключ-значение                             |
-| <router-link to='/builtin/tuple'>`tuple`</router-link>     | `(1, 2, 3), ('a', 'b')`                  | Упорядоченные, неизменяемые коллекции          |
-| <router-link to='/builtin/set'>`set`</router-link>         | `{1, 2, 3}, {'a', 'b', 'c'}`             | Неупорядоченные коллекции уникальных элементов |
+| [`list`](/builtin/list)       | `[1, 2, 3], ['a', 'b', 'c']`             | Упорядоченные, изменяемые коллекции            |
+| [`dict`](/builtin/dict)       | `{'name': 'Alice', 'age': 30}`           | Пары ключ-значение                             |
+| [`tuple`](/builtin/tuple)     | `(1, 2, 3), ('a', 'b')`                  | Упорядоченные, неизменяемые коллекции          |
+| [`set`](/builtin/set)         | `{1, 2, 3}, {'a', 'b', 'c'}`             | Неупорядоченные коллекции уникальных элементов |
 
 ### Краткие примеры
 
@@ -269,7 +250,7 @@ coordinates = (10, 20)     # tuple
 unique_ids = {1, 2, 3}     # set
 ```
 
-Для всеобъемлющего руководства с визуальными примерами и подробными объяснениями о том, когда использовать каждый тип, см.: <router-link to="/blog/python-data-types">Типы данных Python: Визуальное руководство для начинающих</router-link>.
+Для всеобъемлющего руководства с визуальными примерами и подробными объяснениями о том, когда использовать каждый тип, см.: [Типы данных Python: Визуальное руководство для начинающих](/blog/python-data-types).
 
 ## Конкатенация и повторение
 
@@ -336,17 +317,16 @@ my_var_2 = 'Hello'
 _spam = 'Hello'
 ```
 
-<BaseQuiz id="cheatsheet-basics-3" correct="C">
-<template #question>
+:::quiz cheatsheet-basics-3
 В основах Python, какое из следующих имен является допустимым именем переменной?
-</template>
 
-<BaseQuizOption value="A">A. <code>3value</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>user-name</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>user_name</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>for</code></BaseQuizOption>
-<BaseQuizAnswer><code>user_name</code> является допустимым именем переменной, поскольку оно использует только буквы, цифры и подчеркивания и не начинается с цифры.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `3value`
+- [ ] `user-name`
+- [x] `user_name`
+- [ ] `for`
+
+`user_name` является допустимым именем переменной, поскольку оно использует только буквы, цифры и подчеркивания и не начинается с цифры.
+:::
 
 ## Комментарии
 
@@ -473,17 +453,16 @@ What is your name? Martha
 Hi, Martha
 ```
 
-<BaseQuiz id="cheatsheet-basics-4" correct="B">
-<template #question>
+:::quiz cheatsheet-basics-4
 В основах Python, какой тип возвращает `input()`?
-</template>
 
-<BaseQuizOption value="A">A. int</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. str</BaseQuizOption>
-<BaseQuizOption value="C">C. float</BaseQuizOption>
-<BaseQuizOption value="D">D. Зависит от ввода пользователя</BaseQuizOption>
-<BaseQuizAnswer>Функция <code>input()</code> всегда возвращает строку, независимо от того, что вводит пользователь. Вам нужно преобразовать ее в другой тип, если это необходимо.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] int
+- [x] str
+- [ ] float
+- [ ] Зависит от ввода пользователя
+
+Функция `input()` всегда возвращает строку, независимо от того, что вводит пользователь. Вам нужно преобразовать ее в другой тип, если это необходимо.
+:::
 
 ## Функция len()
 
@@ -507,13 +486,10 @@ len(['cat', 3, 'dog'])  # Возвращает 3 (три элемента)
 3
 ```
 
-<base-warning>
-  <base-warning-title>Проверка на пустоту</base-warning-title>
-  <base-warning-content>
-    Проверку на пустоту строк, списков, словарей и т. д. не следует выполнять с помощью
-    <code>len</code>, а лучше предпочесть прямую булеву оценку.
-  </base-warning-content>
-</base-warning>
+> **Проверка на пустоту**
+>
+> Проверку на пустоту строк, списков, словарей и т. д. не следует выполнять с помощью
+> `len`, а лучше предпочесть прямую булеву оценку.
 
 Пример проверки на пустоту:
 
@@ -580,8 +556,7 @@ float('3.14')  # Возвращает 3.14
 3.14
 ```
 
-<BaseQuiz id="cheatsheet-basics-5" correct="C">
-<template #question>
+:::quiz cheatsheet-basics-5
 Каков результат этого кода Python?
 
 ```python
@@ -589,22 +564,21 @@ result = int('42')
 type(result)
 ```
 
-</template>
+- [ ] `str`
+- [ ] `float`
+- [x] `int`
+- [ ] `NoneType`
 
-<BaseQuizOption value="A">A. <code>str</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>float</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>int</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>NoneType</code></BaseQuizOption>
-<BaseQuizAnswer>Функция <code>int()</code> преобразует строку в целое число. Таким образом, <code>int('42')</code> возвращает целое число <code>42</code>, а <code>type(42)</code> возвращает <code>int</code>.</BaseQuizAnswer>
-</BaseQuiz>
+Функция `int()` преобразует строку в целое число. Таким образом, `int('42')` возвращает целое число `42`, а `type(42)` возвращает `int`.
+:::
 
 ## Связанные ссылки
 
-- <router-link to="/blog/python-data-types">Типы данных Python: Визуальное руководство для начинающих</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Пошаговое руководство по генераторам Python</router-link>
-- <router-link to="/cheatsheet/control-flow">Поток управления</router-link>
-- <router-link to="/cheatsheet/functions">Функции</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Списки и кортежи</router-link>
-- <router-link to="/cheatsheet/dictionaries">Словари</router-link>
-- <router-link to="/cheatsheet/sets">Множества</router-link>
-- <router-link to="/cheatsheet/string-formatting">Форматирование строк</router-link>
+- [Типы данных Python: Визуальное руководство для начинающих](/blog/python-data-types)
+- [Пошаговое руководство по генераторам Python](/blog/python-comprehensions-step-by-step)
+- [Поток управления](/cheatsheet/control-flow)
+- [Функции](/cheatsheet/functions)
+- [Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [Словари](/cheatsheet/dictionaries)
+- [Множества](/cheatsheet/sets)
+- [Форматирование строк](/cheatsheet/string-formatting)

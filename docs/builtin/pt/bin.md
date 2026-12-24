@@ -3,18 +3,11 @@ title: 'Função nativa bin() do Python - Guia Rápido Python'
 description: 'Converte um número inteiro para uma string binária prefixada com “0b”. O resultado é uma expressão Python válida. Se x não for um objeto int do Python, ele deve definir um método __index__() que retorna um inteiro.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in bin() do Python
-</base-title>
+# Função built-in bin() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#bin">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Converte um número inteiro para uma string binária prefixada com “0b”. O resultado é uma expressão Python válida. Se x não for um objeto Python int, ele deve definir um método <code>__index__()</code> que retorna um inteiro.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#bin)**
+>
+> Converte um número inteiro para uma string binária prefixada com “0b”. O resultado é uma expressão Python válida. Se x não for um objeto Python int, ele deve definir um método `__index__()` que retorna um inteiro.
 
 ## Introdução
 
@@ -45,9 +38,9 @@ print(bin(1000))
 
 ## Links relevantes
 
-- <router-link to="/blog/python-data-types">Blog: Tipos de Dados Python</router-link>
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: Formatação de Strings</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/hex">hex()</router-link>
-- <router-link to="/builtin/oct">oct()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
+- [Blog: Tipos de Dados Python](/blog/python-data-types)
+- [Cheat Sheet: Formatação de Strings](/cheatsheet/string-formatting)
+- [int()](/builtin/int)
+- [hex()](/builtin/hex)
+- [oct()](/builtin/oct)
+- [format()](/builtin/format)

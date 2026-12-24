@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 list() - Python チートシート'
 description: 'list は関数ではなく、リストとシーケンス型 — list、tuple、range で文書化されているように、ミュータブルなシーケンス型です。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python list() ビルトイン関数
-</base-title>
+# Python list() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#list">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   list は関数ではなく、実際にはミュータブルなシーケンス型です。これは、Lists and Sequence Types — <router-link to="/builtin/list">list</router-link>, <router-link to="/builtin/tuple">tuple</router-link>, <router-link to="/builtin/range">range</router-link> で文書化されています。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#list)より**
+>
+> list は関数ではなく、実際にはミュータブルなシーケンス型です。これは、Lists and Sequence Types — [list](/builtin/list), [tuple](/builtin/tuple), [range](/builtin/range) で文書化されています。
 
 ## Introduction
 
@@ -37,11 +30,11 @@ print(l)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: リストとタプル</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: 内包表記</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Blog: Python 内包表記 ステップバイステップ</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python データ型</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
+- [Cheat Sheet: リストとタプル](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: 内包表記](/cheatsheet/comprehensions)
+- [Blog: Python 内包表記 ステップバイステップ](/blog/python-comprehensions-step-by-step)
+- [Blog: Python データ型](/blog/python-data-types)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)

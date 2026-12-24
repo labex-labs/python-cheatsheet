@@ -3,18 +3,11 @@ title: 'Función incorporada vars() de Python - Hoja de trucos de Python'
 description: 'Devuelve el atributo __dict__ de un módulo, clase, instancia o cualquier otro objeto con un atributo __dict__.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada vars() de Python
-</base-title>
+# Función incorporada vars() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#vars">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Devuelve el atributo __dict__ de un módulo, clase, instancia o cualquier otro objeto que tenga un atributo __dict__.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#vars)**
+>
+> Devuelve el atributo __dict__ de un módulo, clase, instancia o cualquier otro objeto que tenga un atributo __dict__.
 
 ## Introducción
 
@@ -56,10 +49,10 @@ my_function()
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: Conceptos básicos de OOP</router-link>
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Depuración</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Diccionarios</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [Cheat Sheet: Conceptos básicos de OOP](/cheatsheet/oop-basics)
+- [Cheat Sheet: Depuración](/cheatsheet/debugging)
+- [Cheat Sheet: Diccionarios](/cheatsheet/dictionaries)
+- [dir()](/builtin/dir)
+- [object()](/builtin/object)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

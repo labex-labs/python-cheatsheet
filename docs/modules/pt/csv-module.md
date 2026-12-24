@@ -3,22 +3,16 @@ title: 'Módulo CSV do Python - Folha de Dicas Python'
 description: 'O Python possui um módulo csv, que permite trabalhar facilmente com arquivos CSV.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Python CSV
-</base-title>
+# Módulo Python CSV
 
 O módulo `csv` fornece ferramentas para ler e escrever em arquivos CSV, que são comumente usados para troca de dados.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Módulo csv vs Leitura-Escrita Manual de Arquivos
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Embora você possa ler e escrever arquivos CSV usando operações básicas de arquivo e métodos de string (como <code>open()</code> com <code>read</code> ou <code>write</code> e <code>split()</code>), o módulo <code>csv</code> foi projetado para lidar com casos extremos, como campos entre aspas, delimitadores incorporados e diferentes quebras de linha. Ele garante compatibilidade com arquivos CSV gerados por outros programas (como Excel) e reduz o risco de erros de análise. Para a maioria das tarefas CSV, prefira o módulo <code>csv</code> em vez da análise manual.
-    <br>
-    Para mais informações sobre os fundamentos do manuseio de arquivos, consulte a página <router-link to="/cheatsheet/file-directory-path">File and directory Paths</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Módulo csv vs Leitura-Escrita Manual de Arquivos**
+>
+> Embora você possa ler e escrever arquivos CSV usando operações básicas de arquivo e métodos de string (como `open()` com `read` ou `write` e `split()`), o módulo `csv` foi projetado para lidar com casos extremos, como campos entre aspas, delimitadores incorporados e diferentes quebras de linha. Ele garante compatibilidade com arquivos CSV gerados por outros programas (como Excel) e reduz o risco de erros de análise. Para a maioria das tarefas CSV, prefira o módulo `csv` em vez da análise manual.
+>
+>
+> Para mais informações sobre os fundamentos do manuseio de arquivos, consulte a página [File and directory Paths](/cheatsheet/file-directory-path).
 
 Para começar, importe o módulo:
 
@@ -44,7 +38,7 @@ with open(file_path, 'r', newline='') as csvfile:
     print(line)
 ```
 
-Esta função retorna um objeto leitor que pode ser facilmente iterado para obter cada linha. Cada coluna nas linhas correspondentes pode ser acessada pelo índice, sem a necessidade de usar a função embutida [`split()`](https://labex.io/pythoncheatsheet/pt/cheatsheet/manipulating-strings#split).
+Esta função retorna um objeto leitor que pode ser facilmente iterado para obter cada linha. Cada coluna nas linhas correspondentes pode ser acessada pelo índice, sem a necessidade de usar a função embutida [`split()`](/cheatsheet/manipulating-strings#split).
 
 ## csv.writer()
 
@@ -164,4 +158,4 @@ Caractere usado para colocar entre aspas campos que contêm caracteres especiais
 reader = csv.reader(csvfile, quotechar="'")
 ```
 
-Para mais detalhes, consulte a <a href="https://docs.python.org/3/library/csv.html" target="_blank" rel="noopener">documentação oficial do módulo csv do Python</a>.
+Para mais detalhes, consulte a [documentação oficial do módulo csv do Python](https://docs.python.org/3/library/csv.html).

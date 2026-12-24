@@ -3,18 +3,11 @@ title: Python any() built-in function - Python Cheat Sheet
 description: Return True if any element of the iterable is true. If the iterable is empty, return False.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python any() built-in function
-</base-title>
+# Python any() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#any">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Return True if any element of the iterable is true. If the iterable is empty, return False.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#any)**
+>
+> Return True if any element of the iterable is true. If the iterable is empty, return False.
 
 ## Introduction
 
@@ -41,12 +34,12 @@ False
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Control Flow</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprehensions</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Data Types</router-link>
-- <router-link to="/builtin/all">all()</router-link>
-- <router-link to="/builtin/bool">bool()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Cheat Sheet: Control Flow](/cheatsheet/control-flow)
+- [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
+- [Blog: Python Data Types](/blog/python-data-types)
+- [all()](/builtin/all)
+- [bool()](/builtin/bool)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)

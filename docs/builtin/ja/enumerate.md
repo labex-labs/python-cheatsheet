@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 enumerate() - Python チートシート'
 description: 'enumerate オブジェクトを返します。iterable はシーケンス、イテレータ、またはイテレーションをサポートするその他のオブジェクトである必要があります。enumerate() によって返されるイテレータの__next__() メソッドは、カウント（デフォルトは 0 から開始）と iterable から取得した値を含むタプルを返します。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python enumerate() ビルトイン関数
-</base-title>
+# Python enumerate() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#enumerate">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   enumerate オブジェクトを返します。iterable はシーケンス、イテレータ、またはイテレーションをサポートするその他のオブジェクトである必要があります。enumerate() によって返されるイテレータの __next__() メソッドは、カウント（start から、デフォルトは 0）と iterable から取得した値を含むタプルを返します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#enumerate)より**
+>
+> enumerate オブジェクトを返します。iterable はシーケンス、イテレータ、またはイテレーションをサポートするその他のオブジェクトである必要があります。enumerate() によって返されるイテレータの __next__() メソッドは、カウント（start から、デフォルトは 0）と iterable から取得した値を含むタプルを返します。
 
 ## Introduction
 
@@ -58,9 +51,9 @@ Index: 4, Item: 5
 
 ## Relevant links
 
-- <router-link :to="'/cheatsheet/control-flow'">Control Flow</router-link>
-- <router-link :to="'/builtin/iter'">iter()</router-link>
-- <router-link :to="'/builtin/next'">next()</router-link>
-- <router-link :to="'/cheatsheet/lists-and-tuples'">Lists and Tuples</router-link>
-- <router-link :to="'/builtin/zip'">zip()</router-link>
-- <router-link :to="'/builtin/range'">range()</router-link>
+- [Control Flow](/cheatsheet/control-flow)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [zip()](/builtin/zip)
+- [range()](/builtin/range)

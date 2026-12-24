@@ -3,18 +3,11 @@ title: Python Shelve Module - Python Cheat Sheet
 description: A “shelf” is a persistent, dictionary-like object. in a shelf can be essentially arbitrary Python objects — anything that the pickle module can handle.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Shelve Module
-</base-title>
+# Python Shelve Module
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/shelve.html">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   A “shelf” is a persistent, dictionary-like object. The difference with “dbm” databases is that the values (not the keys!) in a shelf can be essentially arbitrary Python objects — anything that the pickle module can handle. This includes most class instances, recursive data types, and objects containing lots of shared sub-objects. The keys are ordinary strings.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/shelve.html)**
+>
+> A “shelf” is a persistent, dictionary-like object. The difference with “dbm” databases is that the values (not the keys!) in a shelf can be essentially arbitrary Python objects — anything that the pickle module can handle. This includes most class instances, recursive data types, and objects containing lots of shared sub-objects. The keys are ordinary strings.
 
 ## Save variables
 
@@ -58,8 +51,8 @@ with shelve.open('mydata') as shelf_file:
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Reading and Writing Files</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Dictionaries</router-link>
-- <router-link to="/cheatsheet/context-manager">Cheat Sheet: Context Managers</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Cheat Sheet: Reading and Writing Files](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: Dictionaries](/cheatsheet/dictionaries)
+- [Cheat Sheet: Context Managers](/cheatsheet/context-manager)
+- [open()](/builtin/open)
+- [dict()](/builtin/dict)

@@ -3,18 +3,11 @@ title: 'Função Embutida len() do Python - Folha de Dicas Python'
 description: 'Retorna o comprimento (o número de itens) de um objeto. O argumento pode ser uma sequência (como string, bytes, tupla, lista ou range) ou uma coleção (como dicionário, conjunto ou frozenset).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in Python len()
-</base-title>
+# Função built-in Python len()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#len">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retorna o comprimento (o número de itens) de um objeto. O argumento pode ser uma sequência (como uma string, bytes, <router-link to="/builtin/tuple">tuple</router-link>, <router-link to="/builtin/list">list</router-link>, ou <router-link to="/builtin/range">range</router-link>) ou uma coleção (como um <router-link to="/builtin/dict">dictionary</router-link>, <router-link to="/builtin/set">set</router-link>, ou <router-link to="/builtin/frozenset">frozen set</router-link>).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#len)**
+>
+> Retorna o comprimento (o número de itens) de um objeto. O argumento pode ser uma sequência (como uma string, bytes, [tuple](/builtin/tuple), [list](/builtin/list), ou [range](/builtin/range)) ou uma coleção (como um [dictionary](/builtin/dict), [set](/builtin/set), ou [frozen set](/builtin/frozenset)).
 
 ## Introdução
 
@@ -36,13 +29,10 @@ len(['cat', 3, 'dog'])
 
 ## Teste de vazio
 
-<base-warning>
-  <base-warning-title>Teste de vazio</base-warning-title>
-    <base-warning-content>
-      O teste de vazio de strings, listas, dicionários, etc., não deve usar
-    <code>len</code>, mas sim preferir a avaliação booleana direta.
-  </base-warning-content>
-</base-warning>
+> **Teste de vazio**
+>
+> O teste de vazio de strings, listas, dicionários, etc., não deve usar
+> `len`, mas sim preferir a avaliação booleana direta.
 
 ```python
 a = [1, 2, 3]
@@ -63,11 +53,11 @@ a lista não está vazia!
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas e Tuplas</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Dicionários</router-link>
-- <router-link to="/cheatsheet/sets">Cheat Sheet: Conjuntos</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Dados Python</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
+- [Cheat Sheet: Listas e Tuplas](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Dicionários](/cheatsheet/dictionaries)
+- [Cheat Sheet: Conjuntos](/cheatsheet/sets)
+- [Blog: Tipos de Dados Python](/blog/python-data-types)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [dict()](/builtin/dict)
+- [set()](/builtin/set)

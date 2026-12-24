@@ -5,23 +5,11 @@ date: 'May 21, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-3.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Proyectos Python con Poetry y VSCode Parte 3 - Hoja de Trucos Python"
-    description: "Finalmente, en esta tercera parte, escribiremos una librería de ejemplo, construiremos nuestro proyecto con *Poetry* y lo publicaremos en Pypi."
-    date: "May 21, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-3.jpg"
-</route>
+# Proyectos Python con Poetry y VSCode Parte 3
 
-<blog-title-header :frontmatter="frontmatter" title="Proyectos Python con Poetry y VSCode Parte 3 - Hoja de Trucos Python" />
-
-En el <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">primer artículo</router-link> comenzamos un nuevo proyecto, creamos un Entorno Virtual y gestionamos las dependencias. En la <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">segunda parte</router-link>, añadimos nuestro Entorno Virtual a [VSCode](https://code.visualstudio.com/) e integramos nuestras dependencias de desarrollo.
+En el [primer artículo](/blog/python-projects-with-poetry-and-vscode-part-1) comenzamos un nuevo proyecto, creamos un Entorno Virtual y gestionamos las dependencias. En la [segunda parte](/blog/python-projects-with-poetry-and-vscode-part-2), añadimos nuestro Entorno Virtual a [VSCode](https://code.visualstudio.com/) e integramos nuestras dependencias de desarrollo.
 
 Y finalmente, en esta tercera y última parte haremos lo siguiente:
 
@@ -173,7 +161,7 @@ Ahora puedes usar `poetry install` en tu terminal para instalar y probar tu paqu
 Execution Time: 705 ms.
 ```
 
-[Ejecuta las pruebas](https://labex.io/pythoncheatsheet/es/blog/python-projects-with-poetry-and-vscode-part-2#Pytest) y si todo está bien, continúa.
+[Ejecuta las pruebas](/blog/python-projects-with-poetry-and-vscode-part-2#pytest) y si todo está bien, continúa.
 
 ## Construcción y Publicación
 

@@ -4,11 +4,7 @@ description: 'JSON (JavaScript Object Notation) — это легкий форм
 labUrl: 'https://labex.io/ru/labs/python-python-json-and-yaml-633659?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-JSON и YAML
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# JSON и YAML
 
 ## JSON
 
@@ -32,17 +28,16 @@ with open("filename.json", "w") as f:  # Открыть файл в режиме
     json.dump(content, f, indent=2)  # Записать JSON с отступом в 2 пробела
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-1" correct="B">
-<template #question>
+:::quiz cheatsheet-json-yaml-1
 Какая функция используется для записи словаря Python в файл JSON?
-</template>
 
-<BaseQuizOption value="A">A. <code>json.write()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>json.dump()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>json.save()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>json.export()</code></BaseQuizOption>
-<BaseQuizAnswer>Функция <code>json.dump()</code> записывает объект Python (например, словарь) в файл JSON. <code>json.load()</code> используется для чтения файлов JSON.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `json.write()`
+- [x] `json.dump()`
+- [ ] `json.save()`
+- [ ] `json.export()`
+
+Функция `json.dump()` записывает объект Python (например, словарь) в файл JSON. `json.load()` используется для чтения файлов JSON.
+:::
 
 ## YAML
 
@@ -68,17 +63,16 @@ with open("filename.yaml") as f:
     yaml.load(f)  # Разобрать YAML и вернуть Python dict/list
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-2" correct="C">
-<template #question>
+:::quiz cheatsheet-json-yaml-2
 Какое одно из преимуществ YAML перед JSON?
-</template>
 
-<BaseQuizOption value="A">A. Файлы YAML меньше</BaseQuizOption>
-<BaseQuizOption value="B">B. YAML быстрее разбирается</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. YAML допускает комментарии и более читаем для человека</BaseQuizOption>
-<BaseQuizOption value="D">D. YAML встроен в Python</BaseQuizOption>
-<BaseQuizAnswer>YAML допускает комментарии и более читаем для человека, чем JSON, что делает его удобным выбором для конфигурационных файлов, которые должны редактироваться людьми.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Файлы YAML меньше
+- [ ] YAML быстрее разбирается
+- [x] YAML допускает комментарии и более читаем для человека
+- [ ] YAML встроен в Python
+
+YAML допускает комментарии и более читаем для человека, чем JSON, что делает его удобным выбором для конфигурационных файлов, которые должны редактироваться людьми.
+:::
 
 ## Anyconfig
 
@@ -98,23 +92,22 @@ import anyconfig
 conf1 = anyconfig.load("/path/to/foo/conf.d/a.yml")  # Автоматическое определение формата
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-3" correct="A">
-<template #question>
+:::quiz cheatsheet-json-yaml-3
 Что позволяет делать библиотека anyconfig?
-</template>
 
-<BaseQuizOption value="A" correct>A. Загружать конфигурационные файлы в различных форматах (JSON, YAML, TOML) без указания формата</BaseQuizOption>
-<BaseQuizOption value="B">B. Преобразовывать между различными форматами конфигурации</BaseQuizOption>
-<BaseQuizOption value="C">C. Проверять синтаксис конфигурационного файла</BaseQuizOption>
-<BaseQuizOption value="D">D. Шифровать конфигурационные файлы</BaseQuizOption>
-<BaseQuizAnswer>Библиотека anyconfig абстрагирует базовый формат конфигурационного файла, позволяя загружать словари Python из JSON, YAML, TOML и других форматов без необходимости знать, какой формат используется.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Загружать конфигурационные файлы в различных форматах (JSON, YAML, TOML) без указания формата
+- [ ] Преобразовывать между различными форматами конфигурации
+- [ ] Проверять синтаксис конфигурационного файла
+- [ ] Шифровать конфигурационные файлы
+
+Библиотека anyconfig абстрагирует базовый формат конфигурационного файла, позволяя загружать словари Python из JSON, YAML, TOML и других форматов без необходимости знать, какой формат используется.
+:::
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Чтение и запись файлов</router-link>
-- <router-link to="/cheatsheet/dictionaries">Словари Python</router-link>
-- <router-link to="/modules/json-module">Модуль json</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 основных операций с файловой системой, которые должен знать каждый разработчик</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [Словари Python](/cheatsheet/dictionaries)
+- [Модуль json](/modules/json-module)
+- [10 основных операций с файловой системой, которые должен знать каждый разработчик](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)
+- [dict()](/builtin/dict)

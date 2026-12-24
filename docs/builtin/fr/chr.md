@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python chr() - Aide-mémoire Python'
 description: "Retourne la chaîne représentant un caractère dont le point de code Unicode est l'entier i. Par exemple, chr(97) retourne la chaîne 'a', tandis que chr(8364) retourne la chaîne '€'. C'est l'inverse de ord()."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python chr()
-</base-title>
+# Fonction intégrée Python chr()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#chr">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retourne la chaîne représentant un caractère dont le point de code Unicode est l'entier i. Par exemple, chr(97) retourne la chaîne 'a', tandis que chr(8364) retourne la chaîne '€'. C'est l'inverse de ord().
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#chr)**
+>
+> Retourne la chaîne représentant un caractère dont le point de code Unicode est l'entier i. Par exemple, chr(97) retourne la chaîne 'a', tandis que chr(8364) retourne la chaîne '€'. C'est l'inverse de ord().
 
 ## Introduction
 
@@ -52,7 +45,7 @@ La fonction `chr()` peut être utile lorsque vous travaillez avec des données d
 
 ## Liens pertinents
 
-- <router-link :to="'/builtin/ord'">ord()</router-link>
-- <router-link :to="'/builtin/ascii'">ascii()</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">Manipulation des chaînes</router-link>
-- <router-link :to="'/blog/python-data-types'">Types de données Python</router-link>
+- [ord()](/builtin/ord)
+- [ascii()](/builtin/ascii)
+- [Manipulation des chaînes](/cheatsheet/manipulating-strings)
+- [Types de données Python](/blog/python-data-types)

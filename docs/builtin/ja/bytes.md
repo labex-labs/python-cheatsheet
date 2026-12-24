@@ -3,18 +3,11 @@ title: 'Python bytes() 組み込み関数 - Python チートシート'
 description: '範囲内の整数からなる不変のシーケンスである新しい「bytes」オブジェクトを返します。bytes は bytearray の不変バージョンであり、同じ非変更メソッド、同じインデックス指定およびスライス動作を持ちます。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python bytes() 組み込み関数
-</base-title>
+# Python bytes() 組み込み関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#bytes">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    新しい「bytes」オブジェクトを返します。これは、範囲内の整数のイミュータブル（変更不可能）なシーケンスです [...]. bytes は bytearray のイミュータブルバージョンであり、同じ非変更メソッドと、同じインデックス指定およびスライス動作を持ちます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#bytes)より**
+>
+> 新しい「bytes」オブジェクトを返します。これは、範囲内の整数のイミュータブル（変更不可能）なシーケンスです [...]. bytes は bytearray のイミュータブルバージョンであり、同じ非変更メソッドと、同じインデックス指定およびスライス動作を持ちます。
 
 ## Introduction
 
@@ -45,7 +38,7 @@ b'Hello, World!'
 
 ## Relevant links
 
-- <router-link :to="'/builtin/bytearray'">bytearray()</router-link>
-- <router-link :to="'/builtin/memoryview'">memoryview()</router-link>
-- <router-link :to="'/cheatsheet/reading-and-writing-files'">ファイルの読み書き</router-link>
-- <router-link :to="'/blog/python-data-types'">Python データ型</router-link>
+- [bytearray()](/builtin/bytearray)
+- [memoryview()](/builtin/memoryview)
+- [ファイルの読み書き](/cheatsheet/reading-and-writing-files)
+- [Python データ型](/blog/python-data-types)

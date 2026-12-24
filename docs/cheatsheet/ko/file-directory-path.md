@@ -4,25 +4,16 @@ description: 'Python 에는 경로 조작을 다루는 두 가지 주요 모듈�
 labUrl: 'https://labex.io/ko/labs/python-python-file-and-directory-path-manipulation-633657?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-파일 및 디렉터리 경로 처리
-</base-title>
+# 파일 및 디렉터리 경로 처리
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-실용적인 파일 시스템 작업에 대한 심층적인 내용은 블로그 게시물을 확인하세요: <router-link to="/blog/python-pathlib-essentials">모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업</router-link>.
+실용적인 파일 시스템 작업에 대한 심층적인 내용은 블로그 게시물을 확인하세요: [모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업](/blog/python-pathlib-essentials).
 
 Python 에서 경로 조작을 다루는 두 가지 주요 모듈이 있습니다.
-하나는 <router-link to="/modules/os-module">os.path</router-link> 모듈이고 다른 하나는 <router-link to="/modules/pathlib-module">pathlib</router-link> 모듈입니다.
+하나는 [os.path](/modules/os-module) 모듈이고 다른 하나는 [pathlib](/modules/pathlib-module) 모듈입니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib 대 OS 모듈
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>pathlib</code>은 파일 이름 가져오기, 파일 확장자 가져오기, 파일을 수동으로 열지 않고 읽기/쓰기와 같이 위에 나열된 것보다 훨씬 더 많은 기능을 제공합니다. 더 자세히 알고 싶다면 <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">공식 문서</a>를 참조하십시오.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib 대 OS 모듈**
+>
+> `pathlib`은 파일 이름 가져오기, 파일 확장자 가져오기, 파일을 수동으로 열지 않고 읽기/쓰기와 같이 위에 나열된 것보다 훨씬 더 많은 기능을 제공합니다. 더 자세히 알고 싶다면 [공식 문서](https://docs.python.org/3/library/pathlib.html)를 참조하십시오.
 
 ## Linux 및 Windows 경로
 
@@ -58,17 +49,16 @@ usr/bin/spam
 
 경로 구분 기호가 Windows 와 Unix 기반 운영 체제 간에 다르다는 점에 유의하십시오. 이것이 바로 문자열을 연결하여 경로를 결합하는 대신 `pathlib`을 사용하려는 이유입니다.
 
-<BaseQuiz id="cheatsheet-file-directory-path-1" correct="B">
-<template #question>
+:::quiz cheatsheet-file-directory-path-1
 Python 에서 pathlib 를 사용하여 경로를 결합하는 올바른 방법은 무엇입니까?
-</template>
 
-<BaseQuizOption value="A">A. <code>Path('usr') + 'bin' + 'spam'</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>Path('usr') / 'bin' / 'spam'</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>Path('usr').join('bin').join('spam')</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>Path('usr/bin/spam')</code></BaseQuizOption>
-<BaseQuizAnswer><code>/</code> 연산자는 pathlib 로 경로를 결합하는 권장되는 방법입니다. 크로스 플랫폼으로 작동하며 문자열 연결보다 가독성이 좋습니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `Path('usr') + 'bin' + 'spam'`
+- [x] `Path('usr') / 'bin' / 'spam'`
+- [ ] `Path('usr').join('bin').join('spam')`
+- [ ] `Path('usr/bin/spam')`
+
+`/` 연산자는 pathlib 로 경로를 결합하는 권장되는 방법입니다. 크로스 플랫폼으로 작동하며 문자열 연결보다 가독성이 좋습니다.
+:::
 
 경로를 결합하는 것은 동일한 디렉터리 아래에 다른 파일 경로를 생성해야 할 때 유용합니다.
 
@@ -197,17 +187,16 @@ Path('..').is_absolute()
 False
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-2" correct="A">
-<template #question>
-<code>Path('/').is_absolute()</code>는 무엇을 반환합니까?
-</template>
+:::quiz cheatsheet-file-directory-path-2
+`Path('/').is_absolute()`는 무엇을 반환합니까?
 
-<BaseQuizOption value="A" correct>A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>'/'</code></BaseQuizOption>
-<BaseQuizAnswer><code>is_absolute()</code> 메서드는 절대 경로 (Unix 에서는 <code>/</code>로 시작하거나 Windows 에서는 드라이브 문자로 시작하는 경로) 에 대해 <code>True</code>를 반환합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `True`
+- [ ] `False`
+- [ ] `None`
+- [ ] `'/'`
+
+`is_absolute()` 메서드는 절대 경로 (Unix 에서는 `/`로 시작하거나 Windows 에서는 드라이브 문자로 시작하는 경로) 에 대해 `True`를 반환합니다.
+:::
 
 `pathlib`을 사용하여 절대 경로를 추출할 수 있습니다:
 
@@ -311,17 +300,16 @@ Path('nonexistentfile').is_file()
 False
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-3" correct="C">
-<template #question>
-setup.py 가 존재하는 경우 <code>Path('setup.py').is_file()</code>은 무엇을 반환합니까?
-</template>
+:::quiz cheatsheet-file-directory-path-3
+setup.py 가 존재하는 경우 `Path('setup.py').is_file()`은 무엇을 반환합니까?
 
-<BaseQuizOption value="A">A. <code>'setup.py'</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>None</code></BaseQuizOption>
-<BaseQuizAnswer><code>is_file()</code> 메서드는 경로가 존재하고 파일인 경우 <code>True</code>를 반환하고 그렇지 않으면 <code>False</code>를 반환합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'setup.py'`
+- [ ] `False`
+- [x] `True`
+- [ ] `None`
+
+`is_file()` 메서드는 경로가 존재하고 파일인 경우 `True`를 반환하고 그렇지 않으면 `False`를 반환합니다.
+:::
 
 ### 경로가 디렉터리인지 확인
 
@@ -405,14 +393,9 @@ for f in Path('/usr/bin').iterdir():
 
 ## 디렉터리 파일 크기
 
-<base-warning>
-  <base-warning-title>
-    경고
-  </base-warning-title>
-  <base-warning-content>
-    디렉터리 자체에도 크기가 있습니다! 따라서 위 섹션에서 논의된 메서드를 사용하여 경로가 파일인지 디렉터리인지 확인하는 것이 좋습니다.
-  </base-warning-content>
-</base-warning>
+> **경고**
+>
+> 디렉터리 자체에도 크기가 있습니다! 따라서 위 섹션에서 논의된 메서드를 사용하여 경로가 파일인지 디렉터리인지 확인하는 것이 좋습니다.
 
 \*nix 에서 `pathlib` 사용:
 
@@ -452,17 +435,16 @@ shutil.copy('/tmp/eggs.txt', '/tmp/delicious/eggs2.txt')
 /tmp/delicious/eggs2.txt
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-4" correct="D">
-<template #question>
+:::quiz cheatsheet-file-directory-path-4
 모든 하위 디렉터리와 파일을 포함하여 전체 디렉터리 트리를 복사하려면 어떤 함수를 사용해야 합니까?
-</template>
 
-<BaseQuizOption value="A">A. <code>shutil.copy()</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>Path.copy()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>os.copy()</code></BaseQuizOption>
-<BaseQuizOption value="D" correct>D. <code>shutil.copytree()</code></BaseQuizOption>
-<BaseQuizAnswer><code>shutil.copytree()</code> 함수는 전체 디렉터리 트리를 재귀적으로 복사하는 반면 <code>shutil.copy()</code>는 단일 파일만 복사합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `shutil.copy()`
+- [ ] `Path.copy()`
+- [ ] `os.copy()`
+- [x] `shutil.copytree()`
+
+`shutil.copytree()` 함수는 전체 디렉터리 트리를 재귀적으로 복사하는 반면 `shutil.copy()`는 단일 파일만 복사합니다.
+:::
 
 `shutil.copy()`는 단일 파일을 복사하지만 `shutil.copytree()`는 전체 폴더와 그 안에 포함된 모든 폴더 및 파일을 복사합니다:
 
@@ -514,17 +496,16 @@ shutil.move('/tmp/bacon.txt', '/tmp/eggs')
 - `Path.rmdir()`을 호출하면 해당 경로의 폴더가 삭제됩니다. 이 폴더에는 파일이나 폴더가 없어야 합니다.
 - `shutil.rmtree(path)`를 호출하면 해당 경로의 폴더가 제거되고 포함된 모든 파일과 폴더도 삭제됩니다.
 
-<BaseQuiz id="cheatsheet-file-directory-path-5" correct="B">
-<template #question>
+:::quiz cheatsheet-file-directory-path-5
 비어 있지 않은 디렉터리와 그 내용을 모두 삭제할 수 있는 메서드는 무엇입니까?
-</template>
 
-<BaseQuizOption value="A">A. <code>Path.rmdir()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>shutil.rmtree()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>Path.unlink()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>os.remove()</code></BaseQuizOption>
-<BaseQuizAnswer><code>shutil.rmtree()</code> 함수는 디렉터리와 그 내용을 재귀적으로 삭제할 수 있습니다. <code>Path.rmdir()</code>은 비어 있는 디렉터리에서만 작동합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `Path.rmdir()`
+- [x] `shutil.rmtree()`
+- [ ] `Path.unlink()`
+- [ ] `os.remove()`
+
+`shutil.rmtree()` 함수는 디렉터리와 그 내용을 재귀적으로 삭제할 수 있습니다. `Path.rmdir()`은 비어 있는 디렉터리에서만 작동합니다.
+:::
 
 ## 디렉터리 트리 순회
 
@@ -550,6 +531,6 @@ for i in p.rglob('*'):
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/reading-and-writing-files">파일 읽기 및 쓰기</router-link>
-- <router-link to="/blog/python-pathlib-essentials">모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
+- [모든 개발자가 알아야 할 10 가지 필수 파일 시스템 작업](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)

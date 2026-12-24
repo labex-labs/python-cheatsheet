@@ -4,20 +4,11 @@ description: 'В программировании отладка — это пр
 labUrl: 'https://labex.io/ru/labs/python-python-debugging-633653?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Отладка Python
-</base-title>
+# Отладка Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Debugging">Поиск и устранение ошибок</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    В компьютерном программировании и разработке программного обеспечения отладка — это процесс поиска и устранения ошибок (дефектов или проблем, препятствующих корректной работе) в компьютерных программах, программном обеспечении или системах.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Поиск и устранение ошибок](https://en.wikipedia.org/wiki/Debugging)**
+>
+> В компьютерном программировании и разработке программного обеспечения отладка — это процесс поиска и устранения ошибок (дефектов или проблем, препятствующих корректной работе) в компьютерных программах, программном обеспечении или системах.
 
 ## Вызов исключений
 
@@ -39,17 +30,16 @@ Traceback (most recent call last):
 Exception: This is the error message.
 ```
 
-<BaseQuiz id="cheatsheet-debugging-1" correct="B">
-<template #question>
+:::quiz cheatsheet-debugging-1
 Какое ключевое слово используется для ручного вызова исключения в Python?
-</template>
 
-<BaseQuizOption value="A">A. <code>throw</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>raise</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>error</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>exception</code></BaseQuizOption>
-<BaseQuizAnswer>Ключевое слово <code>raise</code> используется для ручного вызова исключения в Python. Вы можете вызывать встроенные исключения или пользовательские исключения.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `throw`
+- [x] `raise`
+- [ ] `error`
+- [ ] `exception`
+
+Ключевое слово `raise` используется для ручного вызова исключения в Python. Вы можете вызывать встроенные исключения или пользовательские исключения.
+:::
 
 Обычно код, который вызывает функцию, а не сама функция, знает, как обработать исключение. Поэтому вы часто увидите оператор `raise` внутри функции, а операторы `try` и `except` — в коде, вызывающем функцию.
 
@@ -143,17 +133,16 @@ Traceback (most recent call last):
 AssertionError: The pod bay doors need to be "open".
 ```
 
-<BaseQuiz id="cheatsheet-debugging-2" correct="C">
-<template #question>
-Что происходит, когда оператор <code>assert</code> завершается неудачей?
-</template>
+:::quiz cheatsheet-debugging-2
+Что происходит, когда оператор `assert` завершается неудачей?
 
-<BaseQuizOption value="A">A. Программа продолжает выполнение</BaseQuizOption>
-<BaseQuizOption value="B">B. Выводится предупреждение</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Вызывается <code>AssertionError</code>, и программа должна аварийно завершиться</BaseQuizOption>
-<BaseQuizOption value="D">D. Условие исправляется автоматически</BaseQuizOption>
-<BaseQuizAnswer>Когда оператор <code>assert</code> завершается неудачей, он вызывает <code>AssertionError</code>. В отличие от исключений, операторы assert не следует перехватывать с помощью try-except; если assert не проходит, ваша программа должна аварийно завершиться, чтобы помочь вам быстро найти ошибки.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Программа продолжает выполнение
+- [ ] Выводится предупреждение
+- [x] Вызывается `AssertionError`, и программа должна аварийно завершиться
+- [ ] Условие исправляется автоматически
+
+Когда оператор `assert` завершается неудачей, он вызывает `AssertionError`. В отличие от исключений, операторы assert не следует перехватывать с помощью try-except; если assert не проходит, ваша программа должна аварийно завершиться, чтобы помочь вам быстро найти ошибки.
+:::
 
 Проще говоря, оператор assert гласит: «Я утверждаю, что это условие истинно, а если нет, то где-то в программе есть ошибка». В отличие от исключений, ваш код не должен обрабатывать операторы assert с помощью try и except; если assert не проходит, ваша программа должна аварийно завершиться. Такой быстрый отказ сокращает время между первопричиной ошибки и первым обнаружением ошибки. Это уменьшит объем кода, который вам придется проверять, прежде чем найти код, вызывающий ошибку.
 
@@ -170,17 +159,16 @@ import logging
 logging.basicConfig(level=logging.DEBUG, format=' %(asctime)s - %(levelname)s- %(message)s')
 ```
 
-<BaseQuiz id="cheatsheet-debugging-3" correct="A">
-<template #question>
-Какова цель модуля <code>logging</code> в Python?
-</template>
+:::quiz cheatsheet-debugging-3
+Какова цель модуля `logging` в Python?
 
-<BaseQuizOption value="A" correct>A. Запись информации о выполнении программы для отладки и мониторинга</BaseQuizOption>
-<BaseQuizOption value="B">B. Предотвращение возникновения ошибок</BaseQuizOption>
-<BaseQuizOption value="C">C. Ускорение выполнения программы</BaseQuizOption>
-<BaseQuizOption value="D">D. Шифрование сообщений журнала</BaseQuizOption>
-<BaseQuizAnswer>Модуль <code>logging</code> позволяет записывать информацию о выполнении вашей программы на разных уровнях (DEBUG, INFO, WARNING, ERROR, CRITICAL), что полезно для отладки и мониторинга.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Запись информации о выполнении программы для отладки и мониторинга
+- [ ] Предотвращение возникновения ошибок
+- [ ] Ускорение выполнения программы
+- [ ] Шифрование сообщений журнала
+
+Модуль `logging` позволяет записывать информацию о выполнении вашей программы на разных уровнях (DEBUG, INFO, WARNING, ERROR, CRITICAL), что полезно для отладки и мониторинга.
+:::
 
 Предположим, вы написали функцию для вычисления факториала числа. В математике факториал 4 равен 1 × 2 × 3 × 4, или 24. Факториал 7 равен 1 × 2 × 3 × 4 × 5 × 6 × 7, или 5040. Откройте новое окно редактора файлов и введите следующий код. В нем есть ошибка, но вы также добавите несколько сообщений журнала, чтобы помочь себе выяснить, что идет не так. Сохраните программу как factorialLog.py.
 
@@ -228,17 +216,16 @@ logging.debug('End of program')
 | `ERROR`    | `logging.error()`    | Используется для записи ошибки, из-за которой программа не смогла что-то сделать.                                                             |
 | `CRITICAL` | `logging.critical()` | Самый высокий уровень. Используется для указания на фатальную ошибку, которая вызвала или вот-вот вызовет полную остановку работы программы.  |
 
-<BaseQuiz id="cheatsheet-debugging-4" correct="D">
-<template #question>
+:::quiz cheatsheet-debugging-4
 Какой самый низкий уровень логирования в Python?
-</template>
 
-<BaseQuizOption value="A">A. <code>INFO</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>WARNING</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>ERROR</code></BaseQuizOption>
-<BaseQuizOption value="D" correct>D. <code>DEBUG</code></BaseQuizOption>
-<BaseQuizAnswer>Уровни логирования от самого низкого к самому высокому: <code>DEBUG</code>, <code>INFO</code>, <code>WARNING</code>, <code>ERROR</code>, <code>CRITICAL</code>. <code>DEBUG</code> — самый низкий уровень, используемый для подробной диагностической информации.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `INFO`
+- [ ] `WARNING`
+- [ ] `ERROR`
+- [x] `DEBUG`
+
+Уровни логирования от самого низкого к самому высокому: `DEBUG`, `INFO`, `WARNING`, `ERROR`, `CRITICAL`. `DEBUG` — самый низкий уровень, используемый для подробной диагностической информации.
+:::
 
 ## Отключение логирования
 
@@ -270,19 +257,18 @@ import logging
 logging.basicConfig(filename='myProgramLog.txt', level=logging.DEBUG, format='%(asctime)s - %(levelname)s - %(message)s')
 ```
 
-<BaseQuiz id="cheatsheet-debugging-5" correct="B">
-<template #question>
+:::quiz cheatsheet-debugging-5
 Как записать сообщения журнала в файл вместо отображения их на экране?
-</template>
 
-<BaseQuizOption value="A">A. Использовать <code>logging.file()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Передать параметр <code>filename</code> в <code>logging.basicConfig()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Использовать <code>logging.write()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Журналы всегда записываются в файлы автоматически</BaseQuizOption>
-<BaseQuizAnswer>Чтобы записать сообщения журнала в файл, передайте параметр <code>filename</code> в <code>logging.basicConfig()</code>. Это запишет все сообщения журнала в указанный файл вместо отображения их на экране.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Использовать `logging.file()`
+- [x] Передать параметр `filename` в `logging.basicConfig()`
+- [ ] Использовать `logging.write()`
+- [ ] Журналы всегда записываются в файлы автоматически
+
+Чтобы записать сообщения журнала в файл, передайте параметр `filename` в `logging.basicConfig()`. Это запишет все сообщения журнала в указанный файл вместо отображения их на экране.
+:::
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/exception-handling">Обработка исключений</router-link>
-- <router-link to="/builtin/breakpoint">breakpoint()</router-link>
+- [Обработка исключений](/cheatsheet/exception-handling)
+- [breakpoint()](/builtin/breakpoint)

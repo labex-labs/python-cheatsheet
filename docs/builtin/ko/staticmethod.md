@@ -3,18 +3,11 @@ title: 'Python staticmethod() 내장 함수 - Python 치트 시트'
 description: '메서드를 정적 메서드로 변환합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python staticmethod() 내장 함수
-</base-title>
+# Python staticmethod() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#staticmethod">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    메서드를 정적 메서드로 변환합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#staticmethod)에서 발췌**
+>
+> 메서드를 정적 메서드로 변환합니다.
 
 ## 소개
 
@@ -51,8 +44,8 @@ print(result2)
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/oop-basics">치트 시트: OOP 기본 사항</router-link>
-- <router-link to="/cheatsheet/decorators">치트 시트: 데코레이터</router-link>
-- <router-link to="/cheatsheet/functions">치트 시트: 함수</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
+- [치트 시트: OOP 기본 사항](/cheatsheet/oop-basics)
+- [치트 시트: 데코레이터](/cheatsheet/decorators)
+- [치트 시트: 함수](/cheatsheet/functions)
+- [classmethod()](/builtin/classmethod)
+- [property()](/builtin/property)

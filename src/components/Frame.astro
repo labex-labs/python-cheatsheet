@@ -1,0 +1,34 @@
+---
+import { SITE_PATH, type Locale } from '../../shared/site'
+import { translations } from '../lib/site'
+import InitialTheme from './InitialTheme.astro'
+import Navbar from './Navbar.astro'
+import Footer from './Footer.astro'
+import '../styles/index.css'
+
+interface Props { lang: Locale; topic?: string }
+const { lang, topic = '' } = Astro.props
+const { quiz, codeBlock, tools } = translations(lang)
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fdfcf9" />
+    <link rel="icon" type="image/svg+xml" href={SITE_PATH + '/favicon.svg'} />
+    <link rel="preload" href={SITE_PATH + '/fonts/dm-sans-latin-wght-normal.woff2'} as="font" type="font/woff2" crossorigin />
+    <slot name="head" />
+    <InitialTheme />
+  </head>
+  <body id="top" data-messages={JSON.stringify({ quiz, codeBlock, tools })} data-page={'/' + topic}>
+    <a class="skip" href="#content">{tools.skip}</a>
+    <Navbar {lang} {topic} />
+    <slot />
+    <p id="feedback" role="status" aria-live="polite"></p>
+    <Footer {lang} />
+    <script>
+      import '../client/site'
+    </script>
+  </body>
+</html>

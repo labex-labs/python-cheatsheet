@@ -3,9 +3,7 @@ title: "Python Typing Modul - Python Spickzettel"
 description: "Das `typing`-Modul bietet Typ-Hinweise für Funktionsargumente, Rückgabewerte und Datenstrukturen."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Typing Modul
-</base-title>
+# Python Typing Modul
 
 Das `typing`-Modul bietet Typ-Hinweise für Funktionsargumente, Rückgabewerte und Datenstrukturen.
 
@@ -106,6 +104,6 @@ print(show_location((12.5, 35.8)))
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/functions">Spickzettel: Funktionen</router-link>
-- <router-link to="/cheatsheet/dictionaries">Spickzettel: Dictionaries</router-link>
-- <router-link to="/cheatsheet/dataclasses">Spickzettel: Dataclasses</router-link>
+- [Spickzettel: Funktionen](/cheatsheet/functions)
+- [Spickzettel: Dictionaries](/cheatsheet/dictionaries)
+- [Spickzettel: Dataclasses](/cheatsheet/dataclasses)

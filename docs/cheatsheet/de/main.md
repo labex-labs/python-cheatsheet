@@ -4,11 +4,7 @@ description: 'Ist der Name des Gültigkeitsbereichs, in dem Code auf oberster Eb
 labUrl: 'https://labex.io/de/labs/python-python-main-function-633661?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Haupt-Skriptumgebung auf oberster Ebene
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Haupt-Skriptumgebung auf oberster Ebene
 
 ## Was ist das
 
@@ -37,17 +33,16 @@ if __name__ == "__main__":  # Wird nur ausgeführt, wenn die Datei ausgeführt w
     add(3, 5)
 ```
 
-<BaseQuiz id="cheatsheet-main-1" correct="B">
-<template #question>
-Was ist der Wert von <code>__name__</code>, wenn eine Python-Datei direkt als Skript ausgeführt wird?
-</template>
+:::quiz cheatsheet-main-1
+Was ist der Wert von `__name__`, wenn eine Python-Datei direkt als Skript ausgeführt wird?
 
-<BaseQuizOption value="A">A. Der Dateiname</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>"**main**"</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>True</code></BaseQuizOption>
-<BaseQuizAnswer>Wenn eine Python-Datei direkt als Skript ausgeführt wird, wird <code>**name**</code> auf <code>"**main**"</code> gesetzt. Wenn die Datei als Modul importiert wird, wird <code>**name**</code> auf den Namen des Moduls gesetzt.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Der Dateiname
+- [x] `"__main__"`
+- [ ] `None`
+- [ ] `True`
+
+Wenn eine Python-Datei direkt als Skript ausgeführt wird, wird `__name__` auf `"__main__"` gesetzt. Wenn die Datei als Modul importiert wird, wird `__name__` auf den Namen des Moduls gesetzt.
+:::
 
 ## Vorteile
 
@@ -56,21 +51,20 @@ Was ist der Wert von <code>__name__</code>, wenn eine Python-Datei direkt als Sk
 3. Python-Dateien können entweder als wiederverwendbare Module oder als eigenständige Programme fungieren.
 4. `if __name__ == "__main__":` wird verwendet, um Code nur dann auszuführen, wenn die Datei direkt ausgeführt und nicht importiert wird.
 
-<BaseQuiz id="cheatsheet-main-2" correct="A">
-<template #question>
-Was ist der Hauptzweck der Verwendung von <code>if __name__ == "__main__":</code>?
-</template>
+:::quiz cheatsheet-main-2
+Was ist der Hauptzweck der Verwendung von `if __name__ == "__main__":`?
 
-<BaseQuizOption value="A" correct>A. Code nur auszuführen, wenn die Datei direkt ausgeführt und nicht importiert wird</BaseQuizOption>
-<BaseQuizOption value="B">B. Zu verhindern, dass die Datei importiert wird</BaseQuizOption>
-<BaseQuizOption value="C">C. Um die Ausführung der Datei zu beschleunigen</BaseQuizOption>
-<BaseQuizOption value="D">D. Um Code vor anderen Modulen zu verbergen</BaseQuizOption>
-<BaseQuizAnswer>Das Idiom <code>if **name** == "**main**":</code> ermöglicht es einer Python-Datei, sowohl als wiederverwendbares Modul als auch als eigenständiges Programm zu fungieren. Code innerhalb dieses Blocks wird nur ausgeführt, wenn die Datei direkt ausgeführt wird, nicht wenn sie importiert wird.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Code nur auszuführen, wenn die Datei direkt ausgeführt und nicht importiert wird
+- [ ] Zu verhindern, dass die Datei importiert wird
+- [ ] Um die Ausführung der Datei zu beschleunigen
+- [ ] Um Code vor anderen Modulen zu verbergen
+
+Das Idiom `if __name__ == "__main__":` ermöglicht es einer Python-Datei, sowohl als wiederverwendbares Modul als auch als eigenständiges Programm zu fungieren. Code innerhalb dieses Blocks wird nur ausgeführt, wenn die Datei direkt ausgeführt wird, nicht wenn sie importiert wird.
+:::
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/functions">Funktionen</router-link>
-- <router-link to="/cheatsheet/packaging">Paketierung</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Python-Projekte mit Poetry und VSCode. Teil 1</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [Funktionen](/cheatsheet/functions)
+- [Paketierung](/cheatsheet/packaging)
+- [Python-Projekte mit Poetry und VSCode. Teil 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [import()](/builtin/import)

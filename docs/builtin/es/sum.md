@@ -3,18 +3,11 @@ title: 'Función incorporada sum() de Python - Hoja de trucos de Python'
 description: 'Suma el valor inicial y los elementos de un iterable de izquierda a derecha y devuelve el total. Los elementos del iterable son normalmente números, y no se permite que el valor inicial sea una cadena.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada sum() de Python
-</base-title>
+# Función incorporada sum() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#func-sum">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Suma el valor inicial y los elementos de un iterable de izquierda a derecha y devuelve el total. Normalmente, los elementos del iterable son números, y no se permite que el valor inicial sea una cadena (string).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#func-sum)**
+>
+> Suma el valor inicial y los elementos de un iterable de izquierda a derecha y devuelve el total. Normalmente, los elementos del iterable son números, y no se permite que el valor inicial sea una cadena (string).
 
 ## Introducción
 
@@ -46,12 +39,12 @@ print(sum(numbers, 10))  # 10 + 1 + 2 + 3
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas y Tuplas</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprensiones</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Datos de Python</router-link>
-- <router-link to="/modules/itertools-module">Módulo: itertools</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/max">max()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [Cheat Sheet: Listas y Tuplas](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Comprensiones](/cheatsheet/comprehensions)
+- [Blog: Tipos de Datos de Python](/blog/python-data-types)
+- [Módulo: itertools](/modules/itertools-module)
+- [len()](/builtin/len)
+- [min()](/builtin/min)
+- [max()](/builtin/max)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

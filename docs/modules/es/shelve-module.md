@@ -3,18 +3,11 @@ title: 'Módulo Shelve de Python - Hoja de Trucos de Python'
 description: "Un 'estante' (shelf) es un objeto persistente similar a un diccionario. En un estante se pueden almacenar objetos de Python arbitrarios, cualquier cosa que el módulo pickle pueda manejar."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Shelve de Python
-</base-title>
+# Módulo Shelve de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/shelve.html">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Un "shelf" (estante) es un objeto persistente similar a un diccionario. La diferencia con las bases de datos "dbm" es que los valores (¡no las claves!) en un shelf pueden ser esencialmente objetos arbitrarios de Python; cualquier cosa que el módulo pickle pueda manejar. Esto incluye la mayoría de las instancias de clases, tipos de datos recursivos y objetos que contienen muchos subobjetos compartidos. Las claves son cadenas de caracteres normales.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/shelve.html)**
+>
+> Un "shelf" (estante) es un objeto persistente similar a un diccionario. La diferencia con las bases de datos "dbm" es que los valores (¡no las claves!) en un shelf pueden ser esencialmente objetos arbitrarios de Python; cualquier cosa que el módulo pickle pueda manejar. Esto incluye la mayoría de las instancias de clases, tipos de datos recursivos y objetos que contienen muchos subobjetos compartidos. Las claves son cadenas de caracteres normales.
 
 ## Guardar variables
 
@@ -58,8 +51,8 @@ with shelve.open('mydata') as shelf_file:
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Lectura y Escritura de Archivos</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Diccionarios</router-link>
-- <router-link to="/cheatsheet/context-manager">Cheat Sheet: Gestores de Contexto</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Cheat Sheet: Lectura y Escritura de Archivos](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: Diccionarios](/cheatsheet/dictionaries)
+- [Cheat Sheet: Gestores de Contexto](/cheatsheet/context-manager)
+- [open()](/builtin/open)
+- [dict()](/builtin/dict)

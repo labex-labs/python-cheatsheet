@@ -4,13 +4,9 @@ description: 'Python 装饰器是一种语法，为扩展函数或类提供了�
 labUrl: 'https://labex.io/zh/labs/python-python-decorators-633654?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 装饰器
-</base-title>
+# Python 装饰器
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-Python 装饰器提供了一种简洁且可重用的方式来扩展函数或类。阅读配套文章 <router-link to="/blog/python-decorators-for-beginners">Python 装饰器：提升代码水平的简单模式</router-link> 以获取实用的示例和模式。
+Python 装饰器提供了一种简洁且可重用的方式来扩展函数或类。阅读配套文章 [Python 装饰器：提升代码水平的简单模式](/blog/python-decorators-for-beginners) 以获取实用的示例和模式。
 
 ## 基础装饰器
 
@@ -41,17 +37,16 @@ Hello World!
 After func!
 ```
 
-<BaseQuiz id="cheatsheet-decorators-1" correct="A">
-<template #question>
+:::quiz cheatsheet-decorators-1
 Python 中的装饰器是什么？
-</template>
 
-<BaseQuizOption value="A" correct>A. 一个接受另一个函数并返回一个包装器函数的函数</BaseQuizOption>
-<BaseQuizOption value="B">B. 一种特殊的类</BaseQuizOption>
-<BaseQuizOption value="C">C. 一个内置的 Python 关键字</BaseQuizOption>
-<BaseQuizOption value="D">D. 一种删除函数的方法</BaseQuizOption>
-<BaseQuizAnswer>装饰器是一个接受另一个函数作为参数并返回一个包装器函数的函数。<code>@</code> 语法是应用于函数的装饰器的简写。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 一个接受另一个函数并返回一个包装器函数的函数
+- [ ] 一种特殊的类
+- [ ] 一个内置的 Python 关键字
+- [ ] 一种删除函数的方法
+
+装饰器是一个接受另一个函数作为参数并返回一个包装器函数的函数。`@` 语法是应用于函数的装饰器的简写。
+:::
 
 ## 带有参数的函数装饰器
 
@@ -97,17 +92,16 @@ def your_decorator(func):
   return wrapper
 ```
 
-<BaseQuiz id="cheatsheet-decorators-2" correct="B">
-<template #question>
-<code>@functools.wraps(func)</code> 在装饰器中做什么？
-</template>
+:::quiz cheatsheet-decorators-2
+`@functools.wraps(func)` 在装饰器中做什么？
 
-<BaseQuizOption value="A">A. 使装饰器执行得更快</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 保留原始函数的元数据（名称、文档字符串等）</BaseQuizOption>
-<BaseQuizOption value="C">C. 阻止函数被调用</BaseQuizOption>
-<BaseQuizOption value="D">D. 将函数转换为类</BaseQuizOption>
-<BaseQuizAnswer><code>@functools.wraps(func)</code> 装饰器将原始函数的元数据（如其名称和文档字符串）保留在包装器函数中。在编写装饰器时，这被认为是一种最佳实践。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 使装饰器执行得更快
+- [x] 保留原始函数的元数据（名称、文档字符串等）
+- [ ] 阻止函数被调用
+- [ ] 将函数转换为类
+
+`@functools.wraps(func)` 装饰器将原始函数的元数据（如其名称和文档字符串）保留在包装器函数中。在编写装饰器时，这被认为是一种最佳实践。
+:::
 
 ## 带参数的装饰器
 
@@ -220,22 +214,17 @@ This is execution number 2
 Hi! My name is James
 ```
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    计数示例
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  此计数示例的灵感来源于 Patrick Loeber 的 <a href="https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV" target="_blank">YouTube 教程</a>。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **计数示例**
+>
+> 此计数示例的灵感来源于 Patrick Loeber 的 [YouTube 教程](https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV)。
 
 ## 相关链接
 
-- <router-link to="/blog/python-decorators-for-beginners">Python 装饰器：提升代码水平的简单模式</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args 和 \*\*kwargs 轻松掌握</router-link>
-- <router-link to="/cheatsheet/functions">函数</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args 和 Kwargs</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/callable">callable()</router-link>
+- [Python 装饰器：提升代码水平的简单模式](/blog/python-decorators-for-beginners)
+- [Python \*args 和 \*\*kwargs 轻松掌握](/blog/python-easy-args-kwargs)
+- [函数](/cheatsheet/functions)
+- [Args 和 Kwargs](/cheatsheet/args-and-kwargs)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [callable()](/builtin/callable)

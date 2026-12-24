@@ -3,18 +3,11 @@ title: 'Python oct() 내장 함수 - Python 치트 시트'
 description: "정수를 8 진수 문자열 ('0o' 접두사 포함) 로 변환합니다. 결과는 유효한 Python 표현식입니다. x 가 Python int 객체가 아닌 경우 __index__() 메서드를 정의하여 정수를 반환해야 합니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python oct() 내장 함수
-</base-title>
+# Python oct() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#oct">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   정수 (integer) 를 "0o" 접두사가 붙은 8 진수 문자열로 변환합니다. 결과는 유효한 Python 표현식입니다. x 가 Python <router-link to="/builtin/int">int</router-link> 객체가 아닌 경우, 정수를 반환하는 __index__() 메서드를 정의해야 합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#oct)에서 발췌**
+>
+> 정수 (integer) 를 "0o" 접두사가 붙은 8 진수 문자열로 변환합니다. 결과는 유효한 Python 표현식입니다. x 가 Python [int](/builtin/int) 객체가 아닌 경우, 정수를 반환하는 __index__() 메서드를 정의해야 합니다.
 
 ## 소개
 
@@ -43,9 +36,9 @@ print(oct(1000))
 
 ## 관련 링크
 
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 유형</router-link>
-- <router-link to="/cheatsheet/string-formatting">치트 시트: 문자열 포매팅</router-link>
-- <router-link to="/builtin/bin">bin()</router-link>
-- <router-link to="/builtin/hex">hex()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
+- [블로그: Python 데이터 유형](/blog/python-data-types)
+- [치트 시트: 문자열 포매팅](/cheatsheet/string-formatting)
+- [bin()](/builtin/bin)
+- [hex()](/builtin/hex)
+- [int()](/builtin/int)
+- [format()](/builtin/format)

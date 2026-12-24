@@ -3,18 +3,11 @@ title: Python enumerate() built-in function - Python Cheat Sheet
 description: Return an enumerate object. iterable must be a sequence, an iterator, or some other object which supports iteration. The __next__() method of the iterator returned by enumerate() returns a tuple containing a count (from start which defaults to 0) and the values obtained from iterating over iterable.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python enumerate() built-in function
-</base-title>
+# Python enumerate() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#enumerate">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Return an enumerate object. iterable must be a sequence, an iterator, or some other object which supports iteration. The __next__() method of the iterator returned by enumerate() returns a tuple containing a count (from start which defaults to 0) and the values obtained from iterating over iterable.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#enumerate)**
+>
+> Return an enumerate object. iterable must be a sequence, an iterator, or some other object which supports iteration. The __next__() method of the iterator returned by enumerate() returns a tuple containing a count (from start which defaults to 0) and the values obtained from iterating over iterable.
 
 ## Introduction
 
@@ -58,9 +51,9 @@ Index: 4, Item: 5
 
 ## Relevant links
 
-- <router-link :to="'/cheatsheet/control-flow'">Control Flow</router-link>
-- <router-link :to="'/builtin/iter'">iter()</router-link>
-- <router-link :to="'/builtin/next'">next()</router-link>
-- <router-link :to="'/cheatsheet/lists-and-tuples'">Lists and Tuples</router-link>
-- <router-link :to="'/builtin/zip'">zip()</router-link>
-- <router-link :to="'/builtin/range'">range()</router-link>
+- [Control Flow](/cheatsheet/control-flow)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [zip()](/builtin/zip)
+- [range()](/builtin/range)

@@ -3,18 +3,11 @@ title: 'Python zip() 내장 함수 - 파이썬 치트 시트'
 description: '여러 이터러블을 병렬로 반복하며, 각 이터러블에서 항목을 가져와 튜플로 생성합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python zip() 내장 함수
-</base-title>
+# Python zip() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#zip">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    여러 이터러블 (iterable) 을 병렬로 반복하여 각 이터러블에서 하나의 항목을 가져와 튜플을 생성합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#zip)에서 발췌**
+>
+> 여러 이터러블 (iterable) 을 병렬로 반복하여 각 이터러블에서 하나의 항목을 가져와 튜플을 생성합니다.
 
 ## Introduction
 
@@ -123,12 +116,12 @@ print(summed)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples/">리스트와 튜플</router-link>
-- <router-link to="/cheatsheet/comprehensions/">컴프리헨션</router-link>
-- <router-link to="/builtin/slice/">slice()</router-link>
-- <router-link to="/builtin/sorted/">sorted()</router-link>
-- <router-link to="/builtin/sum/">sum()</router-link>
-- <router-link to="/builtin/map/">map()</router-link>
-- <router-link to="/builtin/filter/">filter()</router-link>
-- <router-link to="/builtin/enumerate/">enumerate()</router-link>
-- <router-link to="/modules/itertools-module/">Itertools 모듈</router-link>
+- [리스트와 튜플](/cheatsheet/lists-and-tuples/)
+- [컴프리헨션](/cheatsheet/comprehensions/)
+- [slice()](/builtin/slice/)
+- [sorted()](/builtin/sorted/)
+- [sum()](/builtin/sum/)
+- [map()](/builtin/map/)
+- [filter()](/builtin/filter/)
+- [enumerate()](/builtin/enumerate/)
+- [Itertools 모듈](/modules/itertools-module/)

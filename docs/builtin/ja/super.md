@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 super() - Python チートシート'
 description: '型（クラス）の親または兄弟クラスにメソッド呼び出しを委任するプロキシオブジェクトを返します。これは、クラス内でオーバーライドされた継承メソッドにアクセスするのに役立ちます。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python super() 組み込み関数
-</base-title>
+# Python super() 組み込み関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#super">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    型（type）の親クラスまたは兄弟クラスへのメソッド呼び出しを委任するプロキシオブジェクトを返します。これは、クラス内でオーバーライドされた継承メソッドにアクセスする場合に役立ちます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#super)より**
+>
+> 型（type）の親クラスまたは兄弟クラスへのメソッド呼び出しを委任するプロキシオブジェクトを返します。これは、クラス内でオーバーライドされた継承メソッドにアクセスする場合に役立ちます。
 
 ## 導入 (Introduction)
 
@@ -46,12 +39,12 @@ Hello from Child
 
 ## 関連リンク (Relevant links)
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP の基本</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: デコレータ</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: 関数</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
+- [Cheat Sheet: OOP の基本](/cheatsheet/oop-basics)
+- [Cheat Sheet: デコレータ](/cheatsheet/decorators)
+- [Cheat Sheet: 関数](/cheatsheet/functions)
+- [object()](/builtin/object)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)

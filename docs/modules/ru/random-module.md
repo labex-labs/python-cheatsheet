@@ -3,9 +3,7 @@ title: 'Модуль Random Python - Шпаргалка по Python'
 description: 'Модуль random — это встроенный модуль, позволяющий генерировать случайные элементы.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Python Random
-</base-title>
+# Модуль Python Random
 
 [random](https://docs.python.org/3/library/random.html) — это встроенный модуль, который позволяет нам генерировать случайные элементы.
 
@@ -342,9 +340,9 @@ random.uniform(1, 5)
 
 ## Соответствующие ссылки
 
-- <router-link to="/cheatsheet/lists-and-tuples">Шпаргалка: Списки и кортежи</router-link>
-- <router-link to="/blog/python-data-types">Блог: Типы данных Python</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [Шпаргалка: Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [Блог: Типы данных Python](/blog/python-data-types)
+- [list()](/builtin/list)
+- [set()](/builtin/set)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

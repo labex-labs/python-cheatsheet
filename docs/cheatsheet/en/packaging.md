@@ -4,34 +4,25 @@ description: Learn how to package Python projects using setup.py and pyproject.t
 labUrl: https://labex.io/labs/python-python-setup-py-633666?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Packaging
-</base-title>
+# Python Packaging
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-warning>
-  <base-warning-title>
-    A 'controversial' opinion
-  </base-warning-title>
-  <base-warning-content>
-    Using `setup.py` to pack and distribute your python packages can be quite challenging every so often. Modern tools like <a target="_blank" href="https://python-poetry.org/">Poetry</a> and <a target="_blank" href="https://docs.astral.sh/uv/">UV</a> make not only the packaging a <b>lot easier</b>, but also help you to manage your dependencies in a very convenient way. UV is particularly notable for being 10-100x faster than traditional tools.
-  </base-warning-content>
-</base-warning>
+> **A 'controversial' opinion**
+>
+> Using `setup.py` to pack and distribute your python packages can be quite challenging every so often. Modern tools like [Poetry](https://python-poetry.org/) and [UV](https://docs.astral.sh/uv/) make not only the packaging a **lot easier**, but also help you to manage your dependencies in a very convenient way. UV is particularly notable for being 10-100x faster than traditional tools.
 
 If you want more information about Poetry you can read the following articles:
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Python projects with Poetry and VSCode. Part 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Python projects with Poetry and VSCode. Part 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Python projects with Poetry and VSCode. Part 3</router-link>
+- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 
-For a comprehensive guide to UV, the lightning-fast Python package manager, read: <router-link to="/blog/python-uv-package-manager">UV: The Lightning-Fast Python Package Manager</router-link>.
+For a comprehensive guide to UV, the lightning-fast Python package manager, read: [UV: The Lightning-Fast Python Package Manager](/blog/python-uv-package-manager).
 
 ## Introduction
 
 Python packaging is the process of preparing your Python project for distribution and installation. There are two main approaches: the traditional `setup.py` method and the modern `pyproject.toml` approach (defined in PEP-517, PEP-518, and PEP-660).
 
-For a comprehensive guide on handling file and directory paths, which is essential for managing project structures, see the <router-link to="/cheatsheet/file-directory-path">File and directory Paths</router-link> page.
+For a comprehensive guide on handling file and directory paths, which is essential for managing project structures, see the [File and directory Paths](/cheatsheet/file-directory-path) page.
 
 ## Traditional Approach: setup.py
 
@@ -61,17 +52,16 @@ setup(
 )
 ```
 
-<BaseQuiz id="cheatsheet-packaging-1" correct="C">
-<template #question>
-What are the three required fields in a <code>setup.py</code> file?
-</template>
+:::quiz cheatsheet-packaging-1
+What are the three required fields in a `setup.py` file?
 
-<BaseQuizOption value="A">A. name, author, license</BaseQuizOption>
-<BaseQuizOption value="B">B. name, description, packages</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. name, version, packages</BaseQuizOption>
-<BaseQuizOption value="D">D. name, version, license</BaseQuizOption>
-<BaseQuizAnswer>The three required fields in <code>setup.py</code> are <code>name</code> (package name, must be unique on PyPI), <code>version</code> (tracks releases), and <code>packages</code> (describes where Python source code is located).</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] name, author, license
+- [ ] name, description, packages
+- [x] name, version, packages
+- [ ] name, version, license
+
+The three required fields in `setup.py` are `name` (package name, must be unique on PyPI), `version` (tracks releases), and `packages` (describes where Python source code is located).
+:::
 
 ## Modern Approach: pyproject.toml
 
@@ -129,17 +119,16 @@ Or in editable mode:
 pip install -e .
 ```
 
-<BaseQuiz id="cheatsheet-packaging-2" correct="B">
-<template #question>
-What is the main advantage of <code>pyproject.toml</code> over <code>setup.py</code>?
-</template>
+:::quiz cheatsheet-packaging-2
+What is the main advantage of `pyproject.toml` over `setup.py`?
 
-<BaseQuizOption value="A">A. It's faster to execute</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. It's declarative, safer (no code execution), and follows PEP standards</BaseQuizOption>
-<BaseQuizOption value="C">C. It requires less configuration</BaseQuizOption>
-<BaseQuizOption value="D">D. It only works with Python 3.10+</BaseQuizOption>
-<BaseQuizAnswer>The <code>pyproject.toml</code> approach is declarative (all metadata in one place), safer because it doesn't execute code like <code>setup.py</code> does, and follows PEP standards (PEP-517, PEP-518, PEP-660) for better tooling support.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] It's faster to execute
+- [x] It's declarative, safer (no code execution), and follows PEP standards
+- [ ] It requires less configuration
+- [ ] It only works with Python 3.10+
+
+The `pyproject.toml` approach is declarative (all metadata in one place), safer because it doesn't execute code like `setup.py` does, and follows PEP standards (PEP-517, PEP-518, PEP-660) for better tooling support.
+:::
 
 ## Choosing the Right Approach
 
@@ -150,10 +139,10 @@ Find more information visit the [official documentation](http://docs.python.org/
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/virtual-environments">Virtual Environments</router-link>
-- <router-link to="/cheatsheet/file-directory-path">File and directory Paths</router-link>
-- <router-link to="/blog/python-uv-package-manager">UV: The Lightning-Fast Python Package Manager</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Python projects with Poetry and VSCode. Part 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Python projects with Poetry and VSCode. Part 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Python projects with Poetry and VSCode. Part 3</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [Virtual Environments](/cheatsheet/virtual-environments)
+- [File and directory Paths](/cheatsheet/file-directory-path)
+- [UV: The Lightning-Fast Python Package Manager](/blog/python-uv-package-manager)
+- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
+- [import()](/builtin/import)

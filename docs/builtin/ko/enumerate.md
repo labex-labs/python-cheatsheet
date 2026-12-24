@@ -3,18 +3,11 @@ title: 'Python enumerate() 내장 함수 - Python 치트 시트'
 description: 'enumerate 객체를 반환합니다. iterable 은 시퀀스, 이터레이터 또는 반복을 지원하는 다른 객체여야 합니다. enumerate() 가 반환하는 이터레이터의 __next__() 메서드는 (기본값 0 인 start 부터의) 카운트와 iterable 을 반복하여 얻은 값을 포함하는 튜플을 반환합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python enumerate() 내장 함수
-</base-title>
+# Python enumerate() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#enumerate">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   enumerate 객체를 반환합니다. iterable 은 시퀀스, 이터레이터 또는 반복을 지원하는 다른 객체여야 합니다. enumerate() 가 반환하는 이터레이터의 __next__() 메서드는 (기본값은 0 인) count 와 iterable 을 반복하여 얻은 값을 포함하는 튜플을 반환합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#enumerate)에서 발췌**
+>
+> enumerate 객체를 반환합니다. iterable 은 시퀀스, 이터레이터 또는 반복을 지원하는 다른 객체여야 합니다. enumerate() 가 반환하는 이터레이터의 __next__() 메서드는 (기본값은 0 인) count 와 iterable 을 반복하여 얻은 값을 포함하는 튜플을 반환합니다.
 
 ## 소개
 
@@ -58,9 +51,9 @@ Index: 4, Item: 5
 
 ## 관련 링크
 
-- <router-link :to="'/cheatsheet/control-flow'">제어 흐름</router-link>
-- <router-link :to="'/builtin/iter'">iter()</router-link>
-- <router-link :to="'/builtin/next'">next()</router-link>
-- <router-link :to="'/cheatsheet/lists-and-tuples'">리스트와 튜플</router-link>
-- <router-link :to="'/builtin/zip'">zip()</router-link>
-- <router-link :to="'/builtin/range'">range()</router-link>
+- [제어 흐름](/cheatsheet/control-flow)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [리스트와 튜플](/cheatsheet/lists-and-tuples)
+- [zip()](/builtin/zip)
+- [range()](/builtin/range)

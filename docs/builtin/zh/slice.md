@@ -3,18 +3,11 @@ title: 'Python slice() 内置函数 - Python 速查表'
 description: '返回一个切片对象，表示由 range(start, stop, step) 指定的索引集合。start 和 step 参数默认为 None。切片对象具有只读数据属性 start、stop 和 step，它们仅返回参数值（或其默认值）。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python slice() 内置函数
-</base-title>
+# Python slice() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#slice">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   返回一个表示由 range(start, stop, step) 指定的索引集的 slice 对象。start 和 step 参数默认为 None。Slice 对象具有只读数据属性 start, stop, 和 step，它们仅返回参数值（或其默认值）。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#slice)**
+>
+> 返回一个表示由 range(start, stop, step) 指定的索引集的 slice 对象。start 和 step 参数默认为 None。Slice 对象具有只读数据属性 start, stop, 和 step，它们仅返回参数值（或其默认值）。
 
 ## 简介
 
@@ -62,15 +55,15 @@ print(spam2)
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/lists-and-tuples">备忘单：列表和元组</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">备忘单：字符串操作</router-link>
-- <router-link to="/cheatsheet/comprehensions">备忘单：推导式</router-link>
-- <router-link to="/modules/itertools-module">模块：itertools (islice)</router-link>
-- <router-link to="/builtin/range">range()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
+- [备忘单：列表和元组](/cheatsheet/lists-and-tuples)
+- [备忘单：字符串操作](/cheatsheet/manipulating-strings)
+- [备忘单：推导式](/cheatsheet/comprehensions)
+- [模块：itertools (islice)](/modules/itertools-module)
+- [range()](/builtin/range)
+- [len()](/builtin/len)
+- [reversed()](/builtin/reversed)
+- [sorted()](/builtin/sorted)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)

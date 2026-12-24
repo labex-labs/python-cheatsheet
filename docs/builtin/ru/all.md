@@ -3,18 +3,11 @@ title: 'Встроенная функция Python all() - Шпаргалка п
 description: 'Возвращает True, если все элементы итерируемого объекта истинны (или если итерируемый объект пуст).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python all()
-</base-title>
+# Встроенная функция Python all()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#all">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Возвращает True, если все элементы итерируемого объекта истинны (или если итерируемый объект пуст).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#all)**
+>
+> Возвращает True, если все элементы итерируемого объекта истинны (или если итерируемый объект пуст).
 
 ## Введение
 
@@ -45,12 +38,12 @@ True
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/control-flow">Шпаргалка: Управление потоком</router-link>
-- <router-link to="/cheatsheet/comprehensions">Шпаргалка: Генераторы (Comprehensions)</router-link>
-- <router-link to="/blog/python-data-types">Блог: Типы данных Python</router-link>
-- <router-link to="/builtin/any">any()</router-link>
-- <router-link to="/builtin/bool">bool()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Шпаргалка: Управление потоком](/cheatsheet/control-flow)
+- [Шпаргалка: Генераторы (Comprehensions)](/cheatsheet/comprehensions)
+- [Блог: Типы данных Python](/blog/python-data-types)
+- [any()](/builtin/any)
+- [bool()](/builtin/bool)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)

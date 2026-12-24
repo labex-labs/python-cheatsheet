@@ -4,24 +4,15 @@ description: '列表推导式提供了一种简洁的创建列表的方法'
 labUrl: 'https://labex.io/zh/labs/python-python-comprehensions-633649?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 列表推导式
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python 列表推导式
 
 列表推导式 (List Comprehensions) 是一种特殊的语法，它允许我们从其他列表中创建列表，在处理数字和包含一到两个嵌套 for 循环时非常有用。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    摘自 Python 3 <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions">教程</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    列表推导式提供了一种简洁的方式来创建列表。 [...] 或者创建满足特定条件的数据子序列。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **摘自 Python 3 [教程](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)**
+>
+> 列表推导式提供了一种简洁的方式来创建列表。 [...] 或者创建满足特定条件的数据子序列。
 
-阅读 <router-link to="/blog/python-comprehensions-step-by-step">Python 列表推导式：分步介绍</router-link> 以获得更深入的介绍。
+阅读 [Python 列表推导式：分步介绍](/blog/python-comprehensions-step-by-step) 以获得更深入的介绍。
 
 ## 列表推导式
 
@@ -57,17 +48,16 @@ new_list
 ['Charles', 'Susan', 'Patrick', 'George']
 ```
 
-<BaseQuiz id="cheatsheet-comprehensions-1" correct="A">
-<template #question>
+:::quiz cheatsheet-comprehensions-1
 列表推导式的基本语法是什么？
-</template>
 
-<BaseQuizOption value="A" correct>A. <code>[expression for item in iterable]</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>(expression for item in iterable)</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>{expression for item in iterable}</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>expression for item in iterable</code></BaseQuizOption>
-<BaseQuizAnswer>列表推导式使用方括号 <code>[]</code> 和语法 <code>[expression for item in iterable]</code>。它通过对每个项目应用表达式来创建一个新列表。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `[expression for item in iterable]`
+- [ ] `(expression for item in iterable)`
+- [ ] `{expression for item in iterable}`
+- [ ] `expression for item in iterable`
+
+列表推导式使用方括号 `[]` 和语法 `[expression for item in iterable]`。它通过对每个项目应用表达式来创建一个新列表。
+:::
 
 我们可以对数字做同样的事情：
 
@@ -115,17 +105,16 @@ print(new_list)
 ['Charles', 'Carol']
 ```
 
-<BaseQuiz id="cheatsheet-comprehensions-2" correct="B">
-<template #question>
-列表推导式中的 <code>if</code> 条件放在哪里？
-</template>
+:::quiz cheatsheet-comprehensions-2
+列表推导式中的 `if` 条件放在哪里？
 
-<BaseQuizOption value="A">A. 在 <code>for</code> 关键字之前</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 在 <code>for</code> 子句之后</BaseQuizOption>
-<BaseQuizOption value="C">C. 在表达式内部</BaseQuizOption>
-<BaseQuizOption value="D">D. 在方括号之前</BaseQuizOption>
-<BaseQuizAnswer>在列表推导式中，<code>if</code> 条件位于 <code>for</code> 子句之后：<code>[expression for item in iterable if condition]</code>。这会根据条件过滤项目。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 在 `for` 关键字之前
+- [x] 在 `for` 子句之后
+- [ ] 在表达式内部
+- [ ] 在方括号之前
+
+在列表推导式中，`if` 条件位于 `for` 子句之后：`[expression for item in iterable if condition]`。这会根据条件过滤项目。
+:::
 
 要在列表推导式中使用 `if-else` 语句：
 
@@ -141,14 +130,9 @@ print(new_list)
 [1, 4, 3, 8, 5, 12]
 ```
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    集合和字典推导式
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    `list` 推导式的基础知识也适用于 <b>集合</b> (sets) 和 <b>字典</b> (dictionaries)。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **集合和字典推导式**
+>
+> `list` 推导式的基础知识也适用于 **集合** (sets) 和 **字典** (dictionaries)。
 
 ## 集合推导式
 
@@ -176,17 +160,16 @@ c = {'name': 'Pooka', 'age': 5}
 {'Pooka': 'name', 5: 'age'}
 ```
 
-<BaseQuiz id="cheatsheet-comprehensions-3" correct="C">
-<template #question>
+:::quiz cheatsheet-comprehensions-3
 字典推导式使用什么语法？
-</template>
 
-<BaseQuizOption value="A">A. <code>[key: value for item in iterable]</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>(key: value for item in iterable)</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>{key_expression: value_expression for item in iterable}</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>{key, value for item in iterable}</code></BaseQuizOption>
-<BaseQuizAnswer>字典推导式使用花括号 <code>{}</code> 和语法 <code>{key_expression: value_expression for item in iterable}</code>，类似于列表推导式，但包含键值对。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `[key: value for item in iterable]`
+- [ ] `(key: value for item in iterable)`
+- [x] `{key_expression: value_expression for item in iterable}`
+- [ ] `{key, value for item in iterable}`
+
+字典推导式使用花括号 `{}` 和语法 `{key_expression: value_expression for item in iterable}`，类似于列表推导式，但包含键值对。
+:::
 
 列表推导式可以从字典生成：
 
@@ -202,9 +185,9 @@ c = {'name': 'Pooka', 'age': 5}
 
 ## 相关链接
 
-- <router-link to="/blog/python-comprehensions-step-by-step">Python 列表推导式：分步介绍</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Python 列表和元组</router-link>
-- <router-link to="/cheatsheet/sets">Python 集合</router-link>
-- <router-link to="/cheatsheet/dictionaries">Python 字典</router-link>
-- <router-link to="/blog/python-sets-what-why-how">Python 集合：是什么、为什么以及如何使用</router-link>
-- <router-link to="/blog/python-data-types">Python 数据类型博客文章</router-link>
+- [Python 列表推导式：分步介绍](/blog/python-comprehensions-step-by-step)
+- [Python 列表和元组](/cheatsheet/lists-and-tuples)
+- [Python 集合](/cheatsheet/sets)
+- [Python 字典](/cheatsheet/dictionaries)
+- [Python 集合：是什么、为什么以及如何使用](/blog/python-sets-what-why-how)
+- [Python 数据类型博客文章](/blog/python-data-types)

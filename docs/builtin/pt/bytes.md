@@ -3,18 +3,11 @@ title: 'Função Embutida bytes() do Python - Guia Rápido Python'
 description: 'Retorna um novo objeto “bytes”, que é uma sequência imutável de inteiros no intervalo [...]. bytes é uma versão imutável de bytearray – possui os mesmos métodos não mutáveis e o mesmo comportamento de indexação e fatiamento.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-A função built-in bytes() do Python
-</base-title>
+# A função built-in bytes() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#bytes">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Retorna um novo objeto "bytes" que é uma sequência imutável de inteiros no intervalo de [...]. bytes é uma versão imutável de bytearray – tem os mesmos métodos não mutáveis e o mesmo comportamento de indexação e fatiamento.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#bytes)**
+>
+> Retorna um novo objeto "bytes" que é uma sequência imutável de inteiros no intervalo de [...]. bytes é uma versão imutável de bytearray – tem os mesmos métodos não mutáveis e o mesmo comportamento de indexação e fatiamento.
 
 ## Introdução
 
@@ -45,7 +38,7 @@ b'Hello, World!'
 
 ## Links Relevantes
 
-- <router-link :to="'/builtin/bytearray'">bytearray()</router-link>
-- <router-link :to="'/builtin/memoryview'">memoryview()</router-link>
-- <router-link :to="'/cheatsheet/reading-and-writing-files'">Leitura e Escrita de Arquivos</router-link>
-- <router-link :to="'/blog/python-data-types'">Tipos de Dados Python</router-link>
+- [bytearray()](/builtin/bytearray)
+- [memoryview()](/builtin/memoryview)
+- [Leitura e Escrita de Arquivos](/cheatsheet/reading-and-writing-files)
+- [Tipos de Dados Python](/blog/python-data-types)

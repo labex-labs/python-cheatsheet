@@ -4,31 +4,17 @@ description: '如果您使用 Python 3.6+，f-string 是推荐的字符串格式
 labUrl: 'https://labex.io/zh/labs/python-python-string-formatting-633667?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 字符串格式化
-</base-title>
+# Python 字符串格式化
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a href="https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    这里描述的格式化操作（<b>% 运算符</b>）表现出各种怪癖，导致许多常见错误 […]。使用较新的 <a href="#formatted-string-literals-or-f-strings">格式化字符串字面量</a> […] 有助于避免这些错误。这些替代方案还为文本格式化提供了更强大、更灵活和可扩展的方法。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting)**
+>
+> 这里描述的格式化操作（**% 运算符**）表现出各种怪癖，导致许多常见错误 […]。使用较新的 [格式化字符串字面量](#formatted-string-literals-or-f-strings) […] 有助于避免这些错误。这些替代方案还为文本格式化提供了更强大、更灵活和可扩展的方法。
 
 ## % operator
 
-<base-warning>
-  <base-warning-title>
-    首选字符串字面量
-  </base-warning-title>
-  <base-warning-content>
-    对于新代码，强烈建议使用 <a href="#strformat">str.format</a> 或 <a href="#formatted-string-literals-or-f-strings">格式化字符串字面量</a> (Python 3.6+) 而不是 <code>%</code> 运算符。
-  </base-warning-content>
-</base-warning>
+> **首选字符串字面量**
+>
+> 对于新代码，强烈建议使用 [str.format](#strformat) 或 [格式化字符串字面量](#formatted-string-literals-or-f-strings) (Python 3.6+) 而不是 `%` 运算符。
 
 ```python
 # % operator: 旧式字符串格式化（不推荐用于新代码）
@@ -79,14 +65,9 @@ age = 20
 
 如果使用 Python 3.6+，字符串 `f-Strings` 是格式化字符串的推荐方式。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a href="https://docs.python.org/3/reference/lexical_analysis.html#f-strings">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    格式化字符串字面量或 f 字符串是前缀为 <code>f</code> 或 <code>F</code> 的字符串字面量。这些字符串可以包含替换字段，即由花括号 {} 分隔的表达式。虽然其他字符串字面量总是具有恒定值，但格式化字符串实际上是在运行时求值的表达式。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)**
+>
+> 格式化字符串字面量或 f 字符串是前缀为 `f` 或 `F` 的字符串字面量。这些字符串可以包含替换字段，即由花括号 {} 分隔的表达式。虽然其他字符串字面量总是具有恒定值，但格式化字符串实际上是在运行时求值的表达式。
 
 ```python
 # f-string: 格式化字符串的推荐方式 (Python 3.6+)
@@ -98,17 +79,16 @@ f'Hello {name}!'  # f 前缀允许在 {} 中使用表达式
 'Hello Elizabeth!'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-1" correct="B">
-<template #question>
+:::quiz cheatsheet-string-formatting-1
 Python 中 f-string 使用的前缀是什么？
-</template>
 
-<BaseQuizOption value="A">A. <code>fmt</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>f</code> 或 <code>F</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>format</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>str</code></BaseQuizOption>
-<BaseQuizAnswer>f-string 前面有 <code>f</code> 或 <code>F</code> 后跟引号。它们允许您在花括号 <code>{}</code> 中嵌入表达式。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `fmt`
+- [x] `f` 或 `F`
+- [ ] `format`
+- [ ] `str`
+
+f-string 前面有 `f` 或 `F` 后跟引号。它们允许您在花括号 `{}` 中嵌入表达式。
+:::
 
 它甚至可以在其中进行内联算术运算：
 
@@ -204,17 +184,16 @@ f"{a:.2f}"
 '3.14'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-2" correct="C">
-<template #question>
-<code>f"{a:.2f}"</code> 的作用是什么？
-</template>
+:::quiz cheatsheet-string-formatting-2
+`f"{a:.2f}"` 的作用是什么？
 
-<BaseQuizOption value="A">A. 将数字四舍五入到最接近的整数</BaseQuizOption>
-<BaseQuizOption value="B">B. 格式化为百分比</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 将数字格式化为带有 2 位小数的浮点数</BaseQuizOption>
-<BaseQuizOption value="D">D. 转换为科学记数法</BaseQuizOption>
-<BaseQuizAnswer>格式说明符 <code>:.2f</code> 将数字格式化为具有精确 2 位小数的浮点数。<code>.2</code> 指定精度，<code>f</code> 表示浮点格式。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 将数字四舍五入到最接近的整数
+- [ ] 格式化为百分比
+- [x] 将数字格式化为带有 2 位小数的浮点数
+- [ ] 转换为科学记数法
+
+格式说明符 `:.2f` 将数字格式化为具有精确 2 位小数的浮点数。`.2` 指定精度，`f` 表示浮点格式。
+:::
 
 显示为百分比
 
@@ -262,10 +241,10 @@ t.substitute(name=name)
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/manipulating-strings">操作字符串</router-link>
-- <router-link to="/blog/python-data-types">Python 数据类型博客文章</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
+- [操作字符串](/cheatsheet/manipulating-strings)
+- [Python 数据类型博客文章](/blog/python-data-types)
+- [format()](/builtin/format)
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [ascii()](/builtin/ascii)

@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 frozenset() - Python チートシート'
 description: 'イテラブルから要素を取得した新しい frozenset オブジェクトを返します。frozenset は組み込みクラスです。このクラスに関するドキュメントは frozenset と Set 型 — set, frozenset を参照してください。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python frozenset() ビルトイン関数
-</base-title>
+# Python frozenset() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#frozenset">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   新しい frozenset オブジェクトを返します。イテラブルから要素を取得することもできます。<router-link to="/builtin/frozenset">frozenset</router-link> はビルトインクラスです。このクラスに関するドキュメントについては、<router-link to="/builtin/frozenset">frozenset</router-link> および Set Types — <router-link to="/builtin/set">set</router-link>, <router-link to="/builtin/frozenset">frozenset</router-link> を参照してください。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#frozenset)より**
+>
+> 新しい frozenset オブジェクトを返します。イテラブルから要素を取得することもできます。[frozenset](/builtin/frozenset) はビルトインクラスです。このクラスに関するドキュメントについては、[frozenset](/builtin/frozenset) および Set Types — [set](/builtin/set), [frozenset](/builtin/frozenset) を参照してください。
 
 ## Introduction
 
@@ -36,8 +29,8 @@ frozenset({1, 2, 3})
 
 ## Relevant links
 
-- <router-link :to="'/builtin/set'">`set()`</router-link>
-- <router-link :to="'/cheatsheet/sets'">Sets</router-link>
-- <router-link :to="'/blog/python-sets-what-why-how'">Python Sets: What, Why, and How</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
-- <router-link :to="'/builtin/hash'">`hash()`</router-link>
+- [`set()`](/builtin/set)
+- [Sets](/cheatsheet/sets)
+- [Python Sets: What, Why, and How](/blog/python-sets-what-why-how)
+- [`tuple()`](/builtin/tuple)
+- [`hash()`](/builtin/hash)

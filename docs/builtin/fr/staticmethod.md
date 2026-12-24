@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python staticmethod() - Aide-mémoire Python'
 description: 'Transformer une méthode en méthode statique.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python staticmethod()
-</base-title>
+# Fonction intégrée Python staticmethod()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#staticmethod">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Transforme une méthode en méthode statique.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#staticmethod)**
+>
+> Transforme une méthode en méthode statique.
 
 ## Introduction
 
@@ -51,8 +44,8 @@ Une méthode statique n'a pas accès à la classe (`cls`) ni à l'instance (`sel
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet : Bases de l'OOP</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet : Décorateurs</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet : Fonctions</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
+- [Cheat Sheet : Bases de l'OOP](/cheatsheet/oop-basics)
+- [Cheat Sheet : Décorateurs](/cheatsheet/decorators)
+- [Cheat Sheet : Fonctions](/cheatsheet/functions)
+- [classmethod()](/builtin/classmethod)
+- [property()](/builtin/property)

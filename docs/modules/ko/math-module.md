@@ -3,9 +3,7 @@ title: "Python Math 모듈 - Python 치트시트"
 description: "`math` 모듈은 `sqrt`, `ceil`, `floor`, `pi`, `isclose` 같은 수학 함수를 제공합니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Math 모듈
-</base-title>
+# Python Math 모듈
 
 `math` 모듈은 `sqrt`, `ceil`, `floor`, `pi`, `isclose` 같은 수학 함수를 제공합니다.
 
@@ -13,7 +11,7 @@ Python Math 모듈
 import math
 ```
 
-`math`의 함수는 일반 숫자를 다루며 `int`나 `float` 값을 반환합니다. 숫자 목록은 <router-link to="/modules/statistics-module">statistics</router-link> 모듈을 보세요.
+`math`의 함수는 일반 숫자를 다루며 `int`나 `float` 값을 반환합니다. 숫자 목록은 [statistics](/modules/statistics-module) 모듈을 보세요.
 
 ## 기본 함수
 
@@ -95,6 +93,6 @@ print(math.gcd(12, 18))
 
 ## 관련 링크
 
-- <router-link to="/modules/statistics-module">모듈: statistics</router-link>
-- <router-link to="/cheatsheet/basics">치트시트: 기초</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [모듈: statistics](/modules/statistics-module)
+- [치트시트: 기초](/cheatsheet/basics)
+- [round()](/builtin/round)

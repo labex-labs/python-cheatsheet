@@ -3,18 +3,11 @@ title: 'Función incorporada hasattr() de Python - Hoja de trucos de Python'
 description: 'Los argumentos son un objeto y una cadena. El resultado es Verdadero si la cadena es el nombre de uno de los atributos del objeto, Falso si no lo es. (Esto se implementa llamando a getattr(objeto, nombre) y comprobando si lanza un AttributeError o no).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada hasattr() de Python
-</base-title>
+# Función incorporada hasattr() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#hasattr">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Los argumentos son un objeto y una cadena. El resultado es `True` si la cadena es el nombre de uno de los atributos del objeto, `False` si no lo es. (Esto se implementa llamando a <router-link to="/builtin/getattr">getattr(object, name)</router-link> y viendo si lanza un AttributeError o no).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#hasattr)**
+>
+> Los argumentos son un objeto y una cadena. El resultado es `True` si la cadena es el nombre de uno de los atributos del objeto, `False` si no lo es. (Esto se implementa llamando a [getattr(object, name)](/builtin/getattr) y viendo si lanza un AttributeError o no).
 
 ## Introducción
 
@@ -42,8 +35,8 @@ False
 
 ## Enlaces relevantes
 
-- <router-link :to="'/builtin/getattr'">`getattr()`</router-link>
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/builtin/delattr'">`delattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Conceptos básicos de OOP</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
+- [`getattr()`](/builtin/getattr)
+- [`setattr()`](/builtin/setattr)
+- [`delattr()`](/builtin/delattr)
+- [Conceptos básicos de OOP](/cheatsheet/oop-basics)
+- [`dir()`](/builtin/dir)

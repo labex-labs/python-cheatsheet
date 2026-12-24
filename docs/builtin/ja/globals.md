@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 globals() - Python チートシート'
 description: '現在のモジュール名前空間を実装する辞書を返します。関数内のコードの場合、これは関数が定義されたときに設定され、関数の呼び出し場所に関係なく同じままです。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 組み込み関数 globals()
-</base-title>
+# Python 組み込み関数 globals()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#globals">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   現在のモジュール名前空間を表す辞書を返します。関数内のコードの場合、これは関数が定義されたときに設定され、関数がどこから呼び出されても同じままです。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#globals)より**
+>
+> 現在のモジュール名前空間を表す辞書を返します。関数内のコードの場合、これは関数が定義されたときに設定され、関数がどこから呼び出されても同じままです。
 
 ## 導入
 
@@ -61,8 +54,8 @@ This was created dynamically
 
 ## 関連リンク
 
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/eval'">`eval()`</router-link>
-- <router-link :to="'/cheatsheet/functions'">Functions</router-link>
+- [`locals()`](/builtin/locals)
+- [`dir()`](/builtin/dir)
+- [`exec()`](/builtin/exec)
+- [`eval()`](/builtin/eval)
+- [Functions](/cheatsheet/functions)

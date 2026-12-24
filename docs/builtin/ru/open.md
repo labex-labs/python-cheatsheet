@@ -3,18 +3,11 @@ title: 'Встроенная функция Python open() - Шпаргалка �
 description: 'Открывает файл и возвращает соответствующий файловый объект. Если файл не может быть открыт, вызывается OSError. См. раздел Чтение и запись файлов для получения дополнительных примеров использования этой функции.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python open()
-</base-title>
+# Встроенная функция Python open()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#open">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Открывает файл и возвращает соответствующий файловый объект. Если файл не может быть открыт, вызывается OSError. См. <router-link to="/cheatsheet/file-directory-path">Чтение и запись файлов</router-link> для получения дополнительных примеров использования этой функции.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#open)**
+>
+> Открывает файл и возвращает соответствующий файловый объект. Если файл не может быть открыт, вызывается OSError. См. [Чтение и запись файлов](/cheatsheet/file-directory-path) для получения дополнительных примеров использования этой функции.
 
 ## Введение
 
@@ -49,9 +42,9 @@ My second line
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Шпаргалка: Чтение и запись файлов</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Шпаргалка: Путь к файлу и каталогу</router-link>
-- <router-link to="/cheatsheet/context-manager">Шпаргалка: Менеджеры контекста (оператор with)</router-link>
-- <router-link to="/blog/python-pathlib-essentials">Блог: Основы Pathlib</router-link>
-- <router-link to="/modules/os-module">Модуль: os</router-link>
-- <router-link to="/modules/pathlib-module">Модуль: pathlib</router-link>
+- [Шпаргалка: Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [Шпаргалка: Путь к файлу и каталогу](/cheatsheet/file-directory-path)
+- [Шпаргалка: Менеджеры контекста (оператор with)](/cheatsheet/context-manager)
+- [Блог: Основы Pathlib](/blog/python-pathlib-essentials)
+- [Модуль: os](/modules/os-module)
+- [Модуль: pathlib](/modules/pathlib-module)

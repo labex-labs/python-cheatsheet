@@ -5,23 +5,11 @@ date: 'Jul 20, 2025'
 updated: 'Jul 20, 2025'
 tags: 'python, beginner, data types'
 socialImage: '/blog/python-data-types.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "파이썬 데이터 타입 완벽 해설 - 초보자를 위한 시각적 가이드"
-    description: "파이썬의 내장 데이터 타입, 특징 및 사용 사례에 대한 포괄적인 개요를 제공하는 가이드입니다."
-    date: "Jul 20, 2025"
-    updated: "Jul 20, 2025"
-    tags: "python, beginner, data types"
-    socialImage: "/blog/python-data-types.jpg"
-</route>
+# 파이썬 데이터 타입 완벽 해설 - 초보자를 위한 시각적 가이드
 
-<blog-title-header :frontmatter="frontmatter" title="파이썬 데이터 타입 완벽 해설 - 초보자를 위한 시각적 가이드" />
-
-Python 은 거의 모든 것을 다룰 수 있는 9 가지 핵심 데이터 타입을 제공합니다. 올바른 타입을 선택하면 코드가 더 명확해지고, 빨라지며, 안전해집니다. 이 가이드는 각 타입이 어떻게 작동하는지, 언제 사용해야 하는지, 그리고 주의할 점을 보여줍니다. 빠른 개요를 보려면 <router-link to="/cheatsheet/basics#data-types">기초 가이드</router-link>도 확인하세요.
+Python 은 거의 모든 것을 다룰 수 있는 9 가지 핵심 데이터 타입을 제공합니다. 올바른 타입을 선택하면 코드가 더 명확해지고, 빨라지며, 안전해집니다. 이 가이드는 각 타입이 어떻게 작동하는지, 언제 사용해야 하는지, 그리고 주의할 점을 보여줍니다. 빠른 개요를 보려면 [기초 가이드](/cheatsheet/basics#데이터-유형)도 확인하세요.
 
 Python 내장 데이터 타입 카테고리 및 변경 가능성 (mutability) 다이어그램.
 
@@ -48,9 +36,9 @@ z = 2 + 3j  # j 는 Python 에서 허수 단위를 나타냅니다
 
 | 타입                                                       | 일반적인 리터럴        | 주요 특징                                                                                  | 사용 시점                         | 유용한 메서드/연산자                            |
 | :--------------------------------------------------------- | :--------------------- | :----------------------------------------------------------------------------------------- | :-------------------------------- | :---------------------------------------------- |
-| <router-link to='/builtin/int'>`int`</router-link>         | `42`, `0xFF`           | 메모리가 허용하는 한 매우 커질 수 있는 정수; 이진 `0b`, 팔진 `0o`, 십육진 `0x` 리터럴 지원 | 개수 세기, 인덱싱, 전체 수량 저장 | `bit_length()`, `to_bytes()`                    |
-| <router-link to='/builtin/float'>`float`</router-link>     | `3.14`, `1.2e3`        | 소수점이 있는 숫자; 계산 시 작은 반올림 오차가 발생할 수 있음                              | 측정, 평균, 과학적 계산           | `.is_integer()`, `.hex()`, math 모듈            |
-| <router-link to='/builtin/complex'>`complex`</router-link> | `2+3j`, `complex(a,b)` | 실수부와 허수부를 가진 숫자 (고급 수학에 사용); `.real`, `.imag`, `.conjugate()`           | 고급 수학, 공학, 신호 처리        | 모든 산술 연산, `abs()`는 크기 (magnitude) 반환 |
+| [`int`](/builtin/int)         | `42`, `0xFF`           | 메모리가 허용하는 한 매우 커질 수 있는 정수; 이진 `0b`, 팔진 `0o`, 십육진 `0x` 리터럴 지원 | 개수 세기, 인덱싱, 전체 수량 저장 | `bit_length()`, `to_bytes()`                    |
+| [`float`](/builtin/float)     | `3.14`, `1.2e3`        | 소수점이 있는 숫자; 계산 시 작은 반올림 오차가 발생할 수 있음                              | 측정, 평균, 과학적 계산           | `.is_integer()`, `.hex()`, math 모듈            |
+| [`complex`](/builtin/complex) | `2+3j`, `complex(a,b)` | 실수부와 허수부를 가진 숫자 (고급 수학에 사용); `.real`, `.imag`, `.conjugate()`           | 고급 수학, 공학, 신호 처리        | 모든 산술 연산, `abs()`는 크기 (magnitude) 반환 |
 
 ### 추가 예제
 
@@ -73,7 +61,7 @@ magnitude = abs(z)    # 3.605...
 
 ## 2. 문자열 – `str`
 
-문자열은 텍스트를 담고 있으며, 사용하게 될 가장 중요한 타입 중 하나입니다. 더 자세한 문자열 작업은 <router-link to="/cheatsheet/manipulating-strings">문자열 조작 가이드</router-link>를 참조하세요.
+문자열은 텍스트를 담고 있으며, 사용하게 될 가장 중요한 타입 중 하나입니다. 더 자세한 문자열 작업은 [문자열 조작 가이드](/cheatsheet/manipulating-strings)를 참조하세요.
 
 ### 기본 예제
 
@@ -120,7 +108,7 @@ formatted = f"I am {age} years old"  # "I am 25 years old"
 
 ## 3. 불리언 – `bool`
 
-불리언은 True 또는 False 값을 나타내며, 코드에서 결정을 내리는 데 필수적입니다. <router-link to="/builtin/bool">bool() 함수</router-link>에 대해 자세히 알아보세요.
+불리언은 True 또는 False 값을 나타내며, 코드에서 결정을 내리는 데 필수적입니다. [bool() 함수](/builtin/bool)에 대해 자세히 알아보세요.
 
 ### 기본 예제
 
@@ -206,7 +194,7 @@ if value == None:
 
 ## 5. 리스트 – `list`
 
-리스트는 여러 항목을 순서대로 저장하며 생성 후에도 변경할 수 있습니다. 포괄적인 리스트 작업은 <router-link to="/cheatsheet/lists-and-tuples">리스트와 튜플 가이드</router-link>를 참조하세요.
+리스트는 여러 항목을 순서대로 저장하며 생성 후에도 변경할 수 있습니다. 포괄적인 리스트 작업은 [리스트와 튜플 가이드](/cheatsheet/lists-and-tuples)를 참조하세요.
 
 ### 기본 예제
 
@@ -263,7 +251,7 @@ for item in todo_items:
 
 ## 6. 딕셔너리 – `dict`
 
-딕셔너리는 키 - 값 쌍으로 데이터를 저장하며, 실제 사전에서 단어 (키) 를 찾아 정의 (값) 를 찾는 것과 같습니다. 포괄적인 딕셔너리 작업은 <router-link to="/cheatsheet/dictionaries">딕셔너리 가이드</router-link>를 참조하세요.
+딕셔너리는 키 - 값 쌍으로 데이터를 저장하며, 실제 사전에서 단어 (키) 를 찾아 정의 (값) 를 찾는 것과 같습니다. 포괄적인 딕셔너리 작업은 [딕셔너리 가이드](/cheatsheet/dictionaries)를 참조하세요.
 
 ### 기본 예제
 
@@ -328,7 +316,7 @@ for char in text:
 
 ## 7. 튜플 – `tuple`
 
-튜플은 리스트와 비슷하지만 생성 후에는 변경할 수 없습니다. "잠긴" 리스트라고 생각하세요. <router-link to="/cheatsheet/lists-and-tuples">리스트와 튜플 가이드</router-link>에서 튜플에 대해 자세히 알아보세요.
+튜플은 리스트와 비슷하지만 생성 후에는 변경할 수 없습니다. "잠긴" 리스트라고 생각하세요. [리스트와 튜플 가이드](/cheatsheet/lists-and-tuples)에서 튜플에 대해 자세히 알아보세요.
 
 ### 기본 예제
 
@@ -389,7 +377,7 @@ locations = {
 
 ## 8. 세트 – `set`
 
-세트는 중복 없이 고유한 항목을 순서 없이 저장합니다. 멤버십 테스트 및 중복 제거에 탁월합니다. 포괄적인 세트 작업은 <router-link to="/cheatsheet/sets">세트 가이드</router-link>를 참조하세요.
+세트는 중복 없이 고유한 항목을 순서 없이 저장합니다. 멤버십 테스트 및 중복 제거에 탁월합니다. 포괄적인 세트 작업은 [세트 가이드](/cheatsheet/sets)를 참조하세요.
 
 ### 기본 예제
 
@@ -453,27 +441,27 @@ unique_items = list(set(items))  # ['apple', 'banana', 'orange']
 
 | 시나리오                          | 최적의 타입                                                    | 이유                              |
 | :-------------------------------- | :------------------------------------------------------------- | :-------------------------------- |
-| 사용자 나이 저장                  | <router-link to='/builtin/int'>`int`</router-link>             | 정수, 소수점 불필요               |
-| 제품 가격                         | <router-link to='/builtin/float'>`float`</router-link>         | 소수점 필요                       |
-| 사용자 로그인 상태                | <router-link to='/builtin/bool'>`bool`</router-link>           | 단순한 참/거짓 값                 |
-| 사용자의 중간 이름 (없을 수 있음) | <router-link to='/builtin/str'>`str`</router-link> 또는 `None` | 부재할 수 있음                    |
-| 장바구니 항목                     | <router-link to='/builtin/list'>`list`</router-link>           | 순서가 있으며 항목 추가/제거 가능 |
-| 사용자 프로필 데이터              | <router-link to='/builtin/dict'>`dict`</router-link>           | 키 - 값 쌍 (이름, 이메일 등)      |
-| GPS 좌표                          | <router-link to='/builtin/tuple'>`tuple`</router-link>         | 변경되지 않는 고정된 쌍           |
-| 고유 제품 카테고리                | <router-link to='/builtin/set'>`set`</router-link>             | 중복 없음, 빠른 조회              |
+| 사용자 나이 저장                  | [`int`](/builtin/int)             | 정수, 소수점 불필요               |
+| 제품 가격                         | [`float`](/builtin/float)         | 소수점 필요                       |
+| 사용자 로그인 상태                | [`bool`](/builtin/bool)           | 단순한 참/거짓 값                 |
+| 사용자의 중간 이름 (없을 수 있음) | [`str`](/builtin/str) 또는 `None` | 부재할 수 있음                    |
+| 장바구니 항목                     | [`list`](/builtin/list)           | 순서가 있으며 항목 추가/제거 가능 |
+| 사용자 프로필 데이터              | [`dict`](/builtin/dict)           | 키 - 값 쌍 (이름, 이메일 등)      |
+| GPS 좌표                          | [`tuple`](/builtin/tuple)         | 변경되지 않는 고정된 쌍           |
+| 고유 제품 카테고리                | [`set`](/builtin/set)             | 중복 없음, 빠른 조회              |
 
 ## 변경 가능성 및 해시 가능성 치트 시트
 
 | 타입                                                                                                                                                                   | 변경 가능? | 해시 가능? | 딕셔너리 키 가능? |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------- | :--------- | :---------------- |
-| <router-link to='/builtin/int'>`int`</router-link>, <router-link to='/builtin/float'>`float`</router-link>, <router-link to='/builtin/complex'>`complex`</router-link> | 아니요     | 예         | ✔                |
-| <router-link to='/builtin/str'>`str`</router-link>                                                                                                                     | 아니요     | 예         | ✔                |
-| <router-link to='/builtin/bool'>`bool`</router-link>                                                                                                                   | 아니요     | 예         | ✔                |
+| [`int`](/builtin/int), [`float`](/builtin/float), [`complex`](/builtin/complex) | 아니요     | 예         | ✔                |
+| [`str`](/builtin/str)                                                                                                                     | 아니요     | 예         | ✔                |
+| [`bool`](/builtin/bool)                                                                                                                   | 아니요     | 예         | ✔                |
 | `None`                                                                                                                                                                 | 아니요     | 예         | ✔                |
-| <router-link to='/builtin/tuple'>`tuple`</router-link> (불변 항목 포함 시)                                                                                             | 아니요     | 예         | ✔                |
-| <router-link to='/builtin/list'>`list`</router-link>                                                                                                                   | 예         | 아니요     | ✘                 |
-| <router-link to='/builtin/dict'>`dict`</router-link>                                                                                                                   | 예         | 아니요     | ✘                 |
-| <router-link to='/builtin/set'>`set`</router-link>                                                                                                                     | 예         | 아니요     | ✘                 |
+| [`tuple`](/builtin/tuple) (불변 항목 포함 시)                                                                                             | 아니요     | 예         | ✔                |
+| [`list`](/builtin/list)                                                                                                                   | 예         | 아니요     | ✘                 |
+| [`dict`](/builtin/dict)                                                                                                                   | 예         | 아니요     | ✘                 |
+| [`set`](/builtin/set)                                                                                                                     | 예         | 아니요     | ✘                 |
 
 ## 초보자를 위한 핵심 요약
 

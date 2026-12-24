@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 property() - Python チートシート'
 description: 'プロパティ属性を返します。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python property() ビルトイン関数
-</base-title>
+# Python property() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#property">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   プロパティ属性を返します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#property)より**
+>
+> プロパティ属性を返します。
 
 ## Introduction
 
@@ -72,9 +65,9 @@ John
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP の基本</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: デコレータ</router-link>
-- <router-link to="/cheatsheet/dataclasses">Cheat Sheet: データクラス</router-link>
-- <router-link to="/builtin/getattr">getattr()</router-link>
-- <router-link to="/builtin/setattr">setattr()</router-link>
-- <router-link to="/builtin/delattr">delattr()</router-link>
+- [Cheat Sheet: OOP の基本](/cheatsheet/oop-basics)
+- [Cheat Sheet: デコレータ](/cheatsheet/decorators)
+- [Cheat Sheet: データクラス](/cheatsheet/dataclasses)
+- [getattr()](/builtin/getattr)
+- [setattr()](/builtin/setattr)
+- [delattr()](/builtin/delattr)

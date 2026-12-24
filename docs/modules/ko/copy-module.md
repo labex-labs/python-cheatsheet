@@ -3,20 +3,13 @@ title: '파이썬 복사 모듈 - 파이썬 치트 시트'
 description: '복사 모듈은 리스트, 객체, 배열 등의 다양한 요소를 복사하는 기능들의 집합입니다. 얕은 복사 (shallow copy) 와 깊은 복사 (deep copy) 모두 생성하는 데 사용될 수 있습니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 복사 모듈
-</base-title>
+# Python 복사 모듈
 
 Copy 모듈은 리스트, 객체, 배열 등의 다양한 요소를 복사하는 것과 관련된 함수들의 집합입니다. 얕은 복사 (shallow copies) 와 깊은 복사 (deep copies) 모두를 만드는 데 사용될 수 있습니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python 3 <a target="_blank" href="https://docs.python.org/3/library/copy.html">문서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Python 의 할당문은 객체를 복사하지 않고, 대상과 객체 사이에 바인딩을 생성합니다. 변경 가능한 항목을 포함하거나 변경 가능한 항목으로 구성된 컬렉션의 경우, 한 복사본을 변경할 때 다른 복사본에 영향을 주지 않으려면 때때로 복사가 필요합니다. 이 모듈은 일반적인 <b>얕은 (shallow)</b> 및 <b>깊은 (deep)</b> 복사 작업을 제공합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python 3 [문서](https://docs.python.org/3/library/copy.html)에서 발췌**
+>
+> Python 의 할당문은 객체를 복사하지 않고, 대상과 객체 사이에 바인딩을 생성합니다. 변경 가능한 항목을 포함하거나 변경 가능한 항목으로 구성된 컬렉션의 경우, 한 복사본을 변경할 때 다른 복사본에 영향을 주지 않으려면 때때로 복사가 필요합니다. 이 모듈은 일반적인 **얕은 (shallow)** 및 **깊은 (deep)** 복사 작업을 제공합니다.
 
 ## 얕은 복사 작업 (Shallow copy operations)
 
@@ -88,11 +81,11 @@ b
 
 ## 관련 링크 (Relevant links)
 
-- <router-link to="/cheatsheet/oop-basics">치트시트: OOP 기본</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">치트시트: 리스트와 튜플</router-link>
-- <router-link to="/cheatsheet/dictionaries">치트시트: 딕셔너리</router-link>
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 타입</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/slice">slice()</router-link>
+- [치트시트: OOP 기본](/cheatsheet/oop-basics)
+- [치트시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
+- [치트시트: 딕셔너리](/cheatsheet/dictionaries)
+- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [object()](/builtin/object)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)
+- [slice()](/builtin/slice)

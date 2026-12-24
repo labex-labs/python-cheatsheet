@@ -1,25 +1,16 @@
 ---
 title: 'Dicionários Python - Guia Rápido Python'
-description: 'Em Python, um dicionário é uma coleção ordenada por inserção (a partir do Python > 3.7) de pares chave-valor.'
+description: 'Em Python, um dicionário é uma coleção ordenada por inserção (a partir do Python 3.7) de pares chave-valor.'
 labUrl: 'https://labex.io/pt/labs/python-python-dictionaries-633655?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Dicionários Python
-</base-title>
+# Dicionários Python
 
-<base-lab-url :url="frontmatter.labUrl" />
+Em Python, um dicionário é uma coleção _ordenada_ (a partir do Python 3.7) de pares de `chave`: `valor`.
 
-Em Python, um dicionário é uma coleção _ordenada_ (a partir do Python > 3.7) de pares de `chave`: `valor`.
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#dictionaries">documentação</a> do Python 3
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    As principais operações em um dicionário são armazenar um valor com alguma chave e extrair o valor dada a chave. Também é possível excluir um par chave:valor com <code>del</code>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação](https://docs.python.org/3/tutorial/datastructures.html#dictionaries) do Python 3**
+>
+> As principais operações em um dicionário são armazenar um valor com alguma chave e extrair o valor dada a chave. Também é possível excluir um par chave:valor com `del`.
 
 Exemplo de Dicionário:
 
@@ -51,7 +42,7 @@ print(meu_gato)
 
 ## Obter valor usando o operador de subscrito `[]`
 
-Caso a chave não esteja presente no dicionário, é levantada uma <a target="_blank" href="https://docs.python.org/3/library/exceptions.html#KeyError">`KeyError`</a>.
+Caso a chave não esteja presente no dicionário, é levantada uma [`KeyError`](https://docs.python.org/3/library/exceptions.html#KeyError).
 
 ```python
 meu_gato = {
@@ -124,7 +115,7 @@ idade
 
 ## items()
 
-O método `items()` obtém os **itens** de um dicionário e os retorna como uma <router-link to=/cheatsheet/lists-and-tuples#the-tuple-data-type>Tupla</router-link>:
+O método `items()` obtém os **itens** de um dicionário e os retorna como uma [Tupla](/cheatsheet/lists-and-tuples#o-tipo-de-dado-tuple):
 
 ```python
 animal_estimacao = {'cor': 'vermelho', 'idade': 42}
@@ -239,17 +230,16 @@ esposa
 {'nome': 'Rose', 'cabelo': 'castanho'}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-1" correct="B">
-<template #question>
-O que <code>pop()</code> faz quando chamado em um dicionário?
-</template>
+:::quiz cheatsheet-dictionaries-1
+O que `pop()` faz quando chamado em um dicionário?
 
-<BaseQuizOption value="A">A. Apenas remove o par chave-valor</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Remove e retorna o valor para a chave especificada</BaseQuizOption>
-<BaseQuizOption value="C">C. Apenas retorna o valor sem removê-lo</BaseQuizOption>
-<BaseQuizOption value="D">D. Remove todos os itens do dicionário</BaseQuizOption>
-<BaseQuizAnswer>O método <code>pop()</code> remove o par chave-valor para a chave especificada e retorna o valor. Se a chave não existir, ele levanta um <code>KeyError</code> (a menos que você forneça um valor padrão).</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Apenas remove o par chave-valor
+- [x] Remove e retorna o valor para a chave especificada
+- [ ] Apenas retorna o valor sem removê-lo
+- [ ] Remove todos os itens do dicionário
+
+O método `pop()` remove o par chave-valor para a chave especificada e retorna o valor. Se a chave não existir, ele levanta um `KeyError` (a menos que você forneça um valor padrão).
+:::
 
 ### popitem()
 
@@ -383,26 +373,25 @@ dict_c
 {'b': 2, 'c': 4, 'a': 1}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-2" correct="B">
-<template #question>
-Ao mesclar dois dicionários usando <code>{**dict_b, **dict_a}</code>, o que acontece se ambos os dicionários tiverem a mesma chave?
-</template>
+:::quiz cheatsheet-dictionaries-2
+Ao mesclar dois dicionários usando `{**dict_b, **dict_a}`, o que acontece se ambos os dicionários tiverem a mesma chave?
 
-<BaseQuizOption value="A">A. O valor de <code>dict_b</code> sobrescreve o valor de <code>dict_a</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. O valor de <code>dict_a</code> sobrescreve o valor de <code>dict_b</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Ambos os valores são mantidos em uma lista</BaseQuizOption>
-<BaseQuizOption value="D">D. Um erro é levantado</BaseQuizOption>
-<BaseQuizAnswer>Ao mesclar dicionários com o operador de desempacotamento <code>\*\*</code>, se ambos os dicionários tiverem a mesma chave, o valor do dicionário que vem por último (neste caso <code>dict_a</code>) sobrescreve o valor do dicionário anterior.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] O valor de `dict_b` sobrescreve o valor de `dict_a`
+- [x] O valor de `dict_a` sobrescreve o valor de `dict_b`
+- [ ] Ambos os valores são mantidos em uma lista
+- [ ] Um erro é levantado
+
+Ao mesclar dicionários com o operador de desempacotamento `**`, se ambos os dicionários tiverem a mesma chave, o valor do dicionário que vem por último (neste caso `dict_a`) sobrescreve o valor do dicionário anterior.
+:::
 
 ## Links relevantes
 
-- <router-link to="/blog/python-data-types">Post de Blog Tipos de Dados Python</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args e \*\*kwargs Facilitados</router-link>
-- <router-link to="/cheatsheet/comprehensions">Comprehensions</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args e Kwargs</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Comprehensions Python Passo a Passo</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
+- [Post de Blog Tipos de Dados Python](/blog/python-data-types)
+- [Python \*args e \*\*kwargs Facilitados](/blog/python-easy-args-kwargs)
+- [Comprehensions](/cheatsheet/comprehensions)
+- [Args e Kwargs](/cheatsheet/args-and-kwargs)
+- [Comprehensions Python Passo a Passo](/blog/python-comprehensions-step-by-step)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)
+- [iter()](/builtin/iter)
+- [zip()](/builtin/zip)

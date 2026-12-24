@@ -4,11 +4,7 @@ description: 'Имя области, в которой выполняется к
 labUrl: 'https://labex.io/ru/labs/python-python-main-function-633661?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Основная среда сценариев верхнего уровня
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Основная среда сценариев верхнего уровня
 
 ## Что это такое
 
@@ -37,17 +33,16 @@ if __name__ == "__main__":  # Выполняется только при зап�
     add(3, 5)
 ```
 
-<BaseQuiz id="cheatsheet-main-1" correct="B">
-<template #question>
-Каково значение <code>__name__</code>, когда файл Python запускается напрямую как сценарий?
-</template>
+:::quiz cheatsheet-main-1
+Каково значение `__name__`, когда файл Python запускается напрямую как сценарий?
 
-<BaseQuizOption value="A">A. Имя файла</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>"**main**"</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>True</code></BaseQuizOption>
-<BaseQuizAnswer>Когда файл Python запускается напрямую как сценарий, <code>**name**</code> устанавливается в <code>"**main**"</code>. Когда файл импортируется как модуль, <code>**name**</code> устанавливается в имя модуля.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Имя файла
+- [x] `"__main__"`
+- [ ] `None`
+- [ ] `True`
+
+Когда файл Python запускается напрямую как сценарий, `__name__` устанавливается в `"__main__"`. Когда файл импортируется как модуль, `__name__` устанавливается в имя модуля.
+:::
 
 ## Преимущества
 
@@ -56,21 +51,20 @@ if __name__ == "__main__":  # Выполняется только при зап�
 3. Файлы Python могут выступать либо в качестве многократно используемых модулей, либо в качестве автономных программ.
 4. `if __name__ == "__main__":` используется для выполнения некоторого кода только в том случае, если файл запускается напрямую, а не импортируется.
 
-<BaseQuiz id="cheatsheet-main-2" correct="A">
-<template #question>
-Какова основная цель использования <code>if __name__ == "__main__":</code>?
-</template>
+:::quiz cheatsheet-main-2
+Какова основная цель использования `if __name__ == "__main__":`?
 
-<BaseQuizOption value="A" correct>A. Выполнять код только при прямом запуске файла, а не при импорте</BaseQuizOption>
-<BaseQuizOption value="B">B. Предотвратить импорт файла</BaseQuizOption>
-<BaseQuizOption value="C">C. Сделать выполнение файла быстрее</BaseQuizOption>
-<BaseQuizOption value="D">D. Скрыть код от других модулей</BaseQuizOption>
-<BaseQuizAnswer>Идиома <code>if **name** == "**main**":</code> позволяет файлу Python выступать как в качестве многократно используемого модуля, так и в качестве автономной программы. Код внутри этого блока выполняется только при прямом запуске файла, а не при его импорте.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Выполнять код только при прямом запуске файла, а не при импорте
+- [ ] Предотвратить импорт файла
+- [ ] Сделать выполнение файла быстрее
+- [ ] Скрыть код от других модулей
+
+Идиома `if __name__ == "__main__":` позволяет файлу Python выступать как в качестве многократно используемого модуля, так и в качестве автономной программы. Код внутри этого блока выполняется только при прямом запуске файла, а не при его импорте.
+:::
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/functions">Функции</router-link>
-- <router-link to="/cheatsheet/packaging">Упаковка</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Проекты Python с Poetry и VSCode. Часть 1</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [Функции](/cheatsheet/functions)
+- [Упаковка](/cheatsheet/packaging)
+- [Проекты Python с Poetry и VSCode. Часть 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [import()](/builtin/import)

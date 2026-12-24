@@ -3,18 +3,11 @@ title: 'Python 내장 함수 id() - 파이썬 치트 시트'
 description: "객체의 '식별자 (identity)'를 반환합니다. 이는 객체의 수명 주기 동안 고유하고 일정한 정수입니다. 수명이 겹치지 않는 두 객체는 동일한 id() 값을 가질 수 있습니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python id() 내장 함수
-</base-title>
+# Python id() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#id">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   객체의 "식별자 (identity)"를 반환합니다. 이는 객체의 수명 동안 고유하며 불변인 정수입니다. 수명이 겹치지 않는 두 객체는 동일한 id() 값을 가질 수 있습니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#id)에서 발췌**
+>
+> 객체의 "식별자 (identity)"를 반환합니다. 이는 객체의 수명 동안 고유하며 불변인 정수입니다. 수명이 겹치지 않는 두 객체는 동일한 id() 값을 가질 수 있습니다.
 
 ## 소개
 
@@ -46,8 +39,8 @@ print(id([1, 2]))
 
 ## 관련 링크
 
-- <router-link :to="'/builtin/hash'">hash()</router-link>
-- <router-link :to="'/builtin/object'">object()</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP 기본 사항</router-link>
-- <router-link :to="'/blog/python-data-types'">Python 데이터 유형</router-link>
-- <router-link :to="'/builtin/type'">type()</router-link>
+- [hash()](/builtin/hash)
+- [object()](/builtin/object)
+- [OOP 기본 사항](/cheatsheet/oop-basics)
+- [Python 데이터 유형](/blog/python-data-types)
+- [type()](/builtin/type)

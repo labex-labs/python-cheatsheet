@@ -3,9 +3,7 @@ title: "Módulo Logging de Python - Hoja de trucos de Python"
 description: "El módulo `logging` te permite registrar mensajes de debug, info, warning, error y exception de forma coherente."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Logging de Python
-</base-title>
+# Módulo Logging de Python
 
 El módulo `logging` te permite registrar mensajes de debug, info, warning, error y exception de forma coherente.
 
@@ -107,6 +105,6 @@ ZeroDivisionError: division by zero
 
 ## Enlaces relacionados
 
-- <router-link to="/cheatsheet/debugging">Hoja de trucos: Depuración</router-link>
-- <router-link to="/cheatsheet/exception-handling">Hoja de trucos: Manejo de excepciones</router-link>
-- <router-link to="/modules/sys-module">Módulo: sys</router-link>
+- [Hoja de trucos: Depuración](/cheatsheet/debugging)
+- [Hoja de trucos: Manejo de excepciones](/cheatsheet/exception-handling)
+- [Módulo: sys](/modules/sys-module)

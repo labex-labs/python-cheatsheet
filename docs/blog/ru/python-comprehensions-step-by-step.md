@@ -5,21 +5,9 @@ date: 'March 22, 2019'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/python-comprehensions.png'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Генераторы Python: Пошаговое введение - Шпаргалка по Python"
-    description: "В этой короткой статье мы пошагово перепишем циклы for с помощью генераторов."
-    date: "March 22, 2019"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/python-comprehensions.png"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Генераторы Python: Пошаговое введение - Шпаргалка по Python" />
+# Генераторы Python: Пошаговое введение
 
 _List Comprehensions_ — это особый синтаксис, который позволяет нам создавать списки из других списков ([Wikipedia](https://en.wikipedia.org/wiki/List_comprehension), [The Python Tutorial](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)). Они невероятно полезны при работе с числами и одним или двумя уровнями вложенных _for loops_, но сверх этого они могут стать слишком сложными для чтения.
 
@@ -143,7 +131,7 @@ new_list = [
 
 ## Включения для Set и Dict
 
-Если вы освоили основы _List Comprehensions_... Поздравляю! Вы только что сделали это с <router-link to="/cheatsheet/sets">Sets</router-link> и <router-link to="/cheatsheet/dictionaries">Dictionaries</router-link>.
+Если вы освоили основы _List Comprehensions_... Поздравляю! Вы только что сделали это с [Sets](/cheatsheet/sets) и [Dictionaries](/cheatsheet/dictionaries).
 
 ### Включение для Set
 
@@ -181,7 +169,7 @@ new_list = [
 # {'name': 'Christine', 'age': 98}
 ```
 
-> Рекомендуемая статья: [Python Sets: What, Why and How ](https://labex.io/pythoncheatsheet/ru/blog/python-sets-what-why-how).
+> Рекомендуемая статья: [Python Sets: What, Why and How ](/blog/python-sets-what-why-how).
 
 ## Заключение
 

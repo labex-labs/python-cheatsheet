@@ -1,23 +1,14 @@
 ---
 title: Python OOP Basics - Python Cheat Sheet
-description: Object-Oriented Programming (OOP) is a programming paradigm that revolves around the concept of objects, which are instances of classes. OOP principles are fundamental concepts that guide the design and development of software in an object-oriented way. In Python, OOP is supported by the use of classes and objects. Here are some of the basic OOP principles in Python
+description: "Explore Python classes and objects with examples of encapsulation, inheritance, polymorphism and abstraction."
 labUrl: https://labex.io/labs/python-python-oop-basics-633662?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python OOP Basics
-</base-title>
+# Python OOP Basics
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://en.wikipedia.org/wiki/Object-oriented_programming">Object-Oriented Programming</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Object-oriented programming (OOP) is a programming paradigm based on the concept of "objects", which can contain data and code. The data is in the form of fields (often known as attributes or properties), and the code is in the form of procedures (often known as methods).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Object-Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming)**
+>
+> Object-oriented programming (OOP) is a programming paradigm based on the concept of "objects", which can contain data and code. The data is in the form of fields (often known as attributes or properties), and the code is in the form of procedures (often known as methods).
 
 ## Encapsulation
 
@@ -61,17 +52,16 @@ print(obj.__private_var)    # AttributeError: 'MyClass' object has no attribute 
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-1" correct="B">
-<template #question>
+:::quiz cheatsheet-oop-basics-1
 How do you indicate a protected variable in Python?
-</template>
 
-<BaseQuizOption value="A">A. Two underscores prefix: <code>**variable</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Single underscore prefix: <code>_variable</code></BaseQuizOption>
-<BaseQuizOption value="C">C. No underscore needed</BaseQuizOption>
-<BaseQuizOption value="D">D. Three underscores prefix: <code>_**variable</code></BaseQuizOption>
-<BaseQuizAnswer>In Python, a single underscore prefix (<code>\_variable</code>) indicates a protected variable, which is a convention meaning it should be used within the class or its subclasses. Two underscores (<code>\_\_variable</code>) indicate a private variable.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Two underscores prefix: `**variable`
+- [x] Single underscore prefix: `_variable`
+- [ ] No underscore needed
+- [ ] Three underscores prefix: `_**variable`
+
+In Python, a single underscore prefix (`_variable`) indicates a protected variable, which is a convention meaning it should be used within the class or its subclasses. Two underscores (`__variable`) indicate a private variable.
+:::
 
 ## Inheritance
 
@@ -128,17 +118,16 @@ cat.speak()   # output: Meow!
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-2" correct="A">
-<template #question>
+:::quiz cheatsheet-oop-basics-2
 What is inheritance in Python OOP?
-</template>
 
-<BaseQuizOption value="A" correct>A. A mechanism where a class can inherit attributes and methods from another class</BaseQuizOption>
-<BaseQuizOption value="B">B. A way to copy objects</BaseQuizOption>
-<BaseQuizOption value="C">C. A method to delete classes</BaseQuizOption>
-<BaseQuizOption value="D">D. A built-in function</BaseQuizOption>
-<BaseQuizAnswer>Inheritance allows a class (child/subclass) to inherit attributes and methods from another class (parent/base class). This promotes code reuse and allows you to create a hierarchy of classes.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] A mechanism where a class can inherit attributes and methods from another class
+- [ ] A way to copy objects
+- [ ] A method to delete classes
+- [ ] A built-in function
+
+Inheritance allows a class (child/subclass) to inherit attributes and methods from another class (parent/base class). This promotes code reuse and allows you to create a hierarchy of classes.
+:::
 
 ## Polymorphism
 
@@ -189,17 +178,16 @@ for shape in shapes:
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-3" correct="C">
-<template #question>
+:::quiz cheatsheet-oop-basics-3
 What is polymorphism in Python OOP?
-</template>
 
-<BaseQuizOption value="A">A. Creating multiple classes with the same name</BaseQuizOption>
-<BaseQuizOption value="B">B. Hiding implementation details</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. The ability to use objects of different classes in a uniform way through a common interface</BaseQuizOption>
-<BaseQuizOption value="D">D. Copying objects</BaseQuizOption>
-<BaseQuizAnswer>Polymorphism allows you to write code that can work with objects of different classes in a uniform way. Different classes can implement the same method name, and Python will call the appropriate implementation based on the object's type.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Creating multiple classes with the same name
+- [ ] Hiding implementation details
+- [x] The ability to use objects of different classes in a uniform way through a common interface
+- [ ] Copying objects
+
+Polymorphism allows you to write code that can work with objects of different classes in a uniform way. Different classes can implement the same method name, and Python will call the appropriate implementation based on the object's type.
+:::
 
 ## Abstraction
 
@@ -256,14 +244,14 @@ detailed examples and explanations will be coming soon.
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/functions">Functions</router-link>
-- <router-link to="/cheatsheet/decorators">Decorators</router-link>
-- <router-link to="/cheatsheet/exception-handling">Exception Handling</router-link>
-- <router-link to="/cheatsheet/dataclasses">Dataclasses</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/super">super()</router-link>
+- [Functions](/cheatsheet/functions)
+- [Decorators](/cheatsheet/decorators)
+- [Exception Handling](/cheatsheet/exception-handling)
+- [Dataclasses](/cheatsheet/dataclasses)
+- [object()](/builtin/object)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [super()](/builtin/super)

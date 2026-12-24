@@ -3,18 +3,11 @@ title: 'Встроенная функция Python sorted() - Шпаргалка
 description: 'Возвращает новый отсортированный список из элементов итерируемого объекта.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python sorted()
-</base-title>
+# Встроенная функция Python sorted()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#sorted">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает новый отсортированный список из элементов итерируемого объекта.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#sorted)**
+>
+> Возвращает новый отсортированный список из элементов итерируемого объекта.
 
 ## Введение
 
@@ -62,10 +55,10 @@ print(sorted_numbers_desc)
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/lists-and-tuples">Шпаргалка: Списки и кортежи</router-link>
-- <router-link to="/cheatsheet/dictionaries">Шпаргалка: Словари</router-link>
-- <router-link to="/cheatsheet/functions">Шпаргалка: Функции (для аргумента key)</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/max">max()</router-link>
+- [Шпаргалка: Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [Шпаргалка: Словари](/cheatsheet/dictionaries)
+- [Шпаргалка: Функции (для аргумента key)](/cheatsheet/functions)
+- [list()](/builtin/list)
+- [reversed()](/builtin/reversed)
+- [min()](/builtin/min)
+- [max()](/builtin/max)

@@ -3,18 +3,11 @@ title: 'Встроенная функция Python set() - Шпаргалка п
 description: 'Возвращает новый объект set, опционально с элементами, взятыми из итерируемого объекта. set — это встроенный класс. См. set и Типы множеств — set, frozenset для документации по этому классу.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python set()
-</base-title>
+# Встроенная функция Python set()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#set">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает новый объект set, опционально с элементами, взятыми из итерируемого объекта. set — это встроенный класс. См. <router-link to="/cheatsheet/sets">set</router-link> и Set Types — set, frozenset для документации об этом классе.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#set)**
+>
+> Возвращает новый объект set, опционально с элементами, взятыми из итерируемого объекта. set — это встроенный класс. См. [set](/cheatsheet/sets) и Set Types — set, frozenset для документации об этом классе.
 
 ## Введение
 
@@ -47,11 +40,11 @@ print(my_set)
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/sets">Шпаргалка: Множества (Sets)</router-link>
-- <router-link to="/cheatsheet/comprehensions">Шпаргалка: Генераторы (Comprehensions)</router-link>
-- <router-link to="/blog/python-sets-what-why-how">Блог: Множества Python — Что, Зачем, Как</router-link>
-- <router-link to="/blog/python-data-types">Блог: Типы данных Python</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/frozenset">frozenset()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
+- [Шпаргалка: Множества (Sets)](/cheatsheet/sets)
+- [Шпаргалка: Генераторы (Comprehensions)](/cheatsheet/comprehensions)
+- [Блог: Множества Python — Что, Зачем, Как](/blog/python-sets-what-why-how)
+- [Блог: Типы данных Python](/blog/python-data-types)
+- [len()](/builtin/len)
+- [frozenset()](/builtin/frozenset)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)

@@ -4,20 +4,11 @@ description: '在计算机编程和软件开发中，调试是查找和解决计
 labUrl: 'https://labex.io/zh/labs/python-python-debugging-633653?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 调试
-</base-title>
+# Python 调试
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Debugging">查找和解决 Bug</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    在计算机编程和软件开发中，调试是查找和解决计算机程序、软件或系统中 Bug（缺陷或阻止正确运行的问题）的过程。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[查找和解决 Bug](https://en.wikipedia.org/wiki/Debugging)**
+>
+> 在计算机编程和软件开发中，调试是查找和解决计算机程序、软件或系统中 Bug（缺陷或阻止正确运行的问题）的过程。
 
 ## 抛出异常 (Raising Exceptions)
 
@@ -39,17 +30,16 @@ Traceback (most recent call last):
 Exception: This is the error message.
 ```
 
-<BaseQuiz id="cheatsheet-debugging-1" correct="B">
-<template #question>
+:::quiz cheatsheet-debugging-1
 在 Python 中，用于手动抛出异常的关键字是什么？
-</template>
 
-<BaseQuizOption value="A">A. <code>throw</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>raise</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>error</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>exception</code></BaseQuizOption>
-<BaseQuizAnswer><code>raise</code> 关键字用于在 Python 中手动抛出异常。您可以抛出内置异常或自定义异常。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `throw`
+- [x] `raise`
+- [ ] `error`
+- [ ] `exception`
+
+`raise` 关键字用于在 Python 中手动抛出异常。您可以抛出内置异常或自定义异常。
+:::
 
 通常，知道如何处理异常的是调用函数的代码，而不是函数本身。因此，您通常会在函数内部看到 `raise` 语句，在调用函数的代码中看到 `try` 和 `except` 语句。
 
@@ -143,17 +133,16 @@ Traceback (most recent call last):
 AssertionError: The pod bay doors need to be "open".
 ```
 
-<BaseQuiz id="cheatsheet-debugging-2" correct="C">
-<template #question>
-当 <code>assert</code> 语句失败时会发生什么？
-</template>
+:::quiz cheatsheet-debugging-2
+当 `assert` 语句失败时会发生什么？
 
-<BaseQuizOption value="A">A. 程序继续运行</BaseQuizOption>
-<BaseQuizOption value="B">B. 打印警告</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 抛出 <code>AssertionError</code> 并且程序应该崩溃</BaseQuizOption>
-<BaseQuizOption value="D">D. 条件自动修复</BaseQuizOption>
-<BaseQuizAnswer>当 <code>assert</code> 语句失败时，它会抛出 <code>AssertionError</code>。与异常不同，不应使用 try-except 来捕获 assert 语句；如果 assert 失败，您的程序应该崩溃，以帮助您快速找到 Bug。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 程序继续运行
+- [ ] 打印警告
+- [x] 抛出 `AssertionError` 并且程序应该崩溃
+- [ ] 条件自动修复
+
+当 `assert` 语句失败时，它会抛出 `AssertionError`。与异常不同，不应使用 try-except 来捕获 assert 语句；如果 assert 失败，您的程序应该崩溃，以帮助您快速找到 Bug。
+:::
 
 用通俗的话来说，`assert` 语句的意思是：“我断言这个条件为真，如果不是，那么程序中就存在一个 Bug。”与异常不同，您的代码不应该使用 try 和 except 来处理 assert 语句；如果 assert 失败，您的程序应该崩溃。通过这种快速失败的方式，您可以缩短从 Bug 的原始原因到您首次注意到该 Bug 之间的时间，这将减少您需要检查以查找导致 Bug 的代码的量。
 
@@ -170,17 +159,16 @@ import logging
 logging.basicConfig(level=logging.DEBUG, format=' %(asctime)s - %(levelname)s- %(message)s')
 ```
 
-<BaseQuiz id="cheatsheet-debugging-3" correct="A">
-<template #question>
-Python 中 <code>logging</code> 模块的目的是什么？
-</template>
+:::quiz cheatsheet-debugging-3
+Python 中 `logging` 模块的目的是什么？
 
-<BaseQuizOption value="A" correct>A. 记录程序执行信息以供调试和监控</BaseQuizOption>
-<BaseQuizOption value="B">B. 防止错误发生</BaseQuizOption>
-<BaseQuizOption value="C">C. 加快程序执行速度</BaseQuizOption>
-<BaseQuizOption value="D">D. 加密日志消息</BaseQuizOption>
-<BaseQuizAnswer><code>logging</code> 模块允许您记录程序执行信息（在不同级别：DEBUG、INFO、WARNING、ERROR、CRITICAL），这对于调试和监控非常有用。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 记录程序执行信息以供调试和监控
+- [ ] 防止错误发生
+- [ ] 加快程序执行速度
+- [ ] 加密日志消息
+
+`logging` 模块允许您记录程序执行信息（在不同级别：DEBUG、INFO、WARNING、ERROR、CRITICAL），这对于调试和监控非常有用。
+:::
 
 假设您编写了一个函数来计算一个数的阶乘。在数学中，4 的阶乘是 1 × 2 × 3 × 4，即 24。7 的阶乘是 1 × 2 × 3 × 4 × 5 × 6 × 7，即 5,040。打开一个新的文件编辑器窗口，输入以下代码。它有一个 Bug，但您也将输入几条日志消息来帮助自己找出哪里出了问题。将程序保存为 factorialLog.py。
 
@@ -228,17 +216,16 @@ logging.debug('End of program')
 | `ERROR`    | `logging.error()`    | 用于记录导致程序未能执行某项操作的错误。                       |
 | `CRITICAL` | `logging.critical()` | 最高级别。用于指示已导致或即将导致程序完全停止运行的致命错误。 |
 
-<BaseQuiz id="cheatsheet-debugging-4" correct="D">
-<template #question>
+:::quiz cheatsheet-debugging-4
 Python 中最低的日志级别是什么？
-</template>
 
-<BaseQuizOption value="A">A. <code>INFO</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>WARNING</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>ERROR</code></BaseQuizOption>
-<BaseQuizOption value="D" correct>D. <code>DEBUG</code></BaseQuizOption>
-<BaseQuizAnswer>日志级别从低到高依次是：<code>DEBUG</code>、<code>INFO</code>、<code>WARNING</code>、<code>ERROR</code>、<code>CRITICAL</code>。<code>DEBUG</code> 是最低级别，用于详细的诊断信息。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `INFO`
+- [ ] `WARNING`
+- [ ] `ERROR`
+- [x] `DEBUG`
+
+日志级别从低到高依次是：`DEBUG`、`INFO`、`WARNING`、`ERROR`、`CRITICAL`。`DEBUG` 是最低级别，用于详细的诊断信息。
+:::
 
 ## 禁用日志记录
 
@@ -270,19 +257,18 @@ import logging
 logging.basicConfig(filename='myProgramLog.txt', level=logging.DEBUG, format='%(asctime)s - %(levelname)s - %(message)s')
 ```
 
-<BaseQuiz id="cheatsheet-debugging-5" correct="B">
-<template #question>
+:::quiz cheatsheet-debugging-5
 如何将日志消息写入文件而不是显示在屏幕上？
-</template>
 
-<BaseQuizOption value="A">A. 使用 <code>logging.file()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 将 <code>filename</code> 参数传递给 <code>logging.basicConfig()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. 使用 <code>logging.write()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. 日志总是自动写入文件</BaseQuizOption>
-<BaseQuizAnswer>要将日志消息写入文件，请将 <code>filename</code> 参数传递给 <code>logging.basicConfig()</code>。这将把所有日志消息写入指定的日志文件，而不是显示在屏幕上。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 使用 `logging.file()`
+- [x] 将 `filename` 参数传递给 `logging.basicConfig()`
+- [ ] 使用 `logging.write()`
+- [ ] 日志总是自动写入文件
+
+要将日志消息写入文件，请将 `filename` 参数传递给 `logging.basicConfig()`。这将把所有日志消息写入指定的日志文件，而不是显示在屏幕上。
+:::
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/exception-handling">异常处理</router-link>
-- <router-link to="/builtin/breakpoint">breakpoint()</router-link>
+- [异常处理](/cheatsheet/exception-handling)
+- [breakpoint()](/builtin/breakpoint)

@@ -4,44 +4,34 @@ description: '通过我们涵盖运算符、数据类型、变量、函数等的
 labUrl: 'https://labex.io/zh/labs/python-python-basics-633647?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 基础知识
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python 基础知识
 
 我们都需要从某个地方开始，那么从这里开始怎么样呢。本指南涵盖了基本的 Python 基础知识，包括运算符、数据类型、变量和核心函数。
 
-<base-disclaimer>
-<base-disclaimer-title>
-Python 基础知识概述
-</base-disclaimer-title>
-<base-disclaimer-content>
-每个初学者都应该知道的核心 Python 基础知识：
-
-- 变量和基本类型
-- 运算符和表达式
-- 字符串和常用方法
-- 列表、元组和字典
-- 基本控制流（if、for、while）
-- 简单函数
-
-</base-disclaimer-content>
-</base-disclaimer>
+> **Python 基础知识概述**
+>
+> 每个初学者都应该知道的核心 Python 基础知识：
+>
+> - 变量和基本类型
+> - 运算符和表达式
+> - 字符串和常用方法
+> - 列表、元组和字典
+> - 基本控制流（if、for、while）
+> - 简单函数
 
 ## 数学运算符
 
-按**最高**到**最低**的优先级排序：
+先算乘方，再算乘、除、整除和取余，最后算加减。可用括号改变运算顺序。
 
 | 运算符 | 操作      | 示例            |
 | :----- | :-------- | :-------------- |
-| \*\*   | 幂运算    | `2 ** 3 = 8`    |
-| %      | 取模/余数 | `22 % 8 = 6`    |
-| //     | 整数除法  | `22 // 8 = 2`   |
-| /      | 除法      | `22 / 8 = 2.75` |
-| \*     | 乘法      | `3 * 3 = 9`     |
-| -      | 减法      | `5 - 2 = 3`     |
-| +      | 加法      | `2 + 2 = 4`     |
+| \*\*   | 幂运算    | `2 ** 3 → 8`    |
+| %      | 取模/余数 | `22 % 8 → 6`    |
+| //     | 整数除法  | `-7 // 2 → -4`   |
+| /      | 除法      | `22 / 8 → 2.75` |
+| \*     | 乘法      | `3 * 3 → 9`     |
+| -      | 减法      | `5 - 2 → 3`     |
+| +      | 加法      | `2 + 2 → 4`     |
 
 表达式示例：
 
@@ -97,22 +87,20 @@ Python 基础知识概述
 16.0
 ```
 
-<BaseQuiz id="cheatsheet-basics-1" correct="A">
-<template #question>
+:::quiz cheatsheet-basics-1
 这个 Python 表达式的结果是什么？
 
 ```python
 4 + 2 * 3
 ```
 
-</template>
+- [x] 10
+- [ ] 18
+- [ ] 12
+- [ ] 20
 
-<BaseQuizOption value="A" correct>A. 10</BaseQuizOption>
-<BaseQuizOption value="B">B. 18</BaseQuizOption>
-<BaseQuizOption value="C">C. 12</BaseQuizOption>
-<BaseQuizOption value="D">D. 20</BaseQuizOption>
-<BaseQuizAnswer>乘法优先级高于加法，所以这被评估为：4 + (2 \* 3) = 4 + 6 = 10</BaseQuizAnswer>
-</BaseQuiz>
+乘法优先级高于加法，所以这被评估为：4 + (2 \* 3) = 4 + 6 = 10
+:::
 
 ## 增强赋值运算符
 
@@ -161,23 +149,21 @@ my_list
 ['item', 'item', 'item']
 ```
 
-<BaseQuiz id="cheatsheet-basics-2" correct="B">
-<template #question>
-执行此代码后 <code>x</code> 的值是多少？
+:::quiz cheatsheet-basics-2
+执行此代码后 `x` 的值是多少？
 
 ```python
 x = 5
 x += 3
 ```
 
-</template>
+- [ ] 3
+- [x] 8
+- [ ] 5
+- [ ] 15
 
-<BaseQuizOption value="A">A. 3</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 8</BaseQuizOption>
-<BaseQuizOption value="C">C. 5</BaseQuizOption>
-<BaseQuizOption value="D">D. 15</BaseQuizOption>
-<BaseQuizAnswer>增强赋值运算符 <code>+=</code> 等同于 <code>x = x + 3</code>。所以 <code>x</code> 开始是 5，然后变为 5 + 3 = 8。</BaseQuizAnswer>
-</BaseQuiz>
+增强赋值运算符 `+=` 等同于 `x = x + 3`。所以 `x` 开始是 5，然后变为 5 + 3 = 8。
+:::
 
 ## 海象运算符 (Walrus Operator)
 
@@ -214,14 +200,9 @@ Hello
 
 海象运算符，或**赋值表达式运算符**，首次通过 [PEP 572](https://peps.python.org/pep-0572/) 引入于 2018 年，随后于 2019 年 10 月正式发布于 **Python 3.8**。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    语法语义和示例
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  <a href="https://peps.python.org/pep-0572/" target="_blank">PEP 572</a> 提供了海象运算符的语法、语义和示例。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **语法语义和示例**
+>
+> [PEP 572](https://peps.python.org/pep-0572/) 提供了海象运算符的语法、语义和示例。
 
 ## 数据类型
 
@@ -230,20 +211,20 @@ Hello
 | 数据类型                                                   | 示例                                     | 描述                 |
 | :--------------------------------------------------------- | :--------------------------------------- | :------------------- |
 | **数字 (Numbers)**                                         |                                          |                      |
-| <router-link to='/builtin/int'>`int`</router-link>         | `-2, -1, 0, 1, 2, 3, 4, 5`               | 整数                 |
-| <router-link to='/builtin/float'>`float`</router-link>     | `-1.25, -1.0, -0.5, 0.0, 0.5, 1.0, 1.25` | 带小数点的数字       |
-| <router-link to='/builtin/complex'>`complex`</router-link> | `2+3j, complex(1, 4)`                    | 具有实部和虚部的数字 |
+| [`int`](/builtin/int)         | `-2, -1, 0, 1, 2, 3, 4, 5`               | 整数                 |
+| [`float`](/builtin/float)     | `-1.25, -1.0, -0.5, 0.0, 0.5, 1.0, 1.25` | 带小数点的数字       |
+| [`complex`](/builtin/complex) | `2+3j, complex(1, 4)`                    | 具有实部和虚部的数字 |
 | **文本 (Text)**                                            |                                          |                      |
-| <router-link to='/builtin/str'>`str`</router-link>         | `'a', 'Hello!', "Python"`                | 文本和字符           |
+| [`str`](/builtin/str)         | `'a', 'Hello!', "Python"`                | 文本和字符           |
 | **布尔值 (Boolean)**                                       |                                          |                      |
-| <router-link to='/builtin/bool'>`bool`</router-link>       | `True, False`                            | True 或 False 值     |
+| [`bool`](/builtin/bool)       | `True, False`                            | True 或 False 值     |
 | **None**                                                   |                                          |                      |
 | `NoneType`                                                 | `None`                                   | 表示“无值”或“空”     |
 | **集合 (Collections)**                                     |                                          |                      |
-| <router-link to='/builtin/list'>`list`</router-link>       | `[1, 2, 3], ['a', 'b', 'c']`             | 有序、可更改的集合   |
-| <router-link to='/builtin/dict'>`dict`</router-link>       | `{'name': 'Alice', 'age': 30}`           | 键值对               |
-| <router-link to='/builtin/tuple'>`tuple`</router-link>     | `(1, 2, 3), ('a', 'b')`                  | 有序、不可更改的集合 |
-| <router-link to='/builtin/set'>`set`</router-link>         | `{1, 2, 3}, {'a', 'b', 'c'}`             | 无序的唯一项集合     |
+| [`list`](/builtin/list)       | `[1, 2, 3], ['a', 'b', 'c']`             | 有序、可更改的集合   |
+| [`dict`](/builtin/dict)       | `{'name': 'Alice', 'age': 30}`           | 键值对               |
+| [`tuple`](/builtin/tuple)     | `(1, 2, 3), ('a', 'b')`                  | 有序、不可更改的集合 |
+| [`set`](/builtin/set)         | `{1, 2, 3}, {'a', 'b', 'c'}`             | 无序的唯一项集合     |
 
 ### 快速示例
 
@@ -269,7 +250,7 @@ coordinates = (10, 20)     # tuple
 unique_ids = {1, 2, 3}     # set
 ```
 
-有关包含视觉示例和每种类型使用时机的详细说明的全面指南，请参阅：<router-link to="/blog/python-data-types">Python 数据类型：初学者的视觉指南</router-link>。
+有关包含视觉示例和每种类型使用时机的详细说明的全面指南，请参阅：[Python 数据类型：初学者的视觉指南](/blog/python-data-types)。
 
 ## 拼接和复制
 
@@ -336,17 +317,16 @@ my_var_2 = 'Hello'
 _spam = 'Hello'
 ```
 
-<BaseQuiz id="cheatsheet-basics-3" correct="C">
-<template #question>
+:::quiz cheatsheet-basics-3
 在 Python 基础知识中，以下哪个是有效的变量名？
-</template>
 
-<BaseQuizOption value="A">A. <code>3value</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>user-name</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>user_name</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>for</code></BaseQuizOption>
-<BaseQuizAnswer><code>user_name</code> 是一个有效的变量名，因为它只使用字母、数字和下划线，并且不以数字开头。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `3value`
+- [ ] `user-name`
+- [x] `user_name`
+- [ ] `for`
+
+`user_name` 是一个有效的变量名，因为它只使用字母、数字和下划线，并且不以数字开头。
+:::
 
 ## 注释
 
@@ -473,17 +453,16 @@ What is your name? Martha
 Hi, Martha
 ```
 
-<BaseQuiz id="cheatsheet-basics-4" correct="B">
-<template #question>
+:::quiz cheatsheet-basics-4
 在 Python 基础知识中，`input()` 返回什么类型？
-</template>
 
-<BaseQuizOption value="A">A. int</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. str</BaseQuizOption>
-<BaseQuizOption value="C">C. float</BaseQuizOption>
-<BaseQuizOption value="D">D. 取决于用户输入</BaseQuizOption>
-<BaseQuizAnswer><code>input()</code> 函数总是返回一个字符串，无论用户输入什么。如果需要，你需要将其转换为其他类型。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] int
+- [x] str
+- [ ] float
+- [ ] 取决于用户输入
+
+`input()` 函数总是返回一个字符串，无论用户输入什么。如果需要，你需要将其转换为其他类型。
+:::
 
 ## len() 函数
 
@@ -507,13 +486,10 @@ len(['cat', 3, 'dog'])  # 返回 3 (三个项目)
 3
 ```
 
-<base-warning>
-  <base-warning-title>空值测试</base-warning-title>
-  <base-warning-content>
-    对字符串、列表、字典等的空值测试不应使用
-    <code>len</code>，而应优先使用直接的布尔值评估。
-  </base-warning-content>
-</base-warning>
+> **空值测试**
+>
+> 对字符串、列表、字典等的空值测试不应使用
+> `len`，而应优先使用直接的布尔值评估。
 
 空值测试示例：
 
@@ -580,8 +556,7 @@ float('3.14')  # 返回 3.14
 3.14
 ```
 
-<BaseQuiz id="cheatsheet-basics-5" correct="C">
-<template #question>
+:::quiz cheatsheet-basics-5
 这段 Python 代码的结果是什么？
 
 ```python
@@ -589,22 +564,21 @@ result = int('42')
 type(result)
 ```
 
-</template>
+- [ ] `str`
+- [ ] `float`
+- [x] `int`
+- [ ] `NoneType`
 
-<BaseQuizOption value="A">A. <code>str</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>float</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>int</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>NoneType</code></BaseQuizOption>
-<BaseQuizAnswer><code>int()</code> 函数将字符串转换为整数。因此 <code>int('42')</code> 返回整数 <code>42</code>，而 <code>type(42)</code> 返回 <code>int</code>。</BaseQuizAnswer>
-</BaseQuiz>
+`int()` 函数将字符串转换为整数。因此 `int('42')` 返回整数 `42`，而 `type(42)` 返回 `int`。
+:::
 
 ## 相关链接
 
-- <router-link to="/blog/python-data-types">Python 数据类型：初学者的视觉指南</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python 推导式分步指南</router-link>
-- <router-link to="/cheatsheet/control-flow">控制流</router-link>
-- <router-link to="/cheatsheet/functions">函数</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">列表和元组</router-link>
-- <router-link to="/cheatsheet/dictionaries">字典</router-link>
-- <router-link to="/cheatsheet/sets">集合</router-link>
-- <router-link to="/cheatsheet/string-formatting">字符串格式化</router-link>
+- [Python 数据类型：初学者的视觉指南](/blog/python-data-types)
+- [Python 推导式分步指南](/blog/python-comprehensions-step-by-step)
+- [控制流](/cheatsheet/control-flow)
+- [函数](/cheatsheet/functions)
+- [列表和元组](/cheatsheet/lists-and-tuples)
+- [字典](/cheatsheet/dictionaries)
+- [集合](/cheatsheet/sets)
+- [字符串格式化](/cheatsheet/string-formatting)

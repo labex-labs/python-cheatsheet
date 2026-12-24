@@ -3,18 +3,11 @@ title: 'Python ascii() 内置函数 - Python 速查表'
 description: "与 repr() 类似，返回对象的打印表示形式的字符串，但使用 \\x、\\u 或 \\U 转义序列来转义 repr() 返回字符串中的非 ASCII 字符。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python ascii() 内置函数
-</base-title>
+# Python ascii() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#ascii">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    与 <code>repr()</code> 类似，返回一个对象的字符串可打印表示形式，但会使用 <code>\x</code>、<code>\u</code> 或 <code>\U</code> 转义序列转义 <code>repr()</code> 返回的字符串中的非 ASCII 字符。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#ascii)**
+>
+> 与 `repr()` 类似，返回一个对象的字符串可打印表示形式，但会使用 `\x`、`\u` 或 `\U` 转义序列转义 `repr()` 返回的字符串中的非 ASCII 字符。
 
 ## 简介
 
@@ -45,10 +38,10 @@ ascii(['A', 'ë'])
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/manipulating-strings">备忘单：字符串操作</router-link>
-- <router-link to="/blog/python-data-types">博客：Python 数据类型</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/chr">chr()</router-link>
-- <router-link to="/builtin/ord">ord()</router-link>
+- [备忘单：字符串操作](/cheatsheet/manipulating-strings)
+- [博客：Python 数据类型](/blog/python-data-types)
+- [repr()](/builtin/repr)
+- [str()](/builtin/str)
+- [bytes()](/builtin/bytes)
+- [chr()](/builtin/chr)
+- [ord()](/builtin/ord)

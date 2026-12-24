@@ -3,28 +3,21 @@ title: 'Встроенная функция Python range() - Шпаргалка 
 description: 'range() на самом деле является неизменяемым типом последовательности, а не функцией, как описано в разделах Диапазоны и типы последовательностей — list, tuple, range.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python range()
-</base-title>
+# Встроенная функция Python range()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#range">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Вместо функции range является неизменяемым типом последовательности, как описано в Ranges and Sequence Types — list, tuple, range.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#range)**
+>
+> Вместо функции range является неизменяемым типом последовательности, как описано в Ranges and Sequence Types — list, tuple, range.
 
 ## Введение
 
-Тип `range` обычно используется в циклах `for` для выполнения итераций определенное количество раз. `range` принимает три параметра: `start`, `stop` и `step`. Каждый параметр должен быть целым числом (либо встроенным <router-link to="/builtin/int">int</router-link>, либо любым объектом, реализующим специальный метод **index**()).
+Тип `range` обычно используется в циклах `for` для выполнения итераций определенное количество раз. `range` принимает три параметра: `start`, `stop` и `step`. Каждый параметр должен быть целым числом (либо встроенным [int](/builtin/int), либо любым объектом, реализующим специальный метод **index**()).
 
 Если указан только один параметр, он представляет параметр `stop`. Если параметр `step` вообще не указан, по умолчанию он будет равен `1`. Если параметр `start` не указан, по умолчанию он будет равен `0`.
 
 Диапазоны поддерживают отрицательные индексы, но они интерпретируются как индексация с конца последовательности, определяемой положительными индексами.
 
-\*\*\*Преимущество типа range перед обычным <router-link to="/builtin/list">list</router-link> или <router-link to="/builtin/tuple">tuple</router-link> заключается в том, что объект range всегда будет занимать одинаковый (небольшой) объем памяти, независимо от размера диапазона, который он представляет.
+\*\*\*Преимущество типа range перед обычным [list](/builtin/list) или [tuple](/builtin/tuple) заключается в том, что объект range всегда будет занимать одинаковый (небольшой) объем памяти, независимо от размера диапазона, который он представляет.
 
 ## Входные параметры
 
@@ -149,13 +142,13 @@ for i in range(1, 0):
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/control-flow">Шпаргалка: Управление потоком (циклы for)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Шпаргалка: Списки и кортежи</router-link>
-- <router-link to="/modules/itertools-module">Модуль: itertools</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Шпаргалка: Управление потоком (циклы for)](/cheatsheet/control-flow)
+- [Шпаргалка: Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [Модуль: itertools](/modules/itertools-module)
+- [len()](/builtin/len)
+- [reversed()](/builtin/reversed)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [int()](/builtin/int)

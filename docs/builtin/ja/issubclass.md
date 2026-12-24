@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 issubclass() - Python チートシート'
 description: 'クラスが classinfo のサブクラス（直接的、間接的、仮想的）である場合に True を返します。クラスはそれ自体のサブクラスと見なされます。classinfo はクラスオブジェクトのタプル（または再帰的に他のそのようなタプル）または Union 型の場合があり、その場合は class が classinfo のいずれかのエントリのサブクラスであれば True を返します。それ以外の場合は TypeError 例外が発生します。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 組み込み関数 issubclass()
-</base-title>
+# Python 組み込み関数 issubclass()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#issubclass">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   class が classinfo のサブクラス（直接的、間接的、または仮想的）である場合に True を返します。クラスはそれ自体のサブクラスと見なされます。classinfo はクラスオブジェクトのタプル（または再帰的に他のそのようなタプル）または Union Type にすることができ、その場合、class が classinfo のいずれかのエントリのサブクラスであれば True を返します。それ以外の場合は、TypeError 例外が発生します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#issubclass)より**
+>
+> class が classinfo のサブクラス（直接的、間接的、または仮想的）である場合に True を返します。クラスはそれ自体のサブクラスと見なされます。classinfo はクラスオブジェクトのタプル（または再帰的に他のそのようなタプル）または Union Type にすることができ、その場合、class が classinfo のいずれかのエントリのサブクラスであれば True を返します。それ以外の場合は、TypeError 例外が発生します。
 
 ## Introduction
 
@@ -40,7 +33,7 @@ False
 
 ## Relevant links
 
-- <router-link :to="'/builtin/isinstance'">`isinstance()`</router-link>
-- <router-link :to="'/builtin/type'">`type()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Basics</router-link>
-- <router-link :to="'/builtin/object'">`object()`</router-link>
+- [`isinstance()`](/builtin/isinstance)
+- [`type()`](/builtin/type)
+- [OOP Basics](/cheatsheet/oop-basics)
+- [`object()`](/builtin/object)

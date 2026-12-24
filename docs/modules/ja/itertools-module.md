@@ -3,21 +3,14 @@ title: 'Python itertools モジュール - Python チートシート'
 description: 'itertools モジュールは、イテレータ（リストや辞書など）を扱う際に高速かつメモリ効率の良いツール群です。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Itertools モジュール
-</base-title>
+# Python Itertools モジュール
 
-*itertools*モジュールは、イテレータ（<router-link to="/cheatsheet/lists-and-tuples">リスト</router-link>や<router-link to="/cheatsheet/dictionaries">辞書</router-link>など）を扱う際に、高速でメモリ効率の良い処理を目的としたツールのコレクションです。
+*itertools*モジュールは、イテレータ（[リスト](/cheatsheet/lists-and-tuples)や[辞書](/cheatsheet/dictionaries)など）を扱う際に、高速でメモリ効率の良い処理を目的としたツールのコレクションです。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://docs.python.org/3/library/itertools.html">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    このモジュールは、単独でも組み合わせて使用しても役立つ、高速でメモリ効率の良いツールのコアセットを標準化しています。
-    これらを組み合わせることで「イテレータ代数」が形成され、純粋な Python で特殊なツールを簡潔かつ効率的に構築することが可能になります。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/itertools.html)より**
+>
+> このモジュールは、単独でも組み合わせて使用しても役立つ、高速でメモリ効率の良いツールのコアセットを標準化しています。
+> これらを組み合わせることで「イテレータ代数」が形成され、純粋な Python で特殊なツールを簡潔かつ効率的に構築することが可能になります。
 
 *itertools*モジュールは標準ライブラリに含まれており、インポートする必要があります。いくつかの例では`operator`モジュールも使用します。
 
@@ -571,15 +564,15 @@ for each in itertools.zip_longest(colors, data, fillvalue=None):
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/control-flow">チートシート：制御フロー (for ループ)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">チートシート：リストとタプル</router-link>
-- <router-link to="/cheatsheet/comprehensions">チートシート：内包表記</router-link>
-- <router-link to="/cheatsheet/functions">チートシート：関数 (ジェネレータ)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">ブログ：Python 内包表記 ステップバイステップ</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/range">range()</router-link>
+- [チートシート：制御フロー (for ループ)](/cheatsheet/control-flow)
+- [チートシート：リストとタプル](/cheatsheet/lists-and-tuples)
+- [チートシート：内包表記](/cheatsheet/comprehensions)
+- [チートシート：関数 (ジェネレータ)](/cheatsheet/functions)
+- [ブログ：Python 内包表記 ステップバイステップ](/blog/python-comprehensions-step-by-step)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)
+- [enumerate()](/builtin/enumerate)
+- [range()](/builtin/range)

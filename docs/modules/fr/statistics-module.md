@@ -3,9 +3,7 @@ title: "Module Statistics Python - Aide-mémoire Python"
 description: "Le module `statistics` fournit des outils simples pour calculer des moyennes, des médianes et d’autres statistiques descriptives."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Statistics Python
-</base-title>
+# Module Statistics Python
 
 Le module `statistics` fournit des outils simples pour calculer des moyennes, des médianes et d’autres statistiques descriptives.
 
@@ -114,6 +112,6 @@ StatisticsError
 
 ## Liens pertinents
 
-- <router-link to="/modules/math-module">Module : math</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Aide-mémoire : Listes et tuples</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [Module : math](/modules/math-module)
+- [Aide-mémoire : Listes et tuples](/cheatsheet/lists-and-tuples)
+- [round()](/builtin/round)

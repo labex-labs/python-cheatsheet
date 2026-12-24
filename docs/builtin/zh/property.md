@@ -3,18 +3,11 @@ title: 'Python property() 内置函数 - Python 速查表'
 description: '返回一个属性对象。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python property() 内置函数
-</base-title>
+# Python property() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#property">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   返回一个属性（property）属性。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#property)**
+>
+> 返回一个属性（property）属性。
 
 ## 简介
 
@@ -72,9 +65,9 @@ John
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/oop-basics">备忘单：OOP 基础</router-link>
-- <router-link to="/cheatsheet/decorators">备忘单：装饰器</router-link>
-- <router-link to="/cheatsheet/dataclasses">备忘单：数据类</router-link>
-- <router-link to="/builtin/getattr">getattr()</router-link>
-- <router-link to="/builtin/setattr">setattr()</router-link>
-- <router-link to="/builtin/delattr">delattr()</router-link>
+- [备忘单：OOP 基础](/cheatsheet/oop-basics)
+- [备忘单：装饰器](/cheatsheet/decorators)
+- [备忘单：数据类](/cheatsheet/dataclasses)
+- [getattr()](/builtin/getattr)
+- [setattr()](/builtin/setattr)
+- [delattr()](/builtin/delattr)

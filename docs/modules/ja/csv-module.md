@@ -3,22 +3,16 @@ title: 'Python CSV モジュール - Python チートシート'
 description: 'Python の csv モジュールを使えば、CSV ファイルを簡単に操作できます。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python CSV モジュール
-</base-title>
+# Python CSV モジュール
 
 `csv` モジュールは、データ交換で一般的に使用される CSV ファイルの読み書きのためのツールを提供します。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    csv モジュール 対 手動ファイル読み書き
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    基本的なファイル操作と文字列メソッド（`read` または `write` および `split()` を使用した <code>open()</code> など）を使用して CSV ファイルを読み書きすることは可能ですが、<code>csv</code> モジュールは、引用符付きフィールド、埋め込みデリミタ、異なる改行コードなどのエッジケースを処理するように設計されています。これにより、他のプログラム（Excel など）によって生成された CSV ファイルとの互換性が確保され、解析エラーのリスクが軽減されます。ほとんどの CSV タスクでは、手動解析よりも <code>csv</code> モジュールを使用することを推奨します。
-    <br>
-    ファイル操作の基本については、<router-link to="/cheatsheet/file-directory-path">ファイルとディレクトリのパス</router-link> ページを参照してください。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **csv モジュール 対 手動ファイル読み書き**
+>
+> 基本的なファイル操作と文字列メソッド（`read` または `write` および `split()` を使用した `open()` など）を使用して CSV ファイルを読み書きすることは可能ですが、`csv` モジュールは、引用符付きフィールド、埋め込みデリミタ、異なる改行コードなどのエッジケースを処理するように設計されています。これにより、他のプログラム（Excel など）によって生成された CSV ファイルとの互換性が確保され、解析エラーのリスクが軽減されます。ほとんどの CSV タスクでは、手動解析よりも `csv` モジュールを使用することを推奨します。
+>
+>
+> ファイル操作の基本については、[ファイルとディレクトリのパス](/cheatsheet/file-directory-path) ページを参照してください。
 
 始めるには、モジュールをインポートします。
 
@@ -44,7 +38,7 @@ with open(file_path, 'r', newline='') as csvfile:
     print(line)
 ```
 
-この関数はリーダーオブジェクトを返し、それを簡単に反復処理することで各行を取得できます。対応する行の各列には、組み込み関数 [`split()`](https://labex.io/pythoncheatsheet/ja/cheatsheet/manipulating-strings#split) を使用する必要なく、インデックスでアクセスできます。
+この関数はリーダーオブジェクトを返し、それを簡単に反復処理することで各行を取得できます。対応する行の各列には、組み込み関数 [`split()`](/cheatsheet/manipulating-strings#split) を使用する必要なく、インデックスでアクセスできます。
 
 ## csv.writer()
 
@@ -164,4 +158,4 @@ with open('data_semicolon.csv', newline='') as csvfile:
 reader = csv.reader(csvfile, quotechar="'")
 ```
 
-詳細については、<a href="https://docs.python.org/3/library/csv.html" target="_blank" rel="noopener">公式 Python csv モジュールのドキュメント</a>を参照してください。
+詳細については、[公式 Python csv モジュールのドキュメント](https://docs.python.org/3/library/csv.html)を参照してください。

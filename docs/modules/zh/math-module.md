@@ -3,9 +3,7 @@ title: "Python Math 模块 - Python 速查表"
 description: "`math` 模块提供数学函数，例如 `sqrt`、`ceil`、`floor`、`pi` 和 `isclose`。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Math 模块
-</base-title>
+# Python Math 模块
 
 `math` 模块提供数学函数，例如 `sqrt`、`ceil`、`floor`、`pi` 和 `isclose`。
 
@@ -13,7 +11,7 @@ Python Math 模块
 import math
 ```
 
-`math` 中的函数用于处理普通数字，并返回 `int` 或 `float`。如果是数字列表，请查看 <router-link to="/modules/statistics-module">statistics</router-link> 模块。
+`math` 中的函数用于处理普通数字，并返回 `int` 或 `float`。如果是数字列表，请查看 [statistics](/modules/statistics-module) 模块。
 
 ## 基本函数
 
@@ -95,6 +93,6 @@ print(math.gcd(12, 18))
 
 ## 相关链接
 
-- <router-link to="/modules/statistics-module">模块：statistics</router-link>
-- <router-link to="/cheatsheet/basics">速查表：基础知识</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [模块：statistics](/modules/statistics-module)
+- [速查表：基础知识](/cheatsheet/basics)
+- [round()](/builtin/round)

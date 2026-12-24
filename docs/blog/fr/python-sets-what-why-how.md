@@ -5,32 +5,15 @@ date: 'July 27, 2018'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/sets.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Ensembles Python : Quoi, Pourquoi et Comment - Aide-mémoire Python"
-    description: "En programmation, il existe plusieurs façons d'écrire du code. Certaines sont considérées comme mauvaises, d'autres claires, concises et maintenables, ou 'pythoniques'. Dans cet article, nous allons explorer comment les ensembles Python peuvent améliorer non seulement la lisibilité, mais aussi accélérer le temps d'exécution de nos programmes."
-    date: "July 27, 2018"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/sets.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Ensembles Python : Quoi, Pourquoi et Comment - Aide-mémoire Python" />
+# Ensembles Python : Quoi, Pourquoi et Comment
 
 Python est équipé de plusieurs types de données intégrés pour nous aider à organiser nos données. Ces structures comprennent les `lists` (listes), les `dictionaries` (dictionnaires), les `tuples` (tuples) et les `sets` (ensembles).
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#sets">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Un <code>set</code> est une <b>collection non ordonnée</b> sans <b>éléments dupliqués</b>. Les utilisations de base comprennent le <b>test d'appartenance</b> et l'<b>élimination des entrées dupliquées</b>. Les objets Set prennent également en charge les opérations mathématiques telles que l'<b>union</b>, l'<b>intersection</b>, la <b>différence</b> et la <b>différence symétrique</b>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/tutorial/datastructures.html#sets)**
+>
+> Un `set` est une **collection non ordonnée** sans **éléments dupliqués**. Les utilisations de base comprennent le **test d'appartenance** et l'**élimination des entrées dupliquées**. Les objets Set prennent également en charge les opérations mathématiques telles que l'**union**, l'**intersection**, la **différence** et la **différence symétrique**.
 
 Dans cet article, nous allons passer en revue chacun des éléments énumérés dans la définition ci-dessus. Commençons tout de suite et voyons comment nous pouvons les créer.
 
@@ -59,14 +42,9 @@ Il existe deux façons de créer un ensemble : l'une consiste à utiliser la fon
 >>>
 ```
 
-<base-warning>
-  <base-warning-title>
-    Ensembles Vides
-  </base-warning-title>
-  <base-warning-content>
-    Lors de la création d'un ensemble, assurez-vous de ne pas utiliser d'accolades vides <code>{}</code>, sinon vous obtiendrez un dictionnaire vide à la place.
-  </base-warning-content>
-</base-warning>
+> **Ensembles Vides**
+>
+> Lors de la création d'un ensemble, assurez-vous de ne pas utiliser d'accolades vides `{}`, sinon vous obtiendrez un dictionnaire vide à la place.
 
 ```python
 >>> s = {}
@@ -89,14 +67,9 @@ Maintenant que vous savez comment créer un ensemble et quel type d'éléments i
 
 Nous pouvons écrire du code de plus d'une manière. Certaines sont considérées comme plutôt mauvaises, et d'autres, _claires, concises et maintenables_. Ou "[_pythoniques_](http://docs.python-guide.org/en/latest/writing/style/)".
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de <a target="_blank" href="http://docs.python-guide.org/en/latest/">The Hitchhiker’s Guide to Python</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Lorsqu'un développeur Python expérimenté (un Pythonista) qualifie des portions de code de non « Pythoniques », il signifie généralement que ces lignes de code ne suivent pas les directives courantes et ne parviennent pas à exprimer leur intention de la manière considérée comme la meilleure (lire : la plus lisible).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de [The Hitchhiker’s Guide to Python](http://docs.python-guide.org/en/latest/)**
+>
+> Lorsqu'un développeur Python expérimenté (un Pythonista) qualifie des portions de code de non « Pythoniques », il signifie généralement que ces lignes de code ne suivent pas les directives courantes et ne parviennent pas à exprimer leur intention de la manière considérée comme la meilleure (lire : la plus lisible).
 
 Commençons à explorer la manière dont les ensembles Python peuvent nous aider non seulement en termes de lisibilité, mais aussi en termes de temps d'exécution de notre programme.
 
@@ -191,20 +164,18 @@ Utilisons maintenant le module _timeit_ et voyons le temps d'exécution des list
 
 Non seulement nous écrivons _moins de lignes de code_ avec les ensembles qu'avec les compréhensions de liste, mais nous obtenons également un code plus _lisible_ et plus _performant_.
 
-<base-warning>
-  <base-warning-title>
-    Rappelez-vous que les ensembles ne sont pas ordonnés
-  </base-warning-title>
-  <base-warning-content>
-    Il n'y a aucune garantie que lors de leur reconversion en liste, l'ordre des éléments sera préservé.
-  </base-warning-content>
-</base-warning>
+> **Rappelez-vous que les ensembles ne sont pas ordonnés**
+>
+> Il n'y a aucune garantie que lors de leur reconversion en liste, l'ordre des éléments sera préservé.
 
 Tiré du [Zen de Python](https://www.python.org/dev/peps/pep-0020/) :
 
-> Le beau est préférable à l'affreux. <br>
-> L'explicite est préférable à l'implicite.<br>
-> Le simple est préférable au complexe.<br>
+> Le beau est préférable à l'affreux.
+
+> L'explicite est préférable à l'implicite.
+
+> Le simple est préférable au complexe.
+
 > Le plat est préférable à l'imbriqué.
 
 Les ensembles ne sont-ils pas simplement Beaux, Explicites, Simples et Plats ?

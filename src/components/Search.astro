@@ -1,0 +1,25 @@
+---
+import { SITE_PATH, type Locale } from '../../shared/site'
+import { translations } from '../lib/site'
+import Icon from './Icon.astro'
+interface Props { lang: Locale }
+const { lang } = Astro.props
+const { tools } = translations(lang)
+const provider = {
+  appId: import.meta.env.VITE_DOCSEARCH_APP_ID,
+  indexName: import.meta.env.VITE_DOCSEARCH_INDEX_NAME,
+  apiKey: import.meta.env.VITE_DOCSEARCH_API_KEY,
+}
+---
+{provider.appId && provider.indexName && provider.apiKey && <div hidden id="docsearch" data-config={JSON.stringify(provider)}></div>}
+<dialog id="search-dialog" aria-label={tools.search} data-index={SITE_PATH + '/search/' + lang + '.json'}>
+  <div class="search-field">
+    <Icon name="search" size={21} />
+    <input type="text" role="searchbox" enterkeyhint="search" autocapitalize="none" placeholder={tools.find} aria-label={tools.find} aria-controls="results" autocomplete="off" spellcheck="false" />
+    <form method="dialog">
+      <button type="submit" class="icon-button" aria-label={tools.close}><Icon name="close" /></button>
+    </form>
+  </div>
+  <p role="status" hidden></p>
+  <nav id="results" aria-label={tools.search}></nav>
+</dialog>

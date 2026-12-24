@@ -3,18 +3,11 @@ title: 'Função Integrada oct() do Python - Guia Rápido Python'
 description: 'Converte um número inteiro para uma string octal prefixada com “0o”. O resultado é uma expressão Python válida. Se x não for um objeto int do Python, ele deve definir um método __index__() que retorna um inteiro.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in oct() do Python
-</base-title>
+# Função built-in oct() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#oct">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Converte um número inteiro para uma string octal prefixada com “0o”. O resultado é uma expressão Python válida. Se x não for um objeto <router-link to="/builtin/int">int</router-link> do Python, ele deve definir um método __index__() que retorna um inteiro.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#oct)**
+>
+> Converte um número inteiro para uma string octal prefixada com “0o”. O resultado é uma expressão Python válida. Se x não for um objeto [int](/builtin/int) do Python, ele deve definir um método __index__() que retorna um inteiro.
 
 ## Introdução
 
@@ -43,9 +36,9 @@ print(oct(1000))
 
 ## Links relevantes
 
-- <router-link to="/blog/python-data-types">Blog: Tipos de Dados do Python</router-link>
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: Formatação de Strings</router-link>
-- <router-link to="/builtin/bin">bin()</router-link>
-- <router-link to="/builtin/hex">hex()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
+- [Blog: Tipos de Dados do Python](/blog/python-data-types)
+- [Cheat Sheet: Formatação de Strings](/cheatsheet/string-formatting)
+- [bin()](/builtin/bin)
+- [hex()](/builtin/hex)
+- [int()](/builtin/int)
+- [format()](/builtin/format)

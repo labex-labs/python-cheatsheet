@@ -4,11 +4,7 @@ description: "L'environnement virtuel permet de tester du code Python dans des e
 labUrl: 'https://labex.io/fr/labs/python-python-virtual-environments-633669?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Environnement Virtuel
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Environnement Virtuel
 
 L'utilisation d'un Environnement Virtuel sert à tester du code Python dans des environnements encapsulés, et également à éviter de remplir l'installation Python de base avec des bibliothèques que nous pourrions n'utiliser que pour un seul projet.
 
@@ -30,17 +26,16 @@ python3 -m venv venv
 
 Ceci crée un répertoire `venv` dans votre dossier actuel contenant l'environnement virtuel.
 
-<BaseQuiz id="cheatsheet-virtual-environments-1" correct="A">
-<template #question>
-Quelle commande est utilisée pour créer un environnement virtuel avec <code>venv</code> ?
-</template>
+:::quiz cheatsheet-virtual-environments-1
+Quelle commande est utilisée pour créer un environnement virtuel avec `venv` ?
 
-<BaseQuizOption value="A" correct>A. <code>python -m venv venv</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>python create venv</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>venv create</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>python venv new</code></BaseQuizOption>
-<BaseQuizAnswer>La commande <code>python -m venv venv</code> crée un environnement virtuel. L'indicateur <code>-m</code> exécute le module venv, et <code>venv</code> à la fin est le nom du répertoire à créer.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `python -m venv venv`
+- [ ] `python create venv`
+- [ ] `venv create`
+- [ ] `python venv new`
+
+La commande `python -m venv venv` crée un environnement virtuel. L'indicateur `-m` exécute le module venv, et `venv` à la fin est le nom du répertoire à créer.
+:::
 
 2. Activer l'environnement virtuel
 
@@ -58,17 +53,16 @@ venv\Scripts\activate
 
 Une fois activé, vous verrez `(venv)` au début de votre invite de commande, indiquant que l'environnement virtuel est actif.
 
-<BaseQuiz id="cheatsheet-virtual-environments-2" correct="B">
-<template #question>
+:::quiz cheatsheet-virtual-environments-2
 Comment activer un environnement virtuel sur Linux/macOS ?
-</template>
 
-<BaseQuizOption value="A">A. <code>activate venv</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>source venv/bin/activate</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>venv activate</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>python venv activate</code></BaseQuizOption>
-<BaseQuizAnswer>Sur Linux/macOS, vous activez un environnement virtuel en utilisant <code>source venv/bin/activate</code>. Sur Windows, vous utiliseriez <code>venv\Scripts\activate</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `activate venv`
+- [x] `source venv/bin/activate`
+- [ ] `venv activate`
+- [ ] `python venv activate`
+
+Sur Linux/macOS, vous activez un environnement virtuel en utilisant `source venv/bin/activate`. Sur Windows, vous utiliseriez `venv\Scripts\activate`.
+:::
 
 3. Installer des paquets
 
@@ -90,17 +84,16 @@ deactivate
 
 Le préfixe `(venv)` disparaîtra de votre invite de commande.
 
-<BaseQuiz id="cheatsheet-virtual-environments-3" correct="A">
-<template #question>
+:::quiz cheatsheet-virtual-environments-3
 Quel est l'objectif principal de l'utilisation d'un environnement virtuel ?
-</template>
 
-<BaseQuizOption value="A" correct>A. Isoler les dépendances du projet et éviter de remplir l'installation Python de base</BaseQuizOption>
-<BaseQuizOption value="B">B. Rendre Python plus rapide</BaseQuizOption>
-<BaseQuizOption value="C">C. Crypter le code Python</BaseQuizOption>
-<BaseQuizOption value="D">D. Compiler Python en code machine</BaseQuizOption>
-<BaseQuizAnswer>Les environnements virtuels vous permettent de tester du code Python dans des environnements encapsulés et d'éviter de remplir l'installation Python de base avec des bibliothèques qui pourraient n'être utilisées que pour un seul projet. Cela aide à gérer les dépendances par projet.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Isoler les dépendances du projet et éviter de remplir l'installation Python de base
+- [ ] Rendre Python plus rapide
+- [ ] Crypter le code Python
+- [ ] Compiler Python en code machine
+
+Les environnements virtuels vous permettent de tester du code Python dans des environnements encapsulés et d'éviter de remplir l'installation Python de base avec des bibliothèques qui pourraient n'être utilisées que pour un seul projet. Cela aide à gérer les dépendances par projet.
+:::
 
 ## virtualenv
 
@@ -154,14 +147,9 @@ workon HelloWorld
 
 ## Poetry
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Du site web de <a href="https://python-poetry.org/">Poetry</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Poetry est un outil de gestion des dépendances et de packaging en Python. Il vous permet de déclarer les bibliothèques dont votre projet dépend et il les gérera (installera/mettra à jour) pour vous.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Du site web de [Poetry](https://python-poetry.org/)**
+>
+> Poetry est un outil de gestion des dépendances et de packaging en Python. Il vous permet de déclarer les bibliothèques dont votre projet dépend et il les gérera (installera/mettra à jour) pour vous.
 
 1. Installer Poetry
 
@@ -233,20 +221,15 @@ poetry remove pendulum
 
 Pour plus d'informations, consultez la [documentation](https://poetry.eustace.io/docs/) ou lisez ici :
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Projets Python avec Poetry et VSCode. Partie 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Projets Python avec Poetry et VSCode. Partie 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Projets Python avec Poetry et VSCode. Partie 3</router-link>
+- [Projets Python avec Poetry et VSCode. Partie 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Projets Python avec Poetry et VSCode. Partie 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Projets Python avec Poetry et VSCode. Partie 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 
 ## Pipenv
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Du site web de <a target="_blank" href="https://pipenv.pypa.io/en/latest/">Pipenv</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Pipenv est un outil qui vise à apporter le meilleur de tous les mondes du packaging (bundler, composer, npm, cargo, yarn, etc.) au monde Python. Windows est un citoyen de première classe, dans notre monde.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Du site web de [Pipenv](https://pipenv.pypa.io/en/latest/)**
+>
+> Pipenv est un outil qui vise à apporter le meilleur de tous les mondes du packaging (bundler, composer, npm, cargo, yarn, etc.) au monde Python. Windows est un citoyen de première classe, dans notre monde.
 
 1. Installer pipenv
 
@@ -285,14 +268,9 @@ Trouvez plus d'informations et une vidéo sur [docs.pipenv.org](https://docs.pip
 
 ## Anaconda
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="k" href="https://anaconda.com/">Anaconda</a> est un autre outil populaire pour gérer les paquets Python.
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Où les paquets, les notebooks, les projets et les environnements sont partagés. Votre lieu pour l'hébergement public gratuit de paquets conda.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Anaconda](https://anaconda.com/) est un autre outil populaire pour gérer les paquets Python.**
+>
+> Où les paquets, les notebooks, les projets et les environnements sont partagés. Votre lieu pour l'hébergement public gratuit de paquets conda.
 
 Utilisation :
 
@@ -318,14 +296,9 @@ conda deactivate
 
 ## UV
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.astral.sh/uv/">Documentation UV</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    UV est un installateur et résolveur de paquets Python extrêmement rapide, conçu comme un remplacement direct pour les flux de travail pip et pip-tools. UV est 10 à 100 fois plus rapide que pip et fournit une gestion unifiée des paquets, la création d'environnements virtuels et la gestion des versions Python.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [Documentation UV](https://docs.astral.sh/uv/)**
+>
+> UV est un installateur et résolveur de paquets Python extrêmement rapide, conçu comme un remplacement direct pour les flux de travail pip et pip-tools. UV est 10 à 100 fois plus rapide que pip et fournit une gestion unifiée des paquets, la création d'environnements virtuels et la gestion des versions Python.
 
 1. Installer UV
 
@@ -367,9 +340,9 @@ UV gère automatiquement les environnements virtuels, les versions Python et les
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/packaging">Packaging</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Projets Python avec Poetry et VSCode. Partie 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Projets Python avec Poetry et VSCode. Partie 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Projets Python avec Poetry et VSCode. Partie 3</router-link>
-- <router-link to="/blog/python-uv-package-manager">UV : Le gestionnaire de paquets Python ultra-rapide</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [Packaging](/cheatsheet/packaging)
+- [Projets Python avec Poetry et VSCode. Partie 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Projets Python avec Poetry et VSCode. Partie 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Projets Python avec Poetry et VSCode. Partie 3](/blog/python-projects-with-poetry-and-vscode-part-3)
+- [UV : Le gestionnaire de paquets Python ultra-rapide](/blog/python-uv-package-manager)
+- [import()](/builtin/import)

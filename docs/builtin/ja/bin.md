@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 bin() - Python チートシート'
 description: '整数を「0b」で始まるバイナリ文字列に変換します。結果は有効な Python 式です。x が Python の int オブジェクトでない場合、整数を返す__index__() メソッドを定義する必要があります。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 組み込み関数 bin()
-</base-title>
+# Python 組み込み関数 bin()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#bin">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    整数をプレフィックス "0b" を付けたバイナリ文字列に変換します。結果は有効な Python 式になります。x が Python の int オブジェクトでない場合、整数を返す<code>__index__()</code>メソッドを定義している必要があります。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#bin)より**
+>
+> 整数をプレフィックス "0b" を付けたバイナリ文字列に変換します。結果は有効な Python 式になります。x が Python の int オブジェクトでない場合、整数を返す`__index__()`メソッドを定義している必要があります。
 
 ## はじめに
 
@@ -45,9 +38,9 @@ print(bin(1000))
 
 ## 関連リンク
 
-- <router-link to="/blog/python-data-types">ブログ：Python データ型</router-link>
-- <router-link to="/cheatsheet/string-formatting">チートシート：文字列フォーマット</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/hex">hex()</router-link>
-- <router-link to="/builtin/oct">oct()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
+- [ブログ：Python データ型](/blog/python-data-types)
+- [チートシート：文字列フォーマット](/cheatsheet/string-formatting)
+- [int()](/builtin/int)
+- [hex()](/builtin/hex)
+- [oct()](/builtin/oct)
+- [format()](/builtin/format)

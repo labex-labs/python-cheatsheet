@@ -3,21 +3,14 @@ title: 'Módulo Python Itertools - Folha de Dicas Python'
 description: 'O módulo itertools é uma coleção de ferramentas destinadas a serem rápidas e a usar a memória de forma eficiente ao lidar com iteradores (como listas ou dicionários).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Python Itertools
-</base-title>
+# Módulo Python Itertools
 
-O módulo _itertools_ é uma coleção de ferramentas destinadas a serem rápidas e a usar a memória de forma eficiente ao lidar com iteradores (como <router-link to="/cheatsheet/lists-and-tuples">listas</router-link> ou <router-link to="/cheatsheet/dictionaries">dicionários</router-link>).
+O módulo _itertools_ é uma coleção de ferramentas destinadas a serem rápidas e a usar a memória de forma eficiente ao lidar com iteradores (como [listas](/cheatsheet/lists-and-tuples) ou [dicionários](/cheatsheet/dictionaries)).
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a href="https://docs.python.org/3/library/itertools.html">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    O módulo padroniza um conjunto central de ferramentas rápidas e eficientes em termos de memória que são úteis por si só ou em combinação.
-    Juntas, elas formam uma “álgebra de iteradores”, tornando possível construir ferramentas especializadas de forma sucinta e eficiente em Python puro.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/itertools.html)**
+>
+> O módulo padroniza um conjunto central de ferramentas rápidas e eficientes em termos de memória que são úteis por si só ou em combinação.
+> Juntas, elas formam uma “álgebra de iteradores”, tornando possível construir ferramentas especializadas de forma sucinta e eficiente em Python puro.
 
 O módulo _itertools_ faz parte da biblioteca padrão e deve ser importado. Alguns exemplos também usam o módulo `operator`.
 
@@ -571,15 +564,15 @@ for each in itertools.zip_longest(colors, data, fillvalue=None):
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Fluxo de Controle (laços for)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas e Tuplas</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Compreensões</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Funções (Geradores)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Blog: Compreensões Python Passo a Passo</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/range">range()</router-link>
+- [Cheat Sheet: Fluxo de Controle (laços for)](/cheatsheet/control-flow)
+- [Cheat Sheet: Listas e Tuplas](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Compreensões](/cheatsheet/comprehensions)
+- [Cheat Sheet: Funções (Geradores)](/cheatsheet/functions)
+- [Blog: Compreensões Python Passo a Passo](/blog/python-comprehensions-step-by-step)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)
+- [enumerate()](/builtin/enumerate)
+- [range()](/builtin/range)

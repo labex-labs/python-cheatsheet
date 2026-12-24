@@ -3,18 +3,11 @@ title: 'Fonction intégrée sum() de Python - Aide-mémoire Python'
 description: "Additionne la valeur de départ et les éléments d'un itérable de gauche à droite et retourne le total. Les éléments de l'itérable sont normalement des nombres, et la valeur de départ ne peut pas être une chaîne de caractères."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python sum()
-</base-title>
+# Fonction intégrée Python sum()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Extrait de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#func-sum">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    La somme commence par la valeur de départ et les éléments d'un itérable de gauche à droite et retourne le total. Les éléments de l'itérable sont normalement des nombres, et la valeur de départ ne peut pas être une chaîne de caractères.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Extrait de la [documentation Python 3](https://docs.python.org/3/library/functions.html#func-sum)**
+>
+> La somme commence par la valeur de départ et les éléments d'un itérable de gauche à droite et retourne le total. Les éléments de l'itérable sont normalement des nombres, et la valeur de départ ne peut pas être une chaîne de caractères.
 
 ## Introduction
 
@@ -46,12 +39,12 @@ print(sum(numbers, 10))  # 10 + 1 + 2 + 3
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet : Listes et Tuples</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet : Compréhensions</router-link>
-- <router-link to="/blog/python-data-types">Blog : Types de données Python</router-link>
-- <router-link to="/modules/itertools-module">Module : itertools</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/max">max()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [Cheat Sheet : Listes et Tuples](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet : Compréhensions](/cheatsheet/comprehensions)
+- [Blog : Types de données Python](/blog/python-data-types)
+- [Module : itertools](/modules/itertools-module)
+- [len()](/builtin/len)
+- [min()](/builtin/min)
+- [max()](/builtin/max)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

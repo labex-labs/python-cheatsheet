@@ -5,32 +5,15 @@ date: 'July 27, 2018'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/sets.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Python セット：概要、利点、使い方 - Python チートシート"
-    description: "コード記述には複数の方法があります。中には悪いとされる方法もあれば、明確で簡潔、保守性の高い、つまり Python らしい方法もあります。本記事では、Python のセットがコードの可読性だけでなく、プログラムの実行速度向上にどのように役立つかを解説します。"
-    date: "July 27, 2018"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/sets.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Pythonセット：概要、利点、使い方 - Pythonチートシート" />
+# Pythonセット：概要、利点、使い方
 
 Python には、データを整理するのに役立ついくつかの組み込みデータ型が用意されています。これらの構造には、`lists`、`dictionaries`、`tuples`、`sets` が含まれます。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#sets">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>set</code> は、**重複する要素を持たない** <b>順序付けられていないコレクション</b>です。基本的な用途には、<b>メンバーシップテスト</b>や<b>重複エントリの削除</b>があります。セットオブジェクトは、<b>和集合</b>、<b>積集合</b>、<b>差集合</b>、<b>対称差</b>などの数学的な操作もサポートします。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/tutorial/datastructures.html#sets)より**
+>
+> `set` は、**重複する要素を持たない** **順序付けられていないコレクション**です。基本的な用途には、**メンバーシップテスト**や**重複エントリの削除**があります。セットオブジェクトは、**和集合**、**積集合**、**差集合**、**対称差**などの数学的な操作もサポートします。
 
 この記事では、上記の定義にリストされているすべての要素をレビューします。早速始めて、それらをどのように作成できるかを見てみましょう。
 
@@ -59,14 +42,9 @@ Python には、データを整理するのに役立ついくつかの組み込�
 >>>
 ```
 
-<base-warning>
-  <base-warning-title>
-    空のセット
-  </base-warning-title>
-  <base-warning-content>
-    セットを作成する際は、空の波括弧 <code>{}</code> を使用しないように注意してください。そうしないと、代わりに空の辞書が作成されます。
-  </base-warning-content>
-</base-warning>
+> **空のセット**
+>
+> セットを作成する際は、空の波括弧 `{}` を使用しないように注意してください。そうしないと、代わりに空の辞書が作成されます。
 
 ```python
 >>> s = {}
@@ -89,14 +67,9 @@ TypeError: unhashable type: 'list'
 
 コードは複数の方法で記述できます。一部はかなり悪いと見なされ、その他は、*明確で、簡潔で、保守可能*です。または「[_Pythonic_](http://docs.python-guide.org/en/latest/writing/style/)」です。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="http://docs.python-guide.org/en/latest/">The Hitchhiker’s Guide to Python</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    ベテランの Python 開発者 (Pythonista) がコードの一部を「Pythonic ではない」と呼ぶ場合、通常、それらのコード行が一般的なガイドラインに従っておらず、意図を最良の方法（つまり、最も読みやすい方法）で表現できていないことを意味します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[The Hitchhiker’s Guide to Python](http://docs.python-guide.org/en/latest/)より**
+>
+> ベテランの Python 開発者 (Pythonista) がコードの一部を「Pythonic ではない」と呼ぶ場合、通常、それらのコード行が一般的なガイドラインに従っておらず、意図を最良の方法（つまり、最も読みやすい方法）で表現できていないことを意味します。
 
 Python のセットが可読性だけでなく、プログラムの実行時間にもどのように役立つかを探り始めましょう。
 
@@ -191,20 +164,18 @@ TypeError: 'set' object is not subscriptable
 
 セットを使用すると、リスト内包表記よりも**コードの記述行数が少なく**なり、より**読みやすく**、より**パフォーマンスの高い**コードが得られます。
 
-<base-warning>
-  <base-warning-title>
-    セットは順序付けられていないことを覚えておいてください
-  </base-warning-title>
-  <base-warning-content>
-    リストに変換し直したときに要素の順序が保持される保証はありません。
-  </base-warning-content>
-</base-warning>
+> **セットは順序付けられていないことを覚えておいてください**
+>
+> リストに変換し直したときに要素の順序が保持される保証はありません。
 
 [Zen of Python](https://www.python.org/dev/peps/pep-0020/)より：
 
-> 美しいことは醜いことよりも良い。 <br>
-> 明示的であることは暗黙的であることよりも良い。<br>
-> シンプルであることは複雑であることよりも良い。<br>
+> 美しいことは醜いことよりも良い。
+
+> 明示的であることは暗黙的であることよりも良い。
+
+> シンプルであることは複雑であることよりも良い。
+
 > フラットであることはネストされていることよりも良い。
 
 セットは、これらすべてではないでしょうか？

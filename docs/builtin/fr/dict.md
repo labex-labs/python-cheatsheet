@@ -3,22 +3,15 @@ title: 'Fonction intégrée dict() de Python - Aide-mémoire Python'
 description: "Créez un nouveau dictionnaire. L'objet dict est la classe de dictionnaire. Consultez dict et Types de mappage — dict pour la documentation sur cette classe."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-La fonction intégrée Python dict()
-</base-title>
+# La fonction intégrée Python dict()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    À partir de la <a target="_blank" href="https://docs.python.org/3/library/stdtypes.html#dict">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Crée un nouveau dictionnaire. L'objet `dict` est la classe de dictionnaire.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **À partir de la [documentation Python 3](https://docs.python.org/3/library/stdtypes.html#dict)**
+>
+> Crée un nouveau dictionnaire. L'objet `dict` est la classe de dictionnaire.
 
 Le constructeur `dict()` en Python est une manière polyvalente de créer des dictionnaires.
 
-Vous pouvez créer un dictionnaire vide, ou créer un dictionnaire à partir d'arguments mots-clés ou à partir d'un <router-link to="/builtin/iter">itérable</router-link> de paires clé-valeur.
+Vous pouvez créer un dictionnaire vide, ou créer un dictionnaire à partir d'arguments mots-clés ou à partir d'un [itérable](/builtin/iter) de paires clé-valeur.
 
 ## Exemples
 
@@ -70,9 +63,9 @@ type(a)
 
 ## Liens pertinents
 
-- <router-link :to="'/builtin/iter'">`iter()`</router-link>
-- <router-link :to="'/cheatsheet/dictionaries'">Dictionnaires</router-link>
-- <router-link :to="'/blog/python-data-types'">Types de données Python</router-link>
-- <router-link :to="'/builtin/len'">`len()`</router-link>
-- <router-link :to="'/builtin/list'">`list()`</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
+- [`iter()`](/builtin/iter)
+- [Dictionnaires](/cheatsheet/dictionaries)
+- [Types de données Python](/blog/python-data-types)
+- [`len()`](/builtin/len)
+- [`list()`](/builtin/list)
+- [`tuple()`](/builtin/tuple)

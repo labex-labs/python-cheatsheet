@@ -3,9 +3,7 @@ title: 'Модуль Python Subprocess - Шпаргалка по Python'
 description: 'Модуль subprocess позволяет запускать и управлять системными процессами.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Python Subprocess
-</base-title>
+# Модуль Python Subprocess
 
 [Subprocess](https://docs.python.org/3/library/subprocess.html) — это встроенный модуль, который позволяет нам запускать новые системные процессы, подключаться к их потокам ввода/вывода/ошибок и получать их коды возврата.
 
@@ -37,14 +35,9 @@ Hello World!
 
 Обе команды автоматически выведут результат в терминал.
 
-<base-warning>
-  <base-warning-title>
-    ПРЕДУПРЕЖДЕНИЕ
-  </base-warning-title>
-  <base-warning-content>
-    Избегайте использования `shell=True` с недоверенным вводом (риск внедрения команд оболочки).
-  </base-warning-content>
-</base-warning>
+> **ПРЕДУПРЕЖДЕНИЕ**
+>
+> Избегайте использования `shell=True` с недоверенным вводом (риск внедрения команд оболочки).
 
 ## Захват вывода
 
@@ -123,8 +116,8 @@ with open('output.txt', 'w') as f:
 
 ## Соответствующие ссылки
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Чтение и запись файлов</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Cheat Sheet: Путь к файлу и каталогу</router-link>
-- <router-link to="/cheatsheet/exception-handling">Cheat Sheet: Обработка исключений</router-link>
-- <router-link to="/modules/os-module">Module: os</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Cheat Sheet: Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: Путь к файлу и каталогу](/cheatsheet/file-directory-path)
+- [Cheat Sheet: Обработка исключений](/cheatsheet/exception-handling)
+- [Module: os](/modules/os-module)
+- [open()](/builtin/open)

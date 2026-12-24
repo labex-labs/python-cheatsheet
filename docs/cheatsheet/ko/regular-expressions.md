@@ -4,20 +4,11 @@ description: '정규 표현식 (regex) 은 텍스트에서 검색 패턴을 지�
 labUrl: 'https://labex.io/ko/labs/python-python-regular-expressions-633664?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-정규 표현식
-</base-title>
+# 정규 표현식
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Regular_expression">정규 표현식</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    정규 표현식 (regex 로 약칭) 은 텍스트에서 검색 패턴을 지정하는 문자 시퀀스입니다. [...] 문자열에서 "찾기" 또는 "찾아 바꾸기" 작업이나 입력 유효성 검사를 위해 문자열 검색 알고리즘에서 사용됩니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[정규 표현식](https://en.wikipedia.org/wiki/Regular_expression)**
+>
+> 정규 표현식 (regex 로 약칭) 은 텍스트에서 검색 패턴을 지정하는 문자 시퀀스입니다. [...] 문자열에서 "찾기" 또는 "찾아 바꾸기" 작업이나 입력 유효성 검사를 위해 문자열 검색 알고리즘에서 사용됩니다.
 
 1. `import re`를 사용하여 regex 모듈을 가져옵니다.
 2. `re.compile()` 함수로 Regex 객체를 생성합니다. (Raw string 을 사용해야 함을 기억하세요.)
@@ -104,17 +95,16 @@ mo.group()
 '415-555-4242'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-1" correct="A">
-<template #question>
-일치 객체에서 <code>group()</code>을 호출하면 무엇이 반환됩니까?
-</template>
+:::quiz cheatsheet-regular-expressions-1
+일치 객체에서 `group()`을 호출하면 무엇이 반환됩니까?
 
-<BaseQuizOption value="A" correct>A. 전체 일치 텍스트</BaseQuizOption>
-<BaseQuizOption value="B">B. 첫 번째 그룹만</BaseQuizOption>
-<BaseQuizOption value="C">C. 모든 그룹을 리스트로</BaseQuizOption>
-<BaseQuizOption value="D">D. 일치의 인덱스</BaseQuizOption>
-<BaseQuizAnswer><code>group()</code> 메서드 (또는 <code>group(0)</code>) 는 전체 일치 텍스트를 반환합니다. 특정 그룹을 얻으려면 <code>group(1)</code>, <code>group(2)</code> 등을 사용합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 전체 일치 텍스트
+- [ ] 첫 번째 그룹만
+- [ ] 모든 그룹을 리스트로
+- [ ] 일치의 인덱스
+
+`group()` 메서드 (또는 `group(0)`) 는 전체 일치 텍스트를 반환합니다. 특정 그룹을 얻으려면 `group(1)`, `group(2)` 등을 사용합니다.
+:::
 
 한 번에 모든 그룹을 검색하려면 `groups()` 메서드를 사용합니다:
 
@@ -340,17 +330,16 @@ mo2.group()
 'HaHaHa'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-2" correct="B">
-<template #question>
+:::quiz cheatsheet-regular-expressions-2
 정규 표현식 패턴을 비탐욕적으로 만드는 것은 무엇입니까?
-</template>
 
-<BaseQuizOption value="A">A. <code>+</code> 대신 <code>_</code> 사용</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 한정자 뒤에 <code>?</code> 추가 (예: <code>_?</code>, <code>+?</code>, <code>{3,5}?</code>)</BaseQuizOption>
-<BaseQuizOption value="C">C. 괄호 사용</BaseQuizOption>
-<BaseQuizOption value="D">D. 대괄호 사용</BaseQuizOption>
-<BaseQuizAnswer><code>\*</code>, <code>+</code> 또는 <code>{n,m}</code>과 같은 한정자 뒤에 <code>?</code>를 추가하면 비탐욕적이 되어 가장 긴 문자열 대신 가장 짧은 문자열과 일치하게 됩니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `+` 대신 `_` 사용
+- [x] 한정자 뒤에 `?` 추가 (예: `_?`, `+?`, `{3,5}?`)
+- [ ] 괄호 사용
+- [ ] 대괄호 사용
+
+`*`, `+` 또는 `{n,m}`과 같은 한정자 뒤에 `?`를 추가하면 비탐욕적이 되어 가장 긴 문자열 대신 가장 짧은 문자열과 일치하게 됩니다.
+:::
 
 ## findall() 메서드
 
@@ -575,17 +564,16 @@ names_regex.sub('CENSORED', 'Agent Alice gave the secret documents to Agent Bob.
 'CENSORED gave the secret documents to CENSORED.'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-3" correct="B">
-<template #question>
-<code>sub()</code> 메서드는 무엇을 합니까?
-</template>
+:::quiz cheatsheet-regular-expressions-3
+`sub()` 메서드는 무엇을 합니까?
 
-<BaseQuizOption value="A">A. 문자열에서 모든 일치 항목을 찾습니다</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 모든 일치 항목을 대체 문자열로 바꿉니다</BaseQuizOption>
-<BaseQuizOption value="C">C. 일치 항목에서 문자열을 분할합니다</BaseQuizOption>
-<BaseQuizOption value="D">D. 문자열 형식을 검증합니다</BaseQuizOption>
-<BaseQuizAnswer><code>sub()</code> 메서드는 패턴의 모든 일치 항목을 대체 문자열로 치환합니다. 치환이 적용된 새 문자열을 반환합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 문자열에서 모든 일치 항목을 찾습니다
+- [x] 모든 일치 항목을 대체 문자열로 바꿉니다
+- [ ] 일치 항목에서 문자열을 분할합니다
+- [ ] 문자열 형식을 검증합니다
+
+`sub()` 메서드는 패턴의 모든 일치 항목을 대체 문자열로 치환합니다. 치환이 적용된 새 문자열을 반환합니다.
+:::
 
 ## 복잡한 Regex 관리
 
@@ -610,21 +598,20 @@ phone_regex = re.compile(r'''(
     )''', re.VERBOSE)
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-4" correct="A">
-<template #question>
-<code>re.compile()</code>에 전달될 때 <code>re.VERBOSE</code>는 무엇을 합니까?
-</template>
+:::quiz cheatsheet-regular-expressions-4
+`re.compile()`에 전달될 때 `re.VERBOSE`는 무엇을 합니까?
 
-<BaseQuizOption value="A" correct>A. 가독성 향상을 위해 정규식 패턴에 공백과 주석을 허용합니다</BaseQuizOption>
-<BaseQuizOption value="B">B. 정규식을 대소문자 구분 없이 만듭니다</BaseQuizOption>
-<BaseQuizOption value="C">C. 점이 줄 바꿈 문자와 일치하도록 만듭니다</BaseQuizOption>
-<BaseQuizOption value="D">D. 정규식 일치를 가속화합니다</BaseQuizOption>
-<BaseQuizAnswer><code>re.VERBOSE</code> 플래그를 사용하면 정규식 패턴에 공백과 주석을 추가할 수 있어 복잡한 정규식을 훨씬 더 읽기 쉽게 만들 수 있으며 패턴 일치에는 영향을 주지 않습니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 가독성 향상을 위해 정규식 패턴에 공백과 주석을 허용합니다
+- [ ] 정규식을 대소문자 구분 없이 만듭니다
+- [ ] 점이 줄 바꿈 문자와 일치하도록 만듭니다
+- [ ] 정규식 일치를 가속화합니다
+
+`re.VERBOSE` 플래그를 사용하면 정규식 패턴에 공백과 주석을 추가할 수 있어 복잡한 정규식을 훨씬 더 읽기 쉽게 만들 수 있으며 패턴 일치에는 영향을 주지 않습니다.
+:::
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/manipulating-strings">문자열 조작</router-link>
-- <router-link to="/cheatsheet/string-formatting">문자열 포매팅</router-link>
-- <router-link to="/blog/python-data-types">Python 데이터 유형 블로그 게시물</router-link>
-- <router-link to="/builtin/compile">compile()</router-link>
+- [문자열 조작](/cheatsheet/manipulating-strings)
+- [문자열 포매팅](/cheatsheet/string-formatting)
+- [Python 데이터 유형 블로그 게시물](/blog/python-data-types)
+- [compile()](/builtin/compile)

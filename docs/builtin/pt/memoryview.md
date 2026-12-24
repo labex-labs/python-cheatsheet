@@ -3,22 +3,15 @@ title: 'Função nativa memoryview() do Python - Guia Rápido Python'
 description: "Retorna um objeto 'visualização de memória' criado a partir do argumento fornecido. Consulte Visualizações de Memória para mais informações."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in Python memoryview()
-</base-title>
+# Função built-in Python memoryview()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#memoryview">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retorna um objeto "memory view" criado a partir do argumento fornecido. Veja Memory Views para mais informações.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#memoryview)**
+>
+> Retorna um objeto "memory view" criado a partir do argumento fornecido. Veja Memory Views para mais informações.
 
 ## Introdução
 
-A função `memoryview()` cria um objeto de visualização de memória a partir de um argumento fornecido. Uma visualização de memória permite acessar a memória de outro objeto, como um `<router-link to="/builtin/bytes">bytes</router-link>` ou um objeto `<router-link to="/builtin/bytearray">bytearray</router-link>`, sem fazer uma cópia. Isso é altamente eficiente para dados grandes, pois evita a duplicação de memória.
+A função `memoryview()` cria um objeto de visualização de memória a partir de um argumento fornecido. Uma visualização de memória permite acessar a memória de outro objeto, como um `[bytes](/builtin/bytes)` ou um objeto `[bytearray](/builtin/bytearray)`, sem fazer uma cópia. Isso é altamente eficiente para dados grandes, pois evita a duplicação de memória.
 
 ### Exemplos
 
@@ -50,6 +43,6 @@ bytearray(b'Hello world')
 
 ## Links relevantes
 
-- <router-link to="/blog/python-data-types">Blog: Tipos de Dados Python</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/bytearray">bytearray()</router-link>
+- [Blog: Tipos de Dados Python](/blog/python-data-types)
+- [bytes()](/builtin/bytes)
+- [bytearray()](/builtin/bytearray)

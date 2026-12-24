@@ -1,19 +1,16 @@
 {
   "sidebar": {
-    "introduction": "Introdução",
-    "cheatsheet": "Folha de referência",
-    "standardLibrary": "Biblioteca padrão",
-    "builtinFunctions": "Funções integradas",
-    "gettingStarted": "Primeiros passos"
+    "all": "Folha de referência Python",
+    "categories": {
+      "cheatsheet": "Folha de referência",
+      "modules": "Biblioteca padrão",
+      "builtin": "Funções integradas",
+      "blog": "Blog"
+    }
   },
   "navbar": {
-    "blog": "Blog",
-    "pythonCheatsheetPdf": "Folha de referência Python PDF",
-    "repositoryLink": "repositório da folha de referência Python",
+    "cheatsheets": "Folha de referência Python",
     "login": "Entrar"
-  },
-  "footer": {
-    "moreCheatsheets": "Mais folhas de referência"
   },
   "mobile": {
     "openNavigation": "Abrir navegação",
@@ -22,7 +19,7 @@
   },
   "common": {
     "language": "Idioma",
-    "practiceInLabexVm": "Praticar no LabEx VM",
+    "downloadPdf": "Baixar PDF",
     "previousPage": "Página anterior",
     "nextPage": "Próxima página",
     "localeNames": {
@@ -35,7 +32,14 @@
       "ru": "Русский",
       "ko": "한국어",
       "pt": "Português"
-    }
+    },
+    "contents": "Nesta página",
+    "practice": "Praticar no LabEx VM",
+    "share": "Compartilhar",
+    "breadcrumb": "Caminho de navegação",
+    "edit": "Editar no GitHub",
+    "onePage": "1 página",
+    "ninePages": "9 páginas"
   },
   "error404": {
     "title": "404 Não encontrado",
@@ -46,33 +50,94 @@
   },
   "home": {
     "title": "Folha de referência Python",
-    "anyoneCanForget": "Qualquer um pode esquecer como",
-    "makeCharacterClasses": "criar classes de caracteres",
-    "forRegex": "para uma expressão regular,",
-    "sliceAList": "fatiar uma lista",
-    "orDoA": "ou fazer um",
-    "forLoop": "loop for",
-    "description": "Esta folha de referência Python tenta fornecer uma referência básica para desenvolvedores iniciantes e avançados, reduzir a barreira de entrada para recém-chegados e ajudar veteranos a refrescar os truques antigos. Ver todos os",
-    "contributors": "contribuidores",
-    "onGithub": "no GitHub.",
-    "cardLinks": {
-      "viewOnGithub": "Ver no GitHub",
-      "viewOnGithubDesc": "Deixe uma estrela no GitHub se você achar este projeto útil.",
-      "pythonPlayground": "Python Playground",
-      "pythonPlaygroundDesc": "Experimente código Python em um ambiente online interativo.",
-      "pythonCourse": "Curso de Python",
-      "pythonCourseDesc": "Aprenda Python com laboratórios práticos interativos e domine a programação Python.",
-      "contribute": "Contribuir",
-      "contributeDesc": "Saiba como é fácil contribuir para a Folha de referência Python.",
-      "blog": "Blog",
-      "blogDesc": "Leia artigos detalhados sobre Python e seu ecossistema.",
-      "changelog": "Registro de alterações",
-      "changelogDesc": "Veja o que há de novo, o que foi corrigido e o que está por vir."
-    },
-    "disclaimer": {
-      "title": "Python Cheat Sheet agora faz parte do LabEx!",
-      "content": "Agora com laboratórios interativos, downloads PDF, módulo de funções integradas, perguntas de quiz e suporte multilíngue (🇨🇳 🇯🇵 🇪🇸 🇩🇪 🇫🇷 🇵🇹 🇰🇷 🇷🇺), mantendo-se open-source e gratuito como sempre."
-    }
+    "metaTitle": "Folha de referência Python – Sintaxe do Python 3, exemplos e PDF | LabEx",
+    "description": "Consulte a sintaxe do Python, copie exemplos prontos para executar ou baixe o PDF de uma página.",
+    "viewOnGithub": "Ver no GitHub",
+    "directory": "Referência de Python",
+    "cards": [
+      "Números",
+      "Strings",
+      "Listas",
+      "Dicionários",
+      "Conjuntos",
+      "Controle de fluxo",
+      "Funções",
+      "Compreensões",
+      "Arquivos e caminhos"
+    ],
+    "playground": "Python Playground",
+    "course": "Curso de Python",
+    "contribute": "Contribuir",
+    "changelog": "Registro de alterações",
+    "more": "Mais folhas de referência",
+    "contributors": "Colaboradores"
+  },
+  "codeBlock": {
+    "copy": "Copiar",
+    "copied": "Copiado"
+  },
+  "quiz": {
+    "label": "Quiz",
+    "correct": "Correto",
+    "wrong": "Incorreto",
+    "correctAnswer": "Resposta Correta",
+    "completions": "conclusões",
+    "completion": "conclusão",
+    "totalCompletions": "Total de conclusões",
+    "completed": "Concluído",
+    "notCompleted": "Não Concluído",
+    "loginToUnlockDesc": "Faça login para responder este quiz e acompanhar seu progresso de aprendizagem",
+    "loginRefreshDesc": "Por favor, atualize esta página após fazer login para continuar",
+    "refresh": "Atualizar"
+  },
+  "footer": {
+    "learn": "Aprender",
+    "playgrounds": "Ambientes online",
+    "paths": "Trilhas de aprendizado",
+    "resources": "Recursos",
+    "challenges": "Desafios",
+    "pythonLab": "Python online",
+    "gitLab": "Git online",
+    "blog": "Blog",
+    "teams": "Equipes",
+    "pricing": "Preços",
+    "terminal": "Terminal Linux online",
+    "kali": "Kali Linux online",
+    "dockerLab": "Docker online",
+    "kubernetesLab": "Kubernetes online",
+    "security": "Cibersegurança",
+    "allPaths": "Todas as trilhas",
+    "labs": "Labs gratuitos",
+    "tutorials": "Tutoriais",
+    "exercises": "Exercícios",
+    "flashcards": "Cartões de estudo",
+    "forum": "Fórum",
+    "support": "Central de ajuda",
+    "slogan": "Aprenda Linux, DevOps e Cibersegurança com Laboratórios Práticos",
+    "explore": "Explorar LabEx"
+  },
+  "tools": {
+    "quick": "Referência rápida",
+    "search": "Buscar",
+    "find": "Buscar tópicos e funções do Python",
+    "nothing": "Nenhum resultado. Tente outro termo.",
+    "error": "Não foi possível carregar a busca. Abra novamente.",
+    "close": "Fechar",
+    "theme": "Modo escuro",
+    "reader": "Modo de leitura",
+    "exit": "Sair da leitura",
+    "smaller": "Diminuir texto",
+    "larger": "Aumentar texto",
+    "top": "Voltar ao topo",
+    "link": "Link copiado",
+    "failed": "Erro ao copiar",
+    "section": "Ir para a seção",
+    "skip": "Pular para o conteúdo",
+    "task": "Tarefa",
+    "example": "Exemplo",
+    "copyLink": "Copiar link",
+    "print": "Imprimir",
+    "output": "Resultado"
   },
   "blog": {
     "previous": "Anterior",
@@ -84,68 +149,29 @@
     "description": "Estes artigos fornecem uma visão mais profunda do conteúdo da Folha de referência Python."
   },
   "navigation": {
-    "cheatsheet": {
-      "basics": "Básicos",
-      "built-in-functions": "Funções integradas",
-      "control-flow": "Fluxo de controle",
-      "functions": "Funções",
-      "lists-and-tuples": "Listas e tuplas",
-      "dictionaries": "Dicionários",
-      "sets": "Conjuntos",
-      "comprehensions": "Compreensões",
-      "manipulating-strings": "Manipulação de strings",
-      "string-formatting": "Formatação de strings",
-      "regular-expressions": "Expressões regulares",
-      "file-directory-path": "Arquivos e caminhos de diretório",
-      "reading-and-writing-files": "Leitura e escrita de arquivos",
-      "json-yaml": "JSON e YAML",
-      "exception-handling": "Tratamento de exceções",
-      "debugging": "Depuração",
-      "args-and-kwargs": "Args e kwargs",
-      "decorators": "Decoradores",
-      "context-manager": "Gerenciador de contexto",
-      "oop-basics": "OOP",
-      "dataclasses": "Classes de dados",
-      "setup-py": "setup.py",
-      "main": "Principal: Script de nível superior",
-      "virtual-environments": "Ambientes virtuais"
-    },
-    "modules": {
-      "copy-module": "Copy",
-      "csv-module": "CSV",
-      "datetime-module": "Datetime",
-      "itertools-module": "Itertools",
-      "json-module": "JSON",
-      "os-module": "OS",
-      "pathlib-module": "Pathlib",
-      "random-module": "Random",
-      "shelve-module": "Shelve",
-      "zipfile-module": "Zipfile"
-    }
-  },
-  "codeBlock": {
-    "copy": "Copiar",
-    "copied": "Copiado",
-    "expand": "Expandir",
-    "collapse": "Recolher"
-  },
-  "quiz": {
-    "label": "Quiz",
-    "correct": "Correto",
-    "wrong": "Incorreto",
-    "correctAnswer": "Resposta correta",
-    "completions": "conclusões",
-    "completion": "conclusão",
-    "totalCompletions": "Total de conclusões",
-    "completed": "Concluído",
-    "notCompleted": "Não Concluído",
-    "loginToUnlockDesc": "Faça login para responder este quiz e acompanhar seu progresso de aprendizagem",
-    "loginRefreshDesc": "Por favor, atualize esta página após fazer login para continuar",
-    "refresh": "Atualizar"
-  },
-  "meta": {
-    "title": "Folha de referência Python – Fundamentos de Python para iniciantes",
-    "description": "A folha de referência Python mais completa online. Aprenda passo a passo com laboratórios interativos, baixe folhas de referência PDF gratuitas e explore guias Python para iniciantes.",
-    "keywords": "folha de referência python, python cheat sheet, fundamentos python, guia de sintaxe python, referência python, aprender python, folha de referência pdf python"
+    "basics": "Básicos",
+    "built-in-functions": "Funções integradas",
+    "control-flow": "Fluxo de controle",
+    "functions": "Funções",
+    "lists-and-tuples": "Listas e tuplas",
+    "dictionaries": "Dicionários",
+    "sets": "Conjuntos",
+    "comprehensions": "Compreensões",
+    "manipulating-strings": "Manipulação de strings",
+    "string-formatting": "Formatação de strings",
+    "regular-expressions": "Expressões regulares",
+    "file-directory-path": "Arquivos e caminhos de diretório",
+    "reading-and-writing-files": "Leitura e escrita de arquivos",
+    "json-yaml": "JSON e YAML",
+    "exception-handling": "Tratamento de exceções",
+    "debugging": "Depuração",
+    "args-and-kwargs": "Args e kwargs",
+    "decorators": "Decoradores",
+    "context-manager": "Gerenciador de contexto",
+    "oop-basics": "OOP",
+    "dataclasses": "Classes de dados",
+    "packaging": "Empacotamento",
+    "main": "Principal: Script de nível superior",
+    "virtual-environments": "Ambientes virtuais"
   }
 }

@@ -3,9 +3,7 @@ title: 'Módulo JSON em Python - Folha de Dicas Python'
 description: 'Python possui o módulo json integrado, que permite trabalhar com dados JSON (JavaScript Object Notation).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo JSON do Python
-</base-title>
+# Módulo JSON do Python
 
 JSON significa JavaScript Object Notation e é um formato leve para armazenar e transportar dados. JSON é frequentemente usado quando dados são enviados de um servidor para uma página web.
 
@@ -142,10 +140,10 @@ with open("filename.json", "w") as f:
 
 ## Links Relevantes
 
-- <router-link to="/cheatsheet/json-yaml">Cheat Sheet: JSON e YAML</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Dicionários</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Leitura e Escrita de Arquivos</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Dados Python</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Cheat Sheet: JSON e YAML](/cheatsheet/json-yaml)
+- [Cheat Sheet: Dicionários](/cheatsheet/dictionaries)
+- [Cheat Sheet: Leitura e Escrita de Arquivos](/cheatsheet/reading-and-writing-files)
+- [Blog: Tipos de Dados Python](/blog/python-data-types)
+- [dict()](/builtin/dict)
+- [str()](/builtin/str)
+- [open()](/builtin/open)

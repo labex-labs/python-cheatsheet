@@ -1,25 +1,16 @@
 ---
 title: 'Diccionarios Python - Hoja de Trucos de Python'
-description: 'En Python, un diccionario es una colección ordenada por inserción (desde Python > 3.7) de pares clave-valor.'
+description: 'En Python, un diccionario es una colección ordenada por inserción (desde Python 3.7) de pares clave-valor.'
 labUrl: 'https://labex.io/es/labs/python-python-dictionaries-633655?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Diccionarios de Python
-</base-title>
+# Diccionarios de Python
 
-<base-lab-url :url="frontmatter.labUrl" />
+En Python, un diccionario es una colección _ordenada_ (a partir de Python 3.7) de pares de `clave`: `valor`.
 
-En Python, un diccionario es una colección _ordenada_ (a partir de Python > 3.7) de pares de `clave`: `valor`.
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#dictionaries">documentación</a> de Python 3
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Las operaciones principales en un diccionario son almacenar un valor con alguna clave y extraer el valor dada la clave. También es posible eliminar un par clave:valor con <code>del</code>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación](https://docs.python.org/3/tutorial/datastructures.html#dictionaries) de Python 3**
+>
+> Las operaciones principales en un diccionario son almacenar un valor con alguna clave y extraer el valor dada la clave. También es posible eliminar un par clave:valor con `del`.
 
 Ejemplo de Diccionario:
 
@@ -51,7 +42,7 @@ print(mi_gato)
 
 ## Obtener valor usando el operador de subíndice `[]`
 
-En caso de que la clave no esté presente en el diccionario, se genera un <a target="_blank" href="https://docs.python.org/3/library/exceptions.html#KeyError">`KeyError`</a>.
+En caso de que la clave no esté presente en el diccionario, se genera un [`KeyError`](https://docs.python.org/3/library/exceptions.html#KeyError).
 
 ```python
 mi_gato = {
@@ -124,7 +115,7 @@ age
 
 ## items()
 
-El método `items()` obtiene los **elementos** de un diccionario y los devuelve como una <router-link to=/cheatsheet/lists-and-tuples#the-tuple-data-type>Tupla</router-link>:
+El método `items()` obtiene los **elementos** de un diccionario y los devuelve como una [Tupla](/cheatsheet/lists-and-tuples#el-tipo-de-dato-tuple):
 
 ```python
 mascota = {'color': 'red', 'age': 42}
@@ -239,17 +230,16 @@ esposa
 {'name': 'Rose', 'hair': 'brown'}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-1" correct="B">
-<template #question>
-¿Qué hace <code>pop()</code> cuando se llama en un diccionario?
-</template>
+:::quiz cheatsheet-dictionaries-1
+¿Qué hace `pop()` cuando se llama en un diccionario?
 
-<BaseQuizOption value="A">A. Solo elimina el par clave-valor</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Elimina y devuelve el valor para la clave especificada</BaseQuizOption>
-<BaseQuizOption value="C">C. Solo devuelve el valor sin eliminarlo</BaseQuizOption>
-<BaseQuizOption value="D">D. Elimina todos los elementos del diccionario</BaseQuizOption>
-<BaseQuizAnswer>El método <code>pop()</code> elimina el par clave-valor para la clave especificada y devuelve el valor. Si la clave no existe, genera un <code>KeyError</code> (a menos que proporciones un valor predeterminado).</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Solo elimina el par clave-valor
+- [x] Elimina y devuelve el valor para la clave especificada
+- [ ] Solo devuelve el valor sin eliminarlo
+- [ ] Elimina todos los elementos del diccionario
+
+El método `pop()` elimina el par clave-valor para la clave especificada y devuelve el valor. Si la clave no existe, genera un `KeyError` (a menos que proporciones un valor predeterminado).
+:::
 
 ### popitem()
 
@@ -383,26 +373,25 @@ dict_c
 {'b': 2, 'c': 4, 'a': 1}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-2" correct="B">
-<template #question>
-Al fusionar dos diccionarios usando <code>{**dict_b, **dict_a}</code>, ¿qué sucede si ambos diccionarios tienen la misma clave?
-</template>
+:::quiz cheatsheet-dictionaries-2
+Al fusionar dos diccionarios usando `{**dict_b, **dict_a}`, ¿qué sucede si ambos diccionarios tienen la misma clave?
 
-<BaseQuizOption value="A">A. El valor de <code>dict_b</code> sobrescribe el valor de <code>dict_a</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. El valor de <code>dict_a</code> sobrescribe el valor de <code>dict_b</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Ambos valores se mantienen en una lista</BaseQuizOption>
-<BaseQuizOption value="D">D. Se genera un error</BaseQuizOption>
-<BaseQuizAnswer>Al fusionar diccionarios con el operador de desempaquetado <code>\*\*</code>, si ambos diccionarios tienen la misma clave, el valor del diccionario que aparece más tarde (en este caso <code>dict_a</code>) sobrescribe el valor del diccionario anterior.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] El valor de `dict_b` sobrescribe el valor de `dict_a`
+- [x] El valor de `dict_a` sobrescribe el valor de `dict_b`
+- [ ] Ambos valores se mantienen en una lista
+- [ ] Se genera un error
+
+Al fusionar diccionarios con el operador de desempaquetado `**`, si ambos diccionarios tienen la misma clave, el valor del diccionario que aparece más tarde (en este caso `dict_a`) sobrescribe el valor del diccionario anterior.
+:::
 
 ## Enlaces relevantes
 
-- <router-link to="/blog/python-data-types">Entrada de Blog Tipos de Datos de Python</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args y \*\*kwargs Hechos Fáciles</router-link>
-- <router-link to="/cheatsheet/comprehensions">Comprensiones</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args y Kwargs</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Comprensiones de Python Paso a Paso</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
+- [Entrada de Blog Tipos de Datos de Python](/blog/python-data-types)
+- [Python \*args y \*\*kwargs Hechos Fáciles](/blog/python-easy-args-kwargs)
+- [Comprensiones](/cheatsheet/comprehensions)
+- [Args y Kwargs](/cheatsheet/args-and-kwargs)
+- [Comprensiones de Python Paso a Paso](/blog/python-comprehensions-step-by-step)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)
+- [iter()](/builtin/iter)
+- [zip()](/builtin/zip)

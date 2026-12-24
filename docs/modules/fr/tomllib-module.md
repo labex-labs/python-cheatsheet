@@ -3,9 +3,7 @@ title: "Module Tomllib Python - Aide-mémoire Python"
 description: "Le module `tomllib` analyse des fichiers de configuration TOML depuis Python."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Tomllib Python
-</base-title>
+# Module Tomllib Python
 
 Le module `tomllib` analyse des fichiers de configuration TOML depuis Python.
 
@@ -87,6 +85,6 @@ with open('pyproject.toml', 'rb') as file:
 
 ## Liens pertinents
 
-- <router-link to="/modules/json-module">Module : json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Aide-mémoire : Lire et écrire des fichiers</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Module : json](/modules/json-module)
+- [Aide-mémoire : Lire et écrire des fichiers](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

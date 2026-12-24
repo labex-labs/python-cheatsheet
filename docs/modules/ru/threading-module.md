@@ -3,9 +3,7 @@ title: "Модуль Threading Python - Шпаргалка Python"
 description: "Модуль `threading` позволяет запускать несколько потоков в одном процессе и координировать их с помощью блокировок."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Threading Python
-</base-title>
+# Модуль Threading Python
 
 Модуль `threading` позволяет запускать несколько потоков в одном процессе и координировать их с помощью блокировок.
 
@@ -105,6 +103,6 @@ print(sorted(results))
 
 ## Ссылки по теме
 
-- <router-link to="/modules/subprocess-module">Модуль: subprocess</router-link>
-- <router-link to="/cheatsheet/functions">Шпаргалка: функции</router-link>
-- <router-link to="/cheatsheet/context-manager">Шпаргалка: менеджеры контекста</router-link>
+- [Модуль: subprocess](/modules/subprocess-module)
+- [Шпаргалка: функции](/cheatsheet/functions)
+- [Шпаргалка: менеджеры контекста](/cheatsheet/context-manager)

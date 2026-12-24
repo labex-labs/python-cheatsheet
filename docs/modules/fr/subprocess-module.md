@@ -3,9 +3,7 @@ title: 'Module Subprocess Python - Aide-mémoire Python'
 description: 'Le module subprocess permet de démarrer et de gérer des processus système.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Python Subprocess
-</base-title>
+# Module Python Subprocess
 
 [Subprocess](https://docs.python.org/3/library/subprocess.html) est un module intégré qui nous permet de lancer de nouveaux processus système, de nous connecter à leurs flux d'entrée/sortie/erreur et d'obtenir leurs codes de retour.
 
@@ -37,14 +35,9 @@ Hello World!
 
 Les deux imprimeront automatiquement la sortie dans le terminal.
 
-<base-warning>
-  <base-warning-title>
-    ATTENTION
-  </base-warning-title>
-  <base-warning-content>
-    Évitez `shell=True` avec des entrées non fiables (risque d'injection shell).
-  </base-warning-content>
-</base-warning>
+> **ATTENTION**
+>
+> Évitez `shell=True` avec des entrées non fiables (risque d'injection shell).
 
 ## Capture de la Sortie
 
@@ -123,8 +116,8 @@ Ici, la sortie normale et les erreurs apparaîtront dans le fichier, dans l'ordr
 
 ## Liens Pertinents
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet : Lecture et Écriture de Fichiers</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Cheat Sheet : Chemin de Fichier et de Répertoire</router-link>
-- <router-link to="/cheatsheet/exception-handling">Cheat Sheet : Gestion des Exceptions</router-link>
-- <router-link to="/modules/os-module">Module : os</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Cheat Sheet : Lecture et Écriture de Fichiers](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet : Chemin de Fichier et de Répertoire](/cheatsheet/file-directory-path)
+- [Cheat Sheet : Gestion des Exceptions](/cheatsheet/exception-handling)
+- [Module : os](/modules/os-module)
+- [open()](/builtin/open)

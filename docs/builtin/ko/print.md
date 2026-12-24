@@ -3,18 +3,11 @@ title: 'Python print() 내장 함수 - Python 치트 시트'
 description: '텍스트 스트림 파일에 객체를 출력하며, sep 으로 구분하고 end 로 끝냅니다. sep, end, file, flush 는 키워드 인수로 제공되어야 합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python print() 내장 함수
-</base-title>
+# Python print() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#print">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   텍스트 스트림 파일에 객체를 출력하며, 객체들은 sep 로 구분되고 end 로 끝납니다. sep, end, file, flush 는 키워드 인수로 제공되어야 합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#print)에서 발췌**
+>
+> 텍스트 스트림 파일에 객체를 출력하며, 객체들은 sep 로 구분되고 end 로 끝납니다. sep, end, file, flush 는 키워드 인수로 제공되어야 합니다.
 
 ## 소개
 
@@ -65,10 +58,10 @@ cats,dogs,mice
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/string-formatting">치트 시트: 문자열 포매팅</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">치트 시트: 문자열 조작</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
+- [치트 시트: 문자열 포매팅](/cheatsheet/string-formatting)
+- [치트 시트: 문자열 조작](/cheatsheet/manipulating-strings)
+- [format()](/builtin/format)
+- [input()](/builtin/input)
+- [open()](/builtin/open)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)

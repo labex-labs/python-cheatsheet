@@ -3,18 +3,11 @@ title: 'Função Embutida Python frozenset() - Guia Rápido Python'
 description: 'Retorna um novo objeto frozenset, opcionalmente com elementos retirados de um iterável. frozenset é uma classe embutida. Consulte frozenset e Tipos de Conjunto — set, frozenset para documentação sobre esta classe.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in Python frozenset()
-</base-title>
+# Função built-in Python frozenset()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#frozenset">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retorna um novo objeto frozenset, opcionalmente com elementos retirados do iterável. <router-link to="/builtin/frozenset">frozenset</router-link> é uma classe built-in. Veja <router-link to="/builtin/frozenset">frozenset</router-link> e Tipos de Conjunto — <router-link to="/builtin/set">set</router-link>, <router-link to="/builtin/frozenset">frozenset</router-link> para documentação sobre esta classe.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#frozenset)**
+>
+> Retorna um novo objeto frozenset, opcionalmente com elementos retirados do iterável. [frozenset](/builtin/frozenset) é uma classe built-in. Veja [frozenset](/builtin/frozenset) e Tipos de Conjunto — [set](/builtin/set), [frozenset](/builtin/frozenset) para documentação sobre esta classe.
 
 ## Introdução
 
@@ -36,8 +29,8 @@ frozenset({1, 2, 3})
 
 ## Links relevantes
 
-- <router-link :to="'/builtin/set'">`set()`</router-link>
-- <router-link :to="'/cheatsheet/sets'">Sets</router-link>
-- <router-link :to="'/blog/python-sets-what-why-how'">Python Sets: O Quê, Porquê e Como</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
-- <router-link :to="'/builtin/hash'">`hash()`</router-link>
+- [`set()`](/builtin/set)
+- [Sets](/cheatsheet/sets)
+- [Python Sets: O Quê, Porquê e Como](/blog/python-sets-what-why-how)
+- [`tuple()`](/builtin/tuple)
+- [`hash()`](/builtin/hash)

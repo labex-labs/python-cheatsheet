@@ -4,11 +4,7 @@ description: 'Виртуальная среда используется для 
 labUrl: 'https://labex.io/ru/labs/python-python-virtual-environments-633669?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Виртуальное окружение
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Виртуальное окружение
 
 Использование Виртуального Окружения заключается в тестировании кода Python в инкапсулированных средах, а также в избежании заполнения базовой установки Python библиотеками, которые мы можем использовать только для одного проекта.
 
@@ -30,17 +26,16 @@ python3 -m venv venv
 
 Это создает каталог `venv` в вашей текущей папке, содержащий виртуальное окружение.
 
-<BaseQuiz id="cheatsheet-virtual-environments-1" correct="A">
-<template #question>
-Какая команда используется для создания виртуального окружения с помощью <code>venv</code>?
-</template>
+:::quiz cheatsheet-virtual-environments-1
+Какая команда используется для создания виртуального окружения с помощью `venv`?
 
-<BaseQuizOption value="A" correct>A. <code>python -m venv venv</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>python create venv</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>venv create</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>python venv new</code></BaseQuizOption>
-<BaseQuizAnswer>Команда <code>python -m venv venv</code> создает виртуальное окружение. Флаг <code>-m</code> запускает модуль venv, а <code>venv</code> в конце — это имя каталога для создания.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `python -m venv venv`
+- [ ] `python create venv`
+- [ ] `venv create`
+- [ ] `python venv new`
+
+Команда `python -m venv venv` создает виртуальное окружение. Флаг `-m` запускает модуль venv, а `venv` в конце — это имя каталога для создания.
+:::
 
 2. Активация виртуального окружения
 
@@ -58,17 +53,16 @@ venv\Scripts\activate
 
 После активации в начале вашей командной строки появится `(venv)`, указывающее на то, что виртуальное окружение активно.
 
-<BaseQuiz id="cheatsheet-virtual-environments-2" correct="B">
-<template #question>
+:::quiz cheatsheet-virtual-environments-2
 Как активировать виртуальное окружение в Linux/macOS?
-</template>
 
-<BaseQuizOption value="A">A. <code>activate venv</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>source venv/bin/activate</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>venv activate</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>python venv activate</code></BaseQuizOption>
-<BaseQuizAnswer>В Linux/macOS вы активируете виртуальное окружение с помощью <code>source venv/bin/activate</code>. В Windows вы бы использовали <code>venv\Scripts\activate</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `activate venv`
+- [x] `source venv/bin/activate`
+- [ ] `venv activate`
+- [ ] `python venv activate`
+
+В Linux/macOS вы активируете виртуальное окружение с помощью `source venv/bin/activate`. В Windows вы бы использовали `venv\Scripts\activate`.
+:::
 
 3. Установка пакетов
 
@@ -90,17 +84,16 @@ deactivate
 
 Префикс `(venv)` исчезнет из вашей командной строки.
 
-<BaseQuiz id="cheatsheet-virtual-environments-3" correct="A">
-<template #question>
+:::quiz cheatsheet-virtual-environments-3
 Какова основная цель использования виртуального окружения?
-</template>
 
-<BaseQuizOption value="A" correct>A. Изолировать зависимости проекта и избежать заполнения базовой установки Python</BaseQuizOption>
-<BaseQuizOption value="B">B. Заставить Python работать быстрее</BaseQuizOption>
-<BaseQuizOption value="C">C. Шифровать код Python</BaseQuizOption>
-<BaseQuizOption value="D">D. Компилировать Python в машинный код</BaseQuizOption>
-<BaseQuizAnswer>Виртуальные окружения позволяют тестировать код Python в инкапсулированных средах и избегать заполнения базовой установки Python библиотеками, которые могут использоваться только для одного проекта. Это помогает управлять зависимостями для каждого проекта.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Изолировать зависимости проекта и избежать заполнения базовой установки Python
+- [ ] Заставить Python работать быстрее
+- [ ] Шифровать код Python
+- [ ] Компилировать Python в машинный код
+
+Виртуальные окружения позволяют тестировать код Python в инкапсулированных средах и избегать заполнения базовой установки Python библиотеками, которые могут использоваться только для одного проекта. Это помогает управлять зависимостями для каждого проекта.
+:::
 
 ## virtualenv
 
@@ -154,14 +147,9 @@ workon HelloWorld
 
 ## Poetry
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    С <a href="https://python-poetry.org/">веб-сайта Poetry</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Poetry — это инструмент для управления зависимостями и упаковки в Python. Он позволяет объявить библиотеки, от которых зависит ваш проект, и будет управлять ими (устанавливать/обновлять) за вас.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **С [веб-сайта Poetry](https://python-poetry.org/)**
+>
+> Poetry — это инструмент для управления зависимостями и упаковки в Python. Он позволяет объявить библиотеки, от которых зависит ваш проект, и будет управлять ими (устанавливать/обновлять) за вас.
 
 1. Установка Poetry
 
@@ -233,20 +221,15 @@ poetry remove pendulum
 
 Для получения дополнительной информации ознакомьтесь с [документацией](https://poetry.eustace.io/docs/) или прочтите здесь:
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Python projects with Poetry and VSCode. Part 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Python projects with Poetry and VSCode. Part 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Python projects with Poetry and VSCode. Part 3</router-link>
+- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 
 ## Pipenv
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    С <a target="_blank" href="https://pipenv.pypa.io/en/latest/">веб-сайта Pipenv</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Pipenv — это инструмент, который стремится привнести лучшее из всех миров упаковки (bundler, composer, npm, cargo, yarn и т. д.) в мир Python. Windows является первоклассным гражданином в нашем мире.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **С [веб-сайта Pipenv](https://pipenv.pypa.io/en/latest/)**
+>
+> Pipenv — это инструмент, который стремится привнести лучшее из всех миров упаковки (bundler, composer, npm, cargo, yarn и т. д.) в мир Python. Windows является первоклассным гражданином в нашем мире.
 
 1. Установка pipenv
 
@@ -285,14 +268,9 @@ exit
 
 ## Anaconda
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="k" href="https://anaconda.com/">Anaconda</a> — еще один популярный инструмент для управления пакетами Python.
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Где обмениваются пакетами, ноутбуками, проектами и окружениями. Ваше место для бесплатного публичного хостинга пакетов conda.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Anaconda](https://anaconda.com/) — еще один популярный инструмент для управления пакетами Python.**
+>
+> Где обмениваются пакетами, ноутбуками, проектами и окружениями. Ваше место для бесплатного публичного хостинга пакетов conda.
 
 Использование:
 
@@ -318,14 +296,9 @@ conda deactivate
 
 ## UV
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.astral.sh/uv/">документации UV</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    UV — это чрезвычайно быстрый установщик и решатель пакетов Python, разработанный как прямая замена рабочим процессам pip и pip-tools. UV в 10-100 раз быстрее, чем pip, и обеспечивает унифицированное управление пакетами, создание виртуальных окружений и управление версиями Python.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации UV](https://docs.astral.sh/uv/)**
+>
+> UV — это чрезвычайно быстрый установщик и решатель пакетов Python, разработанный как прямая замена рабочим процессам pip и pip-tools. UV в 10-100 раз быстрее, чем pip, и обеспечивает унифицированное управление пакетами, создание виртуальных окружений и управление версиями Python.
 
 1. Установка UV
 
@@ -367,9 +340,9 @@ UV автоматически управляет виртуальными окр
 
 ## Соответствующие ссылки
 
-- <router-link to="/cheatsheet/packaging">Упаковка</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Python projects with Poetry and VSCode. Part 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Python projects with Poetry and VSCode. Part 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Python projects with Poetry and VSCode. Part 3</router-link>
-- <router-link to="/blog/python-uv-package-manager">UV: The Lightning-Fast Python Package Manager</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [Упаковка](/cheatsheet/packaging)
+- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
+- [UV: The Lightning-Fast Python Package Manager](/blog/python-uv-package-manager)
+- [import()](/builtin/import)

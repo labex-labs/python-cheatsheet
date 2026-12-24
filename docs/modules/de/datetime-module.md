@@ -3,9 +3,7 @@ title: 'Python Datetime Modul – Python Spickzettel'
 description: 'Das Datetime-Modul ermöglicht die Arbeit mit Datum und Uhrzeit durch Bereitstellung von 3 zusätzlichen Datentypen: Datum, Uhrzeit und Datetime.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Datetime Modul
-</base-title>
+# Python Datetime Modul
 
 Das Datetime-Modul ermöglicht uns die Arbeit mit Datums- und Zeitobjekten. Es stellt drei zusätzliche Datentypen bereit: `date`, `time` und `datetime`.
 
@@ -438,8 +436,8 @@ datetime.datetime(2022, 7, 13, 21, 59, 41, 100883)
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: String-Formatierung</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python-Datentypen</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
+- [Cheat Sheet: String-Formatierung](/cheatsheet/string-formatting)
+- [Blog: Python-Datentypen](/blog/python-data-types)
+- [str()](/builtin/str)
+- [format()](/builtin/format)
+- [print()](/builtin/print)

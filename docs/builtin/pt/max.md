@@ -3,24 +3,17 @@ title: 'Função Embutida max() do Python - Folha de Dicas Python'
 description: 'Retorna o maior item em um iterável ou o maior de dois ou mais argumentos.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in max() do Python
-</base-title>
+# Função built-in max() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#max">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retorna o maior item em um iterável ou o maior de dois ou mais argumentos.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#max)**
+>
+> Retorna o maior item em um iterável ou o maior de dois ou mais argumentos.
 
 ## Introdução
 
 A função `max()` pode ser usada de duas maneiras:
 
-1. Com um iterável (como uma <router-link to="/builtin/list">lista</router-link> ou <router-link to="/builtin/tuple">tupla</router-link>), ela retorna o maior item.
+1. Com um iterável (como uma [lista](/builtin/list) ou [tupla](/builtin/tuple)), ela retorna o maior item.
 2. Com dois ou mais argumentos, ela retorna o maior entre eles.
 
 ### Exemplos
@@ -52,7 +45,7 @@ print(max(10, 20, 5))
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas e Tuplas</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/sum">sum()</router-link>
+- [Cheat Sheet: Listas e Tuplas](/cheatsheet/lists-and-tuples)
+- [min()](/builtin/min)
+- [sorted()](/builtin/sorted)
+- [sum()](/builtin/sum)

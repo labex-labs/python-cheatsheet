@@ -3,18 +3,11 @@ title: 'Встроенная функция zip() Python - Шпаргалка п
 description: 'Итерация по нескольким итерируемым объектам параллельно с получением кортежей из элементов каждого из них.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python zip()
-</base-title>
+# Встроенная функция Python zip()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#zip">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Итерирует по нескольким итерируемым объектам параллельно, создавая кортежи с элементом из каждого из них.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#zip)**
+>
+> Итерирует по нескольким итерируемым объектам параллельно, создавая кортежи с элементом из каждого из них.
 
 ## Introduction
 
@@ -123,12 +116,12 @@ print(summed)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples/">Списки и кортежи</router-link>
-- <router-link to="/cheatsheet/comprehensions/">Включения (Comprehensions)</router-link>
-- <router-link to="/builtin/slice/">slice()</router-link>
-- <router-link to="/builtin/sorted/">sorted()</router-link>
-- <router-link to="/builtin/sum/">sum()</router-link>
-- <router-link to="/builtin/map/">map()</router-link>
-- <router-link to="/builtin/filter/">filter()</router-link>
-- <router-link to="/builtin/enumerate/">enumerate()</router-link>
-- <router-link to="/modules/itertools-module/">Модуль Itertools</router-link>
+- [Списки и кортежи](/cheatsheet/lists-and-tuples/)
+- [Включения (Comprehensions)](/cheatsheet/comprehensions/)
+- [slice()](/builtin/slice/)
+- [sorted()](/builtin/sorted/)
+- [sum()](/builtin/sum/)
+- [map()](/builtin/map/)
+- [filter()](/builtin/filter/)
+- [enumerate()](/builtin/enumerate/)
+- [Модуль Itertools](/modules/itertools-module/)

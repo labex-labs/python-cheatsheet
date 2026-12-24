@@ -3,9 +3,7 @@ title: "Python Collections Modul - Python Spickzettel"
 description: "Das `collections`-Modul bietet spezialisierte Container-Datentypen wie `Counter`, `defaultdict` und `deque`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Collections Modul
-</base-title>
+# Python Collections Modul
 
 Das `collections`-Modul bietet spezialisierte Container-Datentypen wie `Counter`, `defaultdict` und `deque`.
 
@@ -122,7 +120,7 @@ deque(['docs', 'blog', 'contact'], maxlen=3)
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Spickzettel: Listen und Tupel</router-link>
-- <router-link to="/cheatsheet/dictionaries">Spickzettel: Dictionaries</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Spickzettel: Listen und Tupel](/cheatsheet/lists-and-tuples)
+- [Spickzettel: Dictionaries](/cheatsheet/dictionaries)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)

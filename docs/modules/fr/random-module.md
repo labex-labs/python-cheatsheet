@@ -3,9 +3,7 @@ title: 'Module Python Random - Aide-mémoire Python'
 description: 'Le module random est un module intégré permettant de générer des éléments aléatoires.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Python Random
-</base-title>
+# Module Python Random
 
 Le module [random](https://docs.python.org/3/library/random.html) est un module intégré qui nous permet de générer des éléments aléatoires.
 
@@ -342,9 +340,9 @@ random.uniform(1, 5)
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet : Listes et Tuples</router-link>
-- <router-link to="/blog/python-data-types">Blog : Types de données Python</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [Cheat Sheet : Listes et Tuples](/cheatsheet/lists-and-tuples)
+- [Blog : Types de données Python](/blog/python-data-types)
+- [list()](/builtin/list)
+- [set()](/builtin/set)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

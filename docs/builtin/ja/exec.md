@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 exec() - Python チートシート'
 description: 'この関数は Python コードの動的実行をサポートします。object は文字列またはコードオブジェクトである必要があります。文字列の場合、構文エラーが発生しない限り、その文字列は Python ステートメントのスイートとして解析され、実行されます。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python exec() ビルトイン関数
-</base-title>
+# Python exec() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#exec">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   この関数は、Python コードの動的実行をサポートします。object は文字列またはコードオブジェクトのいずれかでなければなりません。文字列の場合、その文字列は Python ステートメントのスイートとして解析され、その後実行されます（構文エラーが発生しない限り）[...].
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#exec)より**
+>
+> この関数は、Python コードの動的実行をサポートします。object は文字列またはコードオブジェクトのいずれかでなければなりません。文字列の場合、その文字列は Python ステートメントのスイートとして解析され、その後実行されます（構文エラーが発生しない限り）[...].
 
 ## Introduction
 
@@ -41,7 +34,7 @@ exec(code_to_execute)
 Hello, exec()!
 ```
 
-`exec()` 関数は、<router-link to="/builtin/print">print()</router-link> 関数と組み合わせて、コンソールに出力を表示するためにも使用できます。
+`exec()` 関数は、[print()](/builtin/print) 関数と組み合わせて、コンソールに出力を表示するためにも使用できます。
 
 ## Executing Multiple Statements
 
@@ -61,7 +54,7 @@ exec(code)
 4
 ```
 
-この例では、`exec()` 関数を使用して for ループを実行し、<router-link to="/builtin/range">range</router-link> の数値を反復処理して、各数値をコンソールに<router-link to="/builtin/print">出力</router-link>します。
+この例では、`exec()` 関数を使用して for ループを実行し、[range](/builtin/range) の数値を反復処理して、各数値をコンソールに[出力](/builtin/print)します。
 
 ## Modifying Variables
 
@@ -111,7 +104,7 @@ print(result)
 10
 ```
 
-この例では、`exec()` 関数を使用して動的関数を作成し、引数のリストを受け取り、それらの<router-link to="/builtin/sum">合計</router-link>を返します。
+この例では、`exec()` 関数を使用して動的関数を作成し、引数のリストを受け取り、それらの[合計](/builtin/sum)を返します。
 
 ## Error Handling
 
@@ -138,9 +131,9 @@ exec(user_input)  # Caution: This can be a security risk if not properly sanitiz
 
 ## Relevant links
 
-- <router-link :to="'/builtin/compile'">`compile()`</router-link>
-- <router-link :to="'/builtin/eval'">`eval()`</router-link>
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/cheatsheet/exception-handling'">Exception Handling</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Debugging</router-link>
+- [`compile()`](/builtin/compile)
+- [`eval()`](/builtin/eval)
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [Exception Handling](/cheatsheet/exception-handling)
+- [Debugging](/cheatsheet/debugging)

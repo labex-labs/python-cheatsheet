@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python callable() - Aide-mémoire Python'
 description: "Retourne Vrai si l'objet argument semble appelable, Faux sinon. Si cela retourne Vrai, un appel peut toujours échouer, mais si c'est Faux, appeler l'objet ne réussira jamais. Notez que les classes sont appelables (appeler une classe retourne une nouvelle instance) ; les instances sont appelables si leur classe possède une méthode __call__()."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python callable()
-</base-title>
+# Fonction intégrée Python callable()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#callable">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Retourne True si l'objet argument semble appelable, False sinon. Si cela retourne True, il est toujours possible qu'un appel échoue, mais si c'est False, appeler object échouera toujours. Notez que les classes sont appelables (appeler une classe retourne une nouvelle instance) ; les instances sont appelables si leur classe possède une méthode __call__().
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentation Python 3](https://docs.python.org/3/library/functions.html#callable)**
+>
+> Retourne True si l'objet argument semble appelable, False sinon. Si cela retourne True, il est toujours possible qu'un appel échoue, mais si c'est False, appeler object échouera toujours. Notez que les classes sont appelables (appeler une classe retourne une nouvelle instance) ; les instances sont appelables si leur classe possède une méthode __call__().
 
 ## Introduction
 
@@ -56,8 +49,8 @@ La fonction `callable()` peut être utile dans les situations où vous devez dé
 
 ## Liens pertinents
 
-- <router-link :to="'/builtin/hasattr'">hasattr()</router-link>
-- <router-link :to="'/cheatsheet/functions'">Functions</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Basics</router-link>
-- <router-link :to="'/builtin/getattr'">getattr()</router-link>
-- <router-link :to="'/builtin/isinstance'">isinstance()</router-link>
+- [hasattr()](/builtin/hasattr)
+- [Functions](/cheatsheet/functions)
+- [OOP Basics](/cheatsheet/oop-basics)
+- [getattr()](/builtin/getattr)
+- [isinstance()](/builtin/isinstance)

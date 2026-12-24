@@ -3,9 +3,7 @@ title: 'Python datetime モジュール - Python チートシート'
 description: 'datetime モジュールは、date、time、datetime の 3 つのデータ型を提供し、日付と時刻の操作を可能にします。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Datetime モジュール
-</base-title>
+# Python Datetime モジュール
 
 Datetime モジュールを使用すると、日付と時刻のオブジェクトを扱うことができます。これは、`date`、`time`、`datetime` の 3 つの追加データ型を提供します。
 
@@ -438,8 +436,8 @@ datetime.datetime(2022, 7, 13, 21, 59, 41, 100883)
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/string-formatting">チートシート：文字列フォーマット</router-link>
-- <router-link to="/blog/python-data-types">ブログ：Python データ型</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
+- [チートシート：文字列フォーマット](/cheatsheet/string-formatting)
+- [ブログ：Python データ型](/blog/python-data-types)
+- [str()](/builtin/str)
+- [format()](/builtin/format)
+- [print()](/builtin/print)

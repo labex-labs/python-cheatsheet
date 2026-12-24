@@ -3,20 +3,13 @@ title: 'Python Copy Modul - Python Spickzettel'
 description: 'Das Copy-Modul bietet Funktionen zum Kopieren verschiedener Elemente wie Listen, Objekte oder Arrays. Es ermöglicht sowohl flache (Shallow) als auch tiefe (Deep) Kopien.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Copy Modul
-</base-title>
+# Python Copy Modul
 
 Das Copy Modul ist eine Sammlung von Funktionen, die sich auf das Kopieren verschiedener Elemente einer Liste, von Objekten, Arrays usw. beziehen. Es kann verwendet werden, um flache Kopien (shallow copies) sowie tiefe Kopien (deep copies) zu erstellen.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der Python 3 <a target="_blank" href="https://docs.python.org/3/library/copy.html">Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Zuweisungsanweisungen in Python kopieren keine Objekte, sie erstellen Bindungen zwischen einem Ziel und einem Objekt. Für Sammlungen, die veränderbar sind oder veränderbare Elemente enthalten, ist manchmal eine Kopie erforderlich, damit man eine Kopie ändern kann, ohne die andere zu verändern. Dieses Modul bietet generische <b>shallow</b> (flache) und <b>deep</b> (tiefe) Kopiervorgänge.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der Python 3 [Dokumentation](https://docs.python.org/3/library/copy.html)**
+>
+> Zuweisungsanweisungen in Python kopieren keine Objekte, sie erstellen Bindungen zwischen einem Ziel und einem Objekt. Für Sammlungen, die veränderbar sind oder veränderbare Elemente enthalten, ist manchmal eine Kopie erforderlich, damit man eine Kopie ändern kann, ohne die andere zu verändern. Dieses Modul bietet generische **shallow** (flache) und **deep** (tiefe) Kopiervorgänge.
 
 ## Shallow copy operations (Flache Kopieroperationen)
 
@@ -88,11 +81,11 @@ b
 
 ## Relevant links (Relevante Links)
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP Basics</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listen und Tupel</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Dictionaries</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Datentypen</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/slice">slice()</router-link>
+- [Cheat Sheet: OOP Basics](/cheatsheet/oop-basics)
+- [Cheat Sheet: Listen und Tupel](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Dictionaries](/cheatsheet/dictionaries)
+- [Blog: Python Datentypen](/blog/python-data-types)
+- [object()](/builtin/object)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)
+- [slice()](/builtin/slice)

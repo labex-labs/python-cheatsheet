@@ -3,9 +3,7 @@ title: 'Модуль Python JSON - Шпаргалка по Python'
 description: 'В Python есть встроенный модуль json, который позволяет работать с данными JSON (JavaScript Object Notation).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль JSON в Python
-</base-title>
+# Модуль JSON в Python
 
 JSON расшифровывается как JavaScript Object Notation и представляет собой легковесный формат для хранения и передачи данных. JSON часто используется, когда данные отправляются с сервера на веб-страницу.
 
@@ -142,10 +140,10 @@ with open("filename.json", "w") as f:
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/json-yaml">Шпаргалка: JSON и YAML</router-link>
-- <router-link to="/cheatsheet/dictionaries">Шпаргалка: Словари</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Шпаргалка: Чтение и запись файлов</router-link>
-- <router-link to="/blog/python-data-types">Блог: Типы данных Python</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Шпаргалка: JSON и YAML](/cheatsheet/json-yaml)
+- [Шпаргалка: Словари](/cheatsheet/dictionaries)
+- [Шпаргалка: Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [Блог: Типы данных Python](/blog/python-data-types)
+- [dict()](/builtin/dict)
+- [str()](/builtin/str)
+- [open()](/builtin/open)

@@ -4,20 +4,11 @@ description: '正規表現（Regex）は、テキスト内の検索パターン�
 labUrl: 'https://labex.io/ja/labs/python-python-regular-expressions-633664?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-正規表現
-</base-title>
+# 正規表現
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Regular_expression">正規表現</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    正規表現（regex と略される）は、テキスト内の検索パターンを指定する文字のシーケンスです。[...] 文字列に対する「検索」または「検索と置換」操作、あるいは入力検証のために文字列検索アルゴリズムによって使用されます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[正規表現](https://en.wikipedia.org/wiki/Regular_expression)**
+>
+> 正規表現（regex と略される）は、テキスト内の検索パターンを指定する文字のシーケンスです。[...] 文字列に対する「検索」または「検索と置換」操作、あるいは入力検証のために文字列検索アルゴリズムによって使用されます。
 
 1. `import re` で regex モジュールをインポートします。
 2. `re.compile()` 関数で Regex オブジェクトを作成します。（raw string を使用することを忘れないでください。）
@@ -104,17 +95,16 @@ mo.group()
 '415-555-4242'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-1" correct="A">
-<template #question>
-マッチオブジェクトに対して <code>group()</code> を呼び出すと、何が返されますか？
-</template>
+:::quiz cheatsheet-regular-expressions-1
+マッチオブジェクトに対して `group()` を呼び出すと、何が返されますか？
 
-<BaseQuizOption value="A" correct>A. 一致したテキスト全体</BaseQuizOption>
-<BaseQuizOption value="B">B. 最初のグループのみ</BaseQuizOption>
-<BaseQuizOption value="C">C. すべてのグループをリストとして</BaseQuizOption>
-<BaseQuizOption value="D">D. マッチのインデックス</BaseQuizOption>
-<BaseQuizAnswer><code>group()</code> メソッド (または <code>group(0)</code>) は、一致したテキスト全体を返します。特定のグループを取得するには、<code>group(1)</code>、<code>group(2)</code> などを指定します。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 一致したテキスト全体
+- [ ] 最初のグループのみ
+- [ ] すべてのグループをリストとして
+- [ ] マッチのインデックス
+
+`group()` メソッド (または `group(0)`) は、一致したテキスト全体を返します。特定のグループを取得するには、`group(1)`、`group(2)` などを指定します。
+:::
 
 すべてのグループを一度に取得するには、`groups()` メソッドを使用します。
 
@@ -340,17 +330,16 @@ mo2.group()
 'HaHaHa'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-2" correct="B">
-<template #question>
+:::quiz cheatsheet-regular-expressions-2
 正規表現パターンを非貪欲にするものは何ですか？
-</template>
 
-<BaseQuizOption value="A">A. <code>+</code> の代わりに <code>_</code> を使用する</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 量指定子 (例：<code>_?</code>、<code>+?</code>、<code>{3,5}?</code>) の後に <code>?</code> を追加する</BaseQuizOption>
-<BaseQuizOption value="C">C. 丸括弧を使用する</BaseQuizOption>
-<BaseQuizOption value="D">D. 角括弧を使用する</BaseQuizOption>
-<BaseQuizAnswer><code>\*</code>、<code>+</code>、または <code>{n,m}</code> などの量指定子の後に <code>?</code> を追加すると、それらは非貪欲になり、最長の文字列ではなく最短の文字列に一致します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `+` の代わりに `_` を使用する
+- [x] 量指定子 (例：`_?`、`+?`、`{3,5}?`) の後に `?` を追加する
+- [ ] 丸括弧を使用する
+- [ ] 角括弧を使用する
+
+`*`、`+`、または `{n,m}` などの量指定子の後に `?` を追加すると、それらは非貪欲になり、最長の文字列ではなく最短の文字列に一致します。
+:::
 
 ## findall() メソッド
 
@@ -575,17 +564,16 @@ names_regex.sub('CENSORED', 'Agent Alice gave the secret documents to Agent Bob.
 'CENSORED gave the secret documents to CENSORED.'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-3" correct="B">
-<template #question>
-<code>sub()</code> メソッドは何をしますか？
-</template>
+:::quiz cheatsheet-regular-expressions-3
+`sub()` メソッドは何をしますか？
 
-<BaseQuizOption value="A">A. 文字列内のすべての一致を見つける</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. すべての一致を指定された置換文字列に置き換える</BaseQuizOption>
-<BaseQuizOption value="C">C. 一致箇所で文字列を分割する</BaseQuizOption>
-<BaseQuizOption value="D">D. 文字列形式を検証する</BaseQuizOption>
-<BaseQuizAnswer><code>sub()</code> メソッドは、パターンのすべての一致を指定された置換文字列に置き換えます。置換が適用された新しい文字列を返します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 文字列内のすべての一致を見つける
+- [x] すべての一致を指定された置換文字列に置き換える
+- [ ] 一致箇所で文字列を分割する
+- [ ] 文字列形式を検証する
+
+`sub()` メソッドは、パターンのすべての一致を指定された置換文字列に置き換えます。置換が適用された新しい文字列を返します。
+:::
 
 ## 複雑な Regex の管理
 
@@ -610,21 +598,20 @@ phone_regex = re.compile(r'''(
     )''', re.VERBOSE)
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-4" correct="A">
-<template #question>
-<code>re.compile()</code> に渡された <code>re.VERBOSE</code> は何を行いますか？
-</template>
+:::quiz cheatsheet-regular-expressions-4
+`re.compile()` に渡された `re.VERBOSE` は何を行いますか？
 
-<BaseQuizOption value="A" correct>A. 正規表現パターン内の空白文字とコメントを許可し、可読性を向上させる</BaseQuizOption>
-<BaseQuizOption value="B">B. 正規表現を大文字・小文字を区別しないようにする</BaseQuizOption>
-<BaseQuizOption value="C">C. ドット文字が改行文字に一致するようにする</BaseQuizOption>
-<BaseQuizOption value="D">D. 正規表現のマッチングを高速化する</BaseQuizOption>
-<BaseQuizAnswer><code>re.VERBOSE</code> フラグを使用すると、正規表現パターンに空白文字とコメントを追加でき、複雑な正規表現の可読性が大幅に向上しますが、パターンマッチングには影響しません。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 正規表現パターン内の空白文字とコメントを許可し、可読性を向上させる
+- [ ] 正規表現を大文字・小文字を区別しないようにする
+- [ ] ドット文字が改行文字に一致するようにする
+- [ ] 正規表現のマッチングを高速化する
+
+`re.VERBOSE` フラグを使用すると、正規表現パターンに空白文字とコメントを追加でき、複雑な正規表現の可読性が大幅に向上しますが、パターンマッチングには影響しません。
+:::
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/manipulating-strings">文字列の操作</router-link>
-- <router-link to="/cheatsheet/string-formatting">文字列のフォーマット</router-link>
-- <router-link to="/blog/python-data-types">Python データ型ブログ記事</router-link>
-- <router-link to="/builtin/compile">compile()</router-link>
+- [文字列の操作](/cheatsheet/manipulating-strings)
+- [文字列のフォーマット](/cheatsheet/string-formatting)
+- [Python データ型ブログ記事](/blog/python-data-types)
+- [compile()](/builtin/compile)

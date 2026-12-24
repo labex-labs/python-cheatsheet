@@ -3,9 +3,7 @@ title: 'Python Subprocess Modul - Python Spickzettel'
 description: 'Das Subprocess-Modul ermöglicht das Starten und Verwalten von Systemprozessen.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Subprocess Modul
-</base-title>
+# Python Subprocess Modul
 
 [Subprocess](https://docs.python.org/3/library/subprocess.html) ist ein eingebautes Modul, das es uns ermöglicht, neue Systemprozesse zu starten, sich mit deren Eingabe-/Ausgabe-/Fehlerströmen zu verbinden und ihre Rückgabecodes abzurufen.
 
@@ -37,14 +35,9 @@ Hello World!
 
 Beide geben die Ausgabe automatisch im Terminal aus.
 
-<base-warning>
-  <base-warning-title>
-    WARNUNG
-  </base-warning-title>
-  <base-warning-content>
-    Vermeiden Sie `shell=True` mit nicht vertrauenswürdigen Eingaben (Risiko einer Shell-Injection).
-  </base-warning-content>
-</base-warning>
+> **WARNUNG**
+>
+> Vermeiden Sie `shell=True` mit nicht vertrauenswürdigen Eingaben (Risiko einer Shell-Injection).
 
 ## Erfassen der Ausgabe
 
@@ -123,8 +116,8 @@ Hier erscheinen sowohl die normale Ausgabe als auch Fehler in der Datei, in der 
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Lesen und Schreiben von Dateien</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Cheat Sheet: Datei- & Verzeichnispfad</router-link>
-- <router-link to="/cheatsheet/exception-handling">Cheat Sheet: Ausnahmebehandlung</router-link>
-- <router-link to="/modules/os-module">Modul: os</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Cheat Sheet: Lesen und Schreiben von Dateien](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: Datei- & Verzeichnispfad](/cheatsheet/file-directory-path)
+- [Cheat Sheet: Ausnahmebehandlung](/cheatsheet/exception-handling)
+- [Modul: os](/modules/os-module)
+- [open()](/builtin/open)

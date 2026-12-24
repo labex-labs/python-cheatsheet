@@ -4,11 +4,7 @@ description: '仮想環境の使用は、Python コードを分離された環�
 labUrl: 'https://labex.io/ja/labs/python-python-virtual-environments-633669?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-仮想環境
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# 仮想環境
 
 仮想環境を使用する目的は、カプセル化された環境で Python コードをテストすること、および単一のプロジェクトでのみ使用する可能性のあるライブラリでベースの Python インストールを埋め尽くすことを避けることです。
 
@@ -30,17 +26,16 @@ python3 -m venv venv
 
 これにより、現在のフォルダー内に仮想環境を含む `venv` ディレクトリが作成されます。
 
-<BaseQuiz id="cheatsheet-virtual-environments-1" correct="A">
-<template #question>
-<code>venv</code> を使用して仮想環境を作成するために使用されるコマンドは何ですか？
-</template>
+:::quiz cheatsheet-virtual-environments-1
+`venv` を使用して仮想環境を作成するために使用されるコマンドは何ですか？
 
-<BaseQuizOption value="A" correct>A. <code>python -m venv venv</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>python create venv</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>venv create</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>python venv new</code></BaseQuizOption>
-<BaseQuizAnswer>コマンド <code>python -m venv venv</code> は仮想環境を作成します。<code>-m</code> フラグは venv モジュールを実行し、末尾の <code>venv</code> は作成するディレクトリ名です。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `python -m venv venv`
+- [ ] `python create venv`
+- [ ] `venv create`
+- [ ] `python venv new`
+
+コマンド `python -m venv venv` は仮想環境を作成します。`-m` フラグは venv モジュールを実行し、末尾の `venv` は作成するディレクトリ名です。
+:::
 
 2. 仮想環境のアクティベート
 
@@ -58,17 +53,16 @@ venv\Scripts\activate
 
 アクティベートされると、コマンドプロンプトの先頭に `(venv)` と表示され、仮想環境がアクティブであることを示します。
 
-<BaseQuiz id="cheatsheet-virtual-environments-2" correct="B">
-<template #question>
+:::quiz cheatsheet-virtual-environments-2
 Linux/macOS で仮想環境をアクティベートするにはどうすればよいですか？
-</template>
 
-<BaseQuizOption value="A">A. <code>activate venv</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>source venv/bin/activate</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>venv activate</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>python venv activate</code></BaseQuizOption>
-<BaseQuizAnswer>Linux/macOS では、<code>source venv/bin/activate</code> を使用して仮想環境をアクティベートします。Windows では <code>venv\Scripts\activate</code> を使用します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `activate venv`
+- [x] `source venv/bin/activate`
+- [ ] `venv activate`
+- [ ] `python venv activate`
+
+Linux/macOS では、`source venv/bin/activate` を使用して仮想環境をアクティベートします。Windows では `venv\Scripts\activate` を使用します。
+:::
 
 3. パッケージのインストール
 
@@ -90,17 +84,16 @@ deactivate
 
 コマンドプロンプトから `(venv)` プレフィックスが消えます。
 
-<BaseQuiz id="cheatsheet-virtual-environments-3" correct="A">
-<template #question>
+:::quiz cheatsheet-virtual-environments-3
 仮想環境を使用する主な目的は何ですか？
-</template>
 
-<BaseQuizOption value="A" correct>A. プロジェクトの依存関係を分離し、ベースの Python インストールが埋め尽くされるのを避けるため</BaseQuizOption>
-<BaseQuizOption value="B">B. Python の実行速度を向上させるため</BaseQuizOption>
-<BaseQuizOption value="C">C. Python コードを暗号化するため</BaseQuizOption>
-<BaseQuizOption value="D">D. Python を機械語にコンパイルするため</BaseQuizOption>
-<BaseQuizAnswer>仮想環境を使用すると、カプセル化された環境で Python コードをテストし、単一のプロジェクトでのみ使用する可能性のあるライブラリでベースの Python インストールを埋め尽くすことを避けることができます。これはプロジェクトごとの依存関係の管理に役立ちます。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] プロジェクトの依存関係を分離し、ベースの Python インストールが埋め尽くされるのを避けるため
+- [ ] Python の実行速度を向上させるため
+- [ ] Python コードを暗号化するため
+- [ ] Python を機械語にコンパイルするため
+
+仮想環境を使用すると、カプセル化された環境で Python コードをテストし、単一のプロジェクトでのみ使用する可能性のあるライブラリでベースの Python インストールを埋め尽くすことを避けることができます。これはプロジェクトごとの依存関係の管理に役立ちます。
+:::
 
 ## virtualenv
 
@@ -154,14 +147,9 @@ workon HelloWorld
 
 ## Poetry
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://python-poetry.org/">Poetry のウェブサイト</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Poetry は、Python における依存関係管理とパッケージングのためのツールです。プロジェクトが依存するライブラリを宣言でき、Poetry がそれらを管理（インストール/更新）してくれます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Poetry のウェブサイト](https://python-poetry.org/)より**
+>
+> Poetry は、Python における依存関係管理とパッケージングのためのツールです。プロジェクトが依存するライブラリを宣言でき、Poetry がそれらを管理（インストール/更新）してくれます。
 
 1. Poetry のインストール
 
@@ -233,20 +221,15 @@ poetry remove pendulum
 
 詳細については、[ドキュメント](https://poetry.eustace.io/docs/)を確認するか、こちらをお読みください。
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Python projects with Poetry and VSCode. Part 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Python projects with Poetry and VSCode. Part 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Python projects with Poetry and VSCode. Part 3</router-link>
+- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 
 ## Pipenv
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://pipenv.pypa.io/en/latest/">Pipenv ウェブサイト</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Pipenv は、すべてのパッケージングの世界（bundler、composer、npm、cargo、yarn など）の最高のものをもたらすことを目指したツールであり、Python の世界にもたらします。Windows は私たちの世界では一流の市民です。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Pipenv ウェブサイト](https://pipenv.pypa.io/en/latest/)より**
+>
+> Pipenv は、すべてのパッケージングの世界（bundler、composer、npm、cargo、yarn など）の最高のものをもたらすことを目指したツールであり、Python の世界にもたらします。Windows は私たちの世界では一流の市民です。
 
 1. pipenv のインストール
 
@@ -285,14 +268,9 @@ exit
 
 ## Anaconda
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="k" href="https://anaconda.com/">Anaconda</a> は Python パッケージを管理するためのもう一つの人気のあるツールです。
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    パッケージ、ノートブック、プロジェクト、環境が共有される場所。無料のパブリック conda パッケージホスティングのためのあなたの場所。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Anaconda](https://anaconda.com/) は Python パッケージを管理するためのもう一つの人気のあるツールです。**
+>
+> パッケージ、ノートブック、プロジェクト、環境が共有される場所。無料のパブリック conda パッケージホスティングのためのあなたの場所。
 
 使用方法：
 
@@ -318,14 +296,9 @@ conda deactivate
 
 ## UV
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.astral.sh/uv/">UV ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    UV は、極めて高速な Python パッケージインストーラーおよびリゾルバーであり、pip および pip-tools ワークフローのドロップイン代替として設計されています。UV は pip よりも 10〜100 倍高速で、統合されたパッケージ管理、仮想環境作成、Python バージョン管理を提供します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[UV ドキュメント](https://docs.astral.sh/uv/)より**
+>
+> UV は、極めて高速な Python パッケージインストーラーおよびリゾルバーであり、pip および pip-tools ワークフローのドロップイン代替として設計されています。UV は pip よりも 10〜100 倍高速で、統合されたパッケージ管理、仮想環境作成、Python バージョン管理を提供します。
 
 1. UV のインストール
 
@@ -367,9 +340,9 @@ UV は、卓越した速度と利便性で、仮想環境、Python バージョ�
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/packaging">Packaging</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Python projects with Poetry and VSCode. Part 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Python projects with Poetry and VSCode. Part 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Python projects with Poetry and VSCode. Part 3</router-link>
-- <router-link to="/blog/python-uv-package-manager">UV: The Lightning-Fast Python Package Manager</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [Packaging](/cheatsheet/packaging)
+- [Python projects with Poetry and VSCode. Part 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Python projects with Poetry and VSCode. Part 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Python projects with Poetry and VSCode. Part 3](/blog/python-projects-with-poetry-and-vscode-part-3)
+- [UV: The Lightning-Fast Python Package Manager](/blog/python-uv-package-manager)
+- [import()](/builtin/import)

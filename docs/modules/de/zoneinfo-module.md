@@ -3,9 +3,7 @@ title: "Python Zoneinfo Modul - Python Spickzettel"
 description: "Das `zoneinfo`-Modul bietet IANA-Zeitzonenunterstützung für `datetime`-Objekte."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Zoneinfo Modul
-</base-title>
+# Python Zoneinfo Modul
 
 Das `zoneinfo`-Modul bietet IANA-Zeitzonenunterstützung für `datetime`-Objekte.
 
@@ -72,5 +70,5 @@ Asia/Shanghai
 
 ## Relevante Links
 
-- <router-link to="/modules/datetime-module">Modul: datetime</router-link>
-- <router-link to="/cheatsheet/basics">Spickzettel: Grundlagen</router-link>
+- [Modul: datetime](/modules/datetime-module)
+- [Spickzettel: Grundlagen](/cheatsheet/basics)

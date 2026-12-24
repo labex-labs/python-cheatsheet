@@ -3,9 +3,7 @@ title: "Python Math モジュール - Python チートシート"
 description: "`math` モジュールは、`sqrt`、`ceil`、`floor`、`pi`、`isclose` などの数学関数を提供します。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Math モジュール
-</base-title>
+# Python Math モジュール
 
 `math` モジュールは、`sqrt`、`ceil`、`floor`、`pi`、`isclose` などの数学関数を提供します。
 
@@ -13,7 +11,7 @@ Python Math モジュール
 import math
 ```
 
-`math` の関数は通常の数値を扱い、`int` や `float` を返します。数値のリストについては <router-link to="/modules/statistics-module">statistics</router-link> モジュールを参照してください。
+`math` の関数は通常の数値を扱い、`int` や `float` を返します。数値のリストについては [statistics](/modules/statistics-module) モジュールを参照してください。
 
 ## 基本関数
 
@@ -95,6 +93,6 @@ print(math.gcd(12, 18))
 
 ## 関連リンク
 
-- <router-link to="/modules/statistics-module">モジュール: statistics</router-link>
-- <router-link to="/cheatsheet/basics">チートシート: 基礎</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [モジュール: statistics](/modules/statistics-module)
+- [チートシート: 基礎](/cheatsheet/basics)
+- [round()](/builtin/round)

@@ -3,9 +3,7 @@ title: Python re Module - Python Cheat Sheet
 description: The re module lets you search, match, split, and replace text using regular expressions.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python re Module
-</base-title>
+# Python re Module
 
 The `re` module lets you search, match, split, and replace text using regular expressions.
 
@@ -112,6 +110,6 @@ No match
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/regular-expressions">Cheat Sheet: Regular Expressions</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: Manipulating Strings</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Cheat Sheet: Regular Expressions](/cheatsheet/regular-expressions)
+- [Cheat Sheet: Manipulating Strings](/cheatsheet/manipulating-strings)
+- [str()](/builtin/str)

@@ -3,18 +3,11 @@ title: 'Встроенная функция Python super() - Шпаргалка 
 description: 'Возвращает прокси-объект, который делегирует вызовы методов родительскому или одноклассному классу. Это полезно для доступа к унаследованным методам, которые были переопределены в классе.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python super()
-</base-title>
+# Встроенная функция Python super()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#super">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Возвращает прокси-объект, который делегирует вызовы методов классу-родителю или одноклассному классу. Это полезно для доступа к унаследованным методам, которые были переопределены в классе.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#super)**
+>
+> Возвращает прокси-объект, который делегирует вызовы методов классу-родителю или одноклассному классу. Это полезно для доступа к унаследованным методам, которые были переопределены в классе.
 
 ## Введение
 
@@ -44,12 +37,12 @@ Hello from Child
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/oop-basics">Шпаргалка: Основы ООП</router-link>
-- <router-link to="/cheatsheet/decorators">Шпаргалка: Декораторы</router-link>
-- <router-link to="/cheatsheet/functions">Шпаргалка: Функции</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
+- [Шпаргалка: Основы ООП](/cheatsheet/oop-basics)
+- [Шпаргалка: Декораторы](/cheatsheet/decorators)
+- [Шпаргалка: Функции](/cheatsheet/functions)
+- [object()](/builtin/object)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)

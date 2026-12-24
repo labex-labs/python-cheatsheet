@@ -4,22 +4,13 @@ description: '파이썬에서 딕셔너리는 키 - 값 쌍의 삽입 순서가 
 labUrl: 'https://labex.io/ko/labs/python-python-dictionaries-633655?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 딕셔너리
-</base-title>
+# Python 딕셔너리
 
-<base-lab-url :url="frontmatter.labUrl" />
+Python 에서 딕셔너리는 _순서가 있는_ (Python 3.7 부터) `key`: `value` 쌍의 모음입니다.
 
-Python 에서 딕셔너리는 _순서가 있는_ (Python > 3.7 부터) `key`: `value` 쌍의 모음입니다.
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python 3 <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#dictionaries">문서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    딕셔너리의 주요 작업은 특정 키로 값을 저장하고 키를 주어 값을 추출하는 것입니다. 또한 <code>del</code>을 사용하여 키:값 쌍을 삭제하는 것도 가능합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python 3 [문서](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)에서 발췌**
+>
+> 딕셔너리의 주요 작업은 특정 키로 값을 저장하고 키를 주어 값을 추출하는 것입니다. 또한 `del`을 사용하여 키:값 쌍을 삭제하는 것도 가능합니다.
 
 예시 딕셔너리:
 
@@ -51,7 +42,7 @@ print(my_cat)
 
 ## 대괄호 연산자 `[]`를 사용한 값 가져오기
 
-키가 딕셔너리에 없는 경우 <a target="_blank" href="https://docs.python.org/3/library/exceptions.html#KeyError">`KeyError`</a>가 발생합니다.
+키가 딕셔너리에 없는 경우 [`KeyError`](https://docs.python.org/3/library/exceptions.html#KeyError)가 발생합니다.
 
 ```python
 my_cat = {
@@ -124,7 +115,7 @@ age
 
 ## items()
 
-`items()` 메서드는 딕셔너리의 **항목**을 가져와 <router-link to=/cheatsheet/lists-and-tuples#the-tuple-data-type>튜플</router-link>로 반환합니다:
+`items()` 메서드는 딕셔너리의 **항목**을 가져와 [튜플](/cheatsheet/lists-and-tuples#tuple)로 반환합니다:
 
 ```python
 pet = {'color': 'red', 'age': 42}
@@ -239,17 +230,16 @@ wife
 {'name': 'Rose', 'hair': 'brown'}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-1" correct="B">
-<template #question>
-딕셔너리에서 <code>pop()</code>을 호출하면 어떻게 되나요?
-</template>
+:::quiz cheatsheet-dictionaries-1
+딕셔너리에서 `pop()`을 호출하면 어떻게 되나요?
 
-<BaseQuizOption value="A">A. 키 - 값 쌍만 제거합니다</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 지정된 키에 대한 값을 제거하고 반환합니다</BaseQuizOption>
-<BaseQuizOption value="C">C. 값을 반환하기만 하고 제거하지는 않습니다</BaseQuizOption>
-<BaseQuizOption value="D">D. 딕셔너리의 모든 항목을 제거합니다</BaseQuizOption>
-<BaseQuizAnswer><code>pop()</code> 메서드는 지정된 키에 대한 키 - 값 쌍을 제거하고 해당 값을 반환합니다. 키가 존재하지 않으면 (기본값을 제공하지 않는 한) <code>KeyError</code>를 발생시킵니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 키 - 값 쌍만 제거합니다
+- [x] 지정된 키에 대한 값을 제거하고 반환합니다
+- [ ] 값을 반환하기만 하고 제거하지는 않습니다
+- [ ] 딕셔너리의 모든 항목을 제거합니다
+
+`pop()` 메서드는 지정된 키에 대한 키 - 값 쌍을 제거하고 해당 값을 반환합니다. 키가 존재하지 않으면 (기본값을 제공하지 않는 한) `KeyError`를 발생시킵니다.
+:::
 
 ### popitem()
 
@@ -383,26 +373,25 @@ dict_c
 {'b': 2, 'c': 4, 'a': 1}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-2" correct="B">
-<template #question>
-<code>{**dict_b, **dict_a}</code>를 사용하여 두 딕셔너리를 병합할 때, 두 딕셔너리에 동일한 키가 있으면 어떻게 되나요?
-</template>
+:::quiz cheatsheet-dictionaries-2
+`{**dict_b, **dict_a}`를 사용하여 두 딕셔너리를 병합할 때, 두 딕셔너리에 동일한 키가 있으면 어떻게 되나요?
 
-<BaseQuizOption value="A">A. <code>dict_b</code>의 값이 <code>dict_a</code>의 값을 덮어씁니다</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>dict_a</code>의 값이 <code>dict_b</code>의 값을 덮어씁니다</BaseQuizOption>
-<BaseQuizOption value="C">C. 두 값이 리스트로 유지됩니다</BaseQuizOption>
-<BaseQuizOption value="D">D. 오류가 발생합니다</BaseQuizOption>
-<BaseQuizAnswer><code>\*\*</code> 언패킹 연산자를 사용하여 딕셔너리를 병합할 때, 두 딕셔너리에 동일한 키가 있으면 나중에 오는 딕셔너리 (이 경우 <code>dict_a</code>) 의 값이 이전 딕셔너리의 값을 덮어씁니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `dict_b`의 값이 `dict_a`의 값을 덮어씁니다
+- [x] `dict_a`의 값이 `dict_b`의 값을 덮어씁니다
+- [ ] 두 값이 리스트로 유지됩니다
+- [ ] 오류가 발생합니다
+
+`**` 언패킹 연산자를 사용하여 딕셔너리를 병합할 때, 두 딕셔너리에 동일한 키가 있으면 나중에 오는 딕셔너리 (이 경우 `dict_a`) 의 값이 이전 딕셔너리의 값을 덮어씁니다.
+:::
 
 ## 관련 링크
 
-- <router-link to="/blog/python-data-types">Python 데이터 타입 블로그 게시물</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args 및 \*\*kwargs 쉽게 사용하기</router-link>
-- <router-link to="/cheatsheet/comprehensions">컴프리헨션</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args 및 Kwargs</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python 컴프리헨션 단계별 가이드</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
+- [Python 데이터 타입 블로그 게시물](/blog/python-data-types)
+- [Python \*args 및 \*\*kwargs 쉽게 사용하기](/blog/python-easy-args-kwargs)
+- [컴프리헨션](/cheatsheet/comprehensions)
+- [Args 및 Kwargs](/cheatsheet/args-and-kwargs)
+- [Python 컴프리헨션 단계별 가이드](/blog/python-comprehensions-step-by-step)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)
+- [iter()](/builtin/iter)
+- [zip()](/builtin/zip)

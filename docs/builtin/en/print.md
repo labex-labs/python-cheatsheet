@@ -3,18 +3,11 @@ title: Python print() built-in function - Python Cheat Sheet
 description: Print objects to the text stream file, separated by sep and followed by end. sep, end, file, and flush, if present, must be given as keyword arguments.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python print() built-in function
-</base-title>
+# Python print() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#print">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Print objects to the text stream file, separated by sep and followed by end. sep, end, file, and flush, if present, must be given as keyword arguments.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#print)**
+>
+> Print objects to the text stream file, separated by sep and followed by end. sep, end, file, and flush, if present, must be given as keyword arguments.
 
 ## Introduction
 
@@ -65,10 +58,10 @@ cats,dogs,mice
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: String Formatting</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: Manipulating Strings</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
+- [Cheat Sheet: String Formatting](/cheatsheet/string-formatting)
+- [Cheat Sheet: Manipulating Strings](/cheatsheet/manipulating-strings)
+- [format()](/builtin/format)
+- [input()](/builtin/input)
+- [open()](/builtin/open)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)

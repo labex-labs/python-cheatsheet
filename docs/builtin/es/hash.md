@@ -3,18 +3,11 @@ title: 'Función hash() incorporada de Python - Hoja de trucos de Python'
 description: 'Devuelve el valor hash del objeto (si lo tiene). Los valores hash son enteros. Se utilizan para comparar rápidamente las claves de diccionario durante una búsqueda en el diccionario. Los valores numéricos que son iguales tienen el mismo valor hash (incluso si son de tipos diferentes, como ocurre con 1 y 1.0).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada hash() de Python
-</base-title>
+# Función incorporada hash() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#hash">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Devuelve el valor hash del objeto (si lo tiene). Los valores hash son enteros. Se utilizan para comparar rápidamente las claves de diccionario durante una búsqueda en un diccionario. Los valores numéricos que se comparan como iguales tienen el mismo valor hash (incluso si son de tipos diferentes, como es el caso de 1 y 1.0).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#hash)**
+>
+> Devuelve el valor hash del objeto (si lo tiene). Los valores hash son enteros. Se utilizan para comparar rápidamente las claves de diccionario durante una búsqueda en un diccionario. Los valores numéricos que se comparan como iguales tienen el mismo valor hash (incluso si son de tipos diferentes, como es el caso de 1 y 1.0).
 
 ## Introducción
 
@@ -52,9 +45,9 @@ unhashable type: 'list'
 
 ## Enlaces relevantes
 
-- <router-link :to="'/cheatsheet/dictionaries'">Diccionarios</router-link>
-- <router-link :to="'/builtin/id'">id()</router-link>
-- <router-link :to="'/cheatsheet/sets'">Conjuntos (Sets)</router-link>
-- <router-link :to="'/blog/python-sets-what-why-how'">Python Sets: Qué, Por Qué y Cómo</router-link>
-- <router-link :to="'/builtin/frozenset'">frozenset()</router-link>
-- <router-link :to="'/builtin/object'">object()</router-link>
+- [Diccionarios](/cheatsheet/dictionaries)
+- [id()](/builtin/id)
+- [Conjuntos (Sets)](/cheatsheet/sets)
+- [Python Sets: Qué, Por Qué y Cómo](/blog/python-sets-what-why-how)
+- [frozenset()](/builtin/frozenset)
+- [object()](/builtin/object)

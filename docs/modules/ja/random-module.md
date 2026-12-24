@@ -3,9 +3,7 @@ title: 'Python ランダムモジュール - Python チートシート'
 description: 'random モジュールは、ランダムな要素を生成できる Python の組み込みモジュールです。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Random モジュール
-</base-title>
+# Python Random モジュール
 
 [random](https://docs.python.org/3/library/random.html)モジュールは、ランダムな要素を生成できるようにする組み込みモジュールです。
 
@@ -342,9 +340,9 @@ random.uniform(1, 5)
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/lists-and-tuples">チートシート：リストとタプル</router-link>
-- <router-link to="/blog/python-data-types">ブログ：Python データ型</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [チートシート：リストとタプル](/cheatsheet/lists-and-tuples)
+- [ブログ：Python データ型](/blog/python-data-types)
+- [list()](/builtin/list)
+- [set()](/builtin/set)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

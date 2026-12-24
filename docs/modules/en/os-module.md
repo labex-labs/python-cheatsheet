@@ -3,22 +3,16 @@ title: Python OS Module - Python Cheat Sheet
 description: This module provides a portable way of using operating system dependent functionality.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python OS Module
-</base-title>
+# Python OS Module
 
 This module provides a portable way of using operating system dependent functionality.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib vs OS Module
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    The <router-link to="/modules/pathlib-module">pathlib</router-link> module provides a lot more functionality than the ones listed here, like getting file name, getting file extension, reading/writing a file without manually opening it, etc. See the <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">official documentation</a> if you intend to know more.
-    <br>
-    For a more in-depth look at both, see the <router-link to="/cheatsheet/file-directory-path">File and directory Paths</router-link> page.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib vs OS Module**
+>
+> The [pathlib](/modules/pathlib-module) module provides a lot more functionality than the ones listed here, like getting file name, getting file extension, reading/writing a file without manually opening it, etc. See the [official documentation](https://docs.python.org/3/library/pathlib.html) if you intend to know more.
+>
+>
+> For a more in-depth look at both, see the [File and directory Paths](/cheatsheet/file-directory-path) page.
 
 ## Linux and Windows Paths
 
@@ -284,14 +278,9 @@ os.listdir('/usr/bin')
 
 ## Directory file sizes
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Directories themselves also have a size! So, you might want to check for whether a path is a file or directory using the methods in the methods discussed in the above section.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Directories themselves also have a size! So, you might want to check for whether a path is a file or directory using the methods in the methods discussed in the above section.
 
 ```python
 import os
@@ -350,9 +339,9 @@ FILE INSIDE /tmp/delicious/walnut/waffles: butter.txt
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/file-directory-path">Cheat Sheet: File & Directory Path</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Reading and Writing Files</router-link>
-- <router-link to="/blog/python-pathlib-essentials">Blog: Pathlib Essentials</router-link>
-- <router-link to="/modules/pathlib-module">Module: pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Cheat Sheet: File & Directory Path](/cheatsheet/file-directory-path)
+- [Cheat Sheet: Reading and Writing Files](/cheatsheet/reading-and-writing-files)
+- [Blog: Pathlib Essentials](/blog/python-pathlib-essentials)
+- [Module: pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [str()](/builtin/str)

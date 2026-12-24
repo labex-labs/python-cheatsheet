@@ -3,22 +3,15 @@ title: 'Python ord()-Funktion – Python Spickzettel'
 description: 'Gibt bei einem String, der ein Unicode-Zeichen darstellt, die Ganzzahl des Unicode-Codepunkts dieses Zeichens zurück.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python ord() eingebaute Funktion
-</base-title>
+# Python ord() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#ord">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt bei einem String, der ein Unicode-Zeichen darstellt, eine ganze Zahl zurück, die den Unicode-Codepunkt dieses Zeichens darstellt.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#ord)**
+>
+> Gibt bei einem String, der ein Unicode-Zeichen darstellt, eine ganze Zahl zurück, die den Unicode-Codepunkt dieses Zeichens darstellt.
 
 ## Einführung
 
-Die Funktion `ord()` ist die Umkehrung von <router-link to="/builtin/chr">chr()</router-link>. Sie nimmt einen einzelnen Zeichen-String entgegen und gibt dessen Unicode-Codepunkt als ganze Zahl zurück.
+Die Funktion `ord()` ist die Umkehrung von [chr()](/builtin/chr). Sie nimmt einen einzelnen Zeichen-String entgegen und gibt dessen Unicode-Codepunkt als ganze Zahl zurück.
 
 ### Beispiele
 
@@ -39,7 +32,7 @@ print(ord('a'))
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/manipulating-strings">Spickzettel: Strings bearbeiten</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Datentypen</router-link>
-- <router-link to="/builtin/chr">chr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
+- [Spickzettel: Strings bearbeiten](/cheatsheet/manipulating-strings)
+- [Blog: Python Datentypen](/blog/python-data-types)
+- [chr()](/builtin/chr)
+- [ascii()](/builtin/ascii)

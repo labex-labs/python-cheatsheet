@@ -3,22 +3,15 @@ title: 'Python memoryview() 내장 함수 - Python 치트 시트'
 description: "주어진 인수로 생성된 '메모리 뷰' 객체를 반환합니다. 자세한 내용은 메모리 뷰를 참조하십시오."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python memoryview() 내장 함수
-</base-title>
+# Python memoryview() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#memoryview">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   주어진 인수로 생성된 "메모리 뷰" 객체를 반환합니다. 자세한 내용은 메모리 뷰를 참조하십시오.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#memoryview)에서 발췌**
+>
+> 주어진 인수로 생성된 "메모리 뷰" 객체를 반환합니다. 자세한 내용은 메모리 뷰를 참조하십시오.
 
 ## 소개
 
-`memoryview()` 함수는 주어진 인수로 메모리 뷰 객체를 생성합니다. 메모리 뷰를 사용하면 복사본을 만들지 않고도 `<router-link to="/builtin/bytes">bytes</router-link>` 또는 `<router-link to="/builtin/bytearray">bytearray</router-link>` 객체와 같은 다른 객체의 메모리에 액세스할 수 있습니다. 이는 메모리 중복을 방지하므로 대용량 데이터에 매우 효율적입니다.
+`memoryview()` 함수는 주어진 인수로 메모리 뷰 객체를 생성합니다. 메모리 뷰를 사용하면 복사본을 만들지 않고도 `[bytes](/builtin/bytes)` 또는 `[bytearray](/builtin/bytearray)` 객체와 같은 다른 객체의 메모리에 액세스할 수 있습니다. 이는 메모리 중복을 방지하므로 대용량 데이터에 매우 효율적입니다.
 
 ### 예시
 
@@ -50,6 +43,6 @@ bytearray(b'Hello world')
 
 ## 관련 링크
 
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 유형</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/bytearray">bytearray()</router-link>
+- [블로그: Python 데이터 유형](/blog/python-data-types)
+- [bytes()](/builtin/bytes)
+- [bytearray()](/builtin/bytearray)

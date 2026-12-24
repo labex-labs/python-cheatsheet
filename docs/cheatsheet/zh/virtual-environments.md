@@ -4,11 +4,7 @@ description: '使用虚拟环境是为了在隔离环境中测试 Python 代码�
 labUrl: 'https://labex.io/zh/labs/python-python-virtual-environments-633669?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-虚拟环境
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# 虚拟环境
 
 使用虚拟环境的目的是在封装的环境中测试 Python 代码，并避免用仅用于一个项目的库填充基础 Python 安装。
 
@@ -30,17 +26,16 @@ python3 -m venv venv
 
 这将在当前文件夹中创建一个包含虚拟环境的 `venv` 目录。
 
-<BaseQuiz id="cheatsheet-virtual-environments-1" correct="A">
-<template #question>
-使用 <code>venv</code> 创建虚拟环境的命令是什么？
-</template>
+:::quiz cheatsheet-virtual-environments-1
+使用 `venv` 创建虚拟环境的命令是什么？
 
-<BaseQuizOption value="A" correct>A. <code>python -m venv venv</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>python create venv</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>venv create</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>python venv new</code></BaseQuizOption>
-<BaseQuizAnswer>命令 <code>python -m venv venv</code> 创建一个虚拟环境。<code>-m</code> 标志运行 venv 模块，末尾的 <code>venv</code> 是要创建的目录的名称。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `python -m venv venv`
+- [ ] `python create venv`
+- [ ] `venv create`
+- [ ] `python venv new`
+
+命令 `python -m venv venv` 创建一个虚拟环境。`-m` 标志运行 venv 模块，末尾的 `venv` 是要创建的目录的名称。
+:::
 
 2. 激活虚拟环境
 
@@ -58,17 +53,16 @@ venv\Scripts\activate
 
 激活后，您将在命令提示符的开头看到 `(venv)`，表示虚拟环境已激活。
 
-<BaseQuiz id="cheatsheet-virtual-environments-2" correct="B">
-<template #question>
+:::quiz cheatsheet-virtual-environments-2
 如何在 Linux/macOS 上激活虚拟环境？
-</template>
 
-<BaseQuizOption value="A">A. <code>activate venv</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>source venv/bin/activate</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>venv activate</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>python venv activate</code></BaseQuizOption>
-<BaseQuizAnswer>在 Linux/macOS 上，使用 <code>source venv/bin/activate</code> 激活虚拟环境。在 Windows 上，您将使用 <code>venv\Scripts\activate</code>。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `activate venv`
+- [x] `source venv/bin/activate`
+- [ ] `venv activate`
+- [ ] `python venv activate`
+
+在 Linux/macOS 上，使用 `source venv/bin/activate` 激活虚拟环境。在 Windows 上，您将使用 `venv\Scripts\activate`。
+:::
 
 3. 安装包
 
@@ -90,17 +84,16 @@ deactivate
 
 命令提示符中的 `(venv)` 前缀将消失。
 
-<BaseQuiz id="cheatsheet-virtual-environments-3" correct="A">
-<template #question>
+:::quiz cheatsheet-virtual-environments-3
 使用虚拟环境的主要目的是什么？
-</template>
 
-<BaseQuizOption value="A" correct>A. 隔离项目依赖项并避免填充基础 Python 安装</BaseQuizOption>
-<BaseQuizOption value="B">B. 使 Python 运行得更快</BaseQuizOption>
-<BaseQuizOption value="C">C. 加密 Python 代码</BaseQuizOption>
-<BaseQuizOption value="D">D. 将 Python 编译成机器码</BaseQuizOption>
-<BaseQuizAnswer>虚拟环境允许您在封装的环境中测试 Python 代码，并避免用可能仅用于一个项目的库填充基础 Python 安装。这有助于按项目管理依赖项。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 隔离项目依赖项并避免填充基础 Python 安装
+- [ ] 使 Python 运行得更快
+- [ ] 加密 Python 代码
+- [ ] 将 Python 编译成机器码
+
+虚拟环境允许您在封装的环境中测试 Python 代码，并避免用可能仅用于一个项目的库填充基础 Python 安装。这有助于按项目管理依赖项。
+:::
 
 ## virtualenv
 
@@ -154,14 +147,9 @@ workon HelloWorld
 
 ## Poetry
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a href="https://python-poetry.org/">Poetry 网站</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Poetry 是一个用于 Python 中依赖管理和打包的工具。它允许您声明项目所依赖的库，它将为您管理（安装/更新）它们。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Poetry 网站](https://python-poetry.org/)**
+>
+> Poetry 是一个用于 Python 中依赖管理和打包的工具。它允许您声明项目所依赖的库，它将为您管理（安装/更新）它们。
 
 1. 安装 Poetry
 
@@ -233,20 +221,15 @@ poetry remove pendulum
 
 有关更多信息，请查看[文档](https://poetry.eustace.io/docs/)或在此处阅读：
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">使用 Poetry 和 VSCode 的 Python 项目。第 1 部分</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">使用 Poetry 和 VSCode 的 Python 项目。第 2 部分</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">使用 Poetry 和 VSCode 的 Python 项目。第 3 部分</router-link>
+- [使用 Poetry 和 VSCode 的 Python 项目。第 1 部分](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [使用 Poetry 和 VSCode 的 Python 项目。第 2 部分](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [使用 Poetry 和 VSCode 的 Python 项目。第 3 部分](/blog/python-projects-with-poetry-and-vscode-part-3)
 
 ## Pipenv
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://pipenv.pypa.io/en/latest/">Pipenv 网站</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Pipenv 是一个旨在将所有打包世界（bundler、composer、npm、cargo、yarn 等）中最好的部分带到 Python 世界的工具。Windows 在我们的世界中是首等公民。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Pipenv 网站](https://pipenv.pypa.io/en/latest/)**
+>
+> Pipenv 是一个旨在将所有打包世界（bundler、composer、npm、cargo、yarn 等）中最好的部分带到 Python 世界的工具。Windows 在我们的世界中是首等公民。
 
 1. 安装 pipenv
 
@@ -285,14 +268,9 @@ exit
 
 ## Anaconda
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="k" href="https://anaconda.com/">Anaconda</a> 是另一个流行的 Python 包管理工具。
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    在这里共享包、notebook、项目和环境。您免费公开托管 conda 包的地方。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Anaconda](https://anaconda.com/) 是另一个流行的 Python 包管理工具。**
+>
+> 在这里共享包、notebook、项目和环境。您免费公开托管 conda 包的地方。
 
 用法：
 
@@ -318,14 +296,9 @@ conda deactivate
 
 ## UV
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.astral.sh/uv/">UV 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    UV 是一个极其快速的 Python 包安装程序和解析器，设计为 pip 和 pip-tools 工作流程的直接替代品。UV 比 pip 快 10-100 倍，并提供统一的包管理、虚拟环境创建和 Python 版本管理。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [UV 文档](https://docs.astral.sh/uv/)**
+>
+> UV 是一个极其快速的 Python 包安装程序和解析器，设计为 pip 和 pip-tools 工作流程的直接替代品。UV 比 pip 快 10-100 倍，并提供统一的包管理、虚拟环境创建和 Python 版本管理。
 
 1. 安装 UV
 
@@ -367,9 +340,9 @@ UV 以卓越的速度和便利性自动管理虚拟环境、Python 版本和依�
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/packaging">打包</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">使用 Poetry 和 VSCode 的 Python 项目。第 1 部分</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">使用 Poetry 和 VSCode 的 Python 项目。第 2 部分</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">使用 Poetry 和 VSCode 的 Python 项目。第 3 部分</router-link>
-- <router-link to="/blog/python-uv-package-manager">UV：闪电般快速的 Python 包管理器</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [打包](/cheatsheet/packaging)
+- [使用 Poetry 和 VSCode 的 Python 项目。第 1 部分](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [使用 Poetry 和 VSCode 的 Python 项目。第 2 部分](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [使用 Poetry 和 VSCode 的 Python 项目。第 3 部分](/blog/python-projects-with-poetry-and-vscode-part-3)
+- [UV：闪电般快速的 Python 包管理器](/blog/python-uv-package-manager)
+- [import()](/builtin/import)

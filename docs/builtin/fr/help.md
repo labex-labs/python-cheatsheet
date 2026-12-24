@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python help() - Aide-mémoire Python'
 description: "Invoque le système d'aide intégré. (Cette fonction est destinée à une utilisation interactive.) Si aucun argument n'est fourni, le système d'aide interactif démarre sur la console de l'interpréteur. Si l'argument est une chaîne de caractères, celle-ci est recherchée comme nom de module, fonction, classe, méthode, mot-clé ou sujet de documentation, et une page d'aide est affichée sur la console."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python help()
-</base-title>
+# Fonction intégrée Python help()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#help">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Invoque le système d'aide intégré. (Cette fonction est destinée à une utilisation interactive.) Si aucun argument n'est fourni, le système d'aide interactif démarre sur la console de l'interpréteur. Si l'argument est une chaîne de caractères, cette chaîne est recherchée comme nom d'un module, d'une fonction, d'une classe, d'une méthode, d'un mot-clé ou d'un sujet de documentation, et une page d'aide est imprimée sur la console.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#help)**
+>
+> Invoque le système d'aide intégré. (Cette fonction est destinée à une utilisation interactive.) Si aucun argument n'est fourni, le système d'aide interactif démarre sur la console de l'interpréteur. Si l'argument est une chaîne de caractères, cette chaîne est recherchée comme nom d'un module, d'une fonction, d'une classe, d'une méthode, d'un mot-clé ou d'un sujet de documentation, et une page d'aide est imprimée sur la console.
 
 ## Introduction
 
@@ -97,10 +90,10 @@ class _Helper(builtins.object)
 
 ## Relevant links
 
-- <router-link :to="'/builtin/dir'">dir()</router-link>
-- <router-link :to="'/builtin/globals'">globals()</router-link>
-- <router-link :to="'/builtin/locals'">locals()</router-link>
-- <router-link :to="'/builtin/type'">type()</router-link>
-- <router-link :to="'/builtin/vars'">vars()</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Debugging</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Basics</router-link>
+- [dir()](/builtin/dir)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)
+- [type()](/builtin/type)
+- [vars()](/builtin/vars)
+- [Debugging](/cheatsheet/debugging)
+- [OOP Basics](/cheatsheet/oop-basics)

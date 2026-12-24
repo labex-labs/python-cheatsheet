@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 staticmethod() - Python チートシート'
 description: 'メソッドを静的メソッドに変換します。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python staticmethod() ビルトイン関数
-</base-title>
+# Python staticmethod() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#staticmethod">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    メソッドをスタティックメソッドに変換します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#staticmethod)より**
+>
+> メソッドをスタティックメソッドに変換します。
 
 ## 導入
 
@@ -51,8 +44,8 @@ print(result2)
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/oop-basics">チートシート：OOP の基本</router-link>
-- <router-link to="/cheatsheet/decorators">チートシート：デコレータ</router-link>
-- <router-link to="/cheatsheet/functions">チートシート：関数</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
+- [チートシート：OOP の基本](/cheatsheet/oop-basics)
+- [チートシート：デコレータ](/cheatsheet/decorators)
+- [チートシート：関数](/cheatsheet/functions)
+- [classmethod()](/builtin/classmethod)
+- [property()](/builtin/property)

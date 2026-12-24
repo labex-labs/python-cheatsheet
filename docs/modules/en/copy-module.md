@@ -3,20 +3,13 @@ title: Python Copy Module - Python Cheat Sheet
 description: Copy Module is a set of functions that are related to copying different elements of a list, objects, arrays, etc. It can be used to create shallow copies as well as deep copies.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Copy Module
-</base-title>
+# Python Copy Module
 
 Copy Module is a set of functions that are related to copying different elements of a list, objects, arrays, etc. It can be used to create shallow copies as well as deep copies.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the Python 3 <a target="_blank" href="https://docs.python.org/3/library/copy.html">documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Assignment statements in Python do not copy objects, they create bindings between a target and an object. For collections that are mutable or contain mutable items, a copy is sometimes needed so one can change one copy without changing the other. This module provides generic <b>shallow</b> and <b>deep</b> copy operations.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the Python 3 [documentation](https://docs.python.org/3/library/copy.html)**
+>
+> Assignment statements in Python do not copy objects, they create bindings between a target and an object. For collections that are mutable or contain mutable items, a copy is sometimes needed so one can change one copy without changing the other. This module provides generic **shallow** and **deep** copy operations.
 
 ## Shallow copy operations
 
@@ -88,11 +81,11 @@ b
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP Basics</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Lists and Tuples</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Dictionaries</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Data Types</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/slice">slice()</router-link>
+- [Cheat Sheet: OOP Basics](/cheatsheet/oop-basics)
+- [Cheat Sheet: Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Dictionaries](/cheatsheet/dictionaries)
+- [Blog: Python Data Types](/blog/python-data-types)
+- [object()](/builtin/object)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)
+- [slice()](/builtin/slice)

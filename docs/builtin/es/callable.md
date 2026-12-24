@@ -3,18 +3,11 @@ title: 'Función incorporada callable() de Python - Hoja de trucos de Python'
 description: 'Devuelve Verdadero si el objeto argumento parece invocable, Falso si no lo es. Si devuelve Verdadero, una llamada aún puede fallar, pero si es Falso, llamar al objeto nunca tendrá éxito. Tenga en cuenta que las clases son invocables (llamar a una clase devuelve una nueva instancia); las instancias son invocables si su clase tiene un método __call__().'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada callable() de Python
-</base-title>
+# Función incorporada callable() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#callable">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Devuelve True si el argumento objeto parece invocable, False si no lo es. Si esto devuelve True, todavía es posible que una llamada falle, pero si es False, llamar a object nunca tendrá éxito. Tenga en cuenta que las clases son invocables (llamar a una clase devuelve una nueva instancia); las instancias son invocables si su clase tiene un método __call__().
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#callable)**
+>
+> Devuelve True si el argumento objeto parece invocable, False si no lo es. Si esto devuelve True, todavía es posible que una llamada falle, pero si es False, llamar a object nunca tendrá éxito. Tenga en cuenta que las clases son invocables (llamar a una clase devuelve una nueva instancia); las instancias son invocables si su clase tiene un método __call__().
 
 ## Introducción
 
@@ -56,8 +49,8 @@ La función `callable()` puede ser útil en situaciones en las que necesita dete
 
 ## Enlaces relevantes
 
-- <router-link :to="'/builtin/hasattr'">hasattr()</router-link>
-- <router-link :to="'/cheatsheet/functions'">Funciones</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Conceptos básicos de OOP</router-link>
-- <router-link :to="'/builtin/getattr'">getattr()</router-link>
-- <router-link :to="'/builtin/isinstance'">isinstance()</router-link>
+- [hasattr()](/builtin/hasattr)
+- [Funciones](/cheatsheet/functions)
+- [Conceptos básicos de OOP](/cheatsheet/oop-basics)
+- [getattr()](/builtin/getattr)
+- [isinstance()](/builtin/isinstance)

@@ -4,11 +4,7 @@ description: 'Dataclasses sind Python-Klassen, die sich ideal zur Speicherung vo
 labUrl: 'https://labex.io/de/labs/python-python-dataclasses-633652?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Dataclasses
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python Dataclasses
 
 `Dataclasses` sind Python-Klassen, die sich jedoch zur Speicherung von Datenobjekten eignen.
 Dieses Modul stellt einen Decorator und Funktionen bereit, um automatisch generierte spezielle Methoden wie `__init__()` und `__repr__()` zu benutzerdefinierten Klassen hinzuzufügen.
@@ -88,17 +84,16 @@ obj.price
 0.0
 ```
 
-<BaseQuiz id="cheatsheet-dataclasses-1" correct="B">
-<template #question>
+:::quiz cheatsheet-dataclasses-1
 In einer Dataclass, wo müssen Felder mit Standardwerten platziert werden?
-</template>
 
-<BaseQuizOption value="A">A. Vor Feldern ohne Standardwerte</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Nach Feldern ohne Standardwerte</BaseQuizOption>
-<BaseQuizOption value="C">C. Es spielt keine Rolle</BaseQuizOption>
-<BaseQuizOption value="D">D. In einem separaten Abschnitt</BaseQuizOption>
-<BaseQuizAnswer>In Dataclasses müssen Felder mit Standardwerten nach Feldern ohne Standardwerte kommen. Dies liegt daran, dass Python die Reihenfolge der erforderlichen vs. optionalen Parameter für die generierte <code>**init**</code> Methode kennen muss.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Vor Feldern ohne Standardwerte
+- [x] Nach Feldern ohne Standardwerte
+- [ ] Es spielt keine Rolle
+- [ ] In einem separaten Abschnitt
+
+In Dataclasses müssen Felder mit Standardwerten nach Feldern ohne Standardwerte kommen. Dies liegt daran, dass Python die Reihenfolge der erforderlichen vs. optionalen Parameter für die generierte `__init__` Methode kennen muss.
+:::
 
 ## Typ-Hinweise (Type hints)
 
@@ -116,9 +111,9 @@ class WithoutExplicitTypes:
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/oop-basics">OOP Basics</router-link>
-- <router-link to="/cheatsheet/decorators">Decorators</router-link>
-- <router-link to="/blog/python-data-types">Python Data Types Blog Post</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/type">type()</router-link>
+- [OOP Basics](/cheatsheet/oop-basics)
+- [Decorators](/cheatsheet/decorators)
+- [Python Data Types Blog Post](/blog/python-data-types)
+- [object()](/builtin/object)
+- [repr()](/builtin/repr)
+- [type()](/builtin/type)

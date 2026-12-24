@@ -3,9 +3,7 @@ title: "Python re 모듈 - Python 치트시트"
 description: "`re` 모듈은 정규 표현식을 사용해 텍스트를 검색, 일치, 분할, 교체할 수 있게 해줍니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python re 모듈
-</base-title>
+# Python re 모듈
 
 `re` 모듈은 정규 표현식을 사용해 텍스트를 검색, 일치, 분할, 교체할 수 있게 해줍니다.
 
@@ -112,6 +110,6 @@ No match
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/regular-expressions">치트시트: 정규 표현식</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">치트시트: 문자열 다루기</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [치트시트: 정규 표현식](/cheatsheet/regular-expressions)
+- [치트시트: 문자열 다루기](/cheatsheet/manipulating-strings)
+- [str()](/builtin/str)

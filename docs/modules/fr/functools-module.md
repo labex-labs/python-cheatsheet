@@ -3,9 +3,7 @@ title: "Module Functools Python - Aide-mémoire Python"
 description: "Le module `functools` contient des outils pour les fonctions d’ordre supérieur comme `partial`, `reduce` et `lru_cache`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Functools Python
-</base-title>
+# Module Functools Python
 
 Le module `functools` contient des outils pour les fonctions d’ordre supérieur comme `partial`, `reduce` et `lru_cache`.
 
@@ -110,6 +108,6 @@ True
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/functions">Aide-mémoire : Fonctions</router-link>
-- <router-link to="/cheatsheet/decorators">Aide-mémoire : Décorateurs</router-link>
-- <router-link to="/modules/itertools-module">Module : itertools</router-link>
+- [Aide-mémoire : Fonctions](/cheatsheet/functions)
+- [Aide-mémoire : Décorateurs](/cheatsheet/decorators)
+- [Module : itertools](/modules/itertools-module)

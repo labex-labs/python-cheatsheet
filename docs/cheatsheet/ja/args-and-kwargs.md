@@ -4,22 +4,13 @@ description: 'args と kwargs は難しそうに見えますが、実際は理�
 labUrl: 'https://labex.io/ja/labs/python-python-args-and-kwargs-633646?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Args と Kwargs
-</base-title>
+# Python Args と Kwargs
 
-<base-lab-url :url="frontmatter.labUrl" />
+> **[Python args and kwargs Made Easy](https://docs.python.org/3/tutorial/index.html)**
+>
+> `*args` と `**kwargs` は恐ろしく見えるかもしれませんが、実際には理解するのはそれほど難しくなく、関数に多くの柔軟性を与える力を持っています。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://docs.python.org/3/tutorial/index.html">Python args and kwargs Made Easy</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>*args</code> と <code>**kwargs</code> は恐ろしく見えるかもしれませんが、実際には理解するのはそれほど難しくなく、関数に多くの柔軟性を与える力を持っています。
-  </base-disclaimer-content>
-</base-disclaimer>
-
-より深く理解するには、記事 <router-link to="/blog/python-easy-args-kwargs">Python \*args と \*\*kwargs を簡単に理解する</router-link> をお読みください。
+より深く理解するには、記事 [Python \*args と \*\*kwargs を簡単に理解する](/blog/python-easy-args-kwargs) をお読みください。
 
 ## Args と Kwargs
 
@@ -43,14 +34,9 @@ some_function(arg, key1=arg1)
 some_function()
 ```
 
-<base-warning>
-  <base-warning-title>
-    Python の慣習
-  </base-warning-title>
-  <base-warning-content>
-    <code>*args</code> と <code>**kwargs</code> という単語は慣習です。インタープリタによって強制されるものではありませんが、Python コミュニティでは良い習慣と見なされています。
-  </base-warning-content>
-</base-warning>
+> **Python の慣習**
+>
+> `*args` と `**kwargs` という単語は慣習です。インタープリタによって強制されるものではありませんが、Python コミュニティでは良い習慣と見なされています。
 
 ## args
 
@@ -69,17 +55,16 @@ some_function('arg1', 'arg2', 'arg3')
 Arguments passed: ('arg1', 'arg2', 'arg3') as <class 'tuple'>
 ```
 
-<BaseQuiz id="cheatsheet-args-and-kwargs-1" correct="B">
-<template #question>
-<code>*args</code> は引数をどのデータ型に収集しますか？
-</template>
+:::quiz cheatsheet-args-and-kwargs-1
+`*args` は引数をどのデータ型に収集しますか？
 
-<BaseQuizOption value="A">A. リスト</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. タプル</BaseQuizOption>
-<BaseQuizOption value="C">C. 辞書</BaseQuizOption>
-<BaseQuizOption value="D">D. セット</BaseQuizOption>
-<BaseQuizAnswer><code>\*args</code> パラメータは、位置引数をタプルに収集します。これにより、関数は任意の数の位置引数を受け入れることができます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] リスト
+- [x] タプル
+- [ ] 辞書
+- [ ] セット
+
+`*args` パラメータは、位置引数をタプルに収集します。これにより、関数は任意の数の位置引数を受け入れることができます。
+:::
 
 ## kwargs
 
@@ -98,23 +83,22 @@ some_function(key1='arg1', key2='arg2')
 keywords: {'key1': 'arg1', 'key2': 'arg2'} as <class 'dict'>
 ```
 
-<BaseQuiz id="cheatsheet-args-and-kwargs-2" correct="C">
-<template #question>
-<code>**kwargs</code> は引数をどのデータ型に収集しますか？
-</template>
+:::quiz cheatsheet-args-and-kwargs-2
+`**kwargs` は引数をどのデータ型に収集しますか？
 
-<BaseQuizOption value="A">A. リスト</BaseQuizOption>
-<BaseQuizOption value="B">B. タプル</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 辞書</BaseQuizOption>
-<BaseQuizOption value="D">D. セット</BaseQuizOption>
-<BaseQuizAnswer><code>\*\*kwargs</code> パラメータは、キーワード引数を辞書に収集します。これにより、関数は任意の数のキーワード引数を受け入れることができます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] リスト
+- [ ] タプル
+- [x] 辞書
+- [ ] セット
+
+`**kwargs` パラメータは、キーワード引数を辞書に収集します。これにより、関数は任意の数のキーワード引数を受け入れることができます。
+:::
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/functions">関数</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">リストとタプル</router-link>
-- <router-link to="/cheatsheet/dictionaries">Python 辞書</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args と \*\*kwargs を簡単に理解する</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [関数](/cheatsheet/functions)
+- [リストとタプル](/cheatsheet/lists-and-tuples)
+- [Python 辞書](/cheatsheet/dictionaries)
+- [Python \*args と \*\*kwargs を簡単に理解する](/blog/python-easy-args-kwargs)
+- [tuple()](/builtin/tuple)
+- [dict()](/builtin/dict)

@@ -3,20 +3,14 @@ title: 'Python breakpoint()-Funktion – Python Spickzettel'
 description: 'Diese Funktion startet den Debugger an der Aufrufstelle. Sie ruft sys.breakpointhook() auf und übergibt Argumente und Schlüsselwortargumente direkt weiter. Standardmäßig ruft sys.breakpointhook() pdb.set_trace() ohne Argumente auf. Dies dient der Bequemlichkeit, um den Debugger zu starten, ohne explizit pdb importieren oder viel Code schreiben zu müssen. sys.breakpointhook() kann jedoch auf eine andere Funktion gesetzt werden, sodass breakpoint() automatisch diese Funktion aufruft und Sie in den gewünschten Debugger gelangen.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python breakpoint() eingebaute Funktion
-</base-title>
+# Python breakpoint() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#breakpoint">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Diese Funktion lässt Sie an der Aufrufstelle in den Python-Debugger [...].
-    <br/>
-    Python breakpoint() ruft den Python-Debugger an einer bestimmten Zeile auf
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#breakpoint)**
+>
+> Diese Funktion lässt Sie an der Aufrufstelle in den Python-Debugger [...].
+>
+>
+> Python breakpoint() ruft den Python-Debugger an einer bestimmten Zeile auf
 
 ## Einführung
 
@@ -49,11 +43,11 @@ print(final_sum)
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Debugging</router-link>
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Kontrollfluss</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/exec">exec()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [Cheat Sheet: Debugging](/cheatsheet/debugging)
+- [Cheat Sheet: Kontrollfluss](/cheatsheet/control-flow)
+- [print()](/builtin/print)
+- [input()](/builtin/input)
+- [eval()](/builtin/eval)
+- [exec()](/builtin/exec)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

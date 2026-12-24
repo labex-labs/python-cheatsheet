@@ -1,25 +1,16 @@
 ---
 title: 'Словари Python - Шпаргалка по Python'
-description: 'В Python словарь — это упорядоченная по вставке (начиная с Python > 3.7) коллекция пар ключ-значение.'
+description: 'В Python словарь — это упорядоченная по вставке (начиная с Python 3.7) коллекция пар ключ-значение.'
 labUrl: 'https://labex.io/ru/labs/python-python-dictionaries-633655?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Словари Python
-</base-title>
+# Словари Python
 
-<base-lab-url :url="frontmatter.labUrl" />
+В Python словарь — это _упорядоченная_ (начиная с Python 3.7) коллекция пар `ключ`: `значение`.
 
-В Python словарь — это _упорядоченная_ (начиная с Python > 3.7) коллекция пар `ключ`: `значение`.
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#dictionaries">документации</a> Python 3
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Основные операции со словарем — это сохранение значения с некоторым ключом и извлечение значения по заданному ключу. Также можно удалить пару ключ:значение с помощью <code>del</code>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации](https://docs.python.org/3/tutorial/datastructures.html#dictionaries) Python 3**
+>
+> Основные операции со словарем — это сохранение значения с некоторым ключом и извлечение значения по заданному ключу. Также можно удалить пару ключ:значение с помощью `del`.
 
 Пример словаря:
 
@@ -51,7 +42,7 @@ print(my_cat)
 
 ## Получение значения с помощью оператора подстроки `[]`
 
-В случае, если ключ не присутствует в словаре, вызывается исключение <a target="_blank" href="https://docs.python.org/3/library/exceptions.html#KeyError">`KeyError`</a>.
+В случае, если ключ не присутствует в словаре, вызывается исключение [`KeyError`](https://docs.python.org/3/library/exceptions.html#KeyError).
 
 ```python
 my_cat = {
@@ -124,7 +115,7 @@ age
 
 ## items()
 
-Метод `items()` получает **элементы** словаря и возвращает их в виде <router-link to=/cheatsheet/lists-and-tuples#the-tuple-data-type>кортежа</router-link> (Tuple):
+Метод `items()` получает **элементы** словаря и возвращает их в виде [кортежа](/cheatsheet/lists-and-tuples#tuple) (Tuple):
 
 ```python
 pet = {'color': 'red', 'age': 42}
@@ -239,17 +230,16 @@ wife
 {'name': 'Rose', 'hair': 'brown'}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-1" correct="B">
-<template #question>
-Что делает <code>pop()</code> при вызове на словаре?
-</template>
+:::quiz cheatsheet-dictionaries-1
+Что делает `pop()` при вызове на словаре?
 
-<BaseQuizOption value="A">A. Только удаляет пару ключ-значение</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Удаляет и возвращает значение для указанного ключа</BaseQuizOption>
-<BaseQuizOption value="C">C. Только возвращает значение, не удаляя его</BaseQuizOption>
-<BaseQuizOption value="D">D. Удаляет все элементы из словаря</BaseQuizOption>
-<BaseQuizAnswer>Метод <code>pop()</code> удаляет пару ключ-значение для указанного ключа и возвращает значение. Если ключ не существует, он вызывает <code>KeyError</code> (если не предоставлено значение по умолчанию).</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Только удаляет пару ключ-значение
+- [x] Удаляет и возвращает значение для указанного ключа
+- [ ] Только возвращает значение, не удаляя его
+- [ ] Удаляет все элементы из словаря
+
+Метод `pop()` удаляет пару ключ-значение для указанного ключа и возвращает значение. Если ключ не существует, он вызывает `KeyError` (если не предоставлено значение по умолчанию).
+:::
 
 ### popitem()
 
@@ -383,26 +373,25 @@ dict_c
 {'b': 2, 'c': 4, 'a': 1}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-2" correct="B">
-<template #question>
-При объединении двух словарей с помощью <code>{**dict_b, **dict_a}</code>, что произойдет, если у обоих словарей есть один и тот же ключ?
-</template>
+:::quiz cheatsheet-dictionaries-2
+При объединении двух словарей с помощью `{**dict_b, **dict_a}`, что произойдет, если у обоих словарей есть один и тот же ключ?
 
-<BaseQuizOption value="A">A. Значение из <code>dict_b</code> перезаписывает значение из <code>dict_a</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Значение из <code>dict_a</code> перезаписывает значение из <code>dict_b</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Оба значения сохраняются в списке</BaseQuizOption>
-<BaseQuizOption value="D">D. Вызывается ошибка</BaseQuizOption>
-<BaseQuizAnswer>При объединении словарей с помощью оператора распаковки <code>\*\*</code>, если у обоих словарей есть один и тот же ключ, значение из словаря, который идет позже (в данном случае <code>dict_a</code>), перезаписывает значение из предыдущего словаря.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Значение из `dict_b` перезаписывает значение из `dict_a`
+- [x] Значение из `dict_a` перезаписывает значение из `dict_b`
+- [ ] Оба значения сохраняются в списке
+- [ ] Вызывается ошибка
+
+При объединении словарей с помощью оператора распаковки `**`, если у обоих словарей есть один и тот же ключ, значение из словаря, который идет позже (в данном случае `dict_a`), перезаписывает значение из предыдущего словаря.
+:::
 
 ## Связанные ссылки
 
-- <router-link to="/blog/python-data-types">Блог-пост о типах данных Python</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args и \*\*kwargs: Простое объяснение</router-link>
-- <router-link to="/cheatsheet/comprehensions">Генераторы (Comprehensions)</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args и Kwargs</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Генераторы Python по шагам</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
+- [Блог-пост о типах данных Python](/blog/python-data-types)
+- [Python \*args и \*\*kwargs: Простое объяснение](/blog/python-easy-args-kwargs)
+- [Генераторы (Comprehensions)](/cheatsheet/comprehensions)
+- [Args и Kwargs](/cheatsheet/args-and-kwargs)
+- [Генераторы Python по шагам](/blog/python-comprehensions-step-by-step)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)
+- [iter()](/builtin/iter)
+- [zip()](/builtin/zip)

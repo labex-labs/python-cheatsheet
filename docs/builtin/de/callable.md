@@ -3,18 +3,11 @@ title: 'Python callable()-Funktion – Python Spickzettel'
 description: 'Gibt True zurück, wenn das Objekt aufrufbar ist, andernfalls False. Ist das Ergebnis True, kann der Aufruf fehlschlagen; ist es False, wird der Aufruf immer fehlschlagen. Klassen sind aufrufbar (Rückgabe einer neuen Instanz); Instanzen sind aufrufbar, wenn ihre Klasse eine __call__()-Methode besitzt.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python eingebaute Funktion callable()
-</base-title>
+# Python eingebaute Funktion callable()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#callable">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Gibt True zurück, wenn das Objektargument aufrufbar erscheint, andernfalls False. Wenn dies True zurückgibt, ist es immer noch möglich, dass ein Aufruf fehlschlägt, aber wenn es False ist, wird der Aufruf von object niemals erfolgreich sein. Beachten Sie, dass Klassen aufrufbar sind (das Aufrufen einer Klasse gibt eine neue Instanz zurück); Instanzen sind aufrufbar, wenn ihre Klasse eine __call__() Methode hat.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#callable)**
+>
+> Gibt True zurück, wenn das Objektargument aufrufbar erscheint, andernfalls False. Wenn dies True zurückgibt, ist es immer noch möglich, dass ein Aufruf fehlschlägt, aber wenn es False ist, wird der Aufruf von object niemals erfolgreich sein. Beachten Sie, dass Klassen aufrufbar sind (das Aufrufen einer Klasse gibt eine neue Instanz zurück); Instanzen sind aufrufbar, wenn ihre Klasse eine __call__() Methode hat.
 
 ## Einführung
 
@@ -56,8 +49,8 @@ Die Funktion `callable()` kann in Situationen nützlich sein, in denen Sie fests
 
 ## Relevante Links
 
-- <router-link :to="'/builtin/hasattr'">hasattr()</router-link>
-- <router-link :to="'/cheatsheet/functions'">Funktionen</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Grundlagen</router-link>
-- <router-link :to="'/builtin/getattr'">getattr()</router-link>
-- <router-link :to="'/builtin/isinstance'">isinstance()</router-link>
+- [hasattr()](/builtin/hasattr)
+- [Funktionen](/cheatsheet/functions)
+- [OOP Grundlagen](/cheatsheet/oop-basics)
+- [getattr()](/builtin/getattr)
+- [isinstance()](/builtin/isinstance)

@@ -3,9 +3,7 @@ title: 'Python urllib.request 모듈 - Python 치트시트'
 description: '`urllib.request` 모듈은 Python 표준 라이브러리로 URL에서 데이터를 가져올 수 있게 해줍니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python urllib.request 모듈
-</base-title>
+# Python urllib.request 모듈
 
 `urllib.request` 모듈은 Python 표준 라이브러리로 URL에서 데이터를 가져올 수 있게 해줍니다.
 
@@ -63,17 +61,12 @@ print(response.read().decode('utf-8'))
 ok
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    네트워크 호출은 여러 이유로 실패할 수 있습니다. <code>urllib.error.URLError</code> 같은 예외를 처리하고, 신뢰할 수 없는 URL을 가져올 때는 조심하세요.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> 네트워크 호출은 여러 이유로 실패할 수 있습니다. `urllib.error.URLError` 같은 예외를 처리하고, 신뢰할 수 없는 URL을 가져올 때는 조심하세요.
 
 ## 관련 링크
 
-- <router-link to="/modules/json-module">모듈: json</router-link>
-- <router-link to="/cheatsheet/exception-handling">치트시트: 예외 처리</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">치트시트: 파일 읽기와 쓰기</router-link>
+- [모듈: json](/modules/json-module)
+- [치트시트: 예외 처리](/cheatsheet/exception-handling)
+- [치트시트: 파일 읽기와 쓰기](/cheatsheet/reading-and-writing-files)

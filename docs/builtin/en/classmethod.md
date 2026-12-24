@@ -3,18 +3,11 @@ title: Python classmethod() built-in function - Python Cheat Sheet
 description: Transform a method into a class method. A class method receives the class as an implicit first argument, just like an instance method receives the instance.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python classmethod() built-in function
-</base-title>
+# Python classmethod() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#classmethod">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Transform a method into a class method. A class method receives the class as an implicit first argument, just like an instance method receives the instance.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#classmethod)**
+>
+> Transform a method into a class method. A class method receives the class as an implicit first argument, just like an instance method receives the instance.
 
 ## Introduction
 
@@ -55,9 +48,9 @@ Name: John, Age: 30
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP Basics</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: Decorators</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Functions</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
+- [Cheat Sheet: OOP Basics](/cheatsheet/oop-basics)
+- [Cheat Sheet: Decorators](/cheatsheet/decorators)
+- [Cheat Sheet: Functions](/cheatsheet/functions)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [object()](/builtin/object)

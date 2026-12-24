@@ -5,32 +5,15 @@ date: 'April 12, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-1.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Poetry と VSCode による Python プロジェクト入門 パート 1 - Python チートシート"
-    description: "Poetry を使用して簡単なプロジェクトを開始し、依存関係を管理し、PyPI で公開する方法を解説します。また、仮想環境から直接 Pytest、Black、Flake8 を VSCode に統合します。"
-    date: "April 12, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-1.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="PoetryとVSCodeによるPythonプロジェクト入門 パート1 - Pythonチートシート" />
+# PoetryとVSCodeによるPythonプロジェクト入門 パート1
 
 仮想環境は、単一のプロジェクトでのみ使用する可能性のあるライブラリでベースの環境を埋め尽くすのを避けるために設計された、分離された Python インストールです。また、異なるプロジェクトで同じパッケージの複数のバージョンを管理することもできます。例えば、一方では Django 4.1 が、もう一方では 1.9 が必要になるかもしれません。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python Poetry
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Poetry は、依存関係のインストール、Python パッケージのビルドとパッケージングを処理するためのツールです。これらすべてを行うには、新しい標準化された <code>pyproject.toml</code> ファイルが 1 つあれば十分です。言い換えれば、Poetry は <code>pyproject.toml</code> を使用して <code>setup.py</code>、<code>requirements.txt</code>、<code>setup.cfg</code>、<code>MANIFEST.in</code>、および新しく追加された <code>Pipfile</code> を置き換えます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python Poetry**
+>
+> Poetry は、依存関係のインストール、Python パッケージのビルドとパッケージングを処理するためのツールです。これらすべてを行うには、新しい標準化された `pyproject.toml` ファイルが 1 つあれば十分です。言い換えれば、Poetry は `pyproject.toml` を使用して `setup.py`、`requirements.txt`、`setup.cfg`、`MANIFEST.in`、および新しく追加された `Pipfile` を置き換えます。
 
 この記事シリーズでは、[Poetry](https://poetry.eustace.io/) を使用して依存関係を管理し、簡単なプロジェクトをビルドし、単一のコマンドで [PyPI](https://pypi.org/) に公開します。
 
@@ -40,7 +23,7 @@ meta:
 - 仮想環境を作成する。
 - 依存関係を管理する。
 
-<router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">2 番目の記事</router-link>では、次のことを行います。
+[2 番目の記事](/blog/python-projects-with-poetry-and-vscode-part-2)では、次のことを行います。
 
 - 仮想環境を [VSCode](https://code.visualstudio.com/) に追加する。
 - 開発依存関係を統合する。
@@ -48,7 +31,7 @@ meta:
   - _Black_
   - _Pytest_
 
-そして最後に、<router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">3 番目の記事</router-link>で次のことを行います。
+そして最後に、[3 番目の記事](/blog/python-projects-with-poetry-and-vscode-part-3)で次のことを行います。
 
 - サンプルライブラリを作成する。
 - _Poetry_ でプロジェクトをビルドする。
@@ -93,7 +76,7 @@ how-long
     └── test_how_long.py
 ```
 
-プロジェクト構造の管理に不可欠な、ファイルおよびディレクトリパスの処理に関する包括的なガイドについては、<router-link to="/cheatsheet/file-directory-path">ファイルとディレクトリのパス</router-link> ページを参照してください。
+プロジェクト構造の管理に不可欠な、ファイルおよびディレクトリパスの処理に関する包括的なガイドについては、[ファイルとディレクトリのパス](/cheatsheet/file-directory-path) ページを参照してください。
 
 > 注：プロジェクトを公開できるようにするには、利用可能な名前が必要です。[PyPI](https://pypi.org/) の検索を使用してください。
 
@@ -225,6 +208,6 @@ poetry remove -D mypy
 | `poetry remove -D [package-name]` | 開発パッケージを仮想環境から削除します。                      |
 | `poetry self:update`              | Poetry を最新の安定版に更新します。                           |
 
-<router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">2 番目の記事</router-link>では、より多くの _Poetry_ コマンドを確認し、仮想環境を _VSCode_ に追加し、インストールした開発パッケージを使用してエディタ内でコードのリンティング (Flake8)、フォーマット (Black)、およびテスト (Pytest) を行います。最後に、3 番目の記事で、サンプルライブラリを作成し、_PyPI_ に公開します。
+[2 番目の記事](/blog/python-projects-with-poetry-and-vscode-part-2)では、より多くの _Poetry_ コマンドを確認し、仮想環境を _VSCode_ に追加し、インストールした開発パッケージを使用してエディタ内でコードのリンティング (Flake8)、フォーマット (Black)、およびテスト (Pytest) を行います。最後に、3 番目の記事で、サンプルライブラリを作成し、_PyPI_ に公開します。
 
 ご質問やご提案はありますか？コメントを残してください。

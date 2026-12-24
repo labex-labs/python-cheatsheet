@@ -3,9 +3,7 @@ title: "Python Sys 模块 - Python 速查表"
 description: "`sys` 模块可以访问 Python 运行时细节，例如命令行参数、导入路径和当前解释器版本。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Sys 模块
-</base-title>
+# Python Sys 模块
 
 `sys` 模块可以访问 Python 运行时细节，例如命令行参数、导入路径和当前解释器版本。
 
@@ -32,7 +30,7 @@ main.py
 ['--debug', 'app']
 ```
 
-对于真正的命令行应用，建议使用 <router-link to="/modules/argparse-module">argparse</router-link>。它基于同样的思路，但还提供了校验和帮助信息。
+对于真正的命令行应用，建议使用 [argparse](/modules/argparse-module)。它基于同样的思路，但还提供了校验和帮助信息。
 
 ## Python 版本
 
@@ -99,6 +97,6 @@ except SystemExit as exc:
 
 ## 相关链接
 
-- <router-link to="/modules/argparse-module">模块：argparse</router-link>
-- <router-link to="/modules/subprocess-module">模块：subprocess</router-link>
-- <router-link to="/cheatsheet/main">速查表：Main：顶层脚本</router-link>
+- [模块：argparse](/modules/argparse-module)
+- [模块：subprocess](/modules/subprocess-module)
+- [速查表：Main：顶层脚本](/cheatsheet/main)

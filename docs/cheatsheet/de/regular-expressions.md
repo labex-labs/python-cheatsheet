@@ -4,20 +4,11 @@ description: 'Ein regulärer Ausdruck (Regex) ist eine Zeichenfolge, die ein Suc
 labUrl: 'https://labex.io/de/labs/python-python-regular-expressions-633664?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Reguläre Ausdrücke
-</base-title>
+# Reguläre Ausdrücke
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Regular_expression">Reguläre Ausdrücke</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Ein regulärer Ausdruck (kurz Regex [...]) ist eine Zeichenfolge, die ein Suchmuster in Text definiert. [...] wird von String-Suchalgorithmen für "Suchen" oder "Suchen und Ersetzen"-Operationen an Strings oder zur Eingabevalidierung verwendet.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Reguläre Ausdrücke](https://en.wikipedia.org/wiki/Regular_expression)**
+>
+> Ein regulärer Ausdruck (kurz Regex [...]) ist eine Zeichenfolge, die ein Suchmuster in Text definiert. [...] wird von String-Suchalgorithmen für "Suchen" oder "Suchen und Ersetzen"-Operationen an Strings oder zur Eingabevalidierung verwendet.
 
 1. Importieren Sie das Regex-Modul mit `import re`.
 2. Erstellen Sie ein Regex-Objekt mit der Funktion `re.compile()`. (Denken Sie daran, einen Raw String zu verwenden.)
@@ -104,17 +95,16 @@ mo.group()
 '415-555-4242'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-1" correct="A">
-<template #question>
-Was gibt <code>group()</code> zurück, wenn es auf ein Match-Objekt aufgerufen wird?
-</template>
+:::quiz cheatsheet-regular-expressions-1
+Was gibt `group()` zurück, wenn es auf ein Match-Objekt aufgerufen wird?
 
-<BaseQuizOption value="A" correct>A. Der gesamte gefundene Text</BaseQuizOption>
-<BaseQuizOption value="B">B. Nur die erste Gruppe</BaseQuizOption>
-<BaseQuizOption value="C">C. Alle Gruppen als Liste</BaseQuizOption>
-<BaseQuizOption value="D">D. Der Index des Treffers</BaseQuizOption>
-<BaseQuizAnswer>Die Methode <code>group()</code> (oder <code>group(0)</code>) gibt den gesamten gefundenen Text zurück. Um spezifische Gruppen zu erhalten, verwenden Sie <code>group(1)</code>, <code>group(2)</code> usw.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Der gesamte gefundene Text
+- [ ] Nur die erste Gruppe
+- [ ] Alle Gruppen als Liste
+- [ ] Der Index des Treffers
+
+Die Methode `group()` (oder `group(0)`) gibt den gesamten gefundenen Text zurück. Um spezifische Gruppen zu erhalten, verwenden Sie `group(1)`, `group(2)` usw.
+:::
 
 Um alle Gruppen auf einmal abzurufen, verwenden Sie die Methode `groups()`:
 
@@ -340,17 +330,16 @@ mo2.group()
 'HaHaHa'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-2" correct="B">
-<template #question>
+:::quiz cheatsheet-regular-expressions-2
 Was macht ein Regex-Muster nicht-gierig?
-</template>
 
-<BaseQuizOption value="A">A. Verwendung von <code>_</code> anstelle von <code>+</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Hinzufügen eines <code>?</code> nach dem Quantifizierer (z. B. <code>_?</code>, <code>+?</code>, <code>{3,5}?</code>)</BaseQuizOption>
-<BaseQuizOption value="C">C. Verwendung von Klammern</BaseQuizOption>
-<BaseQuizOption value="D">D. Verwendung von eckigen Klammern</BaseQuizOption>
-<BaseQuizAnswer>Das Hinzufügen eines <code>?</code> nach Quantifizierern wie <code>\*</code>, <code>+</code> oder <code>{n,m}</code> macht diese nicht-gierig und lässt sie die kürzestmögliche Zeichenfolge abgleichen, anstatt der längsten.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Verwendung von `_` anstelle von `+`
+- [x] Hinzufügen eines `?` nach dem Quantifizierer (z. B. `_?`, `+?`, `{3,5}?`)
+- [ ] Verwendung von Klammern
+- [ ] Verwendung von eckigen Klammern
+
+Das Hinzufügen eines `?` nach Quantifizierern wie `*`, `+` oder `{n,m}` macht diese nicht-gierig und lässt sie die kürzestmögliche Zeichenfolge abgleichen, anstatt der längsten.
+:::
 
 ## Die findall()-Methode
 
@@ -575,17 +564,16 @@ names_regex.sub('ZENSIERT', 'Agent Alice gab die geheimen Dokumente an Agent Bob
 'ZENSIERT gab die geheimen Dokumente an ZENSIERT.'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-3" correct="B">
-<template #question>
-Was bewirkt die Methode <code>sub()</code>?
-</template>
+:::quiz cheatsheet-regular-expressions-3
+Was bewirkt die Methode `sub()`?
 
-<BaseQuizOption value="A">A. Findet alle Übereinstimmungen in einem String</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Ersetzt alle Übereinstimmungen durch einen Ersatzstring</BaseQuizOption>
-<BaseQuizOption value="C">C. Teilt einen String an Übereinstimmungen</BaseQuizOption>
-<BaseQuizOption value="D">D. Validiert ein Stringformat</BaseQuizOption>
-<BaseQuizAnswer>Die Methode <code>sub()</code> ersetzt alle Übereinstimmungen des Musters durch einen Ersatzstring. Sie gibt einen neuen String mit den angewendeten Ersetzungen zurück.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Findet alle Übereinstimmungen in einem String
+- [x] Ersetzt alle Übereinstimmungen durch einen Ersatzstring
+- [ ] Teilt einen String an Übereinstimmungen
+- [ ] Validiert ein Stringformat
+
+Die Methode `sub()` ersetzt alle Übereinstimmungen des Musters durch einen Ersatzstring. Sie gibt einen neuen String mit den angewendeten Ersetzungen zurück.
+:::
 
 ## Verwaltung komplexer Regexes
 
@@ -610,21 +598,20 @@ phone_regex = re.compile(r'''(
     )''', re.VERBOSE)
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-4" correct="A">
-<template #question>
-Was bewirkt <code>re.VERBOSE</code>, wenn es an <code>re.compile()</code> übergeben wird?
-</template>
+:::quiz cheatsheet-regular-expressions-4
+Was bewirkt `re.VERBOSE`, wenn es an `re.compile()` übergeben wird?
 
-<BaseQuizOption value="A" correct>A. Ermöglicht Leerzeichen und Kommentare im Regex-Muster zur besseren Lesbarkeit</BaseQuizOption>
-<BaseQuizOption value="B">B. Macht das Regex fallunempfindlich</BaseQuizOption>
-<BaseQuizOption value="C">C. Lässt den Punkt Zeilenumbrüche abgleichen</BaseQuizOption>
-<BaseQuizOption value="D">D. Beschleunigt das Regex-Matching</BaseQuizOption>
-<BaseQuizAnswer>Das Flag <code>re.VERBOSE</code> ermöglicht es Ihnen, Leerzeichen und Kommentare zu Ihrem Regex-Muster hinzuzufügen, was komplexe Regexes viel lesbarer macht, ohne das Muster-Matching zu beeinflussen.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Ermöglicht Leerzeichen und Kommentare im Regex-Muster zur besseren Lesbarkeit
+- [ ] Macht das Regex fallunempfindlich
+- [ ] Lässt den Punkt Zeilenumbrüche abgleichen
+- [ ] Beschleunigt das Regex-Matching
+
+Das Flag `re.VERBOSE` ermöglicht es Ihnen, Leerzeichen und Kommentare zu Ihrem Regex-Muster hinzuzufügen, was komplexe Regexes viel lesbarer macht, ohne das Muster-Matching zu beeinflussen.
+:::
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/manipulating-strings">Strings bearbeiten</router-link>
-- <router-link to="/cheatsheet/string-formatting">String-Formatierung</router-link>
-- <router-link to="/blog/python-data-types">Blogbeitrag zu Python-Datentypen</router-link>
-- <router-link to="/builtin/compile">compile()</router-link>
+- [Strings bearbeiten](/cheatsheet/manipulating-strings)
+- [String-Formatierung](/cheatsheet/string-formatting)
+- [Blogbeitrag zu Python-Datentypen](/blog/python-data-types)
+- [compile()](/builtin/compile)

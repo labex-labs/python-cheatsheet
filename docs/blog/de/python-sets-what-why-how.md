@@ -5,32 +5,15 @@ date: 'July 27, 2018'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/sets.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Python Sets: Was, Warum und Wie – Python Spickzettel"
-    description: "Beim Programmieren gibt es verschiedene Ansätze. Einige gelten als schlecht, andere als klar, prägnant und wartbar – also pythonisch. In diesem Artikel untersuchen wir, wie Python Sets nicht nur die Lesbarkeit verbessern, sondern auch die Ausführungszeit Ihrer Programme beschleunigen können."
-    date: "July 27, 2018"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/sets.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Python Sets: Was, Warum und Wie – Python Spickzettel" />
+# Python Sets: Was, Warum und Wie
 
 Python ist mit mehreren eingebauten Datentypen ausgestattet, die uns bei der Organisation unserer Daten helfen. Zu diesen Strukturen gehören `lists`, `dictionaries`, `tuples` und `sets`.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#sets">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Ein <code>set</code> ist eine <b>ungeordnete Sammlung</b> ohne <b>doppelte Elemente</b>. Zu den grundlegenden Anwendungen gehören das <b>Testen der Zugehörigkeit</b> und das <b>Eliminieren doppelter Einträge</b>. Set-Objekte unterstützen auch mathematische Operationen wie <b>Vereinigung</b> (union), <b>Schnittmenge</b> (intersection), <b>Differenz</b> (difference) und <b>symmetrische Differenz</b> (symmetric difference).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/tutorial/datastructures.html#sets)**
+>
+> Ein `set` ist eine **ungeordnete Sammlung** ohne **doppelte Elemente**. Zu den grundlegenden Anwendungen gehören das **Testen der Zugehörigkeit** und das **Eliminieren doppelter Einträge**. Set-Objekte unterstützen auch mathematische Operationen wie **Vereinigung** (union), **Schnittmenge** (intersection), **Differenz** (difference) und **symmetrische Differenz** (symmetric difference).
 
 In diesem Artikel werden wir jedes der in der obigen Definition aufgeführten Elemente überprüfen. Fangen wir gleich an und sehen wir uns an, wie wir sie erstellen können.
 
@@ -59,14 +42,9 @@ Es gibt zwei Möglichkeiten, ein Set zu erstellen: eine besteht darin, die einge
 >>>
 ```
 
-<base-warning>
-  <base-warning-title>
-    Leere Sets
-  </base-warning-title>
-  <base-warning-content>
-    Stellen Sie beim Erstellen eines Sets sicher, dass Sie nicht leere geschweifte Klammern <code>{}</code> verwenden, da Sie sonst stattdessen ein leeres Dictionary erhalten.
-  </base-warning-content>
-</base-warning>
+> **Leere Sets**
+>
+> Stellen Sie beim Erstellen eines Sets sicher, dass Sie nicht leere geschweifte Klammern `{}` verwenden, da Sie sonst stattdessen ein leeres Dictionary erhalten.
 
 ```python
 >>> s = {}
@@ -89,14 +67,9 @@ Nachdem Sie nun wissen, wie man ein Set erstellt und welche Art von Elementen es
 
 Wir können Code auf mehr als eine Weise schreiben. Einige gelten als ziemlich schlecht, andere als _klar, prägnant und wartbar_. Oder "[_pythonisch_](http://docs.python-guide.org/en/latest/writing/style/)".
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus <a target="_blank" href="http://docs.python-guide.org/en/latest/">The Hitchhiker’s Guide to Python</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Wenn ein erfahrener Python-Entwickler (ein Pythonista) Teile des Codes als nicht „pythonisch“ bezeichnet, meint er normalerweise, dass diese Codezeilen nicht den allgemeinen Richtlinien folgen und ihre Absicht nicht auf die als am besten (hören Sie: am lesbarsten) angesehene Weise ausdrücken.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus [The Hitchhiker’s Guide to Python](http://docs.python-guide.org/en/latest/)**
+>
+> Wenn ein erfahrener Python-Entwickler (ein Pythonista) Teile des Codes als nicht „pythonisch“ bezeichnet, meint er normalerweise, dass diese Codezeilen nicht den allgemeinen Richtlinien folgen und ihre Absicht nicht auf die als am besten (hören Sie: am lesbarsten) angesehene Weise ausdrücken.
 
 Beginnen wir damit, zu untersuchen, wie Python-Sets uns nicht nur bei der Lesbarkeit, sondern auch bei der Ausführungszeit unseres Programms helfen können.
 
@@ -191,20 +164,18 @@ Verwenden wir nun das _timeit_-Modul und sehen uns die Ausführungszeit von List
 
 Wir schreiben nicht nur _weniger Codezeilen_ mit Sets als mit Listen-Comprehensions, sondern erhalten auch _lesbareren_ und _performanteren_ Code.
 
-<base-warning>
-  <base-warning-title>
-    Denken Sie daran, dass Sets ungeordnet sind
-  </base-warning-title>
-  <base-warning-content>
-    Es gibt keine Garantie dafür, dass die Reihenfolge der Elemente beibehalten wird, wenn sie zurück in eine Liste umgewandelt werden.
-  </base-warning-content>
-</base-warning>
+> **Denken Sie daran, dass Sets ungeordnet sind**
+>
+> Es gibt keine Garantie dafür, dass die Reihenfolge der Elemente beibehalten wird, wenn sie zurück in eine Liste umgewandelt werden.
 
 Aus dem [Zen of Python](https://www.python.org/dev/peps/pep-0020/):
 
-> Beautiful is better than ugly. <br>
-> Explicit is better than implicit.<br>
-> Simple is better than complex.<br>
+> Beautiful is better than ugly.
+
+> Explicit is better than implicit.
+
+> Simple is better than complex.
+
 > Flat is better than nested.
 
 Sind Sets nicht einfach schön, explizit, einfach und flach?

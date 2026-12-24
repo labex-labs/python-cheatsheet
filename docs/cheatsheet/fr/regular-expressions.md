@@ -4,20 +4,11 @@ description: 'Une expression régulière (abrégée regex) est une séquence de 
 labUrl: 'https://labex.io/fr/labs/python-python-regular-expressions-633664?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Expressions Régulières
-</base-title>
+# Expressions Régulières
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Regular_expression">Expressions régulières</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Une expression régulière (raccourcie en regex [...]) est une séquence de caractères qui spécifie un modèle de recherche dans un texte. [...] utilisée par les algorithmes de recherche de chaînes pour les opérations de "trouver" ou de "trouver et remplacer" sur des chaînes, ou pour la validation des entrées.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Expressions régulières](https://en.wikipedia.org/wiki/Regular_expression)**
+>
+> Une expression régulière (raccourcie en regex [...]) est une séquence de caractères qui spécifie un modèle de recherche dans un texte. [...] utilisée par les algorithmes de recherche de chaînes pour les opérations de "trouver" ou de "trouver et remplacer" sur des chaînes, ou pour la validation des entrées.
 
 1. Importez le module regex avec `import re`.
 2. Créez un objet Regex avec la fonction `re.compile()`. (N'oubliez pas d'utiliser une chaîne brute.)
@@ -104,17 +95,16 @@ mo.group()
 '415-555-4242'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-1" correct="A">
-<template #question>
-Que renvoie <code>group()</code> lorsqu'il est appelé sur un objet match ?
-</template>
+:::quiz cheatsheet-regular-expressions-1
+Que renvoie `group()` lorsqu'il est appelé sur un objet match ?
 
-<BaseQuizOption value="A" correct>A. Le texte correspondant entier</BaseQuizOption>
-<BaseQuizOption value="B">B. Le premier groupe uniquement</BaseQuizOption>
-<BaseQuizOption value="C">C. Tous les groupes sous forme de liste</BaseQuizOption>
-<BaseQuizOption value="D">D. L'index de la correspondance</BaseQuizOption>
-<BaseQuizAnswer>La méthode <code>group()</code> (ou <code>group(0)</code>) renvoie le texte correspondant entier. Pour obtenir des groupes spécifiques, utilisez <code>group(1)</code>, <code>group(2)</code>, etc.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Le texte correspondant entier
+- [ ] Le premier groupe uniquement
+- [ ] Tous les groupes sous forme de liste
+- [ ] L'index de la correspondance
+
+La méthode `group()` (ou `group(0)`) renvoie le texte correspondant entier. Pour obtenir des groupes spécifiques, utilisez `group(1)`, `group(2)`, etc.
+:::
 
 Pour récupérer tous les groupes en une seule fois, utilisez la méthode `groups()` :
 
@@ -340,17 +330,16 @@ mo2.group()
 'HaHaHa'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-2" correct="B">
-<template #question>
+:::quiz cheatsheet-regular-expressions-2
 Qu'est-ce qui rend un motif regex non gourmand ?
-</template>
 
-<BaseQuizOption value="A">A. Utiliser <code>_</code> au lieu de <code>+</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Ajouter un <code>?</code> après le quantificateur (ex : <code>_?</code>, <code>+?</code>, <code>{3,5}?</code>)</BaseQuizOption>
-<BaseQuizOption value="C">C. Utiliser des parenthèses</BaseQuizOption>
-<BaseQuizOption value="D">D. Utiliser des crochets</BaseQuizOption>
-<BaseQuizAnswer>L'ajout d'un <code>?</code> après les quantificateurs comme <code>\*</code>, <code>+</code>, ou <code>{n,m}</code> les rend non gourmands, faisant correspondre la chaîne la plus courte possible au lieu de la plus longue.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Utiliser `_` au lieu de `+`
+- [x] Ajouter un `?` après le quantificateur (ex : `_?`, `+?`, `{3,5}?`)
+- [ ] Utiliser des parenthèses
+- [ ] Utiliser des crochets
+
+L'ajout d'un `?` après les quantificateurs comme `*`, `+`, ou `{n,m}` les rend non gourmands, faisant correspondre la chaîne la plus courte possible au lieu de la plus longue.
+:::
 
 ## La méthode findall()
 
@@ -575,17 +564,16 @@ names_regex.sub('CENSORED', 'Agent Alice gave the secret documents to Agent Bob.
 'CENSORED gave the secret documents to CENSORED.'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-3" correct="B">
-<template #question>
-Que fait la méthode <code>sub()</code> ?
-</template>
+:::quiz cheatsheet-regular-expressions-3
+Que fait la méthode `sub()` ?
 
-<BaseQuizOption value="A">A. Trouve toutes les correspondances dans une chaîne</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Remplace toutes les correspondances par une chaîne de remplacement</BaseQuizOption>
-<BaseQuizOption value="C">C. Divise une chaîne aux correspondances</BaseQuizOption>
-<BaseQuizOption value="D">D. Valide le format d'une chaîne</BaseQuizOption>
-<BaseQuizAnswer>La méthode <code>sub()</code> substitue toutes les correspondances du motif par une chaîne de remplacement. Elle renvoie une nouvelle chaîne avec les substitutions appliquées.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Trouve toutes les correspondances dans une chaîne
+- [x] Remplace toutes les correspondances par une chaîne de remplacement
+- [ ] Divise une chaîne aux correspondances
+- [ ] Valide le format d'une chaîne
+
+La méthode `sub()` substitue toutes les correspondances du motif par une chaîne de remplacement. Elle renvoie une nouvelle chaîne avec les substitutions appliquées.
+:::
 
 ## Gestion des Regex complexes
 
@@ -610,21 +598,20 @@ phone_regex = re.compile(r'''(
     )''', re.VERBOSE)
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-4" correct="A">
-<template #question>
-Que fait <code>re.VERBOSE</code> lorsqu'il est passé à <code>re.compile()</code> ?
-</template>
+:::quiz cheatsheet-regular-expressions-4
+Que fait `re.VERBOSE` lorsqu'il est passé à `re.compile()` ?
 
-<BaseQuizOption value="A" correct>A. Permet les espaces et les commentaires dans le motif regex pour une meilleure lisibilité</BaseQuizOption>
-<BaseQuizOption value="B">B. Rend le regex insensible à la casse</BaseQuizOption>
-<BaseQuizOption value="C">C. Fait correspondre le point aux caractères de nouvelle ligne</BaseQuizOption>
-<BaseQuizOption value="D">D. Accélère la correspondance regex</BaseQuizOption>
-<BaseQuizAnswer>Le drapeau <code>re.VERBOSE</code> vous permet d'ajouter des espaces et des commentaires à votre motif regex, rendant les regex complexes beaucoup plus lisibles sans affecter la correspondance du motif.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Permet les espaces et les commentaires dans le motif regex pour une meilleure lisibilité
+- [ ] Rend le regex insensible à la casse
+- [ ] Fait correspondre le point aux caractères de nouvelle ligne
+- [ ] Accélère la correspondance regex
+
+Le drapeau `re.VERBOSE` vous permet d'ajouter des espaces et des commentaires à votre motif regex, rendant les regex complexes beaucoup plus lisibles sans affecter la correspondance du motif.
+:::
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/manipulating-strings">Manipulation des Chaînes</router-link>
-- <router-link to="/cheatsheet/string-formatting">Formatage des Chaînes</router-link>
-- <router-link to="/blog/python-data-types">Article de Blog sur les Types de Données Python</router-link>
-- <router-link to="/builtin/compile">compile()</router-link>
+- [Manipulation des Chaînes](/cheatsheet/manipulating-strings)
+- [Formatage des Chaînes](/cheatsheet/string-formatting)
+- [Article de Blog sur les Types de Données Python](/blog/python-data-types)
+- [compile()](/builtin/compile)

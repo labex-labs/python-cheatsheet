@@ -3,9 +3,7 @@ title: "Módulo Threading do Python - Folha de Referência Python"
 description: "O módulo `threading` permite executar várias threads no mesmo processo e coordená-las com locks."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Threading do Python
-</base-title>
+# Módulo Threading do Python
 
 O módulo `threading` permite executar várias threads no mesmo processo e coordená-las com locks.
 
@@ -105,6 +103,6 @@ A ordem real de conclusão pode variar porque as threads rodam em paralelo, ent�
 
 ## Links relacionados
 
-- <router-link to="/modules/subprocess-module">Módulo: subprocess</router-link>
-- <router-link to="/cheatsheet/functions">Folha de Referência: Funções</router-link>
-- <router-link to="/cheatsheet/context-manager">Folha de Referência: Gerenciadores de contexto</router-link>
+- [Módulo: subprocess](/modules/subprocess-module)
+- [Folha de Referência: Funções](/cheatsheet/functions)
+- [Folha de Referência: Gerenciadores de contexto](/cheatsheet/context-manager)

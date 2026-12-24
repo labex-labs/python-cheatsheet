@@ -3,18 +3,11 @@ title: 'Función Incorporada Python isinstance() - Hoja de Trucos de Python'
 description: 'Devuelve Verdadero si el argumento objeto es una instancia del argumento classinfo, o de una subclase (directa, indirecta o virtual) de este. Si objeto no es una instancia del tipo dado, la función siempre devuelve Falso. Si classinfo es una tupla de objetos de tipo (o recursivamente, otras tuplas similares) o un Tipo Unión de múltiples tipos, devuelve Verdadero si objeto es una instancia de cualquiera de los tipos. Si classinfo no es un tipo o una tupla de tipos y tales tuplas, se genera una excepción TypeError.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada Python isinstance()
-</base-title>
+# Función incorporada Python isinstance()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#isinstance">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Devuelve True si el argumento object es una instancia del argumento classinfo, o de una subclase (directa, indirecta o virtual) del mismo. Si object no es un objeto del tipo dado, la función siempre devuelve False. Si classinfo es una tupla de objetos de tipo (o recursivamente, otras tuplas de este tipo) o un Tipo Union de múltiples tipos, devuelve True si object es una instancia de cualquiera de los tipos. Si classinfo no es un tipo o una tupla de tipos y tales tuplas, se genera una excepción TypeError.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#isinstance)**
+>
+> Devuelve True si el argumento object es una instancia del argumento classinfo, o de una subclase (directa, indirecta o virtual) del mismo. Si object no es un objeto del tipo dado, la función siempre devuelve False. Si classinfo es una tupla de objetos de tipo (o recursivamente, otras tuplas de este tipo) o un Tipo Union de múltiples tipos, devuelve True si object es una instancia de cualquiera de los tipos. Si classinfo no es un tipo o una tupla de tipos y tales tuplas, se genera una excepción TypeError.
 
 ## Introducción
 
@@ -59,8 +52,8 @@ False
 
 ## Enlaces relevantes
 
-- <router-link :to="'/builtin/issubclass'">`issubclass()`</router-link>
-- <router-link :to="'/builtin/type'">`type()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Conceptos básicos de OOP</router-link>
-- <router-link :to="'/blog/python-data-types'">Tipos de datos de Python</router-link>
-- <router-link :to="'/builtin/callable'">`callable()`</router-link>
+- [`issubclass()`](/builtin/issubclass)
+- [`type()`](/builtin/type)
+- [Conceptos básicos de OOP](/cheatsheet/oop-basics)
+- [Tipos de datos de Python](/blog/python-data-types)
+- [`callable()`](/builtin/callable)

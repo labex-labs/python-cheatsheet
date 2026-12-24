@@ -3,9 +3,7 @@ title: "Python Hashlib 模块 - Python 速查表"
 description: "`hashlib` 模块提供安全的哈希函数，例如 SHA-256 和 MD5。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Hashlib 模块
-</base-title>
+# Python Hashlib 模块
 
 `hashlib` 模块提供安全的哈希函数，例如 SHA-256 和 MD5。
 
@@ -99,17 +97,12 @@ path.unlink()
 b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    在新代码中，优先使用 SHA-256 或 SHA-512 这类现代算法。MD5 和 SHA-1 仍然适合做校验和，但不适合用于安全敏感的场景。
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> 在新代码中，优先使用 SHA-256 或 SHA-512 这类现代算法。MD5 和 SHA-1 仍然适合做校验和，但不适合用于安全敏感的场景。
 
 ## 相关链接
 
-- <router-link to="/modules/pathlib-module">Module: pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">速查表：读写文件</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Module: pathlib](/modules/pathlib-module)
+- [速查表：读写文件](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

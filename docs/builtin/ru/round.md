@@ -3,18 +3,11 @@ title: 'Встроенная функция Python round() - Шпаргалка 
 description: 'Возвращает число, округленное до указанного количества знаков после запятой (ndigits). Если ndigits не указан или равен None, возвращает ближайшее целое число.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python round()
-</base-title>
+# Встроенная функция Python round()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#round">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает число, округленное до ndigits знаков после десятичной точки. Если ndigits не указан или равен None, возвращает ближайшее целое число.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#round)**
+>
+> Возвращает число, округленное до ndigits знаков после десятичной точки. Если ndigits не указан или равен None, возвращает ближайшее целое число.
 
 ## Introduction
 
@@ -47,9 +40,9 @@ print(round(3.5))
 
 ## Relevant links
 
-- <router-link to="/blog/python-data-types">Blog: Типы данных Python</router-link>
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: Форматирование строк</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/abs">abs()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Blog: Типы данных Python](/blog/python-data-types)
+- [Cheat Sheet: Форматирование строк](/cheatsheet/string-formatting)
+- [format()](/builtin/format)
+- [abs()](/builtin/abs)
+- [float()](/builtin/float)
+- [int()](/builtin/int)

@@ -3,18 +3,11 @@ title: 'Função nativa hex() do Python - Folha de Dicas Python'
 description: 'Converte um número inteiro para uma string hexadecimal em minúsculas prefixada com “0x”. Se x não for um objeto int do Python, ele deve definir um método __index__() que retorna um inteiro.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in hex() do Python
-</base-title>
+# Função built-in hex() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#hex">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Converte um número inteiro para uma string hexadecimal em minúsculas prefixada com “0x”. Se x não for um objeto Python int, ele deve definir um método __index__() que retorna um inteiro.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#hex)**
+>
+> Converte um número inteiro para uma string hexadecimal em minúsculas prefixada com “0x”. Se x não for um objeto Python int, ele deve definir um método __index__() que retorna um inteiro.
 
 ## Introdução
 
@@ -38,9 +31,9 @@ hex(1000)
 
 ## Links Relevantes
 
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">Formatação de Strings</router-link>
-- <router-link :to="'/blog/python-data-types'">Tipos de Dados Python</router-link>
-- <router-link :to="'/builtin/format'">format()</router-link>
+- [bin()](/builtin/bin)
+- [int()](/builtin/int)
+- [oct()](/builtin/oct)
+- [Formatação de Strings](/cheatsheet/string-formatting)
+- [Tipos de Dados Python](/blog/python-data-types)
+- [format()](/builtin/format)

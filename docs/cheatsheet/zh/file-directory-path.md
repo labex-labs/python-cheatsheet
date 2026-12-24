@@ -4,25 +4,16 @@ description: 'Python 中有两个主要模块处理路径操作：os.path 模块
 labUrl: 'https://labex.io/zh/labs/python-python-file-and-directory-path-manipulation-633657?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-处理文件和目录路径
-</base-title>
+# 处理文件和目录路径
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-有关实用文件系统操作的深入探讨，请参阅我们的博客文章：<router-link to="/blog/python-pathlib-essentials">每位开发者都应知道的 10 个基本文件系统操作</router-link>。
+有关实用文件系统操作的深入探讨，请参阅我们的博客文章：[每位开发者都应知道的 10 个基本文件系统操作](/blog/python-pathlib-essentials)。
 
 Python 中有两个主要模块处理路径操作。
-一个是 <router-link to="/modules/os-module">os.path</router-link> 模块，另一个是 <router-link to="/modules/pathlib-module">pathlib</router-link> 模块。
+一个是 [os.path](/modules/os-module) 模块，另一个是 [pathlib](/modules/pathlib-module) 模块。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib 与 OS 模块
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>pathlib</code> 提供了比上面列出的更多的功能，例如获取文件名、获取文件扩展名、在不手动打开的情况下读取/写入文件等。如果您打算了解更多信息，请参阅<a target="_blank" href="https://docs.python.org/3/library/pathlib.html">官方文档</a>。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib 与 OS 模块**
+>
+> `pathlib` 提供了比上面列出的更多的功能，例如获取文件名、获取文件扩展名、在不手动打开的情况下读取/写入文件等。如果您打算了解更多信息，请参阅[官方文档](https://docs.python.org/3/library/pathlib.html)。
 
 ## Linux 和 Windows 路径
 
@@ -58,17 +49,16 @@ usr/bin/spam
 
 请注意，路径分隔符在 Windows 和基于 Unix 的操作系统之间是不同的，这就是您想要使用 `pathlib` 而不是将字符串连接起来以连接路径的原因。
 
-<BaseQuiz id="cheatsheet-file-directory-path-1" correct="B">
-<template #question>
+:::quiz cheatsheet-file-directory-path-1
 在 Python 中，使用 pathlib 连接路径的正确方法是什么？
-</template>
 
-<BaseQuizOption value="A">A. <code>Path('usr') + 'bin' + 'spam'</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>Path('usr') / 'bin' / 'spam'</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>Path('usr').join('bin').join('spam')</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>Path('usr/bin/spam')</code></BaseQuizOption>
-<BaseQuizAnswer><code>/</code> 运算符是使用 pathlib 连接路径的推荐方法。它具有跨平台性，并且比字符串连接更具可读性。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `Path('usr') + 'bin' + 'spam'`
+- [x] `Path('usr') / 'bin' / 'spam'`
+- [ ] `Path('usr').join('bin').join('spam')`
+- [ ] `Path('usr/bin/spam')`
+
+`/` 运算符是使用 pathlib 连接路径的推荐方法。它具有跨平台性，并且比字符串连接更具可读性。
+:::
 
 连接路径在您需要在同一目录下创建不同文件路径时非常有用。
 
@@ -197,17 +187,16 @@ Path('..').is_absolute()
 False
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-2" correct="A">
-<template #question>
-<code>Path('/').is_absolute()</code> 返回什么？
-</template>
+:::quiz cheatsheet-file-directory-path-2
+`Path('/').is_absolute()` 返回什么？
 
-<BaseQuizOption value="A" correct>A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>'/'</code></BaseQuizOption>
-<BaseQuizAnswer><code>is_absolute()</code> 方法对绝对路径（在 Unix 上以 <code>/</code> 开头或在 Windows 上以驱动器号开头的路径）返回 <code>True</code>。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `True`
+- [ ] `False`
+- [ ] `None`
+- [ ] `'/'`
+
+`is_absolute()` 方法对绝对路径（在 Unix 上以 `/` 开头或在 Windows 上以驱动器号开头的路径）返回 `True`。
+:::
 
 您可以使用 `pathlib` 提取绝对路径：
 
@@ -311,17 +300,16 @@ Path('nonexistentfile').is_file()
 False
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-3" correct="C">
-<template #question>
-如果 setup.py 存在，<code>Path('setup.py').is_file()</code> 将返回什么？
-</template>
+:::quiz cheatsheet-file-directory-path-3
+如果 setup.py 存在，`Path('setup.py').is_file()` 将返回什么？
 
-<BaseQuizOption value="A">A. <code>'setup.py'</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>None</code></BaseQuizOption>
-<BaseQuizAnswer><code>is_file()</code> 方法在路径存在且是文件时返回 <code>True</code>，否则返回 <code>False</code>。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'setup.py'`
+- [ ] `False`
+- [x] `True`
+- [ ] `None`
+
+`is_file()` 方法在路径存在且是文件时返回 `True`，否则返回 `False`。
+:::
 
 ### 检查路径是否为目录
 
@@ -405,14 +393,9 @@ for f in Path('/usr/bin').iterdir():
 
 ## 目录文件大小
 
-<base-warning>
-  <base-warning-title>
-    警告
-  </base-warning-title>
-  <base-warning-content>
-    目录本身也有大小！因此，您可能需要使用上面讨论的方法中的方法来检查路径是文件还是目录。
-  </base-warning-content>
-</base-warning>
+> **警告**
+>
+> 目录本身也有大小！因此，您可能需要使用上面讨论的方法中的方法来检查路径是文件还是目录。
 
 在 \*nix 上使用 `pathlib`：
 
@@ -452,17 +435,16 @@ shutil.copy('/tmp/eggs.txt', '/tmp/delicious/eggs2.txt')
 /tmp/delicious/eggs2.txt
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-4" correct="D">
-<template #question>
+:::quiz cheatsheet-file-directory-path-4
 您应该使用哪个函数来复制整个目录树，包括所有子目录和文件？
-</template>
 
-<BaseQuizOption value="A">A. <code>shutil.copy()</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>Path.copy()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>os.copy()</code></BaseQuizOption>
-<BaseQuizOption value="D" correct>D. <code>shutil.copytree()</code></BaseQuizOption>
-<BaseQuizAnswer><code>shutil.copytree()</code> 函数递归地复制整个目录树，而 <code>shutil.copy()</code> 只复制单个文件。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `shutil.copy()`
+- [ ] `Path.copy()`
+- [ ] `os.copy()`
+- [x] `shutil.copytree()`
+
+`shutil.copytree()` 函数递归地复制整个目录树，而 `shutil.copy()` 只复制单个文件。
+:::
 
 虽然 `shutil.copy()` 会复制单个文件，但 `shutil.copytree()` 会复制整个文件夹及其包含的所有文件夹和文件：
 
@@ -514,17 +496,16 @@ shutil.move('/tmp/bacon.txt', '/tmp/eggs')
 - 调用 `Path.rmdir()` 将删除路径处的**文件夹**。此文件夹必须为空，不包含任何文件或文件夹。
 - 调用 `shutil.rmtree(path)` 将删除路径处的**文件夹**，以及其中包含的所有文件和文件夹。
 
-<BaseQuiz id="cheatsheet-file-directory-path-5" correct="B">
-<template #question>
+:::quiz cheatsheet-file-directory-path-5
 哪个方法可以删除非空目录及其所有内容？
-</template>
 
-<BaseQuizOption value="A">A. <code>Path.rmdir()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>shutil.rmtree()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>Path.unlink()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>os.remove()</code></BaseQuizOption>
-<BaseQuizAnswer><code>shutil.rmtree()</code> 函数可以递归地删除目录及其所有内容。<code>Path.rmdir()</code> 仅适用于空目录。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `Path.rmdir()`
+- [x] `shutil.rmtree()`
+- [ ] `Path.unlink()`
+- [ ] `os.remove()`
+
+`shutil.rmtree()` 函数可以递归地删除目录及其所有内容。`Path.rmdir()` 仅适用于空目录。
+:::
 
 ## 遍历目录树
 
@@ -550,6 +531,6 @@ for i in p.rglob('*'):
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/reading-and-writing-files">读取和写入文件</router-link>
-- <router-link to="/blog/python-pathlib-essentials">每位开发者都应知道的 10 个基本文件系统操作</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [读取和写入文件](/cheatsheet/reading-and-writing-files)
+- [每位开发者都应知道的 10 个基本文件系统操作](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)

@@ -4,13 +4,9 @@ description: 'Ein Python-Decorator ist eine Syntax, die eine prägnante und wied
 labUrl: 'https://labex.io/de/labs/python-python-decorators-633654?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Decorators
-</base-title>
+# Python Decorators
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-Ein Python Decorator bietet eine prägnante und wiederverwendbare Möglichkeit, eine Funktion oder eine Klasse zu erweitern. Lesen Sie den begleitenden Artikel <router-link to="/blog/python-decorators-for-beginners">Python Decorators: Simple Patterns to Level Up Your Code</router-link> für praktische Beispiele und Muster.
+Ein Python Decorator bietet eine prägnante und wiederverwendbare Möglichkeit, eine Funktion oder eine Klasse zu erweitern. Lesen Sie den begleitenden Artikel [Python Decorators: Simple Patterns to Level Up Your Code](/blog/python-decorators-for-beginners) für praktische Beispiele und Muster.
 
 ## Einfacher Decorator
 
@@ -41,17 +37,16 @@ Hello World!
 After func!
 ```
 
-<BaseQuiz id="cheatsheet-decorators-1" correct="A">
-<template #question>
+:::quiz cheatsheet-decorators-1
 What is a decorator in Python?
-</template>
 
-<BaseQuizOption value="A" correct>A. A function that takes another function and returns a wrapper function</BaseQuizOption>
-<BaseQuizOption value="B">B. A special type of class</BaseQuizOption>
-<BaseQuizOption value="C">C. A built-in Python keyword</BaseQuizOption>
-<BaseQuizOption value="D">D. A way to delete functions</BaseQuizOption>
-<BaseQuizAnswer>A decorator is a function that takes another function as an argument and returns a wrapper function. The <code>@</code> syntax is syntactic sugar that applies the decorator to a function.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] A function that takes another function and returns a wrapper function
+- [ ] A special type of class
+- [ ] A built-in Python keyword
+- [ ] A way to delete functions
+
+A decorator is a function that takes another function as an argument and returns a wrapper function. The `@` syntax is syntactic sugar that applies the decorator to a function.
+:::
 
 ## Decorator für eine Funktion mit Parametern
 
@@ -97,17 +92,16 @@ def your_decorator(func):
   return wrapper
 ```
 
-<BaseQuiz id="cheatsheet-decorators-2" correct="B">
-<template #question>
-What does <code>@functools.wraps(func)</code> do in a decorator?
-</template>
+:::quiz cheatsheet-decorators-2
+What does `@functools.wraps(func)` do in a decorator?
 
-<BaseQuizOption value="A">A. Makes the decorator execute faster</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Preserves the original function's metadata (name, docstring, etc.)</BaseQuizOption>
-<BaseQuizOption value="C">C. Prevents the function from being called</BaseQuizOption>
-<BaseQuizOption value="D">D. Converts the function to a class</BaseQuizOption>
-<BaseQuizAnswer>The <code>@functools.wraps(func)</code> decorator preserves the original function's metadata (like its name and docstring) in the wrapper function. This is considered a best practice when writing decorators.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Makes the decorator execute faster
+- [x] Preserves the original function's metadata (name, docstring, etc.)
+- [ ] Prevents the function from being called
+- [ ] Converts the function to a class
+
+The `@functools.wraps(func)` decorator preserves the original function's metadata (like its name and docstring) in the wrapper function. This is considered a best practice when writing decorators.
+:::
 
 ## Decorator mit Parametern
 
@@ -220,22 +214,17 @@ This is execution number 2
 Hi! My name is James
 ```
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Count Example
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  This count example is inspired by Patrick Loeber's <a href="https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV" target="_blank">YouTube tutorial</a>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Count Example**
+>
+> This count example is inspired by Patrick Loeber's [YouTube tutorial](https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV).
 
 ## Relevante Links
 
-- <router-link to="/blog/python-decorators-for-beginners">Python Decorators: Simple Patterns to Level Up Your Code</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args and \*\*kwargs Made Easy</router-link>
-- <router-link to="/cheatsheet/functions">Functions</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args and Kwargs</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/callable">callable()</router-link>
+- [Python Decorators: Simple Patterns to Level Up Your Code](/blog/python-decorators-for-beginners)
+- [Python \*args and \*\*kwargs Made Easy](/blog/python-easy-args-kwargs)
+- [Functions](/cheatsheet/functions)
+- [Args and Kwargs](/cheatsheet/args-and-kwargs)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [callable()](/builtin/callable)

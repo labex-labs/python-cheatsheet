@@ -3,9 +3,7 @@ title: "Python Threading 模块 - Python 速查表"
 description: "`threading` 模块可以让你在同一个进程中运行多个线程，并使用锁来协调它们。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Threading 模块
-</base-title>
+# Python Threading 模块
 
 `threading` 模块可以让你在同一个进程中运行多个线程，并使用锁来协调它们。
 
@@ -105,6 +103,6 @@ print(sorted(results))
 
 ## 相关链接
 
-- <router-link to="/modules/subprocess-module">模块：subprocess</router-link>
-- <router-link to="/cheatsheet/functions">速查表：函数</router-link>
-- <router-link to="/cheatsheet/context-manager">速查表：上下文管理器</router-link>
+- [模块：subprocess](/modules/subprocess-module)
+- [速查表：函数](/cheatsheet/functions)
+- [速查表：上下文管理器](/cheatsheet/context-manager)

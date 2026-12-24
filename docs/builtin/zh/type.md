@@ -3,18 +3,11 @@ title: 'Python 内置函数 type() - Python 速查表'
 description: '当只有一个参数时，返回对象的类型。返回值是一个类型对象，通常与 object.__class__返回的对象相同。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python type() 内置函数
-</base-title>
+# Python type() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#type">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    当只有一个参数时，返回对象的类型。返回值是一个类型对象，通常与 object.__class__ 返回的对象相同。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#type)**
+>
+> 当只有一个参数时，返回对象的类型。返回值是一个类型对象，通常与 object.__class__ 返回的对象相同。
 
 ## 简介
 
@@ -44,13 +37,13 @@ type({'a': 1, 'b': 2})
 
 ## 相关链接
 
-- <router-link to="/blog/python-data-types/">Python 数据类型</router-link>
-- <router-link to="/builtin/isinstance/">isinstance()</router-link>
-- <router-link to="/builtin/issubclass/">issubclass()</router-link>
-- <router-link to="/builtin/str/">str()</router-link>
-- <router-link to="/builtin/int/">int()</router-link>
-- <router-link to="/builtin/float/">float()</router-link>
-- <router-link to="/builtin/list/">list()</router-link>
-- <router-link to="/builtin/tuple/">tuple()</router-link>
-- <router-link to="/builtin/dict/">dict()</router-link>
-- <router-link to="/builtin/set/">set()</router-link>
+- [Python 数据类型](/blog/python-data-types/)
+- [isinstance()](/builtin/isinstance/)
+- [issubclass()](/builtin/issubclass/)
+- [str()](/builtin/str/)
+- [int()](/builtin/int/)
+- [float()](/builtin/float/)
+- [list()](/builtin/list/)
+- [tuple()](/builtin/tuple/)
+- [dict()](/builtin/dict/)
+- [set()](/builtin/set/)

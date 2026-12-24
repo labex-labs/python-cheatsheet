@@ -3,9 +3,7 @@ title: "Python Tomllib Modul - Python Spickzettel"
 description: "Das `tomllib`-Modul parst TOML-Konfigurationsdateien in Python."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Tomllib Modul
-</base-title>
+# Python Tomllib Modul
 
 Das `tomllib`-Modul parst TOML-Konfigurationsdateien in Python.
 
@@ -87,6 +85,6 @@ with open('pyproject.toml', 'rb') as file:
 
 ## Relevante Links
 
-- <router-link to="/modules/json-module">Modul: json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Spickzettel: Lesen und Schreiben von Dateien</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Modul: json](/modules/json-module)
+- [Spickzettel: Lesen und Schreiben von Dateien](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

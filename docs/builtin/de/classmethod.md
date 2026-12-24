@@ -3,18 +3,11 @@ title: 'Python classmethod()-Funktion – Python Spickzettel'
 description: 'Wandelt eine Methode in eine Klassenmethode um. Eine Klassenmethode empfängt die Klasse als implizites erstes Argument, genau wie eine Instanzmethode die Instanz empfängt.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python classmethod() eingebaute Funktion
-</base-title>
+# Python classmethod() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#classmethod">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Transformiert eine Methode in eine Klassenmethode. Eine Klassenmethode empfängt die Klasse als implizites erstes Argument, genau wie eine Instanzmethode die Instanz empfängt.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#classmethod)**
+>
+> Transformiert eine Methode in eine Klassenmethode. Eine Klassenmethode empfängt die Klasse als implizites erstes Argument, genau wie eine Instanzmethode die Instanz empfängt.
 
 ## Einführung
 
@@ -55,9 +48,9 @@ Name: John, Age: 30
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP Grundlagen</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: Decorators</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Funktionen</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
+- [Cheat Sheet: OOP Grundlagen](/cheatsheet/oop-basics)
+- [Cheat Sheet: Decorators](/cheatsheet/decorators)
+- [Cheat Sheet: Funktionen](/cheatsheet/functions)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [object()](/builtin/object)

@@ -3,21 +3,14 @@ title: 'Python pow()-Funktion – Python Spickzettel'
 description: 'Die pow()-Funktion gibt die Potenz einer Zahl zurück.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python pow() eingebaute Funktion
-</base-title>
+# Python pow() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#pow">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-      Die pow()-Funktion gibt die Potenz einer Zahl zurück. Sie nimmt zwei oder drei Argumente entgegen:
-      pow(base, exp): Gibt base hoch exp zurück (base ** exp).
-      pow(base, exp, mod): Gibt (base ** exp) % mod zurück (für modulare Arithmetik).
-      Das Ergebnis wird effizienter berechnet als base ** exp % mod, wenn das mod-Argument vorhanden ist.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#pow)**
+>
+> Die pow()-Funktion gibt die Potenz einer Zahl zurück. Sie nimmt zwei oder drei Argumente entgegen:
+> pow(base, exp): Gibt base hoch exp zurück (base ** exp).
+> pow(base, exp, mod): Gibt (base ** exp) % mod zurück (für modulare Arithmetik).
+> Das Ergebnis wird effizienter berechnet als base ** exp % mod, wenn das mod-Argument vorhanden ist.
 
 ## Einführung
 
@@ -49,8 +42,8 @@ print(pow(2, 3, 5))  # da 2**3 gleich 8 ist und 8 % 5 gleich 3 ist
 
 ## Relevante Links
 
-- <router-link to="/blog/python-data-types">Blog: Python Datentypen</router-link>
-- <router-link to="/builtin/divmod">divmod()</router-link>
-- <router-link to="/builtin/abs">abs()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [Blog: Python Datentypen](/blog/python-data-types)
+- [divmod()](/builtin/divmod)
+- [abs()](/builtin/abs)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

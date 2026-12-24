@@ -3,18 +3,11 @@ title: 'Встроенная функция Python vars() - Шпаргалка �
 description: 'Возвращает атрибут __dict__ модуля, класса, экземпляра или любого другого объекта с атрибутом __dict__.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python vars()
-</base-title>
+# Встроенная функция Python vars()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#vars">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Возвращает атрибут __dict__ модуля, класса, экземпляра или любого другого объекта, имеющего атрибут __dict__.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#vars)**
+>
+> Возвращает атрибут __dict__ модуля, класса, экземпляра или любого другого объекта, имеющего атрибут __dict__.
 
 ## Introduction
 
@@ -56,10 +49,10 @@ my_function()
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: Основы ООП</router-link>
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Отладка</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Словари</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [Cheat Sheet: Основы ООП](/cheatsheet/oop-basics)
+- [Cheat Sheet: Отладка](/cheatsheet/debugging)
+- [Cheat Sheet: Словари](/cheatsheet/dictionaries)
+- [dir()](/builtin/dir)
+- [object()](/builtin/object)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

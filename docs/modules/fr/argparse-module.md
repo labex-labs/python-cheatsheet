@@ -3,9 +3,7 @@ title: "Module Argparse Python - Aide-mémoire Python"
 description: "Le module `argparse` vous aide à construire des interfaces en ligne de commande avec des arguments positionnels, des options, des drapeaux et des messages d’aide."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Argparse Python
-</base-title>
+# Module Argparse Python
 
 Le module `argparse` vous aide à construire des interfaces en ligne de commande avec des arguments positionnels, des options, des drapeaux et des messages d’aide.
 
@@ -154,6 +152,6 @@ Hello Ada!
 
 ## Liens pertinents
 
-- <router-link to="/modules/sys-module">Module : sys</router-link>
-- <router-link to="/cheatsheet/functions">Aide-mémoire : Fonctions</router-link>
-- <router-link to="/cheatsheet/control-flow">Aide-mémoire : Flux de contrôle</router-link>
+- [Module : sys](/modules/sys-module)
+- [Aide-mémoire : Fonctions](/cheatsheet/functions)
+- [Aide-mémoire : Flux de contrôle](/cheatsheet/control-flow)

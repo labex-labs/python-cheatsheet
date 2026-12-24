@@ -3,18 +3,11 @@ title: 'Встроенная функция Python hex() - Шпаргалка п
 description: 'Преобразует целое число в шестнадцатеричную строку нижнего регистра с префиксом «0x». Если x не является объектом int Python, он должен определить метод __index__(), возвращающий целое число.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python hex()
-</base-title>
+# Встроенная функция Python hex()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#hex">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Преобразует целое число в шестнадцатеричную строку в нижнем регистре с префиксом «0x». Если x не является объектом Python int, он должен определить метод __index__(), который возвращает целое число.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#hex)**
+>
+> Преобразует целое число в шестнадцатеричную строку в нижнем регистре с префиксом «0x». Если x не является объектом Python int, он должен определить метод __index__(), который возвращает целое число.
 
 ## Введение
 
@@ -38,9 +31,9 @@ hex(1000)
 
 ## Связанные ссылки
 
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">Форматирование строк</router-link>
-- <router-link :to="'/blog/python-data-types'">Типы данных Python</router-link>
-- <router-link :to="'/builtin/format'">format()</router-link>
+- [bin()](/builtin/bin)
+- [int()](/builtin/int)
+- [oct()](/builtin/oct)
+- [Форматирование строк](/cheatsheet/string-formatting)
+- [Типы данных Python](/blog/python-data-types)
+- [format()](/builtin/format)

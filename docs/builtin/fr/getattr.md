@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python getattr() - Aide-mémoire Python'
 description: "Retourne la valeur de l'attribut nommé de l'objet. Le nom doit être une chaîne de caractères. Si la chaîne est le nom d'un des attributs de l'objet, le résultat est la valeur de cet attribut."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-La fonction intégrée Python getattr()
-</base-title>
+# La fonction intégrée Python getattr()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#getattr">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retourne la valeur de l'attribut nommé de l'objet. name doit être une chaîne de caractères. Si la chaîne est le nom d'un des attributs de l'objet, le résultat est la valeur de cet attribut.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentation Python 3](https://docs.python.org/3/library/functions.html#getattr)**
+>
+> Retourne la valeur de l'attribut nommé de l'objet. name doit être une chaîne de caractères. Si la chaîne est le nom d'un des attributs de l'objet, le résultat est la valeur de cet attribut.
 
 ## Introduction
 
@@ -61,8 +54,8 @@ Note : Si 'attribute' n'existe pas, 'Nothing found' sera affiché.
 
 ## Liens pertinents
 
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/delattr'">`delattr()`</router-link>
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Bases de l'OOP</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
+- [`hasattr()`](/builtin/hasattr)
+- [`delattr()`](/builtin/delattr)
+- [`setattr()`](/builtin/setattr)
+- [Bases de l'OOP](/cheatsheet/oop-basics)
+- [`dir()`](/builtin/dir)

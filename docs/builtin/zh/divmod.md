@@ -3,18 +3,11 @@ title: 'Python divmod() 内置函数 - Python 速查表'
 description: '接受两个（非复数）数字作为参数，返回整数除法中商和余数的配对结果。对于混合操作数类型，适用二元算术运算符的规则。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python divmod() 内置函数
-</base-title>
+# Python divmod() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#divmod">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   接受两个（非复数）数字作为参数，并返回一个包含它们整数除法的商和余数的对。对于混合操作数类型，适用二元算术运算符的规则。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#divmod)**
+>
+> 接受两个（非复数）数字作为参数，并返回一个包含它们整数除法的商和余数的对。对于混合操作数类型，适用二元算术运算符的规则。
 
 ## 简介
 
@@ -42,8 +35,8 @@ print(divmod(7, 2))
 
 ## 相关链接
 
-- <router-link :to="'/cheatsheet/lists-and-tuples'">列表和元组</router-link>
-- <router-link :to="'/blog/python-data-types'">Python 数据类型</router-link>
-- <router-link :to="'/builtin/int'">`int()`</router-link>
-- <router-link :to="'/builtin/float'">`float()`</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
+- [列表和元组](/cheatsheet/lists-and-tuples)
+- [Python 数据类型](/blog/python-data-types)
+- [`int()`](/builtin/int)
+- [`float()`](/builtin/float)
+- [`tuple()`](/builtin/tuple)

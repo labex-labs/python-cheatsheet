@@ -3,18 +3,11 @@ title: 'Python frozenset() 内置函数 - Python 速查表'
 description: '返回一个新的 frozenset 对象，可选地包含来自可迭代对象的元素。frozenset 是一个内置类。有关此类文档，请参阅 frozenset 和集合类型 — set, frozenset。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python frozenset() 内置函数
-</base-title>
+# Python frozenset() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#frozenset">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   返回一个新的 frozenset 对象，可选地包含从可迭代对象中获取的元素。 <router-link to="/builtin/frozenset">frozenset</router-link> 是一个内置类。有关此类文档，请参阅 <router-link to="/builtin/frozenset">frozenset</router-link> 和 Set Types — <router-link to="/builtin/set">set</router-link>, <router-link to="/builtin/frozenset">frozenset</router-link>。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#frozenset)**
+>
+> 返回一个新的 frozenset 对象，可选地包含从可迭代对象中获取的元素。 [frozenset](/builtin/frozenset) 是一个内置类。有关此类文档，请参阅 [frozenset](/builtin/frozenset) 和 Set Types — [set](/builtin/set), [frozenset](/builtin/frozenset)。
 
 ## 简介
 
@@ -36,8 +29,8 @@ frozenset({1, 2, 3})
 
 ## 相关链接
 
-- <router-link :to="'/builtin/set'">`set()`</router-link>
-- <router-link :to="'/cheatsheet/sets'">集合 (Sets)</router-link>
-- <router-link :to="'/blog/python-sets-what-why-how'">Python 集合：是什么、为什么以及如何使用</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
-- <router-link :to="'/builtin/hash'">`hash()`</router-link>
+- [`set()`](/builtin/set)
+- [集合 (Sets)](/cheatsheet/sets)
+- [Python 集合：是什么、为什么以及如何使用](/blog/python-sets-what-why-how)
+- [`tuple()`](/builtin/tuple)
+- [`hash()`](/builtin/hash)

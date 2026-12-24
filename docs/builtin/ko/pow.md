@@ -3,21 +3,14 @@ title: 'Python pow() 내장 함수 - Python 치트 시트'
 description: 'pow() 함수는 숫자의 거듭제곱을 반환합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python pow() 내장 함수
-</base-title>
+# Python pow() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#pow">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-      pow() 함수는 숫자의 거듭제곱을 반환합니다. 두 개 또는 세 개의 인수를 취할 수 있습니다:
-      pow(base, exp): base 를 exp 의 거듭제곱으로 반환합니다 (base ** exp).
-      pow(base, exp, mod): (base ** exp) % mod 를 반환합니다 (모듈러 산술의 경우).
-      mod 인수가 있는 경우 결과는 base ** exp % mod 보다 더 효율적으로 계산됩니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#pow)에서 발췌**
+>
+> pow() 함수는 숫자의 거듭제곱을 반환합니다. 두 개 또는 세 개의 인수를 취할 수 있습니다:
+> pow(base, exp): base 를 exp 의 거듭제곱으로 반환합니다 (base ** exp).
+> pow(base, exp, mod): (base ** exp) % mod 를 반환합니다 (모듈러 산술의 경우).
+> mod 인수가 있는 경우 결과는 base ** exp % mod 보다 더 효율적으로 계산됩니다.
 
 ## 소개
 
@@ -49,8 +42,8 @@ print(pow(2, 3, 5))  # 2**3 은 8 이고, 8 % 5 는 3 이므로
 
 ## 관련 링크
 
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 유형</router-link>
-- <router-link to="/builtin/divmod">divmod()</router-link>
-- <router-link to="/builtin/abs">abs()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [블로그: Python 데이터 유형](/blog/python-data-types)
+- [divmod()](/builtin/divmod)
+- [abs()](/builtin/abs)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

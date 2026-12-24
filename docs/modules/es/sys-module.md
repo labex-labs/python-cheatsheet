@@ -3,9 +3,7 @@ title: "Módulo Sys de Python - Hoja de trucos de Python"
 description: "El módulo `sys` da acceso a detalles del tiempo de ejecución de Python, como los argumentos de línea de comandos, la ruta de importación y la versión actual del intérprete."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Sys de Python
-</base-title>
+# Módulo Sys de Python
 
 El módulo `sys` da acceso a detalles del tiempo de ejecución de Python, como los argumentos de línea de comandos, la ruta de importación y la versión actual del intérprete.
 
@@ -32,7 +30,7 @@ main.py
 ['--debug', 'app']
 ```
 
-Para aplicaciones reales de línea de comandos, prefiere <router-link to="/modules/argparse-module">argparse</router-link>. Se basa en la misma idea, pero añade validación y mensajes de ayuda.
+Para aplicaciones reales de línea de comandos, prefiere [argparse](/modules/argparse-module). Se basa en la misma idea, pero añade validación y mensajes de ayuda.
 
 ## Versión de Python
 
@@ -99,6 +97,6 @@ except SystemExit as exc:
 
 ## Enlaces relacionados
 
-- <router-link to="/modules/argparse-module">Módulo: argparse</router-link>
-- <router-link to="/modules/subprocess-module">Módulo: subprocess</router-link>
-- <router-link to="/cheatsheet/main">Hoja de trucos: Main: Script de nivel superior</router-link>
+- [Módulo: argparse](/modules/argparse-module)
+- [Módulo: subprocess](/modules/subprocess-module)
+- [Hoja de trucos: Main: Script de nivel superior](/cheatsheet/main)

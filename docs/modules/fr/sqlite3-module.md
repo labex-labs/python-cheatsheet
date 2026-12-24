@@ -3,9 +3,7 @@ title: "Module SQLite3 Python - Aide-mémoire Python"
 description: "Le module `sqlite3` vous permet d’utiliser des bases de données SQLite directement depuis Python, sans serveur de base de données séparé."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module SQLite3 Python
-</base-title>
+# Module SQLite3 Python
 
 Le module `sqlite3` vous permet d’utiliser des bases de données SQLite directement depuis Python, sans serveur de base de données séparé.
 
@@ -46,14 +44,9 @@ connection.commit()
 
 Utilisez des paramètres de substitution plutôt que de formater manuellement des chaînes SQL.
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Ne construisez pas vos requêtes SQL en concaténant des entrées utilisateur. Utilisez des paramètres de substitution comme <code>?</code> pour éviter les injections SQL.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Ne construisez pas vos requêtes SQL en concaténant des entrées utilisateur. Utilisez des paramètres de substitution comme `?` pour éviter les injections SQL.
 
 ## Interroger des lignes
 
@@ -105,6 +98,6 @@ print(rows)
 
 ## Liens pertinents
 
-- <router-link to="/modules/json-module">Module : json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Aide-mémoire : Lire et écrire des fichiers</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Module : json](/modules/json-module)
+- [Aide-mémoire : Lire et écrire des fichiers](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

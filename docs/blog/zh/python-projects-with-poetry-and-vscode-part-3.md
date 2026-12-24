@@ -5,23 +5,11 @@ date: 'May 21, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-3.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "使用 Poetry 和 VSCode 的 Python 项目 第三部分 - Python 速查表"
-    description: "最后，在第三部分中，我们将编写一个示例库，使用 *Poetry* 构建项目并将其发布到 Pypi。"
-    date: "May 21, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-3.jpg"
-</route>
+# 使用 Poetry 和 VSCode 的 Python 项目 第三部分
 
-<blog-title-header :frontmatter="frontmatter" title="使用 Poetry 和 VSCode 的 Python 项目 第三部分 - Python 速查表" />
-
-在<router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">第一篇文章</router-link>中，我们启动了一个新项目，创建了虚拟环境并管理了依赖项。在<router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">第二部分</router-link>中，我们将虚拟环境添加到了 [VSCode](https://code.visualstudio.com/) 并集成了我们的开发依赖项。
+在[第一篇文章](/blog/python-projects-with-poetry-and-vscode-part-1)中，我们启动了一个新项目，创建了虚拟环境并管理了依赖项。在[第二部分](/blog/python-projects-with-poetry-and-vscode-part-2)中，我们将虚拟环境添加到了 [VSCode](https://code.visualstudio.com/) 并集成了我们的开发依赖项。
 
 最后，在这第三也是最后一部分中，我们将：
 
@@ -173,7 +161,7 @@ def test_wrap():
 Execution Time: 705 ms.
 ```
 
-[运行测试](https://labex.io/pythoncheatsheet/zh/blog/python-projects-with-poetry-and-vscode-part-2#Pytest)，如果一切正常，请继续。
+[运行测试](/blog/python-projects-with-poetry-and-vscode-part-2#pytest)，如果一切正常，请继续。
 
 ## 构建和发布
 

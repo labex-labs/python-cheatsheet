@@ -3,18 +3,11 @@ title: 'Встроенная функция Python input() - Шпаргалка 
 description: 'Если аргумент prompt присутствует, он выводится в стандартный вывод без завершающего символа новой строки. Затем функция считывает строку из ввода, преобразует ее в строку (удаляя завершающий символ новой строки) и возвращает ее. При достижении EOF вызывается исключение EOFError.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python input()
-</base-title>
+# Встроенная функция Python input()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#input">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Если аргумент `prompt` присутствует, он записывается в стандартный вывод без завершающего символа новой строки. Затем функция считывает строку из ввода, преобразует ее в строку (удаляя завершающий символ новой строки) и возвращает ее. При чтении EOF вызывается EOFError.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#input)**
+>
+> Если аргумент `prompt` присутствует, он записывается в стандартный вывод без завершающего символа новой строки. Затем функция считывает строку из ввода, преобразует ее в строку (удаляя завершающий символ новой строки) и возвращает ее. При чтении EOF вызывается EOFError.
 
 ## Введение
 
@@ -52,9 +45,9 @@ Hi, Martha
 
 ## Связанные ссылки
 
-- <router-link :to="'/builtin/print'">print()</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/float'">float()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">Форматирование строк</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">Манипулирование строками</router-link>
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [Форматирование строк](/cheatsheet/string-formatting)
+- [Манипулирование строками](/cheatsheet/manipulating-strings)

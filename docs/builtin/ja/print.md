@@ -3,18 +3,11 @@ title: 'Python print() 組み込み関数 - Python チートシート'
 description: 'オブジェクトをテキストストリームファイルに出力します。引数 sep で区切り、end で終了します。sep、end、file、flush はキーワード引数として指定する必要があります。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python print() 組み込み関数
-</base-title>
+# Python print() 組み込み関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#print">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   オブジェクトを指定されたテキストストリームファイルに出力します。オブジェクト間は sep で区切られ、末尾には end が付きます。sep、end、file、および flush が指定された場合は、キーワード引数として渡す必要があります。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#print)より**
+>
+> オブジェクトを指定されたテキストストリームファイルに出力します。オブジェクト間は sep で区切られ、末尾には end が付きます。sep、end、file、および flush が指定された場合は、キーワード引数として渡す必要があります。
 
 ## Introduction
 
@@ -65,10 +58,10 @@ cats,dogs,mice
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: 文字列のフォーマット</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: 文字列の操作</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
+- [Cheat Sheet: 文字列のフォーマット](/cheatsheet/string-formatting)
+- [Cheat Sheet: 文字列の操作](/cheatsheet/manipulating-strings)
+- [format()](/builtin/format)
+- [input()](/builtin/input)
+- [open()](/builtin/open)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)

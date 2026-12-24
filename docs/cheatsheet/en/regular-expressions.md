@@ -1,23 +1,14 @@
 ---
 title: Python Regular Expressions - Python Cheat Sheet
-description: A regular expression (shortened as regex) is a sequence of characters that specifies a search pattern in text and used by string-searching algorithms.
+description: "Look up Python regex symbols and match text with the re module. See how to capture groups, build character classes and replace matches with sub()."
 labUrl: https://labex.io/labs/python-python-regular-expressions-633664?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Regular Expressions
-</base-title>
+# Regular Expressions
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Regular_expression">Regular expressions</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    A regular expression (shortened as regex [...]) is a sequence of characters that specifies a search pattern in text. [...] used by string-searching algorithms for "find" or "find and replace" operations on strings, or for input validation.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Regular expressions](https://en.wikipedia.org/wiki/Regular_expression)**
+>
+> A regular expression (shortened as regex [...]) is a sequence of characters that specifies a search pattern in text. [...] used by string-searching algorithms for "find" or "find and replace" operations on strings, or for input validation.
 
 1. Import the regex module with `import re`.
 2. Create a Regex object with the `re.compile()` function. (Remember to use a raw string.)
@@ -104,17 +95,16 @@ mo.group()
 '415-555-4242'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-1" correct="A">
-<template #question>
-What does <code>group()</code> return when called on a match object?
-</template>
+:::quiz cheatsheet-regular-expressions-1
+What does `group()` return when called on a match object?
 
-<BaseQuizOption value="A" correct>A. The entire matched text</BaseQuizOption>
-<BaseQuizOption value="B">B. The first group only</BaseQuizOption>
-<BaseQuizOption value="C">C. All groups as a list</BaseQuizOption>
-<BaseQuizOption value="D">D. The index of the match</BaseQuizOption>
-<BaseQuizAnswer>The <code>group()</code> method (or <code>group(0)</code>) returns the entire matched text. To get specific groups, use <code>group(1)</code>, <code>group(2)</code>, etc.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] The entire matched text
+- [ ] The first group only
+- [ ] All groups as a list
+- [ ] The index of the match
+
+The `group()` method (or `group(0)`) returns the entire matched text. To get specific groups, use `group(1)`, `group(2)`, etc.
+:::
 
 To retrieve all the groups at once use the `groups()` method:
 
@@ -340,17 +330,16 @@ mo2.group()
 'HaHaHa'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-2" correct="B">
-<template #question>
+:::quiz cheatsheet-regular-expressions-2
 What makes a regex pattern non-greedy?
-</template>
 
-<BaseQuizOption value="A">A. Using <code>_</code> instead of <code>+</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Adding a <code>?</code> after the quantifier (e.g., <code>_?</code>, <code>+?</code>, <code>{3,5}?</code>)</BaseQuizOption>
-<BaseQuizOption value="C">C. Using parentheses</BaseQuizOption>
-<BaseQuizOption value="D">D. Using square brackets</BaseQuizOption>
-<BaseQuizAnswer>Adding a <code>?</code> after quantifiers like <code>\*</code>, <code>+</code>, or <code>{n,m}</code> makes them non-greedy, matching the shortest possible string instead of the longest.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Using `_` instead of `+`
+- [x] Adding a `?` after the quantifier (e.g., `_?`, `+?`, `{3,5}?`)
+- [ ] Using parentheses
+- [ ] Using square brackets
+
+Adding a `?` after quantifiers like `*`, `+`, or `{n,m}` makes them non-greedy, matching the shortest possible string instead of the longest.
+:::
 
 ## The findall() method
 
@@ -575,17 +564,16 @@ names_regex.sub('CENSORED', 'Agent Alice gave the secret documents to Agent Bob.
 'CENSORED gave the secret documents to CENSORED.'
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-3" correct="B">
-<template #question>
-What does the <code>sub()</code> method do?
-</template>
+:::quiz cheatsheet-regular-expressions-3
+What does the `sub()` method do?
 
-<BaseQuizOption value="A">A. Finds all matches in a string</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Replaces all matches with a replacement string</BaseQuizOption>
-<BaseQuizOption value="C">C. Splits a string at matches</BaseQuizOption>
-<BaseQuizOption value="D">D. Validates a string format</BaseQuizOption>
-<BaseQuizAnswer>The <code>sub()</code> method substitutes all matches of the pattern with a replacement string. It returns a new string with the substitutions applied.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Finds all matches in a string
+- [x] Replaces all matches with a replacement string
+- [ ] Splits a string at matches
+- [ ] Validates a string format
+
+The `sub()` method substitutes all matches of the pattern with a replacement string. It returns a new string with the substitutions applied.
+:::
 
 ## Managing complex Regexes
 
@@ -610,21 +598,20 @@ phone_regex = re.compile(r'''(
     )''', re.VERBOSE)
 ```
 
-<BaseQuiz id="cheatsheet-regular-expressions-4" correct="A">
-<template #question>
-What does <code>re.VERBOSE</code> do when passed to <code>re.compile()</code>?
-</template>
+:::quiz cheatsheet-regular-expressions-4
+What does `re.VERBOSE` do when passed to `re.compile()`?
 
-<BaseQuizOption value="A" correct>A. Allows whitespace and comments in the regex pattern for better readability</BaseQuizOption>
-<BaseQuizOption value="B">B. Makes the regex case-insensitive</BaseQuizOption>
-<BaseQuizOption value="C">C. Makes the dot match newline characters</BaseQuizOption>
-<BaseQuizOption value="D">D. Speeds up regex matching</BaseQuizOption>
-<BaseQuizAnswer>The <code>re.VERBOSE</code> flag allows you to add whitespace and comments to your regex pattern, making complex regexes much more readable without affecting the pattern matching.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Allows whitespace and comments in the regex pattern for better readability
+- [ ] Makes the regex case-insensitive
+- [ ] Makes the dot match newline characters
+- [ ] Speeds up regex matching
+
+The `re.VERBOSE` flag allows you to add whitespace and comments to your regex pattern, making complex regexes much more readable without affecting the pattern matching.
+:::
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/manipulating-strings">Manipulating Strings</router-link>
-- <router-link to="/cheatsheet/string-formatting">String Formatting</router-link>
-- <router-link to="/blog/python-data-types">Python Data Types Blog Post</router-link>
-- <router-link to="/builtin/compile">compile()</router-link>
+- [Manipulating Strings](/cheatsheet/manipulating-strings)
+- [String Formatting](/cheatsheet/string-formatting)
+- [Python Data Types Blog Post](/blog/python-data-types)
+- [compile()](/builtin/compile)

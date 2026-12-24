@@ -3,18 +3,11 @@ title: 'Função Embutida Python bytearray() - Guia Rápido Python'
 description: 'Retorna um novo array de bytes. A classe bytearray é uma sequência mutável de inteiros no intervalo [...]. Possui a maioria dos métodos usuais de sequências mutáveis, descritos em Tipos de Sequência Mutável, bem como a maioria dos métodos que o tipo bytes possui [...]'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in Python bytearray()
-</base-title>
+# Função built-in Python bytearray()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#bytearray">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Retorna um novo array de bytes. A classe bytearray é uma sequência mutável de inteiros no intervalo [...]. Ela possui a maioria dos métodos usuais de sequências mutáveis, descritos em Tipos de Sequência Mutável, bem como a maioria dos métodos que o tipo bytes possui [...].
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#bytearray)**
+>
+> Retorna um novo array de bytes. A classe bytearray é uma sequência mutável de inteiros no intervalo [...]. Ela possui a maioria dos métodos usuais de sequências mutáveis, descritos em Tipos de Sequência Mutável, bem como a maioria dos métodos que o tipo bytes possui [...].
 
 ## Introdução
 
@@ -55,11 +48,11 @@ bytearray(b'hello!')
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Leitura e Escrita de Arquivos</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas e Tuplas</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Dados Python</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/memoryview">memoryview()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Cheat Sheet: Leitura e Escrita de Arquivos](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: Listas e Tuplas](/cheatsheet/lists-and-tuples)
+- [Blog: Tipos de Dados Python](/blog/python-data-types)
+- [bytes()](/builtin/bytes)
+- [str()](/builtin/str)
+- [memoryview()](/builtin/memoryview)
+- [open()](/builtin/open)
+- [int()](/builtin/int)

@@ -4,31 +4,17 @@ description: 'Если вы используете Python 3.6+, форматир
 labUrl: 'https://labex.io/ru/labs/python-python-string-formatting-633667?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Форматирование строк Python
-</base-title>
+# Форматирование строк Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a href="https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Операции форматирования, описанные здесь (<b>оператор %</b>), демонстрируют ряд особенностей, которые приводят к ряду распространенных ошибок [...]. Использование более новых <a href="#formatted-string-literals-or-f-strings">литералов строк с форматированием</a> [...] помогает избежать этих ошибок. Эти альтернативы также предоставляют более мощные, гибкие и расширяемые подходы к форматированию текста.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting)**
+>
+> Операции форматирования, описанные здесь (**оператор %**), демонстрируют ряд особенностей, которые приводят к ряду распространенных ошибок [...]. Использование более новых [литералов строк с форматированием](#f-) [...] помогает избежать этих ошибок. Эти альтернативы также предоставляют более мощные, гибкие и расширяемые подходы к форматированию текста.
 
 ## % operator
 
-<base-warning>
-  <base-warning-title>
-    Предпочитайте строковые литералы
-  </base-warning-title>
-  <base-warning-content>
-    Для нового кода настоятельно рекомендуется использовать <a href="#strformat">str.format</a> или <a href="#formatted-string-literals-or-f-strings">литералы строк с форматированием</a> (Python 3.6+) вместо оператора <code>%</code>.
-  </base-warning-content>
-</base-warning>
+> **Предпочитайте строковые литералы**
+>
+> Для нового кода настоятельно рекомендуется использовать [str.format](#strformat) или [литералы строк с форматированием](#f-) (Python 3.6+) вместо оператора `%`.
 
 ```python
 # % operator: форматирование строк старого стиля (не рекомендуется для нового кода)
@@ -79,14 +65,9 @@ age = 20
 
 Если вы используете Python 3.6+, строковые `f-строки` являются рекомендуемым способом форматирования строк.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a href="https://docs.python.org/3/reference/lexical_analysis.html#f-strings">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Литерал строки с форматированием, или f-строка, — это строковый литерал, которому предшествует префикс <code>f</code> или <code>F</code>. Эти строки могут содержать поля для замены, которые представляют собой выражения, ограниченные фигурными скобками {}. В то время как другие строковые литералы всегда имеют постоянное значение, форматированные строки на самом деле являются выражениями, вычисляемыми во время выполнения.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)**
+>
+> Литерал строки с форматированием, или f-строка, — это строковый литерал, которому предшествует префикс `f` или `F`. Эти строки могут содержать поля для замены, которые представляют собой выражения, ограниченные фигурными скобками {}. В то время как другие строковые литералы всегда имеют постоянное значение, форматированные строки на самом деле являются выражениями, вычисляемыми во время выполнения.
 
 ```python
 # f-string: рекомендуемый способ форматирования строк (Python 3.6+)
@@ -98,17 +79,16 @@ f'Hello {name}!'  # префикс f позволяет использовать
 'Hello Elizabeth!'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-1" correct="B">
-<template #question>
+:::quiz cheatsheet-string-formatting-1
 Какой префикс используется для f-строк в Python?
-</template>
 
-<BaseQuizOption value="A">A. <code>fmt</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>f</code> или <code>F</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>format</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>str</code></BaseQuizOption>
-<BaseQuizAnswer>F-строки предваряются префиксом <code>f</code> или <code>F</code> перед открывающей кавычкой. Они позволяют встраивать выражения в фигурные скобки <code>{}</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `fmt`
+- [x] `f` или `F`
+- [ ] `format`
+- [ ] `str`
+
+F-строки предваряются префиксом `f` или `F` перед открывающей кавычкой. Они позволяют встраивать выражения в фигурные скобки `{}`.
+:::
 
 В них даже можно выполнять встроенные вычисления:
 
@@ -204,17 +184,16 @@ f"{a:.2f}"
 '3.14'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-2" correct="C">
-<template #question>
-Что делает <code>f"{a:.2f}"</code>?
-</template>
+:::quiz cheatsheet-string-formatting-2
+Что делает `f"{a:.2f}"`?
 
-<BaseQuizOption value="A">A. Округляет число до ближайшего целого</BaseQuizOption>
-<BaseQuizOption value="B">B. Форматирует как процент</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Форматирует число как число с плавающей точкой с 2 знаками после запятой</BaseQuizOption>
-<BaseQuizOption value="D">D. Преобразует в экспоненциальную нотацию</BaseQuizOption>
-<BaseQuizAnswer>Спецификатор формата <code>:.2f</code> форматирует число как число с плавающей точкой с ровно 2 знаками после запятой. <code>.2</code> указывает точность, а <code>f</code> означает формат float.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Округляет число до ближайшего целого
+- [ ] Форматирует как процент
+- [x] Форматирует число как число с плавающей точкой с 2 знаками после запятой
+- [ ] Преобразует в экспоненциальную нотацию
+
+Спецификатор формата `:.2f` форматирует число как число с плавающей точкой с ровно 2 знаками после запятой. `.2` указывает точность, а `f` означает формат float.
+:::
 
 Отображение в виде процента
 
@@ -262,10 +241,10 @@ t.substitute(name=name)
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/manipulating-strings">Манипулирование строками</router-link>
-- <router-link to="/blog/python-data-types">Статья в блоге о типах данных Python</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
+- [Манипулирование строками](/cheatsheet/manipulating-strings)
+- [Статья в блоге о типах данных Python](/blog/python-data-types)
+- [format()](/builtin/format)
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [ascii()](/builtin/ascii)

@@ -1,16 +1,19 @@
 ---
 title: '파이썬 리스트와 튜플 - 파이썬 치트 시트'
-description: '파이썬에서 리스트는 데이터를 저장하는 4 가지 자료형 중 하나입니다.'
+description: "항목을 추가하거나 삭제 또는 교체하려면 리스트를 사용하세요. 항목이 고정된 경우에는 튜플을 사용합니다. 둘 다 인덱싱, 슬라이싱, 언패킹을 지원합니다."
 labUrl: 'https://labex.io/ko/labs/python-python-lists-and-tuples-633660?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 리스트
-</base-title>
+# 파이썬 리스트와 튜플
 
-<base-lab-url :url="frontmatter.labUrl" />
+항목을 추가하거나 삭제 또는 교체하려면 리스트를 사용하세요. 항목이 고정된 경우에는 튜플을 사용합니다. 둘 다 인덱싱, 슬라이싱, 언패킹을 지원합니다.
 
-리스트는 파이썬에서 데이터를 저장하는 4 가지 자료형 중 하나입니다.
+| 작업 | 표현식 | 결과 |
+| --- | --- | --- |
+| 마지막 항목 | `[1, 2, 3][-1]` | `3` |
+| 처음 두 항목 | `[1, 2, 3][:2]` | `[1, 2]` |
+| 튜플 뒤집기 | `(1, 2)[::-1]` | `(2, 1)` |
+| 항목이 하나인 튜플 | `(1,)` | `(1,)` |
 
 ```python
 # List: 대괄호로 묶인 항목들의 순서가 있는 컬렉션
@@ -83,17 +86,16 @@ f'The {furniture[-1]} is bigger than the {furniture[-3]}'
 'The shelf is bigger than the chair'
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-1" correct="B">
-<template #question>
-<code>furniture = ['table', 'chair', 'rack', 'shelf']</code>일 때 <code>furniture[-1]</code>은 무엇을 반환합니까?
-</template>
+:::quiz cheatsheet-lists-and-tuples-1
+`furniture = ['table', 'chair', 'rack', 'shelf']`일 때 `furniture[-1]`은 무엇을 반환합니까?
 
-<BaseQuizOption value="A">A. <code>'table'</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>'shelf'</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>['shelf']</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>IndexError</code></BaseQuizOption>
-<BaseQuizAnswer>음수 인덱스는 리스트 끝에서부터 요소에 접근합니다. <code>-1</code>은 마지막 요소를, <code>-2</code>는 끝에서 두 번째 요소를 나타냅니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'table'`
+- [x] `'shelf'`
+- [ ] `['shelf']`
+- [ ] `IndexError`
+
+음수 인덱스는 리스트 끝에서부터 요소에 접근합니다. `-1`은 마지막 요소를, `-2`는 끝에서 두 번째 요소를 나타냅니다.
+:::
 
 ## 슬라이싱으로 부분 리스트 가져오기
 
@@ -180,17 +182,16 @@ spam2
 ['cat', 'bat', 'rat', 'elephant']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-2" correct="C">
-<template #question>
-<code>spam</code>이 리스트일 때 <code>spam[:]</code>은 무엇을 생성합니까?
-</template>
+:::quiz cheatsheet-lists-and-tuples-2
+`spam`이 리스트일 때 `spam[:]`은 무엇을 생성합니까?
 
-<BaseQuizOption value="A">A. 동일한 리스트에 대한 참조</BaseQuizOption>
-<BaseQuizOption value="B">B. 빈 리스트</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 리스트의 얕은 복사본</BaseQuizOption>
-<BaseQuizOption value="D">D. 뒤집힌 리스트</BaseQuizOption>
-<BaseQuizAnswer>전체 리스트를 <code>[:]</code>로 슬라이싱하면 얕은 복사본이 생성됩니다. 복사본을 수정해도 원본 리스트에는 영향을 미치지 않습니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 동일한 리스트에 대한 참조
+- [ ] 빈 리스트
+- [x] 리스트의 얕은 복사본
+- [ ] 뒤집힌 리스트
+
+전체 리스트를 `[:]`로 슬라이싱하면 얕은 복사본이 생성됩니다. 복사본을 수정해도 원본 리스트에는 영향을 미치지 않습니다.
+:::
 
 ## len() 으로 리스트 길이 얻기
 
@@ -452,17 +453,16 @@ furniture
 ['table', 'chair', 'rack', 'shelf', 'bed']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-3" correct="A">
-<template #question>
-<code>append()</code> 메서드는 리스트에 대해 어떤 작업을 수행합니까?
-</template>
+:::quiz cheatsheet-lists-and-tuples-3
+`append()` 메서드는 리스트에 대해 어떤 작업을 수행합니까?
 
-<BaseQuizOption value="A" correct>A. 리스트 끝에 요소를 추가합니다</BaseQuizOption>
-<BaseQuizOption value="B">B. 리스트 시작 부분에 요소를 추가합니다</BaseQuizOption>
-<BaseQuizOption value="C">C. 마지막 요소를 대체합니다</BaseQuizOption>
-<BaseQuizOption value="D">D. 마지막 요소를 제거합니다</BaseQuizOption>
-<BaseQuizAnswer><code>append()</code> 메서드는 단일 요소를 리스트 끝에 추가합니다. 특정 위치에 요소를 추가하려면 <code>insert()</code>를 사용합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 리스트 끝에 요소를 추가합니다
+- [ ] 리스트 시작 부분에 요소를 추가합니다
+- [ ] 마지막 요소를 대체합니다
+- [ ] 마지막 요소를 제거합니다
+
+`append()` 메서드는 단일 요소를 리스트 끝에 추가합니다. 특정 위치에 요소를 추가하려면 `insert()`를 사용합니다.
+:::
 
 ### insert()
 
@@ -517,14 +517,9 @@ furniture
 ['table', 'rack', 'shelf']
 ```
 
-<base-warning>
-  <base-warning-title>
-    반복되는 항목 제거
-  </base-warning-title>
-  <base-warning-content>
-    값이 리스트에 여러 번 나타나는 경우, 해당 값의 첫 번째 인스턴스만 제거됩니다.
-  </base-warning-content>
-</base-warning>
+> **반복되는 항목 제거**
+>
+> 값이 리스트에 여러 번 나타나는 경우, 해당 값의 첫 번째 인스턴스만 제거됩니다.
 
 ### pop()
 
@@ -564,17 +559,16 @@ animals
 ['bat', 'rat']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-4" correct="B">
-<template #question>
-리스트에서 <code>pop()</code>을 호출하면 어떤 작업이 수행됩니까?
-</template>
+:::quiz cheatsheet-lists-and-tuples-4
+리스트에서 `pop()`을 호출하면 어떤 작업이 수행됩니까?
 
-<BaseQuizOption value="A">A. 마지막 항목만 제거합니다</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 항목을 제거하고 반환합니다 (기본적으로 마지막 항목, 또는 지정된 인덱스)</BaseQuizOption>
-<BaseQuizOption value="C">C. 마지막 항목만 반환하고 제거하지 않습니다</BaseQuizOption>
-<BaseQuizOption value="D">D. 리스트의 모든 항목을 제거합니다</BaseQuizOption>
-<BaseQuizAnswer><code>pop()</code> 메서드는 항목을 제거하고 반환합니다. 기본적으로 마지막 항목을 제거하지만, 인덱스를 전달하여 특정 항목을 제거할 수 있습니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 마지막 항목만 제거합니다
+- [x] 항목을 제거하고 반환합니다 (기본적으로 마지막 항목, 또는 지정된 인덱스)
+- [ ] 마지막 항목만 반환하고 제거하지 않습니다
+- [ ] 리스트의 모든 항목을 제거합니다
+
+`pop()` 메서드는 항목을 제거하고 반환합니다. 기본적으로 마지막 항목을 제거하지만, 인덱스를 전달하여 특정 항목을 제거할 수 있습니다.
+:::
 
 ## sort() 로 값 정렬하기
 
@@ -634,14 +628,9 @@ sorted(furniture)
 
 ## Tuple 자료형
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each">튜플 대 리스트</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    튜플과 리스트의 주요 차이점은 <code>튜플</code>은 <i>불변 (immutable)</i> 객체인 반면 <code>리스트</code>는 <i>가변 (mutable)</i> 객체라는 것입니다. 이는 튜플은 변경할 수 없지만 리스트는 수정할 수 있음을 의미합니다. 튜플은 리스트보다 메모리 효율성이 더 좋습니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[튜플 대 리스트](https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each)**
+>
+> 튜플과 리스트의 주요 차이점은 `튜플`은 *불변 (immutable)* 객체인 반면 `리스트`는 *가변 (mutable)* 객체라는 것입니다. 이는 튜플은 변경할 수 없지만 리스트는 수정할 수 있음을 의미합니다. 튜플은 리스트보다 메모리 효율성이 더 좋습니다.
 
 ```python
 furniture = ('table', 'chair', 'rack', 'shelf')
@@ -697,24 +686,23 @@ list('hello')
 ['h', 'e', 'l', 'l', 'o']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-5" correct="C">
-<template #question>
+:::quiz cheatsheet-lists-and-tuples-5
 파이썬에서 리스트와 튜플의 주요 차이점은 무엇입니까?
-</template>
 
-<BaseQuizOption value="A">A. 리스트는 숫자만 포함할 수 있고, 튜플은 모든 것을 포함할 수 있습니다</BaseQuizOption>
-<BaseQuizOption value="B">B. 튜플이 생성 속도가 더 빠릅니다</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 리스트는 가변 (변경 가능) 이고, 튜플은 불변 (변경 불가능) 입니다</BaseQuizOption>
-<BaseQuizOption value="D">D. 리스트는 대괄호를 사용하고, 튜플은 중괄호를 사용합니다</BaseQuizOption>
-<BaseQuizAnswer>리스트는 생성 후 수정할 수 있는 가변 객체입니다. 튜플은 생성 후 변경할 수 없는 불변 객체입니다. 둘 다 모든 유형의 데이터를 포함할 수 있습니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 리스트는 숫자만 포함할 수 있고, 튜플은 모든 것을 포함할 수 있습니다
+- [ ] 튜플이 생성 속도가 더 빠릅니다
+- [x] 리스트는 가변 (변경 가능) 이고, 튜플은 불변 (변경 불가능) 입니다
+- [ ] 리스트는 대괄호를 사용하고, 튜플은 중괄호를 사용합니다
+
+리스트는 생성 후 수정할 수 있는 가변 객체입니다. 튜플은 생성 후 변경할 수 없는 불변 객체입니다. 둘 다 모든 유형의 데이터를 포함할 수 있습니다.
+:::
 
 ## 관련 링크
 
-- <router-link to="/blog/python-data-types">Python Data Types: A Visual Guide for Beginners</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python Comprehensions Step-by-Step</router-link>
-- <router-link to="/cheatsheet/comprehensions">Python Comprehensions</router-link>
-- <router-link to="/modules/itertools-module">The itertools Module</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
+- [Python Data Types: A Visual Guide for Beginners](/blog/python-data-types)
+- [Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [Python Comprehensions](/cheatsheet/comprehensions)
+- [The itertools Module](/modules/itertools-module)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [len()](/builtin/len)

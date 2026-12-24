@@ -3,18 +3,11 @@ title: 'Встроенная функция Python enumerate() - Справоч�
 description: 'Возвращает объект enumerate. Итерируемый объект должен быть последовательностью, итератором или другим объектом, поддерживающим итерацию. Метод __next__() итератора, возвращаемого enumerate(), возвращает кортеж, содержащий счетчик (начиная с start, по умолчанию 0) и значения, полученные при итерации по итерируемому объекту.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python enumerate()
-</base-title>
+# Встроенная функция Python enumerate()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#enumerate">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает объект enumerate. iterable должен быть последовательностью, итератором или каким-либо другим объектом, поддерживающим итерацию. Метод __next__() итератора, возвращаемого enumerate(), возвращает кортеж, содержащий счетчик (начиная с start, который по умолчанию равен 0) и значения, полученные при итерации по iterable.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#enumerate)**
+>
+> Возвращает объект enumerate. iterable должен быть последовательностью, итератором или каким-либо другим объектом, поддерживающим итерацию. Метод __next__() итератора, возвращаемого enumerate(), возвращает кортеж, содержащий счетчик (начиная с start, который по умолчанию равен 0) и значения, полученные при итерации по iterable.
 
 ## Введение
 
@@ -58,9 +51,9 @@ Index: 4, Item: 5
 
 ## Связанные ссылки
 
-- <router-link :to="'/cheatsheet/control-flow'">Управление потоком</router-link>
-- <router-link :to="'/builtin/iter'">iter()</router-link>
-- <router-link :to="'/builtin/next'">next()</router-link>
-- <router-link :to="'/cheatsheet/lists-and-tuples'">Списки и кортежи</router-link>
-- <router-link :to="'/builtin/zip'">zip()</router-link>
-- <router-link :to="'/builtin/range'">range()</router-link>
+- [Управление потоком](/cheatsheet/control-flow)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [zip()](/builtin/zip)
+- [range()](/builtin/range)

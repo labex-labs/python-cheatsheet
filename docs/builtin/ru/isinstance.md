@@ -3,18 +3,11 @@ title: 'Встроенная функция Python isinstance() - Справоч
 description: 'Возвращает True, если аргумент object является экземпляром аргумента classinfo или его (прямого, косвенного или виртуального) подкласса. Если object не является объектом данного типа, функция всегда возвращает False. Если classinfo представляет собой кортеж объектов типов (или рекурсивно других таких кортежей) или Объединение (Union) нескольких типов, возвращает True, если object является экземпляром любого из этих типов. Если classinfo не является типом или кортежем типов и таких кортежей, вызывается исключение TypeError.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python isinstance()
-</base-title>
+# Встроенная функция Python isinstance()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#isinstance">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает True, если аргумент object является экземпляром аргумента classinfo, или его (прямого, косвенного или виртуального) подкласса. Если object не является объектом данного типа, функция всегда возвращает False. Если classinfo является кортежем объектов типов (или рекурсивно, других таких кортежей) или Объединением Типов (Union Type) нескольких типов, возвращает True, если object является экземпляром любого из типов. Если classinfo не является типом или кортежем типов и таких кортежей, вызывается исключение TypeError.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#isinstance)**
+>
+> Возвращает True, если аргумент object является экземпляром аргумента classinfo, или его (прямого, косвенного или виртуального) подкласса. Если object не является объектом данного типа, функция всегда возвращает False. Если classinfo является кортежем объектов типов (или рекурсивно, других таких кортежей) или Объединением Типов (Union Type) нескольких типов, возвращает True, если object является экземпляром любого из типов. Если classinfo не является типом или кортежем типов и таких кортежей, вызывается исключение TypeError.
 
 ## Введение
 
@@ -59,8 +52,8 @@ False
 
 ## Связанные ссылки
 
-- <router-link :to="'/builtin/issubclass'">`issubclass()`</router-link>
-- <router-link :to="'/builtin/type'">`type()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Основы ООП</router-link>
-- <router-link :to="'/blog/python-data-types'">Типы данных Python</router-link>
-- <router-link :to="'/builtin/callable'">`callable()`</router-link>
+- [`issubclass()`](/builtin/issubclass)
+- [`type()`](/builtin/type)
+- [Основы ООП](/cheatsheet/oop-basics)
+- [Типы данных Python](/blog/python-data-types)
+- [`callable()`](/builtin/callable)

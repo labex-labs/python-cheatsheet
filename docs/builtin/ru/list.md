@@ -3,18 +3,11 @@ title: 'Встроенная функция Python list() - Справочник
 description: 'list на самом деле является изменяемым типом последовательности, а не функцией, как описано в разделе Списки и типы последовательностей — list, tuple, range.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python list()
-</base-title>
+# Встроенная функция Python list()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#list">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Вместо функции list является изменяемым типом последовательности, как описано в Списки и типы последовательностей — <router-link to="/builtin/list">list</router-link>, <router-link to="/builtin/tuple">tuple</router-link>, <router-link to="/builtin/range">range</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#list)**
+>
+> Вместо функции list является изменяемым типом последовательности, как описано в Списки и типы последовательностей — [list](/builtin/list), [tuple](/builtin/tuple), [range](/builtin/range).
 
 ## Introduction
 
@@ -37,11 +30,11 @@ print(l)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Шпаргалка: Списки и кортежи</router-link>
-- <router-link to="/cheatsheet/comprehensions">Шпаргалка: Генераторы (Comprehensions)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Блог: Генераторы Python по шагам</router-link>
-- <router-link to="/blog/python-data-types">Блог: Типы данных Python</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
+- [Шпаргалка: Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [Шпаргалка: Генераторы (Comprehensions)](/cheatsheet/comprehensions)
+- [Блог: Генераторы Python по шагам](/blog/python-comprehensions-step-by-step)
+- [Блог: Типы данных Python](/blog/python-data-types)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)

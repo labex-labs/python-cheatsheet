@@ -3,22 +3,16 @@ title: 'Python OS モジュール - Python チートシート'
 description: 'OS 依存の機能を利用するためのポータブルな方法を提供するモジュールです。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python OS モジュール
-</base-title>
+# Python OS モジュール
 
 このモジュールは、オペレーティングシステムに依存する機能を使用するための移植可能な方法を提供します。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib と OS モジュール
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <router-link to="/modules/pathlib-module">pathlib</router-link>モジュールは、ファイル名を取得する、ファイル拡張子を取得する、手動で開かずにファイルを読み書きするなど、ここにリストされているものよりもはるかに多くの機能を提供します。詳細については、<a target="_blank" href="https://docs.python.org/3/library/pathlib.html">公式ドキュメント</a>を参照してください。
-    <br>
-    両者をより深く掘り下げるには、<router-link to="/cheatsheet/file-directory-path">ファイルとディレクトリのパス</router-link>のページを参照してください。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib と OS モジュール**
+>
+> [pathlib](/modules/pathlib-module)モジュールは、ファイル名を取得する、ファイル拡張子を取得する、手動で開かずにファイルを読み書きするなど、ここにリストされているものよりもはるかに多くの機能を提供します。詳細については、[公式ドキュメント](https://docs.python.org/3/library/pathlib.html)を参照してください。
+>
+>
+> 両者をより深く掘り下げるには、[ファイルとディレクトリのパス](/cheatsheet/file-directory-path)のページを参照してください。
 
 ## Linux と Windows のパス
 
@@ -280,14 +274,9 @@ os.listdir('/usr/bin')
 
 ## ディレクトリのファイルサイズ
 
-<base-warning>
-  <base-warning-title>
-    警告
-  </base-warning-title>
-  <base-warning-content>
-    ディレクトリ自体にもサイズがあります！したがって、上記のセクションで説明したメソッドを使用して、パスがファイルかディレクトリかをチェックすることをお勧めします。
-  </base-warning-content>
-</base-warning>
+> **警告**
+>
+> ディレクトリ自体にもサイズがあります！したがって、上記のセクションで説明したメソッドを使用して、パスがファイルかディレクトリかをチェックすることをお勧めします。
 
 ```python
 import os
@@ -346,9 +335,9 @@ for folder_name, subfolders, filenames in os.walk('/tmp/delicious'):
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/file-directory-path">チートシート：ファイルとディレクトリのパス</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">チートシート：ファイルの読み書き</router-link>
-- <router-link to="/blog/python-pathlib-essentials">ブログ：Pathlib の基本</router-link>
-- <router-link to="/modules/pathlib-module">モジュール：pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [チートシート：ファイルとディレクトリのパス](/cheatsheet/file-directory-path)
+- [チートシート：ファイルの読み書き](/cheatsheet/reading-and-writing-files)
+- [ブログ：Pathlib の基本](/blog/python-pathlib-essentials)
+- [モジュール：pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [str()](/builtin/str)

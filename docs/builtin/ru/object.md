@@ -3,18 +3,11 @@ title: 'Встроенная функция Python object() - Шпаргалка
 description: 'Возвращает новый объект без каких-либо особенностей. object является базовым классом для всех классов. Он содержит методы, общие для всех экземпляров классов Python. Эта функция не принимает аргументов.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python object()
-</base-title>
+# Встроенная функция Python object()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#object">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает новый объект без каких-либо признаков. object является базовым классом для всех классов. Он содержит методы, общие для всех экземпляров классов Python. Эта функция не принимает аргументов.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#object)**
+>
+> Возвращает новый объект без каких-либо признаков. object является базовым классом для всех классов. Он содержит методы, общие для всех экземпляров классов Python. Эта функция не принимает аргументов.
 
 ## Введение
 
@@ -40,11 +33,11 @@ print(type(o))
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/oop-basics">Шпаргалка: Основы ООП</router-link>
-- <router-link to="/blog/python-data-types">Блог: Типы данных Python</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/hasattr">hasattr()</router-link>
-- <router-link to="/builtin/getattr">getattr()</router-link>
-- <router-link to="/builtin/delattr">delattr()</router-link>
+- [Шпаргалка: Основы ООП](/cheatsheet/oop-basics)
+- [Блог: Типы данных Python](/blog/python-data-types)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [dir()](/builtin/dir)
+- [hasattr()](/builtin/hasattr)
+- [getattr()](/builtin/getattr)
+- [delattr()](/builtin/delattr)

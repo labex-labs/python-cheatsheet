@@ -4,25 +4,16 @@ description: 'Python にはパス操作を扱う主要なモジュールが 2 �
 labUrl: 'https://labex.io/ja/labs/python-python-file-and-directory-path-manipulation-633657?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-ファイルとディレクトリのパスの処理
-</base-title>
+# ファイルとディレクトリのパスの処理
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-実用的なファイルシステム操作の詳細については、ブログ記事をご覧ください：<router-link to="/blog/python-pathlib-essentials">すべての開発者が知っておくべき 10 の必須ファイルシステム操作</router-link>。
+実用的なファイルシステム操作の詳細については、ブログ記事をご覧ください：[すべての開発者が知っておくべき 10 の必須ファイルシステム操作](/blog/python-pathlib-essentials)。
 
 Python でパス操作を扱う主要なモジュールは 2 つあります。
-1 つは <router-link to="/modules/os-module">os.path</router-link> モジュール、もう 1 つは <router-link to="/modules/pathlib-module">pathlib</router-link> モジュールです。
+1 つは [os.path](/modules/os-module) モジュール、もう 1 つは [pathlib](/modules/pathlib-module) モジュールです。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib と OS モジュール
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>pathlib</code>は、ファイル名の取得、ファイル拡張子の取得、ファイルの読み書き（手動で開くことなく）など、上記にリストされているものよりもはるかに多くの機能を提供します。さらに詳しく知りたい場合は、<a target="_blank" href="https://docs.python.org/3/library/pathlib.html">公式ドキュメント</a>を参照してください。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib と OS モジュール**
+>
+> `pathlib`は、ファイル名の取得、ファイル拡張子の取得、ファイルの読み書き（手動で開くことなく）など、上記にリストされているものよりもはるかに多くの機能を提供します。さらに詳しく知りたい場合は、[公式ドキュメント](https://docs.python.org/3/library/pathlib.html)を参照してください。
 
 ## Linux と Windows のパス
 
@@ -58,17 +49,16 @@ usr/bin/spam
 
 パス区切り文字が Windows と Unix ベースのオペレーティングシステムで異なることに注意してください。これが、パスを結合するために文字列を結合する代わりに `pathlib` を使用したい理由です。
 
-<BaseQuiz id="cheatsheet-file-directory-path-1" correct="B">
-<template #question>
+:::quiz cheatsheet-file-directory-path-1
 Python で pathlib を使用してパスを結合する正しい方法はどれですか？
-</template>
 
-<BaseQuizOption value="A">A. <code>Path('usr') + 'bin' + 'spam'</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>Path('usr') / 'bin' / 'spam'</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>Path('usr').join('bin').join('spam')</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>Path('usr/bin/spam')</code></BaseQuizOption>
-<BaseQuizAnswer><code>/</code> 演算子は、pathlib でパスを結合するための推奨される方法です。クロスプラットフォームで動作し、文字列連結よりも読みやすいです。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `Path('usr') + 'bin' + 'spam'`
+- [x] `Path('usr') / 'bin' / 'spam'`
+- [ ] `Path('usr').join('bin').join('spam')`
+- [ ] `Path('usr/bin/spam')`
+
+`/` 演算子は、pathlib でパスを結合するための推奨される方法です。クロスプラットフォームで動作し、文字列連結よりも読みやすいです。
+:::
 
 同じディレクトリの下に異なるファイルパスを作成する必要がある場合、パスの結合は役立ちます。
 
@@ -197,17 +187,16 @@ Path('..').is_absolute()
 False
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-2" correct="A">
-<template #question>
-<code>Path('/').is_absolute()</code> は何を返しますか？
-</template>
+:::quiz cheatsheet-file-directory-path-2
+`Path('/').is_absolute()` は何を返しますか？
 
-<BaseQuizOption value="A" correct>A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>'/'</code></BaseQuizOption>
-<BaseQuizAnswer><code>is_absolute()</code> メソッドは、絶対パス（Unix では <code>/</code> で始まるパス、Windows ではドライブ文字で始まるパス）に対して <code>True</code> を返します。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `True`
+- [ ] `False`
+- [ ] `None`
+- [ ] `'/'`
+
+`is_absolute()` メソッドは、絶対パス（Unix では `/` で始まるパス、Windows ではドライブ文字で始まるパス）に対して `True` を返します。
+:::
 
 `pathlib` を使用して絶対パスを抽出できます：
 
@@ -311,17 +300,16 @@ Path('nonexistentfile').is_file()
 False
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-3" correct="C">
-<template #question>
-setup.py が存在する場合、<code>Path('setup.py').is_file()</code> は何を返しますか？
-</template>
+:::quiz cheatsheet-file-directory-path-3
+setup.py が存在する場合、`Path('setup.py').is_file()` は何を返しますか？
 
-<BaseQuizOption value="A">A. <code>'setup.py'</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>None</code></BaseQuizOption>
-<BaseQuizAnswer><code>is_file()</code> メソッドは、パスが存在しファイルである場合に <code>True</code> を返し、そうでない場合は <code>False</code> を返します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'setup.py'`
+- [ ] `False`
+- [x] `True`
+- [ ] `None`
+
+`is_file()` メソッドは、パスが存在しファイルである場合に `True` を返し、そうでない場合は `False` を返します。
+:::
 
 ### パスがディレクトリであることの確認
 
@@ -405,14 +393,9 @@ for f in Path('/usr/bin').iterdir():
 
 ## ディレクトリのファイルサイズ
 
-<base-warning>
-  <base-warning-title>
-    警告
-  </base-warning-title>
-  <base-warning-content>
-    ディレクトリ自体にもサイズがあります！したがって、上記セクションで説明したメソッドを使用して、パスがファイルかディレクトリかをチェックすることをお勧めします。
-  </base-warning-content>
-</base-warning>
+> **警告**
+>
+> ディレクトリ自体にもサイズがあります！したがって、上記セクションで説明したメソッドを使用して、パスがファイルかディレクトリかをチェックすることをお勧めします。
 
 \*nix での `pathlib` の使用：
 
@@ -452,17 +435,16 @@ shutil.copy('/tmp/eggs.txt', '/tmp/delicious/eggs2.txt')
 /tmp/delicious/eggs2.txt
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-4" correct="D">
-<template #question>
+:::quiz cheatsheet-file-directory-path-4
 サブディレクトリとファイルをすべて含むディレクトリツリー全体をコピーするには、どの関数を使用する必要がありますか？
-</template>
 
-<BaseQuizOption value="A">A. <code>shutil.copy()</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>Path.copy()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>os.copy()</code></BaseQuizOption>
-<BaseQuizOption value="D" correct>D. <code>shutil.copytree()</code></BaseQuizOption>
-<BaseQuizAnswer><code>shutil.copytree()</code> 関数はディレクトリツリー全体を再帰的にコピーしますが、<code>shutil.copy()</code> は単一のファイルをコピーするだけです。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `shutil.copy()`
+- [ ] `Path.copy()`
+- [ ] `os.copy()`
+- [x] `shutil.copytree()`
+
+`shutil.copytree()` 関数はディレクトリツリー全体を再帰的にコピーしますが、`shutil.copy()` は単一のファイルをコピーするだけです。
+:::
 
 `shutil.copy()` は単一のファイルをコピーしますが、`shutil.copytree()` はフォルダ全体と、それに含まれるすべてのフォルダとファイルをコピーします：
 
@@ -514,17 +496,16 @@ shutil.move('/tmp/bacon.txt', '/tmp/eggs')
 - `Path.rmdir()` を呼び出すと、パス上のフォルダが削除されます。このフォルダはファイルやフォルダを含んでいてはいけません。
 - `shutil.rmtree(path)` を呼び出すと、パス上のフォルダが削除され、含まれるすべてのファイルとフォルダも削除されます。
 
-<BaseQuiz id="cheatsheet-file-directory-path-5" correct="B">
-<template #question>
+:::quiz cheatsheet-file-directory-path-5
 空でないディレクトリとそのすべてのコンテンツを削除できるメソッドはどれですか？
-</template>
 
-<BaseQuizOption value="A">A. <code>Path.rmdir()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>shutil.rmtree()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>Path.unlink()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>os.remove()</code></BaseQuizOption>
-<BaseQuizAnswer><code>shutil.rmtree()</code> 関数は、ディレクトリとそのすべてのコンテンツを再帰的に削除できます。<code>Path.rmdir()</code> は空のディレクトリでのみ機能します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `Path.rmdir()`
+- [x] `shutil.rmtree()`
+- [ ] `Path.unlink()`
+- [ ] `os.remove()`
+
+`shutil.rmtree()` 関数は、ディレクトリとそのすべてのコンテンツを再帰的に削除できます。`Path.rmdir()` は空のディレクトリでのみ機能します。
+:::
 
 ## ディレクトリツリーのウォーク
 
@@ -550,6 +531,6 @@ for i in p.rglob('*'):
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/reading-and-writing-files">ファイルの読み書き</router-link>
-- <router-link to="/blog/python-pathlib-essentials">すべての開発者が知っておくべき 10 の必須ファイルシステム操作</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [ファイルの読み書き](/cheatsheet/reading-and-writing-files)
+- [すべての開発者が知っておくべき 10 の必須ファイルシステム操作](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)

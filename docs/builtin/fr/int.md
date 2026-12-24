@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python int() - Aide-mémoire Python'
 description: "Retourne un objet entier construit à partir d'un nombre ou d'une chaîne x, ou retourne 0 si aucun argument n'est fourni."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python int()
-</base-title>
+# Fonction intégrée Python int()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    À partir de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#int">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retourne un objet entier construit à partir d'un nombre ou d'une chaîne x, ou retourne 0 si aucun argument n'est donné.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **À partir de la [documentation Python 3](https://docs.python.org/3/library/functions.html#int)**
+>
+> Retourne un objet entier construit à partir d'un nombre ou d'une chaîne x, ou retourne 0 si aucun argument n'est donné.
 
 ## Introduction
 
@@ -57,11 +50,11 @@ int()
 
 ## Liens pertinents
 
-- <router-link :to="'/builtin/float'">float()</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/hex'">hex()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/blog/python-data-types'">Types de données Python</router-link>
-- <router-link :to="'/builtin/bool'">bool()</router-link>
-- <router-link :to="'/builtin/complex'">complex()</router-link>
+- [float()](/builtin/float)
+- [str()](/builtin/str)
+- [hex()](/builtin/hex)
+- [oct()](/builtin/oct)
+- [bin()](/builtin/bin)
+- [Types de données Python](/blog/python-data-types)
+- [bool()](/builtin/bool)
+- [complex()](/builtin/complex)

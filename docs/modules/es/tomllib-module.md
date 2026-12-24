@@ -3,9 +3,7 @@ title: "Módulo Tomllib de Python - Hoja de trucos de Python"
 description: "El módulo `tomllib` analiza archivos de configuración TOML desde Python."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Tomllib de Python
-</base-title>
+# Módulo Tomllib de Python
 
 El módulo `tomllib` analiza archivos de configuración TOML desde Python.
 
@@ -87,6 +85,6 @@ with open('pyproject.toml', 'rb') as file:
 
 ## Enlaces relacionados
 
-- <router-link to="/modules/json-module">Módulo: json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Hoja de trucos: Leer y escribir archivos</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Módulo: json](/modules/json-module)
+- [Hoja de trucos: Leer y escribir archivos](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

@@ -5,32 +5,15 @@ date: 'April 12, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-1.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Poetry 와 VSCode 를 활용한 Python 프로젝트 (1 부) - Python 치트 시트"
-    description: "Poetry 를 사용하여 간단한 프로젝트를 시작하고, 의존성을 관리하며 PyPI 에 게시하는 방법을 알아봅니다. 또한 가상 환경에서 Pytest, Black, Flake8 를 VSCode 에 직접 통합하는 방법을 다룹니다."
-    date: "April 12, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-1.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Poetry와 VSCode를 활용한 Python 프로젝트 (1부) - Python 치트 시트" />
+# Poetry와 VSCode를 활용한 Python 프로젝트 (1부)
 
 가상 환경 (Virtual Environment) 은 특정 프로젝트에만 사용할 라이브러리로 기본 설치 환경을 채우는 것을 방지하기 위해 설계된 격리된 Python 설치입니다. 또한 이를 통해 여러 프로젝트에서 동일한 패키지의 여러 버전을 관리할 수 있습니다. 예를 들어, 하나는 Django 4.1 을, 다른 하나는 1.9 를 필요로 할 수 있습니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python Poetry
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Poetry 는 종속성 설치뿐만 아니라 Python 패키지의 빌드 및 패키징을 처리하는 도구입니다. 이 모든 작업을 수행하는 데 단 하나의 파일만 필요합니다. 바로 새롭고 <a target="_blank" href="https://www.python.org/dev/peps/pep-0518/">표준화된</a> <code>pyproject.toml</code> 파일입니다. 즉, poetry 는 <code>pyproject.toml</code>을 사용하여 <code>setup.py</code>, <code>requirements.txt</code>, <code>setup.cfg</code>, <code>MANIFEST.in</code> 및 새로 추가된 <code>Pipfile</code>을 대체합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python Poetry**
+>
+> Poetry 는 종속성 설치뿐만 아니라 Python 패키지의 빌드 및 패키징을 처리하는 도구입니다. 이 모든 작업을 수행하는 데 단 하나의 파일만 필요합니다. 바로 새롭고 [표준화된](https://www.python.org/dev/peps/pep-0518/) `pyproject.toml` 파일입니다. 즉, poetry 는 `pyproject.toml`을 사용하여 `setup.py`, `requirements.txt`, `setup.cfg`, `MANIFEST.in` 및 새로 추가된 `Pipfile`을 대체합니다.
 
 이 일련의 기사에서는 [Poetry](https://poetry.eustace.io/)를 사용하여 종속성을 관리하고, 간단한 프로젝트를 빌드하고, 단일 명령으로 [PyPI](https://pypi.org/)에 게시할 것입니다.
 
@@ -40,7 +23,7 @@ meta:
 - 가상 환경 생성.
 - 종속성 관리.
 
-<router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">두 번째 기사</router-link>에서는 다음을 수행합니다.
+[두 번째 기사](/blog/python-projects-with-poetry-and-vscode-part-2)에서는 다음을 수행합니다.
 
 - 가상 환경을 [VSCode](https://code.visualstudio.com/)에 추가.
 - 개발 종속성 통합:
@@ -48,7 +31,7 @@ meta:
   - _Black_
   - _Pytest_
 
-마지막으로, <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">세 번째 기사</router-link>에서는 다음을 수행합니다.
+마지막으로, [세 번째 기사](/blog/python-projects-with-poetry-and-vscode-part-3)에서는 다음을 수행합니다.
 
 - 샘플 라이브러리 작성.
 - *Poetry*로 프로젝트 빌드.
@@ -93,7 +76,7 @@ how-long
     └── test_how_long.py
 ```
 
-프로젝트 구조 관리의 필수 요소인 파일 및 디렉터리 경로 처리 방법에 대한 포괄적인 가이드는 <router-link to="/cheatsheet/file-directory-path">파일 및 디렉터리 경로</router-link> 페이지를 참조하십시오.
+프로젝트 구조 관리의 필수 요소인 파일 및 디렉터리 경로 처리 방법에 대한 포괄적인 가이드는 [파일 및 디렉터리 경로](/cheatsheet/file-directory-path) 페이지를 참조하십시오.
 
 > 참고: 프로젝트를 게시하려면 사용 가능한 이름이 필요합니다. 이를 위해 [PyPI](https://pypi.org/) 검색을 사용하십시오.
 
@@ -225,6 +208,6 @@ poetry remove -D mypy
 | `poetry remove -D [package-name]` | 개발 패키지를 가상 환경에서 제거.        |
 | `poetry self:update`              | poetry 를 최신 안정 버전으로 업데이트.   |
 
-<router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">두 번째 기사</router-link>에서는 _Poetry_ 명령을 더 살펴보고, 가상 환경을 *VSCode*에 추가하고, 설치한 개발 패키지를 사용하여 편집기 내에서 코드를 린트 (Flake8), 포맷 (Black) 및 테스트 (Pytest) 할 것입니다. 마지막으로 세 번째 기사에서는 샘플 라이브러리를 작성하여 *PyPI*에 게시할 것입니다.
+[두 번째 기사](/blog/python-projects-with-poetry-and-vscode-part-2)에서는 _Poetry_ 명령을 더 살펴보고, 가상 환경을 *VSCode*에 추가하고, 설치한 개발 패키지를 사용하여 편집기 내에서 코드를 린트 (Flake8), 포맷 (Black) 및 테스트 (Pytest) 할 것입니다. 마지막으로 세 번째 기사에서는 샘플 라이브러리를 작성하여 *PyPI*에 게시할 것입니다.
 
 질문이나 제안 사항이 있으신가요? 댓글을 남겨주세요.

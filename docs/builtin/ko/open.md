@@ -3,18 +3,11 @@ title: 'Python open() 내장 함수 - Python 치트 시트'
 description: '파일을 열고 해당 파일 객체를 반환합니다. 파일을 열 수 없으면 OSError 가 발생합니다. 이 함수의 사용 예시는 파일 읽기 및 쓰기를 참조하십시오.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python open() 내장 함수
-</base-title>
+# Python open() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#open">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   파일을 열고 해당 파일 객체를 반환합니다. 파일이 열릴 수 없으면 OSError 가 발생합니다. 이 함수를 사용하는 방법에 대한 자세한 예는 <router-link to="/cheatsheet/file-directory-path">파일 읽기 및 쓰기</router-link> 를 참조하십시오.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#open)에서 발췌**
+>
+> 파일을 열고 해당 파일 객체를 반환합니다. 파일이 열릴 수 없으면 OSError 가 발생합니다. 이 함수를 사용하는 방법에 대한 자세한 예는 [파일 읽기 및 쓰기](/cheatsheet/file-directory-path) 를 참조하십시오.
 
 ## 소개
 
@@ -49,9 +42,9 @@ My second line
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/reading-and-writing-files">치트 시트: 파일 읽기 및 쓰기</router-link>
-- <router-link to="/cheatsheet/file-directory-path">치트 시트: 파일 및 디렉터리 경로</router-link>
-- <router-link to="/cheatsheet/context-manager">치트 시트: 컨텍스트 관리자 (with 문)</router-link>
-- <router-link to="/blog/python-pathlib-essentials">블로그: Pathlib 필수 사항</router-link>
-- <router-link to="/modules/os-module">모듈: os</router-link>
-- <router-link to="/modules/pathlib-module">모듈: pathlib</router-link>
+- [치트 시트: 파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
+- [치트 시트: 파일 및 디렉터리 경로](/cheatsheet/file-directory-path)
+- [치트 시트: 컨텍스트 관리자 (with 문)](/cheatsheet/context-manager)
+- [블로그: Pathlib 필수 사항](/blog/python-pathlib-essentials)
+- [모듈: os](/modules/os-module)
+- [모듈: pathlib](/modules/pathlib-module)

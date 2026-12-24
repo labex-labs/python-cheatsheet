@@ -3,9 +3,7 @@ title: "Python Argparse 模块 - Python 速查表"
 description: "`argparse` 模块可以帮助你构建命令行界面，支持位置参数、选项、标志位和帮助信息。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Argparse 模块
-</base-title>
+# Python Argparse 模块
 
 `argparse` 模块可以帮助你构建带有位置参数、选项、标志位和帮助信息的命令行界面。
 
@@ -154,6 +152,6 @@ Hello Ada!
 
 ## 相关链接
 
-- <router-link to="/modules/sys-module">模块：sys</router-link>
-- <router-link to="/cheatsheet/functions">速查表：函数</router-link>
-- <router-link to="/cheatsheet/control-flow">速查表：控制流</router-link>
+- [模块：sys](/modules/sys-module)
+- [速查表：函数](/cheatsheet/functions)
+- [速查表：控制流](/cheatsheet/control-flow)

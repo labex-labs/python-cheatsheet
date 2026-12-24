@@ -3,18 +3,11 @@ title: 'Встроенная функция Python exec() - Шпаргалка �
 description: 'Эта функция поддерживает динамическое выполнение кода Python. Объект должен быть строкой или кодовым объектом. Если это строка, она анализируется как набор операторов Python, которые затем выполняются (если не возникает синтаксической ошибки) [...].'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python exec()
-</base-title>
+# Встроенная функция Python exec()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#exec">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Эта функция поддерживает динамическое выполнение кода Python. object должен быть либо строкой, либо объектным кодом. Если это строка, строка анализируется как набор операторов Python, который затем выполняется (если не возникает синтаксической ошибки) [...].
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#exec)**
+>
+> Эта функция поддерживает динамическое выполнение кода Python. object должен быть либо строкой, либо объектным кодом. Если это строка, строка анализируется как набор операторов Python, который затем выполняется (если не возникает синтаксической ошибки) [...].
 
 ## Введение
 
@@ -41,7 +34,7 @@ exec(code_to_execute)
 Hello, exec()!
 ```
 
-Функция `exec()` также может использоваться с функцией <router-link to="/builtin/print">print()</router-link> для отображения вывода в консоли.
+Функция `exec()` также может использоваться с функцией [print()](/builtin/print) для отображения вывода в консоли.
 
 ## Выполнение нескольких операторов
 
@@ -61,7 +54,7 @@ exec(code)
 4
 ```
 
-В этом примере функция `exec()` используется для выполнения цикла `for`, который перебирает <router-link to="/builtin/range">диапазон</router-link> чисел и <router-link to="/builtin/print">выводит</router-link> каждое число в консоль.
+В этом примере функция `exec()` используется для выполнения цикла `for`, который перебирает [диапазон](/builtin/range) чисел и [выводит](/builtin/print) каждое число в консоль.
 
 ## Изменение переменных
 
@@ -111,7 +104,7 @@ print(result)
 10
 ```
 
-В этом примере функция `exec()` используется для создания динамической функции, которая принимает список аргументов и возвращает их <router-link to="/builtin/sum">сумму</router-link>.
+В этом примере функция `exec()` используется для создания динамической функции, которая принимает список аргументов и возвращает их [сумму](/builtin/sum).
 
 ## Обработка ошибок
 
@@ -138,9 +131,9 @@ exec(user_input)  # Caution: This can be a security risk if not properly sanitiz
 
 ## Связанные ссылки
 
-- <router-link :to="'/builtin/compile'">`compile()`</router-link>
-- <router-link :to="'/builtin/eval'">`eval()`</router-link>
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/cheatsheet/exception-handling'">Обработка исключений</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Отладка</router-link>
+- [`compile()`](/builtin/compile)
+- [`eval()`](/builtin/eval)
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [Обработка исключений](/cheatsheet/exception-handling)
+- [Отладка](/cheatsheet/debugging)

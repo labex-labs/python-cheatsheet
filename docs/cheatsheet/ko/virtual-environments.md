@@ -4,11 +4,7 @@ description: '가상 환경 사용은 코드를 격리된 환경에서 테스트
 labUrl: 'https://labex.io/ko/labs/python-python-virtual-environments-633669?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-가상 환경
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# 가상 환경
 
 가상 환경의 사용 목적은 캡슐화된 환경에서 python 코드를 테스트하고, 단 하나의 프로젝트에만 사용할 수 있는 라이브러리로 기본 Python 설치를 채우는 것을 피하기 위함입니다.
 
@@ -30,17 +26,16 @@ python3 -m venv venv
 
 이것은 현재 폴더에 가상 환경을 포함하는 `venv` 디렉토리를 생성합니다.
 
-<BaseQuiz id="cheatsheet-virtual-environments-1" correct="A">
-<template #question>
-<code>venv</code>를 사용하여 가상 환경을 만드는 데 사용되는 명령어는 무엇입니까?
-</template>
+:::quiz cheatsheet-virtual-environments-1
+`venv`를 사용하여 가상 환경을 만드는 데 사용되는 명령어는 무엇입니까?
 
-<BaseQuizOption value="A" correct>A. <code>python -m venv venv</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>python create venv</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>venv create</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>python venv new</code></BaseQuizOption>
-<BaseQuizAnswer><code>python -m venv venv</code> 명령어는 가상 환경을 생성합니다. <code>-m</code> 플래그는 venv 모듈을 실행하며, 마지막의 <code>venv</code>는 생성할 디렉토리 이름입니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `python -m venv venv`
+- [ ] `python create venv`
+- [ ] `venv create`
+- [ ] `python venv new`
+
+`python -m venv venv` 명령어는 가상 환경을 생성합니다. `-m` 플래그는 venv 모듈을 실행하며, 마지막의 `venv`는 생성할 디렉토리 이름입니다.
+:::
 
 2. 가상 환경 활성화
 
@@ -58,17 +53,16 @@ venv\Scripts\activate
 
 활성화되면 명령 프롬프트 시작 부분에 `(venv)`가 표시되어 가상 환경이 활성화되었음을 나타냅니다.
 
-<BaseQuiz id="cheatsheet-virtual-environments-2" correct="B">
-<template #question>
+:::quiz cheatsheet-virtual-environments-2
 Linux/macOS에서 가상 환경을 활성화하는 방법은 무엇입니까?
-</template>
 
-<BaseQuizOption value="A">A. <code>activate venv</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>source venv/bin/activate</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>venv activate</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>python venv activate</code></BaseQuizOption>
-<BaseQuizAnswer>Linux/macOS에서는 <code>source venv/bin/activate</code>를 사용하여 가상 환경을 활성화합니다. Windows 에서는 <code>venv\Scripts\activate</code>를 사용합니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `activate venv`
+- [x] `source venv/bin/activate`
+- [ ] `venv activate`
+- [ ] `python venv activate`
+
+Linux/macOS에서는 `source venv/bin/activate`를 사용하여 가상 환경을 활성화합니다. Windows 에서는 `venv\Scripts\activate`를 사용합니다.
+:::
 
 3. 패키지 설치
 
@@ -90,17 +84,16 @@ deactivate
 
 명령 프롬프트에서 `(venv)` 접두사가 사라집니다.
 
-<BaseQuiz id="cheatsheet-virtual-environments-3" correct="A">
-<template #question>
+:::quiz cheatsheet-virtual-environments-3
 가상 환경을 사용하는 주된 목적은 무엇입니까?
-</template>
 
-<BaseQuizOption value="A" correct>A. 프로젝트 종속성을 격리하고 기본 Python 설치가 채워지는 것을 방지하기 위함</BaseQuizOption>
-<BaseQuizOption value="B">B. Python 실행 속도를 높이기 위함</BaseQuizOption>
-<BaseQuizOption value="C">C. Python 코드를 암호화하기 위함</BaseQuizOption>
-<BaseQuizOption value="D">D. Python 을 기계어 코드로 컴파일하기 위함</BaseQuizOption>
-<BaseQuizAnswer>가상 환경을 사용하면 캡슐화된 환경에서 Python 코드를 테스트하고, 단 하나의 프로젝트에만 사용될 수 있는 라이브러리로 기본 Python 설치를 채우는 것을 방지할 수 있습니다. 이는 프로젝트별 종속성 관리에 도움이 됩니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 프로젝트 종속성을 격리하고 기본 Python 설치가 채워지는 것을 방지하기 위함
+- [ ] Python 실행 속도를 높이기 위함
+- [ ] Python 코드를 암호화하기 위함
+- [ ] Python 을 기계어 코드로 컴파일하기 위함
+
+가상 환경을 사용하면 캡슐화된 환경에서 Python 코드를 테스트하고, 단 하나의 프로젝트에만 사용될 수 있는 라이브러리로 기본 Python 설치를 채우는 것을 방지할 수 있습니다. 이는 프로젝트별 종속성 관리에 도움이 됩니다.
+:::
 
 ## virtualenv
 
@@ -154,14 +147,9 @@ workon HelloWorld
 
 ## Poetry
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://python-poetry.org/">Poetry 웹사이트</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Poetry 는 Python 에서 종속성 관리 및 패키징을 위한 도구입니다. 프로젝트가 의존하는 라이브러리를 선언할 수 있게 해주며, 이를 관리 (설치/업데이트) 해 줍니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Poetry 웹사이트](https://python-poetry.org/)에서 발췌**
+>
+> Poetry 는 Python 에서 종속성 관리 및 패키징을 위한 도구입니다. 프로젝트가 의존하는 라이브러리를 선언할 수 있게 해주며, 이를 관리 (설치/업데이트) 해 줍니다.
 
 1. Poetry 설치
 
@@ -233,20 +221,15 @@ poetry remove pendulum
 
 더 많은 정보를 원하시면 [문서](https://poetry.eustace.io/docs/)를 확인하거나 다음을 읽어보십시오:
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 3</router-link>
+- [Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 
 ## Pipenv
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://pipenv.pypa.io/en/latest/">Pipenv 웹사이트</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Pipenv 는 모든 패키징 세계 (bundler, composer, npm, cargo, yarn 등) 의 최고를 Python 세계로 가져오는 것을 목표로 하는 도구입니다. Windows 는 우리 세계에서 일류 시민입니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Pipenv 웹사이트](https://pipenv.pypa.io/en/latest/)에서 발췌**
+>
+> Pipenv 는 모든 패키징 세계 (bundler, composer, npm, cargo, yarn 등) 의 최고를 Python 세계로 가져오는 것을 목표로 하는 도구입니다. Windows 는 우리 세계에서 일류 시민입니다.
 
 1. pipenv 설치
 
@@ -285,14 +268,9 @@ exit
 
 ## Anaconda
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="k" href="https://anaconda.com/">Anaconda</a>는 Python 패키지를 관리하는 또 다른 인기 있는 도구입니다.
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    패키지, 노트북, 프로젝트 및 환경이 공유되는 곳입니다. 무료 공개 conda 패키지 호스팅을 위한 귀하의 장소입니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Anaconda](https://anaconda.com/)는 Python 패키지를 관리하는 또 다른 인기 있는 도구입니다.**
+>
+> 패키지, 노트북, 프로젝트 및 환경이 공유되는 곳입니다. 무료 공개 conda 패키지 호스팅을 위한 귀하의 장소입니다.
 
 사용법:
 
@@ -318,14 +296,9 @@ conda deactivate
 
 ## UV
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.astral.sh/uv/">UV 문서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    UV 는 매우 빠른 Python 패키지 설치 및 해결 도구로, pip 및 pip-tools 워크플로우를 대체하기 위해 설계되었습니다. UV 는 pip 보다 10~100 배 빠르며 통합된 패키지 관리, 가상 환경 생성 및 Python 버전 관리를 제공합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[UV 문서](https://docs.astral.sh/uv/)에서 발췌**
+>
+> UV 는 매우 빠른 Python 패키지 설치 및 해결 도구로, pip 및 pip-tools 워크플로우를 대체하기 위해 설계되었습니다. UV 는 pip 보다 10~100 배 빠르며 통합된 패키지 관리, 가상 환경 생성 및 Python 버전 관리를 제공합니다.
 
 1. UV 설치
 
@@ -367,9 +340,9 @@ UV 는 탁월한 속도와 편의성으로 가상 환경, Python 버전 및 종�
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/packaging">패키징</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 3</router-link>
-- <router-link to="/blog/python-uv-package-manager">UV: 번개처럼 빠른 Python 패키지 관리자</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [패키징](/cheatsheet/packaging)
+- [Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Poetry 와 VSCode 를 사용한 Python 프로젝트. 파트 3](/blog/python-projects-with-poetry-and-vscode-part-3)
+- [UV: 번개처럼 빠른 Python 패키지 관리자](/blog/python-uv-package-manager)
+- [import()](/builtin/import)

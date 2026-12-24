@@ -3,18 +3,11 @@ title: 'Встроенная функция Python dir() - Шпаргалка п
 description: 'Без аргументов возвращает список имен в текущей локальной области видимости. С аргументом пытается вернуть список допустимых атрибутов для этого объекта.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python dir()
-</base-title>
+# Встроенная функция Python dir()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#dir">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Без аргументов возвращает список имен в текущей локальной области видимости. С аргументом пытается вернуть список допустимых атрибутов для этого объекта.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#dir)**
+>
+> Без аргументов возвращает список имен в текущей локальной области видимости. С аргументом пытается вернуть список допустимых атрибутов для этого объекта.
 
 ## Введение
 
@@ -94,9 +87,9 @@ print([name for name in dir(math) if not name.startswith("__")])
 
 ## Связанные ссылки
 
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/getattr'">`getattr()`</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Отладка</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Основы ООП</router-link>
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [`hasattr()`](/builtin/hasattr)
+- [`getattr()`](/builtin/getattr)
+- [Отладка](/cheatsheet/debugging)
+- [Основы ООП](/cheatsheet/oop-basics)

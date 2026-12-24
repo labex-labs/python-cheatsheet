@@ -1,16 +1,12 @@
 ---
 title: Reading and writing files - Python Cheat Sheet
-description: To read/write to a file in Python, you will want to use the with statement, which will close the file for you after you are done, managing the available resources for you.
+description: "Open text files in Python with a with statement. Read lines, write new content and append data while closing the file automatically."
 labUrl: https://labex.io/labs/python-python-reading-and-writing-files-633663?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Reading and Writing Files
-</base-title>
+# Reading and Writing Files
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-For a more in-depth look at file and directory path manipulation, see the <router-link to="/cheatsheet/file-directory-path">File and directory Paths</router-link> page.
+For a more in-depth look at file and directory path manipulation, see the [File and directory Paths](/cheatsheet/file-directory-path) page.
 
 ## The file Reading/Writing process
 
@@ -33,17 +29,16 @@ hello_content
 'Hello World!'
 ```
 
-<BaseQuiz id="cheatsheet-reading-and-writing-files-1" correct="A">
-<template #question>
-What is the main advantage of using the <code>with</code> statement when opening files?
-</template>
+:::quiz cheatsheet-reading-and-writing-files-1
+What is the main advantage of using the `with` statement when opening files?
 
-<BaseQuizOption value="A" correct>A. The file is automatically closed when done, even if an error occurs</BaseQuizOption>
-<BaseQuizOption value="B">B. Files open faster</BaseQuizOption>
-<BaseQuizOption value="C">C. Files can be opened in read and write mode simultaneously</BaseQuizOption>
-<BaseQuizOption value="D">D. Files are automatically compressed</BaseQuizOption>
-<BaseQuizAnswer>The <code>with</code> statement ensures the file is automatically closed when the block exits, even if an exception occurs. This helps manage resources properly.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] The file is automatically closed when done, even if an error occurs
+- [ ] Files open faster
+- [ ] Files can be opened in read and write mode simultaneously
+- [ ] Files are automatically compressed
+
+The `with` statement ensures the file is automatically closed when the block exits, even if an exception occurs. This helps manage resources properly.
+:::
 
 Alternatively, you can use the _readlines()_ method to get a list of string values from the file, one string for each line of text:
 
@@ -110,22 +105,21 @@ Hello world!
 Bacon is not a vegetable.
 ```
 
-<BaseQuiz id="cheatsheet-reading-and-writing-files-2" correct="B">
-<template #question>
-What is the difference between opening a file with mode <code>'w'</code> and mode <code>'a'</code>?
-</template>
+:::quiz cheatsheet-reading-and-writing-files-2
+What is the difference between opening a file with mode `'w'` and mode `'a'`?
 
-<BaseQuizOption value="A">A. <code>'w'</code> is for reading, <code>'a'</code> is for writing</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>'w'</code> overwrites the file, <code>'a'</code> appends to the file</BaseQuizOption>
-<BaseQuizOption value="C">C. <code>'w'</code> is for Windows, <code>'a'</code> is for Apple</BaseQuizOption>
-<BaseQuizOption value="D">D. There is no difference</BaseQuizOption>
-<BaseQuizAnswer>Mode <code>'w'</code> opens the file for writing and overwrites any existing content. Mode <code>'a'</code> opens the file for appending, adding new content to the end of the file.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'w'` is for reading, `'a'` is for writing
+- [x] `'w'` overwrites the file, `'a'` appends to the file
+- [ ] `'w'` is for Windows, `'a'` is for Apple
+- [ ] There is no difference
+
+Mode `'w'` opens the file for writing and overwrites any existing content. Mode `'a'` opens the file for appending, adding new content to the end of the file.
+:::
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/file-directory-path">File and directory Paths</router-link>
-- <router-link to="/cheatsheet/json-yaml">JSON and YAML</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 Essential File System Operations Every Developer Should Know</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
+- [File and directory Paths](/cheatsheet/file-directory-path)
+- [JSON and YAML](/cheatsheet/json-yaml)
+- [10 Essential File System Operations Every Developer Should Know](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)
+- [print()](/builtin/print)

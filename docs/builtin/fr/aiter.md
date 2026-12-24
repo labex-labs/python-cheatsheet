@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python aiter() - Aide-mémoire Python'
 description: 'Retourne un itérateur asynchrone pour un itérable asynchrone. Équivalent à appeler x.__aiter__().'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-La fonction intégrée Python aiter()
-</base-title>
+# La fonction intégrée Python aiter()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#aiter">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Retourne un itérateur asynchrone pour un objet itérable asynchrone. Équivalent à appeler x.__aiter__(). aiter() est l'équivalent asynchrone de iter()
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#aiter)**
+>
+> Retourne un itérateur asynchrone pour un objet itérable asynchrone. Équivalent à appeler x.__aiter__(). aiter() est l'équivalent asynchrone de iter()
 
 ## Introduction
 
@@ -62,8 +55,8 @@ async def main():
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet : Flux de contrôle (async for)</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet : Fonctions (async def)</router-link>
-- <router-link to="/modules/itertools-module">Module : itertools</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
+- [Cheat Sheet : Flux de contrôle (async for)](/cheatsheet/control-flow)
+- [Cheat Sheet : Fonctions (async def)](/cheatsheet/functions)
+- [Module : itertools](/modules/itertools-module)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)

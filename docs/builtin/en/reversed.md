@@ -3,22 +3,15 @@ title: Python reversed() built-in function - Python Cheat Sheet
 description: Return a reverse iterator. seq must be an object which has a __reversed__() method or supports the sequence protocol (the __len__() method and the __getitem__() method with integer arguments starting at 0).
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python reversed() built-in function
-</base-title>
+# Python reversed() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#reversed">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Return a reverse iterator. seq must be an object which has a __reversed__() method or supports the sequence protocol (the __len__() method and the __getitem__() method with integer arguments starting at 0).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#reversed)**
+>
+> Return a reverse iterator. seq must be an object which has a __reversed__() method or supports the sequence protocol (the __len__() method and the __getitem__() method with integer arguments starting at 0).
 
 ## Introduction
 
-The `reversed()` function returns a reverse iterator. This means it can be used to loop over a sequence (like a <router-link to="/builtin/list">list</router-link>, <router-link to="/builtin/tuple">tuple</router-link>, or <router-link to="/builtin/str">string</router-link>) in reverse order. It doesn't modify the original sequence but instead provides a new iterator that yields items from end to start.
+The `reversed()` function returns a reverse iterator. This means it can be used to loop over a sequence (like a [list](/builtin/list), [tuple](/builtin/tuple), or [string](/builtin/str)) in reverse order. It doesn't modify the original sequence but instead provides a new iterator that yields items from end to start.
 
 ### Examples
 
@@ -66,10 +59,10 @@ print(next(i))
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Control Flow (for loops)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Lists and Tuples</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
+- [Cheat Sheet: Control Flow (for loops)](/cheatsheet/control-flow)
+- [Cheat Sheet: Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [sorted()](/builtin/sorted)
+- [len()](/builtin/len)
+- [next()](/builtin/next)
+- [list()](/builtin/list)
+- [iter()](/builtin/iter)

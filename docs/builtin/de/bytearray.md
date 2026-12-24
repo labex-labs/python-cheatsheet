@@ -3,18 +3,11 @@ title: 'Python bytearray()-Funktion – Python-Spickzettel'
 description: 'Gibt ein neues Byte-Array zurück. Die bytearray-Klasse ist eine veränderliche Sequenz von ganzen Zahlen im Bereich [...]. Sie verfügt über die meisten üblichen Methoden von veränderlichen Sequenzen, beschrieben unter Veränderliche Sequenztypen, sowie über die meisten Methoden, die der bytes-Typ besitzt [...]'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python bytearray() eingebaute Funktion
-</base-title>
+# Python bytearray() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#bytearray">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Gibt ein neues Array von Bytes zurück. Die Klasse bytearray ist eine veränderliche Sequenz von ganzen Zahlen im Bereich [...]. Sie verfügt über die meisten üblichen Methoden von veränderlichen Sequenzen, die unter Mutable Sequence Types beschrieben sind, sowie über die meisten Methoden, die der Typ bytes besitzt [...].
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#bytearray)**
+>
+> Gibt ein neues Array von Bytes zurück. Die Klasse bytearray ist eine veränderliche Sequenz von ganzen Zahlen im Bereich [...]. Sie verfügt über die meisten üblichen Methoden von veränderlichen Sequenzen, die unter Mutable Sequence Types beschrieben sind, sowie über die meisten Methoden, die der Typ bytes besitzt [...].
 
 ## Einführung
 
@@ -55,11 +48,11 @@ bytearray(b'hello!')
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Dateien lesen und schreiben</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listen und Tupel</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Datentypen</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/memoryview">memoryview()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Cheat Sheet: Dateien lesen und schreiben](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: Listen und Tupel](/cheatsheet/lists-and-tuples)
+- [Blog: Python Datentypen](/blog/python-data-types)
+- [bytes()](/builtin/bytes)
+- [str()](/builtin/str)
+- [memoryview()](/builtin/memoryview)
+- [open()](/builtin/open)
+- [int()](/builtin/int)

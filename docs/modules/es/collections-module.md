@@ -3,9 +3,7 @@ title: "Módulo Collections de Python - Hoja de trucos de Python"
 description: "El módulo `collections` proporciona tipos de contenedor especializados como `Counter`, `defaultdict` y `deque`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Collections de Python
-</base-title>
+# Módulo Collections de Python
 
 El módulo `collections` proporciona tipos de contenedor especializados como `Counter`, `defaultdict` y `deque`.
 
@@ -122,7 +120,7 @@ deque(['docs', 'blog', 'contact'], maxlen=3)
 
 ## Enlaces relacionados
 
-- <router-link to="/cheatsheet/lists-and-tuples">Hoja de trucos: Listas y tuplas</router-link>
-- <router-link to="/cheatsheet/dictionaries">Hoja de trucos: Diccionarios</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Hoja de trucos: Listas y tuplas](/cheatsheet/lists-and-tuples)
+- [Hoja de trucos: Diccionarios](/cheatsheet/dictionaries)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)

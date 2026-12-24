@@ -3,24 +3,17 @@ title: 'Python max()-Funktion – Python Spickzettel'
 description: 'Gibt das größte Element in einem iterierbaren Objekt oder das größte von zwei oder mehr Argumenten zurück.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python max() eingebaute Funktion
-</base-title>
+# Python max() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#max">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt das größte Element in einem iterierbaren Objekt oder das größte von zwei oder mehr Argumenten zurück.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#max)**
+>
+> Gibt das größte Element in einem iterierbaren Objekt oder das größte von zwei oder mehr Argumenten zurück.
 
 ## Einführung
 
 Die Funktion `max()` kann auf zwei Arten verwendet werden:
 
-1. Mit einem iterierbaren Objekt (wie einer <router-link to="/builtin/list">Liste</router-link> oder einem <router-link to="/builtin/tuple">Tupel</router-link>) gibt sie das größte Element zurück.
+1. Mit einem iterierbaren Objekt (wie einer [Liste](/builtin/list) oder einem [Tupel](/builtin/tuple)) gibt sie das größte Element zurück.
 2. Mit zwei oder mehr Argumenten gibt sie das größte davon zurück.
 
 ### Beispiele
@@ -52,7 +45,7 @@ print(max(10, 20, 5))
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Spickzettel: Listen und Tupel</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/sum">sum()</router-link>
+- [Spickzettel: Listen und Tupel](/cheatsheet/lists-and-tuples)
+- [min()](/builtin/min)
+- [sorted()](/builtin/sorted)
+- [sum()](/builtin/sum)

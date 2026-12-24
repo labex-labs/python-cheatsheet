@@ -3,9 +3,7 @@ title: "Модуль urllib.request Python - Шпаргалка Python"
 description: "Модуль `urllib.request` позволяет получать данные по URL с помощью стандартной библиотеки Python."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль urllib.request Python
-</base-title>
+# Модуль urllib.request Python
 
 Модуль `urllib.request` позволяет получать данные по URL с помощью стандартной библиотеки Python.
 
@@ -63,17 +61,12 @@ print(response.read().decode('utf-8'))
 ok
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Сетевые вызовы могут завершаться ошибкой по многим причинам. Обрабатывайте исключения вроде <code>urllib.error.URLError</code> и будьте осторожны при получении ненадежных URL.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Сетевые вызовы могут завершаться ошибкой по многим причинам. Обрабатывайте исключения вроде `urllib.error.URLError` и будьте осторожны при получении ненадежных URL.
 
 ## Ссылки по теме
 
-- <router-link to="/modules/json-module">Модуль: json</router-link>
-- <router-link to="/cheatsheet/exception-handling">Шпаргалка: обработка исключений</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Шпаргалка: чтение и запись файлов</router-link>
+- [Модуль: json](/modules/json-module)
+- [Шпаргалка: обработка исключений](/cheatsheet/exception-handling)
+- [Шпаргалка: чтение и запись файлов](/cheatsheet/reading-and-writing-files)

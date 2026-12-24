@@ -3,18 +3,11 @@ title: 'Python int() 内置函数 - Python 速查表'
 description: '从数字或字符串 x 构建整数对象，或在未提供参数时返回 0。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python int() 内置函数
-</base-title>
+# Python int() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#int">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   由数字或字符串 x 构建的整数对象，如果未给出参数，则返回 0。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#int)**
+>
+> 由数字或字符串 x 构建的整数对象，如果未给出参数，则返回 0。
 
 ## 简介
 
@@ -57,11 +50,11 @@ int()
 
 ## 相关链接
 
-- <router-link :to="'/builtin/float'">float()</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/hex'">hex()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/blog/python-data-types'">Python 数据类型</router-link>
-- <router-link :to="'/builtin/bool'">bool()</router-link>
-- <router-link :to="'/builtin/complex'">complex()</router-link>
+- [float()](/builtin/float)
+- [str()](/builtin/str)
+- [hex()](/builtin/hex)
+- [oct()](/builtin/oct)
+- [bin()](/builtin/bin)
+- [Python 数据类型](/blog/python-data-types)
+- [bool()](/builtin/bool)
+- [complex()](/builtin/complex)

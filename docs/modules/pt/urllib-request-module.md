@@ -3,9 +3,7 @@ title: "Módulo urllib.request do Python - Folha de Referência Python"
 description: "O módulo `urllib.request` permite buscar dados de URLs usando a biblioteca padrão do Python."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo urllib.request do Python
-</base-title>
+# Módulo urllib.request do Python
 
 O módulo `urllib.request` permite buscar dados de URLs usando a biblioteca padrão do Python.
 
@@ -63,17 +61,12 @@ print(response.read().decode('utf-8'))
 ok
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Chamadas de rede podem falhar por muitos motivos. Trate exceções como <code>urllib.error.URLError</code> e tenha cuidado ao buscar URLs não confiáveis.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Chamadas de rede podem falhar por muitos motivos. Trate exceções como `urllib.error.URLError` e tenha cuidado ao buscar URLs não confiáveis.
 
 ## Links relacionados
 
-- <router-link to="/modules/json-module">Módulo: json</router-link>
-- <router-link to="/cheatsheet/exception-handling">Folha de Referência: Tratamento de exceções</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Folha de Referência: Leitura e escrita de arquivos</router-link>
+- [Módulo: json](/modules/json-module)
+- [Folha de Referência: Tratamento de exceções](/cheatsheet/exception-handling)
+- [Folha de Referência: Leitura e escrita de arquivos](/cheatsheet/reading-and-writing-files)

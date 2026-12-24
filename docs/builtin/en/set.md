@@ -3,18 +3,11 @@ title: Python set() built-in function - Python Cheat Sheet
 description: Return a new set object, optionally with elements taken from iterable. set is a built-in class. See set and Set Types — set, frozenset for documentation about this class.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python set() built-in function
-</base-title>
+# Python set() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#set">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Return a new set object, optionally with elements taken from iterable. set is a built-in class. See <router-link to="/cheatsheet/sets">set</router-link> and Set Types — set, frozenset for documentation about this class.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#set)**
+>
+> Return a new set object, optionally with elements taken from iterable. set is a built-in class. See [set](/cheatsheet/sets) and Set Types — set, frozenset for documentation about this class.
 
 ## Introduction
 
@@ -47,11 +40,11 @@ print(my_set)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/sets">Cheat Sheet: Sets</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprehensions</router-link>
-- <router-link to="/blog/python-sets-what-why-how">Blog: Python Sets - What, Why, How</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Data Types</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/frozenset">frozenset()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
+- [Cheat Sheet: Sets](/cheatsheet/sets)
+- [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
+- [Blog: Python Sets - What, Why, How](/blog/python-sets-what-why-how)
+- [Blog: Python Data Types](/blog/python-data-types)
+- [len()](/builtin/len)
+- [frozenset()](/builtin/frozenset)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)

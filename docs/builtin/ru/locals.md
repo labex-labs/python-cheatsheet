@@ -3,18 +3,11 @@ title: 'Встроенная функция Python locals() - Шпаргалка
 description: 'Обновляет и возвращает словарь, представляющий текущую локальную таблицу символов. Локальная функция locals() возвращает свободные переменные при вызове в блоках функций, но не в блоках классов. Обратите внимание: на уровне модуля locals() и globals() — это один и тот же словарь.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python locals()
-</base-title>
+# Встроенная функция Python locals()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#locals">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Обновляет и возвращает словарь, представляющий текущую локальную таблицу символов. Свободные переменные возвращаются функцией locals() при вызове в блоках функций, но не в блоках классов. Обратите внимание, что на уровне модуля locals() и <router-link to="/builtin/globals">globals()</router-link> — это один и тот же словарь.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#locals)**
+>
+> Обновляет и возвращает словарь, представляющий текущую локальную таблицу символов. Свободные переменные возвращаются функцией locals() при вызове в блоках функций, но не в блоках классов. Обратите внимание, что на уровне модуля locals() и [globals()](/builtin/globals) — это один и тот же словарь.
 
 ## Введение
 
@@ -38,8 +31,8 @@ my_function("hello", "world")
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/debugging">Шпаргалка: Отладка</router-link>
-- <router-link to="/cheatsheet/functions">Шпаргалка: Функции</router-link>
-- <router-link to="/cheatsheet/dictionaries">Шпаргалка: Словари</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
+- [Шпаргалка: Отладка](/cheatsheet/debugging)
+- [Шпаргалка: Функции](/cheatsheet/functions)
+- [Шпаргалка: Словари](/cheatsheet/dictionaries)
+- [globals()](/builtin/globals)
+- [dir()](/builtin/dir)

@@ -3,9 +3,7 @@ title: Python Functools Module - Python Cheat Sheet
 description: The functools module contains tools for higher-order functions such as partial, reduce, and lru_cache.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Functools Module
-</base-title>
+# Python Functools Module
 
 The `functools` module contains tools for higher-order functions such as `partial`, `reduce`, and `lru_cache`.
 
@@ -110,6 +108,6 @@ True
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Functions</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: Decorators</router-link>
-- <router-link to="/modules/itertools-module">Module: itertools</router-link>
+- [Cheat Sheet: Functions](/cheatsheet/functions)
+- [Cheat Sheet: Decorators](/cheatsheet/decorators)
+- [Module: itertools](/modules/itertools-module)

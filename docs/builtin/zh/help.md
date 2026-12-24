@@ -3,18 +3,11 @@ title: 'Python 内置函数 help() - Python 速查表'
 description: '调用内置帮助系统。（此函数专为交互式使用设计。）若不提供参数，则在解释器控制台启动交互式帮助系统。若参数为字符串，则查找该字符串作为模块、函数、类、方法、关键字或文档主题的名称，并在控制台打印帮助页面。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python help() 内置函数
-</base-title>
+# Python help() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#help">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   调用内置的帮助系统。（此函数旨在供交互式使用。）如果未给出参数，则在解释器控制台上启动交互式帮助系统。如果参数是一个字符串，则该字符串被查找为模块、函数、类、方法、关键字或文档主题的名称，并在控制台上打印帮助页面。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#help)**
+>
+> 调用内置的帮助系统。（此函数旨在供交互式使用。）如果未给出参数，则在解释器控制台上启动交互式帮助系统。如果参数是一个字符串，则该字符串被查找为模块、函数、类、方法、关键字或文档主题的名称，并在控制台上打印帮助页面。
 
 ## 简介
 
@@ -97,10 +90,10 @@ class _Helper(builtins.object)
 
 ## 相关链接
 
-- <router-link :to="'/builtin/dir'">dir()</router-link>
-- <router-link :to="'/builtin/globals'">globals()</router-link>
-- <router-link :to="'/builtin/locals'">locals()</router-link>
-- <router-link :to="'/builtin/type'">type()</router-link>
-- <router-link :to="'/builtin/vars'">vars()</router-link>
-- <router-link :to="'/cheatsheet/debugging'">调试</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP 基础</router-link>
+- [dir()](/builtin/dir)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)
+- [type()](/builtin/type)
+- [vars()](/builtin/vars)
+- [调试](/cheatsheet/debugging)
+- [OOP 基础](/cheatsheet/oop-basics)

@@ -3,9 +3,7 @@ title: "Module urllib.request Python - Aide-mémoire Python"
 description: "Le module `urllib.request` vous permet de récupérer des données depuis des URL en utilisant la bibliothèque standard Python."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module urllib.request Python
-</base-title>
+# Module urllib.request Python
 
 Le module `urllib.request` vous permet de récupérer des données depuis des URL en utilisant la bibliothèque standard Python.
 
@@ -63,17 +61,12 @@ print(response.read().decode('utf-8'))
 ok
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Les appels réseau peuvent échouer pour de nombreuses raisons. Gérez des exceptions comme <code>urllib.error.URLError</code> et soyez prudent lorsque vous récupérez des URL non fiables.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Les appels réseau peuvent échouer pour de nombreuses raisons. Gérez des exceptions comme `urllib.error.URLError` et soyez prudent lorsque vous récupérez des URL non fiables.
 
 ## Liens pertinents
 
-- <router-link to="/modules/json-module">Module : json</router-link>
-- <router-link to="/cheatsheet/exception-handling">Aide-mémoire : Gestion des exceptions</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Aide-mémoire : Lire et écrire des fichiers</router-link>
+- [Module : json](/modules/json-module)
+- [Aide-mémoire : Gestion des exceptions](/cheatsheet/exception-handling)
+- [Aide-mémoire : Lire et écrire des fichiers](/cheatsheet/reading-and-writing-files)

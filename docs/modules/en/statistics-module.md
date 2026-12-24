@@ -3,9 +3,7 @@ title: Python Statistics Module - Python Cheat Sheet
 description: The statistics module provides simple tools for calculating averages, medians, and other descriptive statistics.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Statistics Module
-</base-title>
+# Python Statistics Module
 
 The `statistics` module provides simple tools for calculating averages, medians, and other descriptive statistics.
 
@@ -114,6 +112,6 @@ StatisticsError
 
 ## Relevant links
 
-- <router-link to="/modules/math-module">Module: math</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Lists and Tuples</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [Module: math](/modules/math-module)
+- [Cheat Sheet: Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [round()](/builtin/round)

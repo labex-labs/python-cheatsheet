@@ -3,18 +3,11 @@ title: 'Python 내장 함수 vars() - Python 치트 시트'
 description: '모듈, 클래스, 인스턴스 또는 __dict__ 속성을 가진 모든 객체의 __dict__ 속성을 반환합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python vars() 내장 함수
-</base-title>
+# Python vars() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#vars">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    모듈, 클래스, 인스턴스 또는 __dict__ 속성을 가진 다른 모든 객체의 __dict__ 속성을 반환합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#vars)에서 발췌**
+>
+> 모듈, 클래스, 인스턴스 또는 __dict__ 속성을 가진 다른 모든 객체의 __dict__ 속성을 반환합니다.
 
 ## 소개
 
@@ -56,10 +49,10 @@ my_function()
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/oop-basics">치트 시트: OOP 기본 사항</router-link>
-- <router-link to="/cheatsheet/debugging">치트 시트: 디버깅</router-link>
-- <router-link to="/cheatsheet/dictionaries">치트 시트: 딕셔너리</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [치트 시트: OOP 기본 사항](/cheatsheet/oop-basics)
+- [치트 시트: 디버깅](/cheatsheet/debugging)
+- [치트 시트: 딕셔너리](/cheatsheet/dictionaries)
+- [dir()](/builtin/dir)
+- [object()](/builtin/object)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

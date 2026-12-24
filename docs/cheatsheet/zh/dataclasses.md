@@ -4,11 +4,7 @@ description: '数据类是 Python 类，但更适合存储数据对象。此模�
 labUrl: 'https://labex.io/zh/labs/python-python-dataclasses-633652?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 数据类
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python 数据类
 
 `Dataclasses` 是 Python 类，但更适合存储数据对象。
 此模块提供了一个装饰器和函数，用于自动向用户定义的类添加生成的特殊方法，例如 `__init__()` 和 `__repr__()`。
@@ -88,17 +84,16 @@ obj.price
 0.0
 ```
 
-<BaseQuiz id="cheatsheet-dataclasses-1" correct="B">
-<template #question>
+:::quiz cheatsheet-dataclasses-1
 在数据类中，带有默认值的字段必须放在哪里？
-</template>
 
-<BaseQuizOption value="A">A. 放在没有默认值的字段之前</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 放在没有默认值的字段之后</BaseQuizOption>
-<BaseQuizOption value="C">C. 哪里都行</BaseQuizOption>
-<BaseQuizOption value="D">D. 在一个单独的部分</BaseQuizOption>
-<BaseQuizAnswer>在数据类中，带有默认值的字段必须放在没有默认值的字段之后。这是因为 Python 需要知道生成的 <code>**init**</code> 方法中必需参数和可选参数的顺序。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 放在没有默认值的字段之前
+- [x] 放在没有默认值的字段之后
+- [ ] 哪里都行
+- [ ] 在一个单独的部分
+
+在数据类中，带有默认值的字段必须放在没有默认值的字段之后。这是因为 Python 需要知道生成的 `__init__` 方法中必需参数和可选参数的顺序。
+:::
 
 ## 类型提示
 
@@ -116,9 +111,9 @@ class WithoutExplicitTypes:
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/oop-basics">OOP 基础</router-link>
-- <router-link to="/cheatsheet/decorators">装饰器</router-link>
-- <router-link to="/blog/python-data-types">Python 数据类型博客文章</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/type">type()</router-link>
+- [OOP 基础](/cheatsheet/oop-basics)
+- [装饰器](/cheatsheet/decorators)
+- [Python 数据类型博客文章](/blog/python-data-types)
+- [object()](/builtin/object)
+- [repr()](/builtin/repr)
+- [type()](/builtin/type)

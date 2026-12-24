@@ -3,18 +3,11 @@ title: 'Função Embutida id() do Python - Folha de Dicas Python'
 description: 'Retorna a “identidade” de um objeto. Este é um número inteiro garantido como único e constante para este objeto durante sua vida útil. Dois objetos com vidas úteis não sobrepostas podem ter o mesmo valor id().'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in id() do Python
-</base-title>
+# Função built-in id() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#id">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retorna a “identidade” de um objeto. Este é um inteiro que é garantido ser único e constante para este objeto durante sua vida útil. Dois objetos com vidas úteis não sobrepostas podem ter o mesmo valor id().
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#id)**
+>
+> Retorna a “identidade” de um objeto. Este é um inteiro que é garantido ser único e constante para este objeto durante sua vida útil. Dois objetos com vidas úteis não sobrepostas podem ter o mesmo valor id().
 
 ## Introdução
 
@@ -46,8 +39,8 @@ print(id([1, 2]))
 
 ## Links relevantes
 
-- <router-link :to="'/builtin/hash'">hash()</router-link>
-- <router-link :to="'/builtin/object'">object()</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Noções Básicas de OOP</router-link>
-- <router-link :to="'/blog/python-data-types'">Tipos de Dados do Python</router-link>
-- <router-link :to="'/builtin/type'">type()</router-link>
+- [hash()](/builtin/hash)
+- [object()](/builtin/object)
+- [Noções Básicas de OOP](/cheatsheet/oop-basics)
+- [Tipos de Dados do Python](/blog/python-data-types)
+- [type()](/builtin/type)

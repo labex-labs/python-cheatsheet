@@ -4,20 +4,11 @@ description: 'オブジェクト指向プログラミング（OOP）は、クラ
 labUrl: 'https://labex.io/ja/labs/python-python-oop-basics-633662?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python OOP の基本
-</base-title>
+# Python OOP の基本
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://en.wikipedia.org/wiki/Object-oriented_programming">オブジェクト指向プログラミング</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    オブジェクト指向プログラミング（OOP）は、「オブジェクト」の概念に基づいたプログラミングパラダイムであり、オブジェクトはデータとコードを含むことができます。データはフィールド（属性やプロパティとも呼ばれる）の形で、コードはプロシージャ（メソッドとも呼ばれる）の形をとります。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[オブジェクト指向プログラミング](https://en.wikipedia.org/wiki/Object-oriented_programming)**
+>
+> オブジェクト指向プログラミング（OOP）は、「オブジェクト」の概念に基づいたプログラミングパラダイムであり、オブジェクトはデータとコードを含むことができます。データはフィールド（属性やプロパティとも呼ばれる）の形で、コードはプロシージャ（メソッドとも呼ばれる）の形をとります。
 
 ## カプセル化 (Encapsulation)
 
@@ -61,17 +52,16 @@ print(obj.__private_var)    # AttributeError: 'MyClass' object has no attribute 
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-1" correct="B">
-<template #question>
+:::quiz cheatsheet-oop-basics-1
 Python で protected 変数を指定するにはどうすればよいですか？
-</template>
 
-<BaseQuizOption value="A">A. 2 つのアンダースコアプレフィックス：<code>**variable</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 単一のアンダースコアプレフィックス：<code>_variable</code></BaseQuizOption>
-<BaseQuizOption value="C">C. アンダースコアは不要</BaseQuizOption>
-<BaseQuizOption value="D">D. 3 つのアンダースコアプレフィックス：<code>_**variable</code></BaseQuizOption>
-<BaseQuizAnswer>Python では、単一のアンダースコアプレフィックス（<code>\_variable</code>）が protected 変数を表し、クラス内またはそのサブクラス内で使用されるべきであることを示す規約です。2 つのアンダースコア（<code>\_\_variable</code>）は private 変数を表します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 2 つのアンダースコアプレフィックス：`**variable`
+- [x] 単一のアンダースコアプレフィックス：`_variable`
+- [ ] アンダースコアは不要
+- [ ] 3 つのアンダースコアプレフィックス：`_**variable`
+
+Python では、単一のアンダースコアプレフィックス（`_variable`）が protected 変数を表し、クラス内またはそのサブクラス内で使用されるべきであることを示す規約です。2 つのアンダースコア（`__variable`）は private 変数を表します。
+:::
 
 ## 継承 (Inheritance)
 
@@ -128,17 +118,16 @@ cat.speak()   # 出力：Meow!
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-2" correct="A">
-<template #question>
+:::quiz cheatsheet-oop-basics-2
 Python における継承とは何ですか？
-</template>
 
-<BaseQuizOption value="A" correct>A. クラスが別のクラスから属性とメソッドを継承できるメカニズム</BaseQuizOption>
-<BaseQuizOption value="B">B. オブジェクトをコピーする方法</BaseQuizOption>
-<BaseQuizOption value="C">C. クラスを削除する方法</BaseQuizOption>
-<BaseQuizOption value="D">D. ビルトイン関数</BaseQuizOption>
-<BaseQuizAnswer>継承により、クラス（子クラス/サブクラス）は別のクラス（親クラス/基本クラス）から属性とメソッドを継承できます。これによりコードの再利用が促進され、クラスの階層を作成できます。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] クラスが別のクラスから属性とメソッドを継承できるメカニズム
+- [ ] オブジェクトをコピーする方法
+- [ ] クラスを削除する方法
+- [ ] ビルトイン関数
+
+継承により、クラス（子クラス/サブクラス）は別のクラス（親クラス/基本クラス）から属性とメソッドを継承できます。これによりコードの再利用が促進され、クラスの階層を作成できます。
+:::
 
 ## 多態性 (Polymorphism)
 
@@ -185,17 +174,16 @@ for shape in shapes:
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-3" correct="C">
-<template #question>
+:::quiz cheatsheet-oop-basics-3
 Python における多態性とは何ですか？
-</template>
 
-<BaseQuizOption value="A">A. 同じ名前の複数のクラスを作成すること</BaseQuizOption>
-<BaseQuizOption value="B">B. 実装の詳細を隠蔽すること</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 共通のインターフェースを介して異なるクラスのオブジェクトを統一された方法で使用できる能力</BaseQuizOption>
-<BaseQuizOption value="D">D. オブジェクトのコピー</BaseQuizOption>
-<BaseQuizAnswer>多態性により、オブジェクトの特定の型を知ることなく、さまざまなクラスのオブジェクトに対して統一された方法で動作するコードを記述できます。異なるクラスが同じメソッド名を実装でき、Python はオブジェクトの型に基づいて適切な実装を呼び出します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 同じ名前の複数のクラスを作成すること
+- [ ] 実装の詳細を隠蔽すること
+- [x] 共通のインターフェースを介して異なるクラスのオブジェクトを統一された方法で使用できる能力
+- [ ] オブジェクトのコピー
+
+多態性により、オブジェクトの特定の型を知ることなく、さまざまなクラスのオブジェクトに対して統一された方法で動作するコードを記述できます。異なるクラスが同じメソッド名を実装でき、Python はオブジェクトの型に基づいて適切な実装を呼び出します。
+:::
 
 ## 抽象化 (Abstraction)
 
@@ -251,14 +239,14 @@ for shape in shapes:
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/functions">関数 (Functions)</router-link>
-- <router-link to="/cheatsheet/decorators">デコレータ (Decorators)</router-link>
-- <router-link to="/cheatsheet/exception-handling">例外処理 (Exception Handling)</router-link>
-- <router-link to="/cheatsheet/dataclasses">データクラス (Dataclasses)</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/super">super()</router-link>
+- [関数 (Functions)](/cheatsheet/functions)
+- [デコレータ (Decorators)](/cheatsheet/decorators)
+- [例外処理 (Exception Handling)](/cheatsheet/exception-handling)
+- [データクラス (Dataclasses)](/cheatsheet/dataclasses)
+- [object()](/builtin/object)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [super()](/builtin/super)

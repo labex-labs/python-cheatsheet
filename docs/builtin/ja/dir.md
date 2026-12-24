@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 dir() - Python チートシート'
 description: '引数なしの場合、現在のローカルスコープ内の名前のリストを返します。引数がある場合、そのオブジェクトの有効な属性のリストを返そうとします。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python dir() 内蔵関数
-</base-title>
+# Python dir() 内蔵関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#dir">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   引数なしで呼び出された場合、現在のローカルスコープ内の名前のリストを返します。引数がある場合、そのオブジェクトの有効な属性のリストを返そうとします。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#dir)より**
+>
+> 引数なしで呼び出された場合、現在のローカルスコープ内の名前のリストを返します。引数がある場合、そのオブジェクトの有効な属性のリストを返そうとします。
 
 ## Introduction
 
@@ -94,9 +87,9 @@ print([name for name in dir(math) if not name.startswith("__")])
 
 ## 関連リンク
 
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/getattr'">`getattr()`</router-link>
-- <router-link :to="'/cheatsheet/debugging'">デバッグ</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP の基礎</router-link>
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [`hasattr()`](/builtin/hasattr)
+- [`getattr()`](/builtin/getattr)
+- [デバッグ](/cheatsheet/debugging)
+- [OOP の基礎](/cheatsheet/oop-basics)

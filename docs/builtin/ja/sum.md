@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 sum() - Python チートシート'
 description: '左から右へイテラブルの合計と要素を合計し、総和を返します。イテラブルの要素は通常数値であり、開始値に文字列を指定することはできません。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python sum() ビルトイン関数
-</base-title>
+# Python sum() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#func-sum">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    合計は start とイテラブルの要素を左から右へ加算し、合計を返します。イテラブルの要素は通常数値であり、start 値に文字列を指定することはできません。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#func-sum)より**
+>
+> 合計は start とイテラブルの要素を左から右へ加算し、合計を返します。イテラブルの要素は通常数値であり、start 値に文字列を指定することはできません。
 
 ## Introduction
 
@@ -46,12 +39,12 @@ print(sum(numbers, 10))  # 10 + 1 + 2 + 3
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">チートシート：リストとタプル</router-link>
-- <router-link to="/cheatsheet/comprehensions">チートシート：内包表記</router-link>
-- <router-link to="/blog/python-data-types">ブログ：Python データ型</router-link>
-- <router-link to="/modules/itertools-module">モジュール：itertools</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/max">max()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [チートシート：リストとタプル](/cheatsheet/lists-and-tuples)
+- [チートシート：内包表記](/cheatsheet/comprehensions)
+- [ブログ：Python データ型](/blog/python-data-types)
+- [モジュール：itertools](/modules/itertools-module)
+- [len()](/builtin/len)
+- [min()](/builtin/min)
+- [max()](/builtin/max)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

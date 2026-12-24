@@ -3,9 +3,7 @@ title: Python urllib.request Module - Python Cheat Sheet
 description: The urllib.request module lets you fetch data from URLs using the Python standard library.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python urllib.request Module
-</base-title>
+# Python urllib.request Module
 
 The `urllib.request` module lets you fetch data from URLs using the Python standard library.
 
@@ -63,17 +61,12 @@ print(response.read().decode('utf-8'))
 ok
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Network calls can fail for many reasons. Handle exceptions such as <code>urllib.error.URLError</code> and be careful when fetching untrusted URLs.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Network calls can fail for many reasons. Handle exceptions such as `urllib.error.URLError` and be careful when fetching untrusted URLs.
 
 ## Relevant links
 
-- <router-link to="/modules/json-module">Module: json</router-link>
-- <router-link to="/cheatsheet/exception-handling">Cheat Sheet: Exception Handling</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Reading and Writing Files</router-link>
+- [Module: json](/modules/json-module)
+- [Cheat Sheet: Exception Handling](/cheatsheet/exception-handling)
+- [Cheat Sheet: Reading and Writing Files](/cheatsheet/reading-and-writing-files)

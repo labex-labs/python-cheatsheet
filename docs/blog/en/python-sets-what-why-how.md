@@ -7,29 +7,13 @@ tags: python, basics
 socialImage: /blog/sets.jpg
 ---
 
-<route lang="yaml">
-meta:
-    layout: article
-    title: 'Python Sets: What, Why and How'
-    description: When writing code, you can do it in more than a single way. Some are considered to be bad, and others, clear, concise and maintainable. Or pythonic In this Article we are going to explore the way that Python Sets can help us not just with readability, but also speeding up our programs execution time.
-    date: July 27, 2018
-    updated: July 3, 2022
-    tags: python, basics
-    socialImage: /blog/sets.jpg
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Python Sets: What, Why and How" />
+# Python Sets: What, Why and How
 
 Python comes equipped with several built-in data types to help us organize our data. These structures include `lists`, `dictionaries`, `tuples` and `sets`.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#sets">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    A <code>set</code> is an <b>unordered collection</b> with no <b>duplicate elements</b>. Basic uses include <b>membership testing</b> and <b>eliminating duplicate entries</b>. Set objects also support mathematical operations like <b>union</b>, <b>intersection</b>, <b>difference</b>, and <b>symmetric difference</b>
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/tutorial/datastructures.html#sets)**
+>
+> A `set` is an **unordered collection** with no **duplicate elements**. Basic uses include **membership testing** and **eliminating duplicate entries**. Set objects also support mathematical operations like **union**, **intersection**, **difference**, and **symmetric difference**
 
 In this article, we are going to review every one of the elements listed in the above definition. Let's start right away and see how we can create them.
 
@@ -58,14 +42,9 @@ There are two ways to create a set: one is to use the built-in function `set()` 
 >>>
 ```
 
-<base-warning>
-  <base-warning-title>
-    Empty Sets
-  </base-warning-title>
-  <base-warning-content>
-    When creating set, be sure to not use empty curly braces <code>{}</code> or you will get an empty dictionary instead.
-  </base-warning-content>
-</base-warning>
+> **Empty Sets**
+>
+> When creating set, be sure to not use empty curly braces `{}` or you will get an empty dictionary instead.
 
 ```python
 >>> s = {}
@@ -88,14 +67,9 @@ Now that you know how to create a set and what type of elements it can have, let
 
 We can write code in more than a single way. Some are considered to be pretty bad, and others, _clear, concise and maintainable_. Or "[_pythonic_](http://docs.python-guide.org/en/latest/writing/style/)".
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From <a target="_blank" href="http://docs.python-guide.org/en/latest/">The Hitchhiker’s Guide to Python</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    When a veteran Python developer (a Pythonista) calls portions of code not “Pythonic”, they usually mean that these lines of code do not follow the common guidelines and fail to express its intent in what is considered the best (hear: most readable) way.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From [The Hitchhiker’s Guide to Python](http://docs.python-guide.org/en/latest/)**
+>
+> When a veteran Python developer (a Pythonista) calls portions of code not “Pythonic”, they usually mean that these lines of code do not follow the common guidelines and fail to express its intent in what is considered the best (hear: most readable) way.
 
 Let's start exploring the way that Python sets can help us not just with readability, but also with our program's execution time.
 
@@ -190,20 +164,18 @@ Now let's use the _timeit_ module and see the execution time of lists and sets w
 
 Not only we write _fewer lines of code_ with sets than with lists comprehensions, we also obtain more _readable_ and _performant_ code.
 
-<base-warning>
-  <base-warning-title>
-    remember that sets are unordered
-  </base-warning-title>
-  <base-warning-content>
-    There is no guarantee that when converting them back to a list, the order of the elements will be preserved.
-  </base-warning-content>
-</base-warning>
+> **remember that sets are unordered**
+>
+> There is no guarantee that when converting them back to a list, the order of the elements will be preserved.
 
 From the [Zen of Python](https://www.python.org/dev/peps/pep-0020/):
 
-> Beautiful is better than ugly. <br>
-> Explicit is better than implicit.<br>
-> Simple is better than complex.<br>
+> Beautiful is better than ugly.
+
+> Explicit is better than implicit.
+
+> Simple is better than complex.
+
 > Flat is better than nested.
 
 Aren't sets just Beautiful, Explicit, Simple, and Flat?

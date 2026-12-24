@@ -3,18 +3,11 @@ title: 'Python any()-Funktion – Python Spickzettel'
 description: 'Gibt True zurück, wenn mindestens ein Element des Iterierbaren wahr ist. Bei einem leeren Iterierbaren wird False zurückgegeben.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python any() eingebaute Funktion
-</base-title>
+# Python any() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#any">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Gibt True zurück, wenn mindestens ein Element des Iterierbaren wahr ist. Wenn das Iterierbare leer ist, wird False zurückgegeben.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#any)**
+>
+> Gibt True zurück, wenn mindestens ein Element des Iterierbaren wahr ist. Wenn das Iterierbare leer ist, wird False zurückgegeben.
 
 ## Einführung
 
@@ -41,12 +34,12 @@ False
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Kontrollfluss</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprehensions</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Datentypen</router-link>
-- <router-link to="/builtin/all">all()</router-link>
-- <router-link to="/builtin/bool">bool()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Cheat Sheet: Kontrollfluss](/cheatsheet/control-flow)
+- [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
+- [Blog: Python Datentypen](/blog/python-data-types)
+- [all()](/builtin/all)
+- [bool()](/builtin/bool)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)

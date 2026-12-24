@@ -1,0 +1,91 @@
+---
+import { SITE_PATH, SUPPORTED_LOCALES, type Locale } from '../../shared/site'
+import { groups, articles, readPage } from '../lib/topics'
+import { modifiedTime as lastEdit } from '../lib/modified'
+import { canonical, translations, topicName } from '../lib/site'
+
+interface Props {
+  lang: Locale
+  topic: string
+  label: string
+  heading?: string
+  meta: { title: string; description: string; date?: string; socialImage?: string; updated?: string }
+}
+const { lang, topic, label, heading, meta } = Astro.props
+const { title, description } = meta
+const publishedTime = meta.date && new Date(meta.date).toISOString()
+const isArticle = topic && topic !== 'blog'
+const modifiedTime = lastEdit(lang, topic)
+const url = canonical(lang, topic)
+const image = canonical('en', meta.socialImage?.slice(1) ?? 'screenshots/light.png')
+const organization = { '@type': 'Organization', name: 'LabEx', url: 'https://labex.io' }
+const context = 'https://schema.org'
+const t = translations(lang)
+const category = groups.find(group => group.items.some(item => item.slug === topic))
+const items = isArticle ? [] : topic === 'blog' ? articles.map(({ slug }) => ({ slug, name: readPage(lang, slug).heading }))
+  : groups.flatMap(group => group.items).map(item => ({ ...item, name: topicName(lang, item) }))
+const data = [
+  {
+    '@context': context, '@type': isArticle ? 'WebPage' : 'CollectionPage', '@id': url, name: title, description, url, inLanguage: lang,
+    mainEntity: isArticle ? { '@id': url + '#article' } : {
+      '@type': 'ItemList',
+      itemListElement: items.map(({ name, slug }, i) => ({
+        '@type': 'ListItem', position: i + 1, name, url: canonical(lang, slug),
+      })),
+    },
+    isPartOf: { '@type': 'WebSite', name: 'Python Cheat Sheet', url: canonical('en') },
+    publisher: organization,
+  },
+  isArticle && {
+    '@context': context, '@type': topic.startsWith('blog/') ? 'BlogPosting' : 'TechArticle', '@id': url + '#article',
+    articleSection: category && t.sidebar.categories[category.id],
+    headline: heading, description, url, inLanguage: lang,
+    author: organization, datePublished: publishedTime, dateModified: modifiedTime,
+    publisher: { ...organization, logo: { '@type': 'ImageObject', url: canonical('en', 'android-chrome-192x192.png') } },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+  },
+  topic && {
+    '@context': context, '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t.home.title, item: canonical(lang) },
+      { '@type': 'ListItem', position: 2, name: label, item: url },
+    ],
+  },
+].filter(Boolean)
+const tag = import.meta.env.VITE_GTAG?.trim()
+---
+<title>{title}</title>
+<link rel="apple-touch-icon" href={SITE_PATH + '/android-chrome-192x192.png'} />
+<link rel="mask-icon" href={SITE_PATH + '/safari-pinned-tab.svg'} color="#00aba9" />
+<link rel="canonical" href={url} />
+{SUPPORTED_LOCALES.map(locale => <link rel="alternate" hreflang={locale} href={canonical(locale, topic)} />)}
+<link rel="alternate" hreflang="x-default" href={canonical('en', topic)} />
+<meta name="description" content={description} />
+<meta name="author" content="LabEx" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={url} />
+<meta property="og:type" content={isArticle ? 'article' : 'website'} />
+<meta property="og:image" content={image} />
+<meta property="og:image:alt" content={t.home.title} />
+<meta property="og:site_name" content="Python Cheat Sheet" />
+{isArticle && <meta property="article:author" content="LabEx" />}
+{publishedTime && <meta property="article:published_time" content={publishedTime} />}
+{modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={image} />
+<meta name="twitter:image:alt" content={t.home.title} />
+<meta name="twitter:site" content="@labex_io" />
+<meta name="twitter:creator" content="@labex_io" />
+{data.map(item => <script type="application/ld+json" is:inline set:html={JSON.stringify(item).replaceAll('<', '\\u003c')} />)}
+{tag && tag !== 'tag' && <>
+  <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(tag)}`}></script>
+  <script is:inline data-tag={tag}>
+    window.dataLayer = window.dataLayer || []
+    function gtag(){window.dataLayer.push(arguments)}
+    gtag('js', new Date())
+    gtag('config', document.currentScript.dataset.tag)
+  </script>
+</>}

@@ -3,22 +3,15 @@ title: 'Python 組み込み関数 memoryview() - Python チートシート'
 description: '指定された引数から「メモリアレイ（memory view）」オブジェクトを作成します。詳細についてはメモリアレイを参照してください。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 組み込み関数 memoryview()
-</base-title>
+# Python 組み込み関数 memoryview()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#memoryview">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   指定された引数から「メモリアレイ」オブジェクトを作成します。詳細については、メモリアレイを参照してください。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#memoryview)より**
+>
+> 指定された引数から「メモリアレイ」オブジェクトを作成します。詳細については、メモリアレイを参照してください。
 
 ## 導入
 
-`memoryview()`関数は、指定された引数からメモリアレイオブジェクトを作成します。メモリアレイを使用すると、`<router-link to="/builtin/bytes">bytes</router-link>`オブジェクトや`<router-link to="/builtin/bytearray">bytearray</router-link>`オブジェクトなどの別のオブジェクトのメモリに、コピーを作成せずにアクセスできます。これはメモリの複製を避けるため、大きなデータに対して非常に効率的です。
+`memoryview()`関数は、指定された引数からメモリアレイオブジェクトを作成します。メモリアレイを使用すると、`[bytes](/builtin/bytes)`オブジェクトや`[bytearray](/builtin/bytearray)`オブジェクトなどの別のオブジェクトのメモリに、コピーを作成せずにアクセスできます。これはメモリの複製を避けるため、大きなデータに対して非常に効率的です。
 
 ### 例
 
@@ -50,6 +43,6 @@ bytearray(b'Hello world')
 
 ## 関連リンク
 
-- <router-link to="/blog/python-data-types">ブログ：Python データ型</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/bytearray">bytearray()</router-link>
+- [ブログ：Python データ型](/blog/python-data-types)
+- [bytes()](/builtin/bytes)
+- [bytearray()](/builtin/bytearray)

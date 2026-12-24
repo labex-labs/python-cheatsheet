@@ -4,37 +4,23 @@ description: 'Python intègre plusieurs types de données intégrés pour organi
 labUrl: 'https://labex.io/fr/labs/python-python-sets-633665?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Ensembles Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Ensembles Python
 
 Python est équipé de plusieurs types de données intégrés pour nous aider à organiser nos données. Ces structures comprennent les listes, les dictionnaires, les tuples et les **ensembles** (sets).
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Extrait de la <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#sets">documentation</a> Python 3
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Un ensemble est une collection non ordonnée sans éléments dupliqués. Les utilisations de base comprennent le test d'appartenance et l'élimination des entrées dupliquées.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Extrait de la [documentation](https://docs.python.org/3/tutorial/datastructures.html#sets) Python 3**
+>
+> Un ensemble est une collection non ordonnée sans éléments dupliqués. Les utilisations de base comprennent le test d'appartenance et l'élimination des entrées dupliquées.
 
-Lisez <router-link to="/blog/python-sets-what-why-how">Python Sets: What, Why and How</router-link> pour une référence plus approfondie.
+Lisez [Python Sets: What, Why and How](/blog/python-sets-what-why-how) pour une référence plus approfondie.
 
 ## Initialisation d'un ensemble
 
 Il existe deux façons de créer des ensembles : en utilisant les accolades `{}` et la fonction intégrée `set()`
 
-<base-warning>
-  <base-warning-title>
-    Ensembles Vides
-  </base-warning-title>
-  <base-warning-content>
-    Lors de la création d'un ensemble, assurez-vous de ne pas utiliser d'accolades vides <code>{}</code>, sinon vous obtiendrez un dictionnaire vide à la place.
-  </base-warning-content>
-</base-warning>
+> **Ensembles Vides**
+>
+> Lors de la création d'un ensemble, assurez-vous de ne pas utiliser d'accolades vides `{}`, sinon vous obtiendrez un dictionnaire vide à la place.
 
 ```python
 # Create set using curly braces or set() function
@@ -64,17 +50,16 @@ s  # Returns {1, 2, 3, 4}
 {1, 2, 3, 4}
 ```
 
-<BaseQuiz id="cheatsheet-sets-1" correct="A">
-<template #question>
+:::quiz cheatsheet-sets-1
 Que se passe-t-il lorsque vous créez un ensemble avec des valeurs dupliquées ?
-</template>
 
-<BaseQuizOption value="A" correct>A. Les doublons sont automatiquement supprimés</BaseQuizOption>
-<BaseQuizOption value="B">B. Une erreur est levée</BaseQuizOption>
-<BaseQuizOption value="C">C. L'ensemble conserve tous les doublons</BaseQuizOption>
-<BaseQuizOption value="D">D. Seule la première occurrence est conservée</BaseQuizOption>
-<BaseQuizAnswer>Les ensembles suppriment automatiquement les valeurs dupliquées. Un ensemble est une collection non ordonnée sans éléments dupliqués.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Les doublons sont automatiquement supprimés
+- [ ] Une erreur est levée
+- [ ] L'ensemble conserve tous les doublons
+- [ ] Seule la première occurrence est conservée
+
+Les ensembles suppriment automatiquement les valeurs dupliquées. Un ensemble est une collection non ordonnée sans éléments dupliqués.
+:::
 
 Et en tant que type de données non ordonné, ils ne peuvent pas être indexés.
 
@@ -159,17 +144,16 @@ s
 s.discard(3)
 ```
 
-<BaseQuiz id="cheatsheet-sets-2" correct="C">
-<template #question>
-Quelle est la différence entre les méthodes <code>remove()</code> et <code>discard()</code> pour les ensembles ?
-</template>
+:::quiz cheatsheet-sets-2
+Quelle est la différence entre les méthodes `remove()` et `discard()` pour les ensembles ?
 
-<BaseQuizOption value="A">A. <code>remove()</code> supprime un élément, <code>discard()</code> supprime tout</BaseQuizOption>
-<BaseQuizOption value="B">B. Il n'y a aucune différence</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>remove()</code> lève une erreur si l'élément n'existe pas, <code>discard()</code> non</BaseQuizOption>
-<BaseQuizOption value="D">D. <code>remove()</code> est plus rapide</BaseQuizOption>
-<BaseQuizAnswer>Les deux méthodes suppriment un élément d'un ensemble, mais <code>remove()</code> lève une <code>KeyError</code> si l'élément n'existe pas, tandis que <code>discard()</code> ne fait rien si l'élément est manquant.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `remove()` supprime un élément, `discard()` supprime tout
+- [ ] Il n'y a aucune différence
+- [x] `remove()` lève une erreur si l'élément n'existe pas, `discard()` non
+- [ ] `remove()` est plus rapide
+
+Les deux méthodes suppriment un élément d'un ensemble, mais `remove()` lève une `KeyError` si l'élément n'existe pas, tandis que `discard()` ne fait rien si l'élément est manquant.
+:::
 
 ## set union
 
@@ -202,17 +186,16 @@ s1.intersection(s2, s3)  # or 's1 & s2 & s3' - returns {3}
 {3}
 ```
 
-<BaseQuiz id="cheatsheet-sets-3" correct="B">
-<template #question>
-Que retourne <code>intersection()</code> pour les ensembles ?
-</template>
+:::quiz cheatsheet-sets-3
+Que retourne `intersection()` pour les ensembles ?
 
-<BaseQuizOption value="A">A. Tous les éléments de tous les ensembles</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Uniquement les éléments communs à tous les ensembles</BaseQuizOption>
-<BaseQuizOption value="C">C. Les éléments du premier ensemble mais pas des autres</BaseQuizOption>
-<BaseQuizOption value="D">D. Les éléments dans l'un ou l'autre ensemble mais pas les deux</BaseQuizOption>
-<BaseQuizAnswer>La méthode <code>intersection()</code> retourne un ensemble contenant uniquement les éléments présents dans tous les ensembles comparés.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Tous les éléments de tous les ensembles
+- [x] Uniquement les éléments communs à tous les ensembles
+- [ ] Les éléments du premier ensemble mais pas des autres
+- [ ] Les éléments dans l'un ou l'autre ensemble mais pas les deux
+
+La méthode `intersection()` retourne un ensemble contenant uniquement les éléments présents dans tous les ensembles comparés.
+:::
 
 ## set difference
 
@@ -253,21 +236,20 @@ s1.symmetric_difference(s2)  # or 's1 ^ s2' - returns {1, 4}
 {1, 4}
 ```
 
-<BaseQuiz id="cheatsheet-sets-4" correct="D">
-<template #question>
-Que retourne <code>symmetric_difference()</code> pour deux ensembles ?
-</template>
+:::quiz cheatsheet-sets-4
+Que retourne `symmetric_difference()` pour deux ensembles ?
 
-<BaseQuizOption value="A">A. Tous les éléments des deux ensembles</BaseQuizOption>
-<BaseQuizOption value="B">B. Uniquement les éléments communs aux deux ensembles</BaseQuizOption>
-<BaseQuizOption value="C">C. Les éléments du premier ensemble mais pas du second</BaseQuizOption>
-<BaseQuizOption value="D" correct>D. Les éléments dans l'un ou l'autre ensemble, mais pas dans les deux</BaseQuizOption>
-<BaseQuizAnswer>La méthode <code>symmetric_difference()</code> retourne un ensemble contenant les éléments qui sont dans l'un ou l'autre ensemble, mais pas dans les deux ensembles.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Tous les éléments des deux ensembles
+- [ ] Uniquement les éléments communs aux deux ensembles
+- [ ] Les éléments du premier ensemble mais pas du second
+- [x] Les éléments dans l'un ou l'autre ensemble, mais pas dans les deux
+
+La méthode `symmetric_difference()` retourne un ensemble contenant les éléments qui sont dans l'un ou l'autre ensemble, mais pas dans les deux ensembles.
+:::
 
 ## Liens pertinents
 
-- <router-link to="/blog/python-data-types">Article de blog sur les types de données Python</router-link>
-- <router-link to="/blog/python-sets-what-why-how">Python Sets: What, Why and How</router-link>
-- <router-link to="/cheatsheet/dictionaries">Dictionnaires Python</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Listes et Tuples Python</router-link>
+- [Article de blog sur les types de données Python](/blog/python-data-types)
+- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
+- [Dictionnaires Python](/cheatsheet/dictionaries)
+- [Listes et Tuples Python](/cheatsheet/lists-and-tuples)

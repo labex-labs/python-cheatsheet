@@ -1,0 +1,9 @@
+packages:
+  - worker
+allowBuilds:
+  esbuild: true
+  sharp: true
+  workerd: true
+resolvePeersFromWorkspaceRoot: false
+minimumReleaseAgeExclude:
+  - cf@1.4.0

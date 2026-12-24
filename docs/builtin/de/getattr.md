@@ -3,18 +3,11 @@ title: 'Python getattr()-Funktion – Python Spickzettel'
 description: 'Gibt den Wert des benannten Attributs eines Objekts zurück. Name muss ein String sein. Wenn der String der Name eines Attributs des Objekts ist, ist das Ergebnis der Wert dieses Attributs.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python getattr() eingebaute Funktion
-</base-title>
+# Python getattr() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#getattr">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt den Wert des benannten Attributs von object zurück. name muss ein String sein. Wenn der String der Name eines der Attribute des Objekts ist, ist das Ergebnis der Wert dieses Attributs.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#getattr)**
+>
+> Gibt den Wert des benannten Attributs von object zurück. name muss ein String sein. Wenn der String der Name eines der Attribute des Objekts ist, ist das Ergebnis der Wert dieses Attributs.
 
 ## Einführung
 
@@ -61,8 +54,8 @@ Hinweis: Wenn das 'attribute' nicht existiert, wird 'Nothing found' ausgegeben.
 
 ## Relevante Links
 
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/delattr'">`delattr()`</router-link>
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Grundlagen</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
+- [`hasattr()`](/builtin/hasattr)
+- [`delattr()`](/builtin/delattr)
+- [`setattr()`](/builtin/setattr)
+- [OOP Grundlagen](/cheatsheet/oop-basics)
+- [`dir()`](/builtin/dir)

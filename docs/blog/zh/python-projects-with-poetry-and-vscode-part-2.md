@@ -5,23 +5,11 @@ date: 'April 23, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-2.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "使用 Poetry 和 VSCode 的 Python 项目 第二部分 - Python 速查表"
-    description: "在第二部分中，我们将把虚拟环境添加到 VSCode，更新依赖项，并将 Flake8、Black 和 Pytest 与编辑器集成。"
-    date: "April 23, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-2.jpg"
-</route>
+# 使用 Poetry 和 VSCode 的 Python 项目 第二部分
 
-<blog-title-header :frontmatter="frontmatter" title="使用 Poetry 和 VSCode 的 Python 项目 第二部分 - Python 速查表" />
-
-在<router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">第一篇文章</router-link>中，我们了解了 `pyproject.toml` 文件是什么以及如何使用它，使用 [Poetry](https://poetry.eustace.io/) 来启动一个新项目、创建虚拟环境以及添加和删除依赖项。所有这些都是通过以下命令完成的：
+在[第一篇文章](/blog/python-projects-with-poetry-and-vscode-part-1)中，我们了解了 `pyproject.toml` 文件是什么以及如何使用它，使用 [Poetry](https://poetry.eustace.io/) 来启动一个新项目、创建虚拟环境以及添加和删除依赖项。所有这些都是通过以下命令完成的：
 
 | Command                           | 描述                                 |
 | --------------------------------- | ------------------------------------ |
@@ -42,9 +30,9 @@ meta:
   - _Black_
   - _Pytest_
 
-在<router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">第三篇文章</router-link>中，我们将编写一个示例库，使用 _Poetry_ 构建我们的项目并将其发布到 _PyPI_ 上。
+在[第三篇文章](/blog/python-projects-with-poetry-and-vscode-part-3)中，我们将编写一个示例库，使用 _Poetry_ 构建我们的项目并将其发布到 _PyPI_ 上。
 
-在开始之前，请确保您已安装 [VSCode](https://code.visualstudio.com/)，添加了 Python 扩展，并且已遵循并理解本系列的第一篇文章<router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">（第一篇文章）</router-link>。
+在开始之前，请确保您已安装 [VSCode](https://code.visualstudio.com/)，添加了 Python 扩展，并且已遵循并理解本系列的第一篇文章[（第一篇文章）](/blog/python-projects-with-poetry-and-vscode-part-1)。
 
 ## 在 VSCode 中设置 Poetry
 
@@ -127,7 +115,7 @@ for i in range(5):         # this comment has too many spaces
 
 如果您是认真的程序员，学习如何测试您的项目至关重要。这是一项非常有用的技能，它允许您通过减少发布后出现灾难性错误的可能来自信地编写和交付程序。
 
-[Pytest](https://docs.pytest.org/en/latest/) 是一个非常流行且用户友好的测试框架。我们[已经安装了它](https://labex.io/pythoncheatsheet/zh/blog/python-projects-with-poetry-and-vscode-part-1#Dependency-Management)，所以我们也将它与 _VSCode_ 集成。
+[Pytest](https://docs.pytest.org/en/latest/) 是一个非常流行且用户友好的测试框架。我们[已经安装了它](/blog/python-projects-with-poetry-and-vscode-part-1#依赖管理)，所以我们也将它与 _VSCode_ 集成。
 
 打开 **tests** 文件夹并选择 `test_how_long.py` 文件。_Poetry_ 已经为我们提供了第一个测试：
 
@@ -173,10 +161,10 @@ pytest
 
 到目前为止，我们已经：
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">启动了一个新项目</router-link>，创建了一个虚拟环境，并添加、删除了和更新了依赖项。
-- 将我们的 [虚拟环境添加到 VSCode](#setting-up-poetry-on-vscode)，[配置 _Flake8_](#flake8) 以在键入时 _检查_ 我们的代码，选择 [_Black_](#black) 作为格式化程序，并 [包含 _Pytest_](#pytest) 以在视觉上运行我们的测试。
+- [启动了一个新项目](/blog/python-projects-with-poetry-and-vscode-part-1)，创建了一个虚拟环境，并添加、删除了和更新了依赖项。
+- 将我们的 [虚拟环境添加到 VSCode](#vscode-poetry)，[配置 _Flake8_](#flake8) 以在键入时 _检查_ 我们的代码，选择 [_Black_](#black) 作为格式化程序，并 [包含 _Pytest_](#pytest) 以在视觉上运行我们的测试。
 
-最后，在<router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">第三篇，也是最后一篇文章</router-link>中，我们将：
+最后，在[第三篇，也是最后一篇文章](/blog/python-projects-with-poetry-and-vscode-part-3)中，我们将：
 
 - 编写一个示例库。
 - 使用 _Poetry_ 构建我们的项目。

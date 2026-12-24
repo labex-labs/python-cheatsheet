@@ -3,18 +3,11 @@ title: 'Función incorporada str() de Python - Hoja de trucos de Python'
 description: 'Devuelve una versión en cadena del objeto. Si no se proporciona el objeto, devuelve una cadena vacía. De lo contrario, el comportamiento de str() depende de si se proporciona la codificación o los errores.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada str() de Python
-</base-title>
+# Función incorporada str() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#func-str">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Devuelve una versión en cadena de un objeto. Si no se proporciona objeto, devuelve la cadena vacía. De lo contrario, el comportamiento de str() depende de si se proporcionan codificación o errores.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#func-str)**
+>
+> Devuelve una versión en cadena de un objeto. Si no se proporciona objeto, devuelve la cadena vacía. De lo contrario, el comportamiento de str() depende de si se proporcionan codificación o errores.
 
 ## Introducción
 
@@ -57,16 +50,16 @@ str()
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: Manipulación de Cadenas</router-link>
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: Formato de Cadenas</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Datos de Python</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
+- [Cheat Sheet: Manipulación de Cadenas](/cheatsheet/manipulating-strings)
+- [Cheat Sheet: Formato de Cadenas](/cheatsheet/string-formatting)
+- [Blog: Tipos de Datos de Python](/blog/python-data-types)
+- [repr()](/builtin/repr)
+- [ascii()](/builtin/ascii)
+- [bytes()](/builtin/bytes)
+- [format()](/builtin/format)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [dict()](/builtin/dict)
+- [set()](/builtin/set)

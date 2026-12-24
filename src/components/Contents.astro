@@ -1,0 +1,13 @@
+---
+interface Props { entries: { id: string; title: string }[] }
+const { entries } = Astro.props
+---
+<ul class="text-sm">
+  {entries.map(({ id, title }) => (
+    <li>
+      <a href={'#' + id} class="block py-2 font-medium text-muted transition hover:text-accent xl:py-1">
+        {title}
+      </a>
+    </li>
+  ))}
+</ul>

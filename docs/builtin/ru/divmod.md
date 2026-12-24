@@ -3,18 +3,11 @@ title: 'Встроенная функция Python divmod() - Шпаргалка
 description: 'Принимает два (некомплексных) числа в качестве аргументов и возвращает пару чисел, состоящую из их частного и остатка при целочисленном делении. При смешанных типах операндов применяются правила для бинарных арифметических операторов.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python divmod()
-</base-title>
+# Встроенная функция Python divmod()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#divmod">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Принимает два (некомплексных) числа в качестве аргументов и возвращает пару чисел, состоящую из их частного и остатка при целочисленном делении. При смешанных типах операндов применяются правила для бинарных арифметических операторов.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#divmod)**
+>
+> Принимает два (некомплексных) числа в качестве аргументов и возвращает пару чисел, состоящую из их частного и остатка при целочисленном делении. При смешанных типах операндов применяются правила для бинарных арифметических операторов.
 
 ## Introduction
 
@@ -42,8 +35,8 @@ print(divmod(7, 2))
 
 ## Relevant links
 
-- <router-link :to="'/cheatsheet/lists-and-tuples'">Списки и кортежи</router-link>
-- <router-link :to="'/blog/python-data-types'">Типы данных Python</router-link>
-- <router-link :to="'/builtin/int'">`int()`</router-link>
-- <router-link :to="'/builtin/float'">`float()`</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
+- [Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [Типы данных Python](/blog/python-data-types)
+- [`int()`](/builtin/int)
+- [`float()`](/builtin/float)
+- [`tuple()`](/builtin/tuple)

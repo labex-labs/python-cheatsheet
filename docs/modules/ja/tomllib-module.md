@@ -3,9 +3,7 @@ title: "Python Tomllib モジュール - Python チートシート"
 description: "`tomllib` モジュールは、Python で TOML 設定ファイルを解析します。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Tomllib モジュール
-</base-title>
+# Python Tomllib モジュール
 
 `tomllib` モジュールは、Python で TOML 設定ファイルを解析します。
 
@@ -87,6 +85,6 @@ with open('pyproject.toml', 'rb') as file:
 
 ## 関連リンク
 
-- <router-link to="/modules/json-module">モジュール: json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">チートシート: ファイルの読み書き</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [モジュール: json](/modules/json-module)
+- [チートシート: ファイルの読み書き](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

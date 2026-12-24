@@ -3,9 +3,7 @@ title: "Python Hashlib Modul - Python Spickzettel"
 description: "Das `hashlib`-Modul stellt sichere Hashfunktionen wie SHA-256 und MD5 bereit."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Hashlib Modul
-</base-title>
+# Python Hashlib Modul
 
 Das `hashlib`-Modul stellt sichere Hashfunktionen wie SHA-256 und MD5 bereit.
 
@@ -99,17 +97,12 @@ path.unlink()
 b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Für neuen Code solltest du moderne Algorithmen wie SHA-256 oder SHA-512 bevorzugen. MD5 und SHA-1 sind weiterhin für Prüfsummen nützlich, aber nicht für sicherheitskritische Einsätze geeignet.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Für neuen Code solltest du moderne Algorithmen wie SHA-256 oder SHA-512 bevorzugen. MD5 und SHA-1 sind weiterhin für Prüfsummen nützlich, aber nicht für sicherheitskritische Einsätze geeignet.
 
 ## Relevante Links
 
-- <router-link to="/modules/pathlib-module">Module: pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Spickzettel: Lesen und Schreiben von Dateien</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Module: pathlib](/modules/pathlib-module)
+- [Spickzettel: Lesen und Schreiben von Dateien](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

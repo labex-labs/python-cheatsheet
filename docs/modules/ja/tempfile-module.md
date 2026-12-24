@@ -3,9 +3,7 @@ title: "Python Tempfile モジュール - Python チートシート"
 description: "`tempfile` モジュールは、テンポラリファイルとテンポラリディレクトリを安全に作成します。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Tempfile モジュール
-</base-title>
+# Python Tempfile モジュール
 
 `tempfile` モジュールは、テンポラリファイルとテンポラリディレクトリを安全に作成します。
 
@@ -87,6 +85,6 @@ True
 
 ## 関連リンク
 
-- <router-link to="/modules/pathlib-module">モジュール: pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">チートシート: ファイルの読み書き</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [モジュール: pathlib](/modules/pathlib-module)
+- [チートシート: ファイルの読み書き](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

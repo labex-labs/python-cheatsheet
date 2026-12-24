@@ -7,29 +7,13 @@ tags: python, intermediate, vscode, packaging
 socialImage: /blog/poetry-1.jpg
 ---
 
-<route lang="yaml">
-meta:
-    layout: article
-    title: 'Python projects with Poetry and VSCode Part 1'
-    description: We'll use Poetry to start a simple project, manage dependencies and publish it on PyPI. We'll also integrate Pytest, Black, and Flake8 into VSCode directly from a Virtual Environment.
-    date: April 12, 2019
-    updated: July 3, 2022
-    tags: python, intermediate, vscode, packaging
-    socialImage: /blog/poetry-1.jpg
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Python projects with Poetry and VSCode Part 1" />
+# Python projects with Poetry and VSCode Part 1
 
 A Virtual Environment is an isolated Python installation designed to avoid filling our base one with libraries we might use for only one project. It also allows us to manage multiple versions of the same package in different projects. We could, for example, need Django 4.1 for one and 1.9 for the other.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python Poetry
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Poetry is a tool to handle dependency installation as well as building and packaging of Python packages. It only needs one file to do all of that: the new, <a target="_blank" href="https://www.python.org/dev/peps/pep-0518/">standardized</a> <code>pyproject.toml</code>`. In other words, poetry uses <code>pyproject.toml</code> to replace <code>setup.py</code>, <code>requirements.txt</code>, <code>setup.cfg</code>, <code>MANIFEST.in</code> and the newly added <code>Pipfile</code>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python Poetry**
+>
+> Poetry is a tool to handle dependency installation as well as building and packaging of Python packages. It only needs one file to do all of that: the new, [standardized](https://www.python.org/dev/peps/pep-0518/) `pyproject.toml``. In other words, poetry uses `pyproject.toml` to replace `setup.py`, `requirements.txt`, `setup.cfg`, `MANIFEST.in` and the newly added `Pipfile`.
 
 In this series of articles, we'll use [Poetry](https://poetry.eustace.io/) to manage our dependencies, build a simple project and, with a single command, publish it on [PyPI](https://pypi.org/).
 
@@ -39,7 +23,7 @@ In this first part, we will:
 - Create a Virtual Environment.
 - Manage dependencies.
 
-In the <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">second article</router-link>, we'll:
+In the [second article](/blog/python-projects-with-poetry-and-vscode-part-2), we'll:
 
 - Add our virtual Environment to [VSCode](https://code.visualstudio.com/).
 - Integrate our dev dependencies:
@@ -47,7 +31,7 @@ In the <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">sec
   - _Black_
   - _Pytest_
 
-And finally, in a <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">third article</router-link> we'll:
+And finally, in a [third article](/blog/python-projects-with-poetry-and-vscode-part-3) we'll:
 
 - Write a sample library.
 - Build our project with _Poetry_.
@@ -92,7 +76,7 @@ how-long
     └── test_how_long.py
 ```
 
-For a comprehensive guide on handling file and directory paths, which is essential for managing project structures, see the <router-link to="/cheatsheet/file-directory-path">File and directory Paths</router-link> page.
+For a comprehensive guide on handling file and directory paths, which is essential for managing project structures, see the [File and directory Paths](/cheatsheet/file-directory-path) page.
 
 > Note: To be able to publish your project, you need an available name. Use the [PyPI](https://pypi.org/) search for this.
 
@@ -224,6 +208,6 @@ In this first part, we have started a new project, created a Virtual Environment
 | `poetry remove -D [package-name]` | Remove a dev package from a Virtual Environment.       |
 | `poetry self:update`              | Update poetry to the latest stable version.            |
 
-In a <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">second article</router-link>, we will see more _Poetry_ commands, add our Virtual Environment to _VSCode_ and use the dev packages we installed to lint (Flake8), format (Black) and test (Pytest) our code inside the editor. Finally, in a third one, we will write and publish a sample library to _PyPI_.
+In a [second article](/blog/python-projects-with-poetry-and-vscode-part-2), we will see more _Poetry_ commands, add our Virtual Environment to _VSCode_ and use the dev packages we installed to lint (Flake8), format (Black) and test (Pytest) our code inside the editor. Finally, in a third one, we will write and publish a sample library to _PyPI_.
 
 Any doubt or suggestion? Please leave a comment.

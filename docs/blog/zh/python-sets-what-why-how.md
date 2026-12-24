@@ -5,32 +5,15 @@ date: 'July 27, 2018'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/sets.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Python 集合：是什么、为什么以及如何使用 - Python 速查表"
-    description: "编写代码时，实现方式不止一种。有些被认为是糟糕的，而有些则清晰、简洁且易于维护，即“Pythonic”。在本文中，我们将探讨 Python 集合如何帮助我们提高代码的可读性，并加快程序的执行速度。"
-    date: "July 27, 2018"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/sets.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Python 集合：是什么、为什么以及如何使用 - Python 速查表" />
+# Python 集合：是什么、为什么以及如何使用
 
 Python 配备了多种内置数据类型来帮助我们组织数据。这些结构包括 `lists`（列表）、`dictionaries`（字典）、`tuples`（元组）和 `sets`（集合）。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#sets">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>set</code> 是一个**无序集合**，其中**没有重复元素**。基本用途包括**成员资格测试**和**消除重复条目**。集合对象还支持数学运算，如**并集 (union)**、**交集 (intersection)**、**差集 (difference)** 和**对称差集 (symmetric difference)**。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/tutorial/datastructures.html#sets)**
+>
+> `set` 是一个**无序集合**，其中**没有重复元素**。基本用途包括**成员资格测试**和**消除重复条目**。集合对象还支持数学运算，如**并集 (union)**、**交集 (intersection)**、**差集 (difference)** 和**对称差集 (symmetric difference)**。
 
 在本文中，我们将回顾上述定义中列出的每一个元素。让我们马上开始，看看如何创建它们。
 
@@ -59,14 +42,9 @@ Python 配备了多种内置数据类型来帮助我们组织数据。这些结�
 >>>
 ```
 
-<base-warning>
-  <base-warning-title>
-    空集合
-  </base-warning-title>
-  <base-warning-content>
-    创建集合时，请确保不要使用空花括号 <code>{}</code>，否则您将得到一个空字典。
-  </base-warning-content>
-</base-warning>
+> **空集合**
+>
+> 创建集合时，请确保不要使用空花括号 `{}`，否则您将得到一个空字典。
 
 ```python
 >>> s = {}
@@ -89,14 +67,9 @@ TypeError: unhashable type: 'list'
 
 我们可以用不止一种方式编写代码。有些被认为是相当糟糕的，而另一些则被认为是*清晰、简洁和可维护的*。或者说“[Pythonic](http://docs.python-guide.org/en/latest/writing/style/)”。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="http://docs.python-guide.org/en/latest/">The Hitchhiker’s Guide to Python</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    当一位经验丰富的 Python 开发者（Pythonista）称代码片段“不够 Pythonic”时，他们通常意味着这些代码行没有遵循通用准则，并且没有以被认为是最好的（即最易读的）方式表达其意图。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [The Hitchhiker’s Guide to Python](http://docs.python-guide.org/en/latest/)**
+>
+> 当一位经验丰富的 Python 开发者（Pythonista）称代码片段“不够 Pythonic”时，他们通常意味着这些代码行没有遵循通用准则，并且没有以被认为是最好的（即最易读的）方式表达其意图。
 
 让我们开始探索 Python 集合不仅可以在可读性方面，还可以在程序执行时间方面如何帮助我们。
 
@@ -191,20 +164,18 @@ _但是_，如果我们需要做的是删除重复项，或者执行数学运算
 
 使用集合，我们不仅编写了比列表推导式*更少的代码行*，而且获得了*更具可读性*和*更高性能*的代码。
 
-<base-warning>
-  <base-warning-title>
-    记住集合是无序的
-  </base-warning-title>
-  <base-warning-content>
-    不能保证将它们转换回列表时元素的顺序会保持不变。
-  </base-warning-content>
-</base-warning>
+> **记住集合是无序的**
+>
+> 不能保证将它们转换回列表时元素的顺序会保持不变。
 
 来自 [Python 之禅 (Zen of Python)](https://www.python.org/dev/peps/pep-0020/)：
 
-> 优于丑陋。 <br>
-> 明确优于隐晦。<br>
-> 简单优于复杂。<br>
+> 优于丑陋。
+
+> 明确优于隐晦。
+
+> 简单优于复杂。
+
 > 平坦优于嵌套。
 
 集合难道不正是优美、明确、简单和扁平的吗？

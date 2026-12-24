@@ -4,20 +4,11 @@ description: 'El flujo de control es el orden en que se ejecutan o evalúan las 
 labUrl: 'https://labex.io/es/labs/python-python-control-flow-633651?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Flujo de Control de Python
-</base-title>
+# Flujo de Control de Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Flujo de control de Python
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  El flujo de control es el orden en que se ejecutan o evalúan las sentencias, instrucciones o llamadas a funciones individuales. El flujo de control de un programa Python se regula mediante sentencias condicionales, bucles y llamadas a funciones.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Flujo de control de Python**
+>
+> El flujo de control es el orden en que se ejecutan o evalúan las sentencias, instrucciones o llamadas a funciones individuales. El flujo de control de un programa Python se regula mediante sentencias condicionales, bucles y llamadas a funciones.
 
 ## Operadores de Comparación
 
@@ -90,17 +81,16 @@ True
 False
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-1" correct="B">
-<template #question>
-¿A qué se evalúa <code>'hello' == 'Hello'</code>?
-</template>
+:::quiz cheatsheet-control-flow-1
+¿A qué se evalúa `'hello' == 'Hello'`?
 
-<BaseQuizOption value="A">A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Lanza un error</BaseQuizOption>
-<BaseQuizAnswer>La comparación de cadenas en Python distingue entre mayúsculas y minúsculas. <code>'hello'</code> y <code>'Hello'</code> son cadenas diferentes, por lo que la comparación devuelve <code>False</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `True`
+- [x] `False`
+- [ ] `None`
+- [ ] Lanza un error
+
+La comparación de cadenas en Python distingue entre mayúsculas y minúsculas. `'hello'` y `'Hello'` son cadenas diferentes, por lo que la comparación devuelve `False`.
+:::
 
 ## Operadores Booleanos
 
@@ -230,17 +220,16 @@ else:  # Se ejecuta si la condición if es False
 You are not George
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-2" correct="B">
-<template #question>
-¿Cuándo se ejecuta el bloque <code>else</code> en una sentencia if-else?
-</template>
+:::quiz cheatsheet-control-flow-2
+¿Cuándo se ejecuta el bloque `else` en una sentencia if-else?
 
-<BaseQuizOption value="A">A. Siempre</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Solo cuando la condición <code>if</code> (y todas las condiciones <code>elif</code> si están presentes) son <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Solo cuando la condición <code>if</code> es <code>True</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Nunca</BaseQuizOption>
-<BaseQuizAnswer>El bloque <code>else</code> se ejecuta solo cuando la condición <code>if</code> y todas las condiciones <code>elif</code> (si las hay) se evalúan como <code>False</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Siempre
+- [x] Solo cuando la condición `if` (y todas las condiciones `elif` si están presentes) son `False`
+- [ ] Solo cuando la condición `if` es `True`
+- [ ] Nunca
+
+El bloque `else` se ejecuta solo cuando la condición `if` y todas las condiciones `elif` (si las hay) se evalúan como `False`.
+:::
 
 Solo después de que la expresión de la sentencia `if` sea `False`, se evalúa y ejecuta la sentencia `elif`:
 
@@ -339,25 +328,15 @@ teen
 
 ## Sentencia Switch-Case
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Sentencias Switch-Case
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  En los lenguajes de programación de computadoras, una sentencia switch es un tipo de mecanismo de control de selección utilizado para permitir que el valor de una variable o expresión cambie el flujo de control de la ejecución del programa mediante búsqueda y mapeo.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Sentencias Switch-Case**
+>
+> En los lenguajes de programación de computadoras, una sentencia switch es un tipo de mecanismo de control de selección utilizado para permitir que el valor de una variable o expresión cambie el flujo de control de la ejecución del programa mediante búsqueda y mapeo.
 
 Las sentencias _Switch-Case_, o **Coincidencia Estructural de Patrones** (Structural Pattern Matching), se introdujeron por primera vez en 2020 a través de [PEP 622](https://peps.python.org/pep-0622/), y luego se lanzaron oficialmente con **Python 3.10** en septiembre de 2022.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tutorial Oficial
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  El <a href="https://peps.python.org/pep-0636/" target="_blank">PEP 636</a> proporciona un tutorial oficial para la coincidencia de patrones de Python o sentencias Switch-Case.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tutorial Oficial**
+>
+> El [PEP 636](https://peps.python.org/pep-0636/) proporciona un tutorial oficial para la coincidencia de patrones de Python o sentencias Switch-Case.
 
 ### Coincidencia de valores únicos
 
@@ -497,17 +476,16 @@ Hello, world.
 Hello, world.
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-3" correct="A">
-<template #question>
-¿Qué hace un bucle <code>while</code>?
-</template>
+:::quiz cheatsheet-control-flow-3
+¿Qué hace un bucle `while`?
 
-<BaseQuizOption value="A" correct>A. Repite código mientras la condición sea <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B">B. Ejecuta el código exactamente una vez</BaseQuizOption>
-<BaseQuizOption value="C">C. Ejecuta el código un número fijo de veces</BaseQuizOption>
-<BaseQuizOption value="D">D. Omite la ejecución del código</BaseQuizOption>
-<BaseQuizAnswer>Un bucle <code>while</code> ejecuta repetidamente un bloque de código mientras la condición se evalúe como <code>True</code>. Cuando la condición se vuelve <code>False</code>, el bucle se detiene.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Repite código mientras la condición sea `True`
+- [ ] Ejecuta el código exactamente una vez
+- [ ] Ejecuta el código un número fijo de veces
+- [ ] Omite la ejecución del código
+
+Un bucle `while` ejecuta repetidamente un bloque de código mientras la condición se evalúe como `True`. Cuando la condición se vuelve `False`, el bucle se detiene.
+:::
 
 ## Sentencias break
 
@@ -570,17 +548,16 @@ Milo
 Loki
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-4" correct="C">
-<template #question>
-¿Sobre qué itera un bucle <code>for</code>?
-</template>
+:::quiz cheatsheet-control-flow-4
+¿Sobre qué itera un bucle `for`?
 
-<BaseQuizOption value="A">A. Solo números</BaseQuizOption>
-<BaseQuizOption value="B">B. Solo cadenas</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Cualquier secuencia iterable (lista, tupla, diccionario, conjunto, cadena, etc.)</BaseQuizOption>
-<BaseQuizOption value="D">D. Solo listas</BaseQuizOption>
-<BaseQuizAnswer>Un bucle <code>for</code> puede iterar sobre cualquier secuencia iterable, incluyendo listas, tuplas, diccionarios, conjuntos, cadenas y otros objetos iterables.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Solo números
+- [ ] Solo cadenas
+- [x] Cualquier secuencia iterable (lista, tupla, diccionario, conjunto, cadena, etc.)
+- [ ] Solo listas
+
+Un bucle `for` puede iterar sobre cualquier secuencia iterable, incluyendo listas, tuplas, diccionarios, conjuntos, cadenas y otros objetos iterables.
+:::
 
 ## La función range()
 
@@ -599,17 +576,16 @@ Will stop at 5! or 4? (3)
 Will stop at 5! or 4? (4)
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-5" correct="B">
-<template #question>
-¿Qué genera <code>range(5)</code>?
-</template>
+:::quiz cheatsheet-control-flow-5
+¿Qué genera `range(5)`?
 
-<BaseQuizOption value="A">A. Números del 1 al 5</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Números del 0 al 4</BaseQuizOption>
-<BaseQuizOption value="C">C. Números del 0 al 5</BaseQuizOption>
-<BaseQuizOption value="D">D. Cinco números aleatorios</BaseQuizOption>
-<BaseQuizAnswer>La función <code>range(5)</code> genera números del 0 al 4 (5 números en total). El valor de parada es exclusivo, por lo que se detiene antes de llegar a 5.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Números del 1 al 5
+- [x] Números del 0 al 4
+- [ ] Números del 0 al 5
+- [ ] Cinco números aleatorios
+
+La función `range(5)` genera números del 0 al 4 (5 números en total). El valor de parada es exclusivo, por lo que se detiene antes de llegar a 5.
+:::
 
 La función `range()` también puede modificar sus 3 argumentos predeterminados. Los dos primeros serán los valores de `start` (inicio) y `stop` (parada), y el tercero será el argumento `step` (paso). El paso es la cantidad en que se incrementa la variable después de cada iteración.
 
@@ -678,10 +654,10 @@ You typed exit.
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/basics">Básicos</router-link>
-- <router-link to="/cheatsheet/functions">Funciones</router-link>
-- <router-link to="/cheatsheet/exception-handling">Manejo de Excepciones</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Listas y Tuplas</router-link>
-- <router-link to="/cheatsheet/sets">Conjuntos</router-link>
-- <router-link to="/cheatsheet/dictionaries">Diccionarios</router-link>
-- <router-link to="/cheatsheet/comprehensions">Comprensiones</router-link>
+- [Básicos](/cheatsheet/basics)
+- [Funciones](/cheatsheet/functions)
+- [Manejo de Excepciones](/cheatsheet/exception-handling)
+- [Listas y Tuplas](/cheatsheet/lists-and-tuples)
+- [Conjuntos](/cheatsheet/sets)
+- [Diccionarios](/cheatsheet/dictionaries)
+- [Comprensiones](/cheatsheet/comprehensions)

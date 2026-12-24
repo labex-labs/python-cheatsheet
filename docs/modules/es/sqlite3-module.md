@@ -3,9 +3,7 @@ title: "Módulo SQLite3 de Python - Hoja de trucos de Python"
 description: "El módulo `sqlite3` te permite usar bases de datos SQLite directamente desde Python, sin un servidor de base de datos aparte."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo SQLite3 de Python
-</base-title>
+# Módulo SQLite3 de Python
 
 El módulo `sqlite3` te permite usar bases de datos SQLite directamente desde Python, sin un servidor de base de datos aparte.
 
@@ -46,14 +44,9 @@ connection.commit()
 
 Usa marcadores de posición en lugar de formatear cadenas SQL manualmente.
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    No construyas consultas SQL concatenando la entrada del usuario. Usa marcadores de posición como <code>?</code> para evitar errores de inyección SQL.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> No construyas consultas SQL concatenando la entrada del usuario. Usa marcadores de posición como `?` para evitar errores de inyección SQL.
 
 ## Consultar filas
 
@@ -105,6 +98,6 @@ print(rows)
 
 ## Enlaces relacionados
 
-- <router-link to="/modules/json-module">Módulo: json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Hoja de trucos: Leer y escribir archivos</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Módulo: json](/modules/json-module)
+- [Hoja de trucos: Leer y escribir archivos](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

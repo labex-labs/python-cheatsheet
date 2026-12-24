@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 type() - Python チートシート'
 description: '引数が 1 つの場合、オブジェクトの型を返します。戻り値は型オブジェクトであり、通常 object.__class__ によって返されるものと同じオブジェクトです。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python の組み込み関数 type()
-</base-title>
+# Python の組み込み関数 type()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#type">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    引数が 1 つの場合、オブジェクトの型を返します。戻り値は型オブジェクトであり、通常は object.__class__ によって返されるものと同じオブジェクトです。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#type)より**
+>
+> 引数が 1 つの場合、オブジェクトの型を返します。戻り値は型オブジェクトであり、通常は object.__class__ によって返されるものと同じオブジェクトです。
 
 ## Introduction
 
@@ -44,13 +37,13 @@ type({'a': 1, 'b': 2})
 
 ## Relevant links
 
-- <router-link to="/blog/python-data-types/">Python Data Types</router-link>
-- <router-link to="/builtin/isinstance/">isinstance()</router-link>
-- <router-link to="/builtin/issubclass/">issubclass()</router-link>
-- <router-link to="/builtin/str/">str()</router-link>
-- <router-link to="/builtin/int/">int()</router-link>
-- <router-link to="/builtin/float/">float()</router-link>
-- <router-link to="/builtin/list/">list()</router-link>
-- <router-link to="/builtin/tuple/">tuple()</router-link>
-- <router-link to="/builtin/dict/">dict()</router-link>
-- <router-link to="/builtin/set/">set()</router-link>
+- [Python Data Types](/blog/python-data-types/)
+- [isinstance()](/builtin/isinstance/)
+- [issubclass()](/builtin/issubclass/)
+- [str()](/builtin/str/)
+- [int()](/builtin/int/)
+- [float()](/builtin/float/)
+- [list()](/builtin/list/)
+- [tuple()](/builtin/tuple/)
+- [dict()](/builtin/dict/)
+- [set()](/builtin/set/)

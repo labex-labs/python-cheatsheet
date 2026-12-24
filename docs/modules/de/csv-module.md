@@ -3,22 +3,16 @@ title: 'Python CSV Modul - Python Spickzettel'
 description: 'Python bietet ein csv-Modul, das die einfache Bearbeitung von CSV-Dateien ermöglicht.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python CSV Modul
-</base-title>
+# Python CSV Modul
 
 Das `csv`-Modul bietet Werkzeuge zum Lesen und Schreiben von CSV-Dateien, die üblicherweise für den Datenaustausch verwendet werden.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    csv Modul vs. Manuelles Lesen/Schreiben von Dateien
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Obwohl Sie CSV-Dateien mit grundlegenden Dateioperationen und String-Methoden lesen und schreiben können (wie <code>open()</code> mit <code>read</code> oder <code>write</code> und <code>split()</code>), ist das <code>csv</code>-Modul dafür konzipiert, Randfälle wie Anführungszeichen in Feldern, eingebettete Trennzeichen und unterschiedliche Zeilenenden zu behandeln. Es gewährleistet die Kompatibilität mit CSV-Dateien, die von anderen Programmen (wie Excel) generiert wurden, und reduziert das Risiko von Parsing-Fehlern. Für die meisten CSV-Aufgaben sollten Sie das <code>csv</code>-Modul gegenüber manuellem Parsing bevorzugen.
-    <br>
-    Weitere Informationen zu den Grundlagen der Dateibehandlung finden Sie auf der Seite <router-link to="/cheatsheet/file-directory-path">Datei- und Verzeichnispfade</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **csv Modul vs. Manuelles Lesen/Schreiben von Dateien**
+>
+> Obwohl Sie CSV-Dateien mit grundlegenden Dateioperationen und String-Methoden lesen und schreiben können (wie `open()` mit `read` oder `write` und `split()`), ist das `csv`-Modul dafür konzipiert, Randfälle wie Anführungszeichen in Feldern, eingebettete Trennzeichen und unterschiedliche Zeilenenden zu behandeln. Es gewährleistet die Kompatibilität mit CSV-Dateien, die von anderen Programmen (wie Excel) generiert wurden, und reduziert das Risiko von Parsing-Fehlern. Für die meisten CSV-Aufgaben sollten Sie das `csv`-Modul gegenüber manuellem Parsing bevorzugen.
+>
+>
+> Weitere Informationen zu den Grundlagen der Dateibehandlung finden Sie auf der Seite [Datei- und Verzeichnispfade](/cheatsheet/file-directory-path).
 
 Um zu beginnen, importieren Sie das Modul:
 
@@ -44,7 +38,7 @@ with open(file_path, 'r', newline='') as csvfile:
     print(line)
 ```
 
-Diese Funktion gibt ein Reader-Objekt zurück, über das leicht iteriert werden kann, um jede Zeile zu erhalten. Auf jede Spalte in den entsprechenden Zeilen kann über den Index zugegriffen werden, ohne die eingebaute Funktion [`split()`](https://labex.io/pythoncheatsheet/de/cheatsheet/manipulating-strings#split) verwenden zu müssen.
+Diese Funktion gibt ein Reader-Objekt zurück, über das leicht iteriert werden kann, um jede Zeile zu erhalten. Auf jede Spalte in den entsprechenden Zeilen kann über den Index zugegriffen werden, ohne die eingebaute Funktion [`split()`](/cheatsheet/manipulating-strings#split) verwenden zu müssen.
 
 ## csv.writer()
 
@@ -164,4 +158,4 @@ Zeichen, das verwendet wird, um Felder zu kennzeichnen, die Sonderzeichen enthal
 reader = csv.reader(csvfile, quotechar="'")
 ```
 
-Weitere Details finden Sie in der <a href="https://docs.python.org/3/library/csv.html" target="_blank" rel="noopener">offiziellen Python csv Moduldokumentation</a>.
+Weitere Details finden Sie in der [offiziellen Python csv Moduldokumentation](https://docs.python.org/3/library/csv.html).

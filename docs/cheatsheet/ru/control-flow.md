@@ -4,20 +4,11 @@ description: 'Управление потоком — это порядок, в 
 labUrl: 'https://labex.io/ru/labs/python-python-control-flow-633651?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Управление потоком Python
-</base-title>
+# Управление потоком Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Управление потоком Python
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  Управление потоком — это порядок, в котором выполняются или оцениваются отдельные операторы, инструкции или вызовы функций. Управление потоком программы Python регулируется условными операторами, циклами и вызовами функций.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Управление потоком Python**
+>
+> Управление потоком — это порядок, в котором выполняются или оцениваются отдельные операторы, инструкции или вызовы функций. Управление потоком программы Python регулируется условными операторами, циклами и вызовами функций.
 
 ## Операторы сравнения
 
@@ -90,17 +81,16 @@ True
 False
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-1" correct="B">
-<template #question>
-Чему равно выражение <code>'hello' == 'Hello'</code>?
-</template>
+:::quiz cheatsheet-control-flow-1
+Чему равно выражение `'hello' == 'Hello'`?
 
-<BaseQuizOption value="A">A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Вызывает ошибку</BaseQuizOption>
-<BaseQuizAnswer>Сравнение строк в Python чувствительно к регистру. <code>'hello'</code> и <code>'Hello'</code> — разные строки, поэтому сравнение возвращает <code>False</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `True`
+- [x] `False`
+- [ ] `None`
+- [ ] Вызывает ошибку
+
+Сравнение строк в Python чувствительно к регистру. `'hello'` и `'Hello'` — разные строки, поэтому сравнение возвращает `False`.
+:::
 
 ## Логические операторы
 
@@ -230,17 +220,16 @@ else:  # Выполняется, если условие if ложно
 You are not George
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-2" correct="B">
-<template #question>
-Когда выполняется блок <code>else</code> в операторе if-else?
-</template>
+:::quiz cheatsheet-control-flow-2
+Когда выполняется блок `else` в операторе if-else?
 
-<BaseQuizOption value="A">A. Всегда</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Только когда условие <code>if</code> (и все условия <code>elif</code>, если они есть) равны <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Только когда условие <code>if</code> равно <code>True</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Никогда</BaseQuizOption>
-<BaseQuizAnswer>Блок <code>else</code> выполняется только тогда, когда условие <code>if</code> и все условия <code>elif</code> (если таковые имеются) оцениваются как <code>False</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Всегда
+- [x] Только когда условие `if` (и все условия `elif`, если они есть) равны `False`
+- [ ] Только когда условие `if` равно `True`
+- [ ] Никогда
+
+Блок `else` выполняется только тогда, когда условие `if` и все условия `elif` (если таковые имеются) оцениваются как `False`.
+:::
 
 Только после того, как выражение оператора `if` окажется `False`, оператор `elif` будет оценен и выполнен:
 
@@ -339,25 +328,15 @@ teen
 
 ## Оператор Switch-Case
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Операторы Switch-Case
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  В языках программирования оператор switch — это тип механизма управления выбором, используемый для изменения потока управления выполнением программы путем поиска и сопоставления значения переменной или выражения.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Операторы Switch-Case**
+>
+> В языках программирования оператор switch — это тип механизма управления выбором, используемый для изменения потока управления выполнением программы путем поиска и сопоставления значения переменной или выражения.
 
 Операторы _Switch-Case_, или **Структурное сопоставление шаблонов (Structural Pattern Matching)**, были впервые представлены в 2020 году через [PEP 622](https://peps.python.org/pep-0622/) и официально выпущены с **Python 3.10** в сентябре 2022 года.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Официальное руководство
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  [PEP 636](https://peps.python.org/pep-0636/) предоставляет официальное руководство по сопоставлению шаблонов Python или операторам Switch-Case.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Официальное руководство**
+>
+> [PEP 636](https://peps.python.org/pep-0636/) предоставляет официальное руководство по сопоставлению шаблонов Python или операторам Switch-Case.
 
 ### Сопоставление отдельных значений
 
@@ -497,17 +476,16 @@ Hello, world.
 Hello, world.
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-3" correct="A">
-<template #question>
-Что делает цикл <code>while</code>?
-</template>
+:::quiz cheatsheet-control-flow-3
+Что делает цикл `while`?
 
-<BaseQuizOption value="A" correct>A. Повторяет код, пока условие <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B">B. Выполняет код ровно один раз</BaseQuizOption>
-<BaseQuizOption value="C">C. Выполняет код фиксированное количество раз</BaseQuizOption>
-<BaseQuizOption value="D">D. Пропускает выполнение кода</BaseQuizOption>
-<BaseQuizAnswer>Цикл <code>while</code> многократно выполняет блок кода, пока условие оценивается как <code>True</code>. Когда условие становится <code>False</code>, цикл останавливается.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Повторяет код, пока условие `True`
+- [ ] Выполняет код ровно один раз
+- [ ] Выполняет код фиксированное количество раз
+- [ ] Пропускает выполнение кода
+
+Цикл `while` многократно выполняет блок кода, пока условие оценивается как `True`. Когда условие становится `False`, цикл останавливается.
+:::
 
 ## Операторы break
 
@@ -570,17 +548,16 @@ Milo
 Loki
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-4" correct="C">
-<template #question>
-Что перебирает цикл <code>for</code>?
-</template>
+:::quiz cheatsheet-control-flow-4
+Что перебирает цикл `for`?
 
-<BaseQuizOption value="A">A. Только числа</BaseQuizOption>
-<BaseQuizOption value="B">B. Только строки</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Любая итерируемая последовательность (список, кортеж, словарь, множество и т. д.)</BaseQuizOption>
-<BaseQuizOption value="D">D. Только списки</BaseQuizOption>
-<BaseQuizAnswer>Цикл <code>for</code> может перебирать любую итерируемую последовательность, включая списки, кортежи, словари, множества, строки и другие итерируемые объекты.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Только числа
+- [ ] Только строки
+- [x] Любая итерируемая последовательность (список, кортеж, словарь, множество и т. д.)
+- [ ] Только списки
+
+Цикл `for` может перебирать любую итерируемую последовательность, включая списки, кортежи, словари, множества, строки и другие итерируемые объекты.
+:::
 
 ## Функция range()
 
@@ -599,17 +576,16 @@ Will stop at 5! or 4? (3)
 Will stop at 5! or 4? (4)
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-5" correct="B">
-<template #question>
-Что генерирует <code>range(5)</code>?
-</template>
+:::quiz cheatsheet-control-flow-5
+Что генерирует `range(5)`?
 
-<BaseQuizOption value="A">A. Числа от 1 до 5</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Числа от 0 до 4</BaseQuizOption>
-<BaseQuizOption value="C">C. Числа от 0 до 5</BaseQuizOption>
-<BaseQuizOption value="D">D. Пять случайных чисел</BaseQuizOption>
-<BaseQuizAnswer>Функция <code>range(5)</code> генерирует числа от 0 до 4 (всего 5 чисел). Конечное значение не включается, поэтому она останавливается, не достигая 5.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Числа от 1 до 5
+- [x] Числа от 0 до 4
+- [ ] Числа от 0 до 5
+- [ ] Пять случайных чисел
+
+Функция `range(5)` генерирует числа от 0 до 4 (всего 5 чисел). Конечное значение не включается, поэтому она останавливается, не достигая 5.
+:::
 
 Функция `range()` также может изменять свои 3 значения по умолчанию. Первые два будут значениями `start` (начало) и `stop` (конец), а третье будет аргументом `step` (шаг). Шаг — это величина, на которую увеличивается переменная после каждой итерации.
 
@@ -678,10 +654,10 @@ You typed exit.
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/basics">Основы</router-link>
-- <router-link to="/cheatsheet/functions">Функции</router-link>
-- <router-link to="/cheatsheet/exception-handling">Обработка исключений</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Списки и кортежи</router-link>
-- <router-link to="/cheatsheet/sets">Множества</router-link>
-- <router-link to="/cheatsheet/dictionaries">Словари</router-link>
-- <router-link to="/cheatsheet/comprehensions">Генераторы (Comprehensions)</router-link>
+- [Основы](/cheatsheet/basics)
+- [Функции](/cheatsheet/functions)
+- [Обработка исключений](/cheatsheet/exception-handling)
+- [Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [Множества](/cheatsheet/sets)
+- [Словари](/cheatsheet/dictionaries)
+- [Генераторы (Comprehensions)](/cheatsheet/comprehensions)

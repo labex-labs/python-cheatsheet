@@ -3,18 +3,11 @@ title: 'Python 内置函数 classmethod() - Python 速查表'
 description: '将方法转换为类方法。类方法接收类作为隐式的第一个参数，就像实例方法接收实例一样。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python classmethod() 内置函数
-</base-title>
+# Python classmethod() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#classmethod">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   将一个方法转换为一个类方法。类方法接收类作为隐式的第一个参数，就像实例方法接收实例一样。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#classmethod)**
+>
+> 将一个方法转换为一个类方法。类方法接收类作为隐式的第一个参数，就像实例方法接收实例一样。
 
 ## 简介
 
@@ -55,9 +48,9 @@ Name: John, Age: 30
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP 基础</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: 装饰器</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: 函数</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
+- [Cheat Sheet: OOP 基础](/cheatsheet/oop-basics)
+- [Cheat Sheet: 装饰器](/cheatsheet/decorators)
+- [Cheat Sheet: 函数](/cheatsheet/functions)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [object()](/builtin/object)

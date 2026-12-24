@@ -3,18 +3,11 @@ title: 'Встроенная функция Python print() - Шпаргалка 
 description: 'Вывод объектов в текстовый поток файла, разделенных sep и завершающихся end. sep, end, file и flush, если присутствуют, должны передаваться как именованные аргументы.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python print()
-</base-title>
+# Встроенная функция Python print()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#print">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Выводит значения аргументов в текстовый поток file, разделяя их с помощью sep и завершая концом end. sep, end, file и flush, если присутствуют, должны быть заданы как именованные аргументы.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#print)**
+>
+> Выводит значения аргументов в текстовый поток file, разделяя их с помощью sep и завершая концом end. sep, end, file и flush, если присутствуют, должны быть заданы как именованные аргументы.
 
 ## Introduction
 
@@ -65,10 +58,10 @@ cats,dogs,mice
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: Форматирование строк</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: Манипулирование строками</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
+- [Cheat Sheet: Форматирование строк](/cheatsheet/string-formatting)
+- [Cheat Sheet: Манипулирование строками](/cheatsheet/manipulating-strings)
+- [format()](/builtin/format)
+- [input()](/builtin/input)
+- [open()](/builtin/open)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)

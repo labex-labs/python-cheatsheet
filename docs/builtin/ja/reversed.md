@@ -3,22 +3,15 @@ title: 'Python 組み込み関数 reversed() - Python チートシート'
 description: '__reversed__() メソッドを持つオブジェクト、またはシーケンスプロトコル（__len__() メソッドと整数引数で 0 から始まる__getitem__() メソッド）をサポートするオブジェクトから、逆順イテレータを返します。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python reversed() ビルトイン関数
-</base-title>
+# Python reversed() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#reversed">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   逆順イテレータを返します。seq は __reversed__() メソッドを持つオブジェクト、またはシーケンスプロトコル（__len__() メソッドと、0 から始まる整数引数による __getitem__() メソッド）をサポートするオブジェクトでなければなりません。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#reversed)より**
+>
+> 逆順イテレータを返します。seq は __reversed__() メソッドを持つオブジェクト、またはシーケンスプロトコル（__len__() メソッドと、0 から始まる整数引数による __getitem__() メソッド）をサポートするオブジェクトでなければなりません。
 
 ## 導入
 
-`reversed()` 関数は逆順イテレータを返します。これは、シーケンス（<router-link to="/builtin/list">リスト</router-link>、<router-link to="/builtin/tuple">タプル</router-link>、または <router-link to="/builtin/str">文字列</router-link>など）を逆順にループするために使用できることを意味します。元のシーケンスを変更するのではなく、末尾から先頭へ要素を生成する新しいイテレータを提供します。
+`reversed()` 関数は逆順イテレータを返します。これは、シーケンス（[リスト](/builtin/list)、[タプル](/builtin/tuple)、または [文字列](/builtin/str)など）を逆順にループするために使用できることを意味します。元のシーケンスを変更するのではなく、末尾から先頭へ要素を生成する新しいイテレータを提供します。
 
 ### 例
 
@@ -66,10 +59,10 @@ print(next(i))
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/control-flow">チートシート：制御フロー (for ループ)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">チートシート：リストとタプル</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
+- [チートシート：制御フロー (for ループ)](/cheatsheet/control-flow)
+- [チートシート：リストとタプル](/cheatsheet/lists-and-tuples)
+- [sorted()](/builtin/sorted)
+- [len()](/builtin/len)
+- [next()](/builtin/next)
+- [list()](/builtin/list)
+- [iter()](/builtin/iter)

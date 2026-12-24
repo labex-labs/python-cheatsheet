@@ -4,22 +4,13 @@ description: 'Python の辞書は、キーと値のペアを順序付けて格�
 labUrl: 'https://labex.io/ja/labs/python-python-dictionaries-633655?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 辞書
-</base-title>
+# Python 辞書
 
-<base-lab-url :url="frontmatter.labUrl" />
+Python において、辞書（dictionary）は、_順序付けられた_（Python 3.7 以降）`key`: `value` ペアのコレクションです。
 
-Python において、辞書（dictionary）は、_順序付けられた_（Python > 3.7 以降）`key`: `value` ペアのコレクションです。
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python 3 の <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#dictionaries">ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    辞書に対する主な操作は、あるキーに関連付けられた値を格納することと、キーが与えられたときにその値を取り出すことです。また、<code>del</code> を使ってキー:値のペアを削除することも可能です。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python 3 の [ドキュメント](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)より**
+>
+> 辞書に対する主な操作は、あるキーに関連付けられた値を格納することと、キーが与えられたときにその値を取り出すことです。また、`del` を使ってキー:値のペアを削除することも可能です。
 
 辞書の例：
 
@@ -51,7 +42,7 @@ print(my_cat)
 
 ## サブスクリプト演算子 `[]` を使用した値の取得
 
-キーが辞書内に存在しない場合、<a target="_blank" href="https://docs.python.org/3/library/exceptions.html#KeyError">`KeyError`</a> が発生します。
+キーが辞書内に存在しない場合、[`KeyError`](https://docs.python.org/3/library/exceptions.html#KeyError) が発生します。
 
 ```python
 my_cat = {
@@ -124,7 +115,7 @@ age
 
 ## items()
 
-`items()` メソッドは、辞書の**アイテム**を取得し、それらを <router-link to=/cheatsheet/lists-and-tuples#the-tuple-data-type>タプル</router-link> として返します。
+`items()` メソッドは、辞書の**アイテム**を取得し、それらを [タプル](/cheatsheet/lists-and-tuples#tuple) として返します。
 
 ```python
 pet = {'color': 'red', 'age': 42}
@@ -239,17 +230,16 @@ wife
 {'name': 'Rose', 'hair': 'brown'}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-1" correct="B">
-<template #question>
-辞書に対して <code>pop()</code> が呼び出された場合、何が起こりますか？
-</template>
+:::quiz cheatsheet-dictionaries-1
+辞書に対して `pop()` が呼び出された場合、何が起こりますか？
 
-<BaseQuizOption value="A">A. キーと値のペアのみが削除される</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 指定されたキーの値が削除され、その値が返される</BaseQuizOption>
-<BaseQuizOption value="C">C. 値が返されるだけで、削除はされない</BaseQuizOption>
-<BaseQuizOption value="D">D. 辞書内のすべてのアイテムが削除される</BaseQuizOption>
-<BaseQuizAnswer><code>pop()</code> メソッドは、指定されたキーのキーと値のペアを削除し、その値を返します。キーが存在しない場合は、<code>KeyError</code> が発生します (デフォルト値が指定されていない限り)。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] キーと値のペアのみが削除される
+- [x] 指定されたキーの値が削除され、その値が返される
+- [ ] 値が返されるだけで、削除はされない
+- [ ] 辞書内のすべてのアイテムが削除される
+
+`pop()` メソッドは、指定されたキーのキーと値のペアを削除し、その値を返します。キーが存在しない場合は、`KeyError` が発生します (デフォルト値が指定されていない限り)。
+:::
 
 ### popitem()
 
@@ -383,26 +373,25 @@ dict_c
 {'b': 2, 'c': 4, 'a': 1}
 ```
 
-<BaseQuiz id="cheatsheet-dictionaries-2" correct="B">
-<template #question>
-<code>{**dict_b, **dict_a}</code> を使用して 2 つの辞書を結合する場合、両方の辞書に同じキーがある場合、どうなりますか？
-</template>
+:::quiz cheatsheet-dictionaries-2
+`{**dict_b, **dict_a}` を使用して 2 つの辞書を結合する場合、両方の辞書に同じキーがある場合、どうなりますか？
 
-<BaseQuizOption value="A">A. <code>dict_b</code> の値が <code>dict_a</code> の値を上書きする</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>dict_a</code> の値が <code>dict_b</code> の値を上書きする</BaseQuizOption>
-<BaseQuizOption value="C">C. 両方の値がリストに保持される</BaseQuizOption>
-<BaseQuizOption value="D">D. エラーが発生する</BaseQuizOption>
-<BaseQuizAnswer><code>\*\*</code> アンパッキング演算子を使用して辞書を結合する場合、両方の辞書に同じキーがある場合、後に出てくる辞書 (この場合は <code>dict_a</code>) の値が、先に出てくる辞書の値よりも優先されます (上書きされます)。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `dict_b` の値が `dict_a` の値を上書きする
+- [x] `dict_a` の値が `dict_b` の値を上書きする
+- [ ] 両方の値がリストに保持される
+- [ ] エラーが発生する
+
+`**` アンパッキング演算子を使用して辞書を結合する場合、両方の辞書に同じキーがある場合、後に出てくる辞書 (この場合は `dict_a`) の値が、先に出てくる辞書の値よりも優先されます (上書きされます)。
+:::
 
 ## 関連リンク
 
-- <router-link to="/blog/python-data-types">Python データ型ブログ記事</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args と \*\*kwargs の簡単な使い方</router-link>
-- <router-link to="/cheatsheet/comprehensions">内包表記</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args と Kwargs</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python 内包表記 ステップバイステップ</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
+- [Python データ型ブログ記事](/blog/python-data-types)
+- [Python \*args と \*\*kwargs の簡単な使い方](/blog/python-easy-args-kwargs)
+- [内包表記](/cheatsheet/comprehensions)
+- [Args と Kwargs](/cheatsheet/args-and-kwargs)
+- [Python 内包表記 ステップバイステップ](/blog/python-comprehensions-step-by-step)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)
+- [iter()](/builtin/iter)
+- [zip()](/builtin/zip)

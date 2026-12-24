@@ -3,9 +3,7 @@ title: 'Módulo Random de Python - Hoja de Trucos de Python'
 description: 'El módulo random es un módulo incorporado que permite generar elementos aleatorios.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Random de Python
-</base-title>
+# Módulo Random de Python
 
 El módulo [random](https://docs.python.org/3/library/random.html) es un módulo incorporado que nos permite generar elementos aleatorios.
 
@@ -342,9 +340,9 @@ random.uniform(1, 5)
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas y Tuplas</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Datos de Python</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [Cheat Sheet: Listas y Tuplas](/cheatsheet/lists-and-tuples)
+- [Blog: Tipos de Datos de Python](/blog/python-data-types)
+- [list()](/builtin/list)
+- [set()](/builtin/set)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

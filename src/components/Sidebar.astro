@@ -1,0 +1,38 @@
+---
+import type { Locale } from '../../shared/site'
+import { collectionHref, href, translations, topicName } from '../lib/site'
+import { groups } from '../lib/topics'
+
+interface Props { lang: Locale; topic: string }
+const { lang, topic } = Astro.props
+const { sidebar, home } = translations(lang)
+---
+<nav class="flex-1" aria-label={sidebar.all}>
+  <a href={href(lang)} aria-current={!topic ? 'page' : undefined}
+    class="mb-4 block font-display text-base font-medium text-ink hover:text-accent aria-[current=page]:text-accent">
+    {sidebar.all}
+  </a>
+  {groups.map(({ id, items }) => (
+    <details class="group" open={items.some(item => item.slug === topic)}>
+      <summary class="flex cursor-pointer list-none items-center gap-2 rounded py-2 font-display font-medium leading-7 text-body hover:text-accent">
+        <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"
+          class="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-90 motion-reduce:transition-none">
+          <path d="m6 4 4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        {sidebar.categories[id]}
+      </summary>
+      <ul class="mb-3 ml-2 space-y-2 border-l border-slate-200 text-base dark:border-slate-800 lg:space-y-1.5 lg:text-sm">
+        {items.map(({ slug, name }) => (
+          <li class="relative">
+            <a href={href(lang, slug)} aria-current={topic === slug ? 'page' : undefined}
+              class:list={['-ml-px block border-l pl-4 transition duration-150', topic === slug
+                ? 'border-current font-semibold text-accent'
+                : 'border-transparent text-muted hover:border-accent hover:text-ink']}>{topicName(lang, { slug, name })}</a>
+          </li>
+        ))}
+      </ul>
+    </details>
+  ))}
+  <a class="mt-4 block text-sm text-muted" href={href(lang, 'blog')}>{sidebar.categories.blog}</a>
+  <a class="mt-3 block text-sm text-accent hover:underline" href={collectionHref(lang)}>{home.more} →</a>
+</nav>

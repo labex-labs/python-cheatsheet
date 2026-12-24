@@ -3,9 +3,7 @@ title: Python Hashlib Module - Python Cheat Sheet
 description: The hashlib module provides secure hash functions such as SHA-256 and MD5.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Hashlib Module
-</base-title>
+# Python Hashlib Module
 
 The `hashlib` module provides secure hash functions such as SHA-256 and MD5.
 
@@ -99,17 +97,12 @@ path.unlink()
 b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Prefer modern algorithms such as SHA-256 or SHA-512 for new code. MD5 and SHA-1 are still useful for checksums, but they are not suitable for security-sensitive uses.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Prefer modern algorithms such as SHA-256 or SHA-512 for new code. MD5 and SHA-1 are still useful for checksums, but they are not suitable for security-sensitive uses.
 
 ## Relevant links
 
-- <router-link to="/modules/pathlib-module">Module: pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Reading and Writing Files</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Module: pathlib](/modules/pathlib-module)
+- [Cheat Sheet: Reading and Writing Files](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

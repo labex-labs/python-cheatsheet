@@ -3,18 +3,11 @@ title: 'Python sorted()-Funktion – Python Spickzettel'
 description: 'Gibt eine neue sortierte Liste aus den Elementen im iterierbaren Objekt zurück.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python eingebaute Funktion sorted()
-</base-title>
+# Python eingebaute Funktion sorted()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#sorted">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt eine neue sortierte Liste aus den Elementen im iterierbaren Objekt zurück.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#sorted)**
+>
+> Gibt eine neue sortierte Liste aus den Elementen im iterierbaren Objekt zurück.
 
 ## Einführung
 
@@ -62,10 +55,10 @@ print(sorted_numbers_desc)
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Spickzettel: Listen und Tupel</router-link>
-- <router-link to="/cheatsheet/dictionaries">Spickzettel: Dictionaries</router-link>
-- <router-link to="/cheatsheet/functions">Spickzettel: Funktionen (für das key Argument)</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/max">max()</router-link>
+- [Spickzettel: Listen und Tupel](/cheatsheet/lists-and-tuples)
+- [Spickzettel: Dictionaries](/cheatsheet/dictionaries)
+- [Spickzettel: Funktionen (für das key Argument)](/cheatsheet/functions)
+- [list()](/builtin/list)
+- [reversed()](/builtin/reversed)
+- [min()](/builtin/min)
+- [max()](/builtin/max)

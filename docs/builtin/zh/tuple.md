@@ -3,18 +3,11 @@ title: 'Python tuple() 内置函数 - Python 速查表'
 description: 'tuple 实际上是一种不可变序列类型，而非函数，如《元组和序列类型 — list、tuple、range》中所述。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python tuple() 内置函数
-</base-title>
+# Python tuple() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#tuple">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    tuple 实际上是一个不可变序列类型，而不是一个函数，如在 元组和序列类型 — list, tuple, range 中所述。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#tuple)**
+>
+> tuple 实际上是一个不可变序列类型，而不是一个函数，如在 元组和序列类型 — list, tuple, range 中所述。
 
 ## 简介
 
@@ -49,15 +42,15 @@ print(my_tuple)
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/lists-and-tuples">速查表：列表和元组</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">速查表：\*args 和 \*\*kwargs</router-link>
-- <router-link to="/blog/python-data-types">博客：Python 数据类型</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">博客：\*args 和 \*\*kwargs 解释</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [速查表：列表和元组](/cheatsheet/lists-and-tuples)
+- [速查表：\*args 和 \*\*kwargs](/cheatsheet/args-and-kwargs)
+- [博客：Python 数据类型](/blog/python-data-types)
+- [博客：\*args 和 \*\*kwargs 解释](/blog/python-easy-args-kwargs)
+- [len()](/builtin/len)
+- [sorted()](/builtin/sorted)
+- [reversed()](/builtin/reversed)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [list()](/builtin/list)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)

@@ -3,18 +3,11 @@ title: 'Python 내장 함수 property() - Python 치트 시트'
 description: '속성 (property) 속성을 반환합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python property() 내장 함수
-</base-title>
+# Python property() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#property">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   속성 (property) 속성을 반환합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#property)에서 발췌**
+>
+> 속성 (property) 속성을 반환합니다.
 
 ## 소개
 
@@ -72,9 +65,9 @@ John
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/oop-basics">치트시트: OOP 기본 사항</router-link>
-- <router-link to="/cheatsheet/decorators">치트시트: 데코레이터</router-link>
-- <router-link to="/cheatsheet/dataclasses">치트시트: 데이터클래스</router-link>
-- <router-link to="/builtin/getattr">getattr()</router-link>
-- <router-link to="/builtin/setattr">setattr()</router-link>
-- <router-link to="/builtin/delattr">delattr()</router-link>
+- [치트시트: OOP 기본 사항](/cheatsheet/oop-basics)
+- [치트시트: 데코레이터](/cheatsheet/decorators)
+- [치트시트: 데이터클래스](/cheatsheet/dataclasses)
+- [getattr()](/builtin/getattr)
+- [setattr()](/builtin/setattr)
+- [delattr()](/builtin/delattr)

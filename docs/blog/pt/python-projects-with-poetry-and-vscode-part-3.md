@@ -5,23 +5,11 @@ date: 'May 21, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-3.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Projetos Python com Poetry e VSCode Parte 3 - Guia Rápido Python"
-    description: "Finalmente, nesta terceira parte, escreveremos uma biblioteca de exemplo, construiremos nosso projeto com *Poetry* e o publicaremos no PyPI."
-    date: "May 21, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-3.jpg"
-</route>
+# Projetos Python com Poetry e VSCode Parte 3
 
-<blog-title-header :frontmatter="frontmatter" title="Projetos Python com Poetry e VSCode Parte 3 - Guia Rápido Python" />
-
-No <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">primeiro artigo</router-link> começamos um novo projeto, criamos um Ambiente Virtual e gerenciamos as dependências. Na <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">segunda parte</router-link>, adicionamos nosso Ambiente Virtual ao [VSCode](https://code.visualstudio.com/) e integramos nossas dependências de desenvolvimento.
+No [primeiro artigo](/blog/python-projects-with-poetry-and-vscode-part-1) começamos um novo projeto, criamos um Ambiente Virtual e gerenciamos as dependências. Na [segunda parte](/blog/python-projects-with-poetry-and-vscode-part-2), adicionamos nosso Ambiente Virtual ao [VSCode](https://code.visualstudio.com/) e integramos nossas dependências de desenvolvimento.
 
 E finalmente, nesta terceira e última parte, faremos:
 
@@ -173,7 +161,7 @@ Você pode agora usar `poetry install` no seu terminal para instalar e provar se
 Execution Time: 705 ms.
 ```
 
-[Execute os testes](https://labex.io/pythoncheatsheet/pt/blog/python-projects-with-poetry-and-vscode-part-2#Pytest) e se tudo estiver correto, siga em frente.
+[Execute os testes](/blog/python-projects-with-poetry-and-vscode-part-2#pytest) e se tudo estiver correto, siga em frente.
 
 ## Construção e Publicação
 

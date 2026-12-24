@@ -3,9 +3,7 @@ title: "Python re Modul - Python Spickzettel"
 description: "Das `re`-Modul erlaubt dir, Text mit regulären Ausdrücken zu suchen, abzugleichen, zu teilen und zu ersetzen."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python re Modul
-</base-title>
+# Python re Modul
 
 Das `re`-Modul erlaubt dir, Text mit regulären Ausdrücken zu suchen, abzugleichen, zu teilen und zu ersetzen.
 
@@ -112,6 +110,6 @@ No match
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/regular-expressions">Spickzettel: Reguläre Ausdrücke</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Spickzettel: Zeichenketten bearbeiten</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Spickzettel: Reguläre Ausdrücke](/cheatsheet/regular-expressions)
+- [Spickzettel: Zeichenketten bearbeiten](/cheatsheet/manipulating-strings)
+- [str()](/builtin/str)

@@ -3,18 +3,11 @@ title: 'Fonction intégrée print() en Python - Aide-mémoire Python'
 description: "Imprime des objets dans le flux de texte fichier, séparés par sep et suivis de end. sep, end, file et flush, s'ils sont présents, doivent être fournis comme arguments par mot-clé."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python print()
-</base-title>
+# Fonction intégrée Python print()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    À partir de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#print">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Affiche les objets dans le flux de texte fichier, séparés par sep et suivis de end. sep, end, file, et flush, s'ils sont présents, doivent être donnés comme arguments par mot-clé.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **À partir de la [documentation Python 3](https://docs.python.org/3/library/functions.html#print)**
+>
+> Affiche les objets dans le flux de texte fichier, séparés par sep et suivis de end. sep, end, file, et flush, s'ils sont présents, doivent être donnés comme arguments par mot-clé.
 
 ## Introduction
 
@@ -65,10 +58,10 @@ cats,dogs,mice
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet : Formatage de chaînes</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet : Manipulation de chaînes</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
+- [Cheat Sheet : Formatage de chaînes](/cheatsheet/string-formatting)
+- [Cheat Sheet : Manipulation de chaînes](/cheatsheet/manipulating-strings)
+- [format()](/builtin/format)
+- [input()](/builtin/input)
+- [open()](/builtin/open)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)

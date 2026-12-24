@@ -3,9 +3,7 @@ title: Python SQLite3 Module - Python Cheat Sheet
 description: The sqlite3 module lets you use SQLite databases directly from Python without a separate database server.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python SQLite3 Module
-</base-title>
+# Python SQLite3 Module
 
 The `sqlite3` module lets you use SQLite databases directly from Python without a separate database server.
 
@@ -46,14 +44,9 @@ connection.commit()
 
 Use placeholders instead of formatting SQL strings manually.
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Do not build SQL queries by concatenating user input. Use placeholders like <code>?</code> to avoid SQL injection bugs.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Do not build SQL queries by concatenating user input. Use placeholders like `?` to avoid SQL injection bugs.
 
 ## Querying rows
 
@@ -105,6 +98,6 @@ print(rows)
 
 ## Relevant links
 
-- <router-link to="/modules/json-module">Module: json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Reading and Writing Files</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Module: json](/modules/json-module)
+- [Cheat Sheet: Reading and Writing Files](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

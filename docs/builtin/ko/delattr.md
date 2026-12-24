@@ -3,22 +3,15 @@ title: 'Python delattr() 내장 함수 - Python 치트 시트'
 description: "setattr() 와 관련된 함수입니다. 인수는 객체와 문자열이며, 문자열은 객체의 속성 이름이어야 합니다. 이 함수는 객체가 허용하는 경우 해당 속성을 삭제합니다. 예를 들어, delattr(x, 'foobar') 는 del x.foobar 와 동일합니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python delattr() 내장 함수
-</base-title>
+# Python delattr() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#delattr">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   이것은 `setattr()`의 상대 함수입니다. 인수는 객체와 문자열입니다. 문자열은 객체의 속성 중 하나의 이름이어야 합니다. 객체가 허용하는 경우 해당 속성을 삭제합니다. 예를 들어, `delattr(x, 'foobar')`는 `del x.foobar`와 동일합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#delattr)에서 발췌**
+>
+> 이것은 `setattr()`의 상대 함수입니다. 인수는 객체와 문자열입니다. 문자열은 객체의 속성 중 하나의 이름이어야 합니다. 객체가 허용하는 경우 해당 속성을 삭제합니다. 예를 들어, `delattr(x, 'foobar')`는 `del x.foobar`와 동일합니다.
 
 ## 소개
 
-Python 의 `delattr()` 함수는 객체에서 속성을 삭제하는 데 사용됩니다. 이는 `setattr()` 및 <router-link to="/builtin/getattr">`getattr()`</router-link>의 대응 함수입니다.
+Python 의 `delattr()` 함수는 객체에서 속성을 삭제하는 데 사용됩니다. 이는 `setattr()` 및 [`getattr()`](/builtin/getattr)의 대응 함수입니다.
 
 ## 구문
 
@@ -68,7 +61,7 @@ Error: age
 
 ## 관련 링크
 
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/builtin/getattr'">`getattr()`</router-link>
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP 기본 사항</router-link>
+- [`setattr()`](/builtin/setattr)
+- [`getattr()`](/builtin/getattr)
+- [`hasattr()`](/builtin/hasattr)
+- [OOP 기본 사항](/cheatsheet/oop-basics)

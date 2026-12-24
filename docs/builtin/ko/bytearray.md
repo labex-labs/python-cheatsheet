@@ -3,18 +3,11 @@ title: 'Python bytearray() 내장 함수 - Python 치트 시트'
 description: '새로운 바이트 배열을 반환합니다. bytearray 클래스는 0 에서 255 사이의 정수로 이루어진 변경 가능한 시퀀스입니다. 변경 가능한 시퀀스 유형에 설명된 대부분의 일반적인 메서드와 bytes 타입이 가진 대부분의 메서드를 가지고 있습니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python bytearray() 내장 함수
-</base-title>
+# Python bytearray() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#bytearray">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    새로운 바이트 배열을 반환합니다. bytearray 클래스는 범위 [...]. 내의 정수들의 변경 가능한 시퀀스입니다. 이는 변경 가능한 시퀀스 유형에 설명된 대부분의 일반적인 변경 가능한 시퀀스 메서드와 bytes 타입이 가진 대부분의 메서드를 가지고 있습니다 [...].
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#bytearray)에서 발췌**
+>
+> 새로운 바이트 배열을 반환합니다. bytearray 클래스는 범위 [...]. 내의 정수들의 변경 가능한 시퀀스입니다. 이는 변경 가능한 시퀀스 유형에 설명된 대부분의 일반적인 변경 가능한 시퀀스 메서드와 bytes 타입이 가진 대부분의 메서드를 가지고 있습니다 [...].
 
 ## 소개
 
@@ -55,11 +48,11 @@ bytearray(b'hello!')
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/reading-and-writing-files">치트 시트: 파일 읽기 및 쓰기</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">치트 시트: 리스트와 튜플</router-link>
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 타입</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/memoryview">memoryview()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [치트 시트: 파일 읽기 및 쓰기](/cheatsheet/reading-and-writing-files)
+- [치트 시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
+- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [bytes()](/builtin/bytes)
+- [str()](/builtin/str)
+- [memoryview()](/builtin/memoryview)
+- [open()](/builtin/open)
+- [int()](/builtin/int)

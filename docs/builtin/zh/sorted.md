@@ -3,18 +3,11 @@ title: 'Python sorted() 内置函数 - Python 速查表'
 description: '从可迭代对象中的元素返回一个新排序的列表。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python sorted() 内置函数
-</base-title>
+# Python sorted() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#sorted">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   从可迭代对象中的元素返回一个新的已排序列表。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#sorted)**
+>
+> 从可迭代对象中的元素返回一个新的已排序列表。
 
 ## 简介
 
@@ -62,10 +55,10 @@ print(sorted_numbers_desc)
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/lists-and-tuples">备忘单：列表和元组</router-link>
-- <router-link to="/cheatsheet/dictionaries">备忘单：字典</router-link>
-- <router-link to="/cheatsheet/functions">备忘单：函数 (关于 key 参数)</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/max">max()</router-link>
+- [备忘单：列表和元组](/cheatsheet/lists-and-tuples)
+- [备忘单：字典](/cheatsheet/dictionaries)
+- [备忘单：函数 (关于 key 参数)](/cheatsheet/functions)
+- [list()](/builtin/list)
+- [reversed()](/builtin/reversed)
+- [min()](/builtin/min)
+- [max()](/builtin/max)

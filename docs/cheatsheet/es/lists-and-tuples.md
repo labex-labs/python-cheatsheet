@@ -1,16 +1,19 @@
 ---
 title: 'Listas y Tuplas de Python - Hoja de Trucos de Python'
-description: 'En Python, las Listas son uno de los 4 tipos de datos utilizados para almacenar colecciones de información.'
+description: "Usa una lista para añadir, quitar o sustituir elementos y una tupla para una secuencia fija. Ambas permiten acceder por índice, extraer segmentos y desempaquetar valores."
 labUrl: 'https://labex.io/es/labs/python-python-lists-and-tuples-633660?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Listas de Python
-</base-title>
+# Listas y Tuplas de Python
 
-<base-lab-url :url="frontmatter.labUrl" />
+Usa una lista para añadir, quitar o sustituir elementos y una tupla para una secuencia fija. Ambas permiten acceder por índice, extraer segmentos y desempaquetar valores.
 
-Las listas son uno de los 4 tipos de datos en Python que se utilizan para almacenar colecciones de datos.
+| Tarea | Expresión | Resultado |
+| --- | --- | --- |
+| Último elemento | `[1, 2, 3][-1]` | `3` |
+| Dos primeros | `[1, 2, 3][:2]` | `[1, 2]` |
+| Invertir una tupla | `(1, 2)[::-1]` | `(2, 1)` |
+| Tupla de un elemento | `(1,)` | `(1,)` |
 
 ```python
 # List: colección ordenada de elementos encerrados entre corchetes
@@ -83,17 +86,16 @@ f'The {furniture[-1]} is bigger than the {furniture[-3]}'
 'The shelf is bigger than the chair'
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-1" correct="B">
-<template #question>
-¿Qué devuelve <code>furniture[-1]</code> si <code>furniture = ['table', 'chair', 'rack', 'shelf']</code>?
-</template>
+:::quiz cheatsheet-lists-and-tuples-1
+¿Qué devuelve `furniture[-1]` si `furniture = ['table', 'chair', 'rack', 'shelf']`?
 
-<BaseQuizOption value="A">A. <code>'table'</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>'shelf'</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>['shelf']</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>IndexError</code></BaseQuizOption>
-<BaseQuizAnswer>Los índices negativos acceden a los elementos desde el final de la lista. <code>-1</code> se refiere al último elemento, <code>-2</code> al penúltimo, y así sucesivamente.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'table'`
+- [x] `'shelf'`
+- [ ] `['shelf']`
+- [ ] `IndexError`
+
+Los índices negativos acceden a los elementos desde el final de la lista. `-1` se refiere al último elemento, `-2` al penúltimo, y así sucesivamente.
+:::
 
 ## Obtener sublistas con Slices
 
@@ -180,17 +182,16 @@ spam2
 ['cat', 'bat', 'rat', 'elephant']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-2" correct="C">
-<template #question>
-¿Qué crea <code>spam[:]</code> cuando <code>spam</code> es una lista?
-</template>
+:::quiz cheatsheet-lists-and-tuples-2
+¿Qué crea `spam[:]` cuando `spam` es una lista?
 
-<BaseQuizOption value="A">A. Una referencia a la misma lista</BaseQuizOption>
-<BaseQuizOption value="B">B. Una lista vacía</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Una copia superficial de la lista</BaseQuizOption>
-<BaseQuizOption value="D">D. Una lista invertida</BaseQuizOption>
-<BaseQuizAnswer>Dividir la lista completa con <code>[:]</code> crea una copia superficial. Modificar la copia no afectará a la lista original.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Una referencia a la misma lista
+- [ ] Una lista vacía
+- [x] Una copia superficial de la lista
+- [ ] Una lista invertida
+
+Dividir la lista completa con `[:]` crea una copia superficial. Modificar la copia no afectará a la lista original.
+:::
 
 ## Obtener la longitud de una lista con len()
 
@@ -452,17 +453,16 @@ furniture
 ['table', 'chair', 'rack', 'shelf', 'bed']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-3" correct="A">
-<template #question>
-¿Qué hace el método <code>append()</code> a una lista?
-</template>
+:::quiz cheatsheet-lists-and-tuples-3
+¿Qué hace el método `append()` a una lista?
 
-<BaseQuizOption value="A" correct>A. Añade un elemento al final de la lista</BaseQuizOption>
-<BaseQuizOption value="B">B. Añade un elemento al principio de la lista</BaseQuizOption>
-<BaseQuizOption value="C">C. Reemplaza el último elemento</BaseQuizOption>
-<BaseQuizOption value="D">D. Elimina el último elemento</BaseQuizOption>
-<BaseQuizAnswer>El método <code>append()</code> añade un único elemento al final de una lista. Para añadir un elemento en una posición específica, usa <code>insert()</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Añade un elemento al final de la lista
+- [ ] Añade un elemento al principio de la lista
+- [ ] Reemplaza el último elemento
+- [ ] Elimina el último elemento
+
+El método `append()` añade un único elemento al final de una lista. Para añadir un elemento en una posición específica, usa `insert()`.
+:::
 
 ### insert()
 
@@ -517,14 +517,9 @@ furniture
 ['table', 'rack', 'shelf']
 ```
 
-<base-warning>
-  <base-warning-title>
-    Eliminación de elementos repetidos
-  </base-warning-title>
-  <base-warning-content>
-    Si el valor aparece varias veces en la lista, solo se eliminará la primera instancia del valor.
-  </base-warning-content>
-</base-warning>
+> **Eliminación de elementos repetidos**
+>
+> Si el valor aparece varias veces en la lista, solo se eliminará la primera instancia del valor.
 
 ### pop()
 
@@ -564,17 +559,16 @@ animals
 ['bat', 'rat']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-4" correct="B">
-<template #question>
-¿Qué hace <code>pop()</code> cuando se llama en una lista?
-</template>
+:::quiz cheatsheet-lists-and-tuples-4
+¿Qué hace `pop()` cuando se llama en una lista?
 
-<BaseQuizOption value="A">A. Solo elimina el último elemento</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Elimina y devuelve un elemento (el último por defecto, o el índice especificado)</BaseQuizOption>
-<BaseQuizOption value="C">C. Solo devuelve el último elemento sin eliminarlo</BaseQuizOption>
-<BaseQuizOption value="D">D. Elimina todos los elementos de la lista</BaseQuizOption>
-<BaseQuizAnswer>El método <code>pop()</code> elimina y devuelve un elemento. Por defecto elimina el último elemento, pero puedes pasar un índice para eliminar un elemento específico.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Solo elimina el último elemento
+- [x] Elimina y devuelve un elemento (el último por defecto, o el índice especificado)
+- [ ] Solo devuelve el último elemento sin eliminarlo
+- [ ] Elimina todos los elementos de la lista
+
+El método `pop()` elimina y devuelve un elemento. Por defecto elimina el último elemento, pero puedes pasar un índice para eliminar un elemento específico.
+:::
 
 ## Ordenar valores con sort()
 
@@ -634,14 +628,9 @@ sorted(furniture)
 
 ## El tipo de dato Tuple
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each">Tuplas vs Listas</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    La diferencia clave entre tuplas y listas es que, mientras que las <code>tuples</code> son objetos <i>inmutables</i>, las <code>lists</code> son <i>mutables</i>. Esto significa que las tuplas no se pueden cambiar mientras que las listas sí se pueden modificar. Las tuplas son más eficientes en memoria que las listas.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Tuplas vs Listas](https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each)**
+>
+> La diferencia clave entre tuplas y listas es que, mientras que las `tuples` son objetos *inmutables*, las `lists` son *mutables*. Esto significa que las tuplas no se pueden cambiar mientras que las listas sí se pueden modificar. Las tuplas son más eficientes en memoria que las listas.
 
 ```python
 furniture = ('table', 'chair', 'rack', 'shelf')
@@ -697,24 +686,23 @@ list('hello')
 ['h', 'e', 'l', 'l', 'o']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-5" correct="C">
-<template #question>
+:::quiz cheatsheet-lists-and-tuples-5
 ¿Cuál es la principal diferencia entre listas y tuplas en Python?
-</template>
 
-<BaseQuizOption value="A">A. Las listas solo pueden contener números, las tuplas pueden contener cualquier cosa</BaseQuizOption>
-<BaseQuizOption value="B">B. Las tuplas son más rápidas de crear</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Las listas son mutables (se pueden cambiar), las tuplas son inmutables (no se pueden cambiar)</BaseQuizOption>
-<BaseQuizOption value="D">D. Las listas usan corchetes cuadrados, las tuplas usan llaves</BaseQuizOption>
-<BaseQuizAnswer>Las listas son mutables, lo que significa que puedes modificarlas después de la creación. Las tuplas son inmutables, lo que significa que una vez creadas, no se pueden cambiar. Ambas pueden contener cualquier tipo de dato.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Las listas solo pueden contener números, las tuplas pueden contener cualquier cosa
+- [ ] Las tuplas son más rápidas de crear
+- [x] Las listas son mutables (se pueden cambiar), las tuplas son inmutables (no se pueden cambiar)
+- [ ] Las listas usan corchetes cuadrados, las tuplas usan llaves
+
+Las listas son mutables, lo que significa que puedes modificarlas después de la creación. Las tuplas son inmutables, lo que significa que una vez creadas, no se pueden cambiar. Ambas pueden contener cualquier tipo de dato.
+:::
 
 ## Enlaces relevantes
 
-- <router-link to="/blog/python-data-types">Tipos de Datos de Python: Una Guía Visual para Principiantes</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Comprensiones de Python Paso a Paso</router-link>
-- <router-link to="/cheatsheet/comprehensions">Comprensiones de Python</router-link>
-- <router-link to="/modules/itertools-module">El Módulo itertools</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
+- [Tipos de Datos de Python: Una Guía Visual para Principiantes](/blog/python-data-types)
+- [Comprensiones de Python Paso a Paso](/blog/python-comprehensions-step-by-step)
+- [Comprensiones de Python](/cheatsheet/comprehensions)
+- [El Módulo itertools](/modules/itertools-module)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [len()](/builtin/len)

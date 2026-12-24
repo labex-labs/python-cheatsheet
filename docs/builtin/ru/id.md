@@ -3,18 +3,11 @@ title: 'Встроенная функция Python id() - Шпаргалка п�
 description: 'Возвращает «идентичность» объекта. Это целое число, которое гарантированно является уникальным и постоянным для данного объекта в течение всего его жизненного цикла. Два объекта с непересекающимися жизненными циклами могут иметь одинаковое значение id().'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python id()
-</base-title>
+# Встроенная функция Python id()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#id">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает «идентичность» объекта. Это целое число, которое гарантированно является уникальным и постоянным для данного объекта в течение всего его жизненного цикла. Два объекта с непересекающимися жизненными циклами могут иметь одинаковое значение id().
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#id)**
+>
+> Возвращает «идентичность» объекта. Это целое число, которое гарантированно является уникальным и постоянным для данного объекта в течение всего его жизненного цикла. Два объекта с непересекающимися жизненными циклами могут иметь одинаковое значение id().
 
 ## Introduction
 
@@ -46,8 +39,8 @@ print(id([1, 2]))
 
 ## Relevant links
 
-- <router-link :to="'/builtin/hash'">hash()</router-link>
-- <router-link :to="'/builtin/object'">object()</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Основы ООП</router-link>
-- <router-link :to="'/blog/python-data-types'">Типы данных Python</router-link>
-- <router-link :to="'/builtin/type'">type()</router-link>
+- [hash()](/builtin/hash)
+- [object()](/builtin/object)
+- [Основы ООП](/cheatsheet/oop-basics)
+- [Типы данных Python](/blog/python-data-types)
+- [type()](/builtin/type)

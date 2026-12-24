@@ -3,20 +3,14 @@ title: 'Función incorporada breakpoint() de Python - Hoja de trucos de Python'
 description: 'Esta función te lleva al depurador en el punto de llamada. Llama a sys.breakpointhook(), pasando argumentos y palabras clave directamente. Por defecto, sys.breakpointhook() llama a pdb.set_trace(). Es una función de conveniencia para entrar al depurador sin importar pdb explícitamente. Sin embargo, sys.breakpointhook() puede configurarse para llamar a otra función de depuración.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada Python breakpoint()
-</base-title>
+# Función incorporada Python breakpoint()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#breakpoint">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Esta función te introduce en el depurador en el punto de llamada [...].
-    <br/>
-    Python breakpoint() llama al depurador de Python en una línea dada
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#breakpoint)**
+>
+> Esta función te introduce en el depurador en el punto de llamada [...].
+>
+>
+> Python breakpoint() llama al depurador de Python en una línea dada
 
 ## Introducción
 
@@ -49,11 +43,11 @@ print(final_sum)
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Debugging</router-link>
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Control Flow</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/exec">exec()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [Cheat Sheet: Debugging](/cheatsheet/debugging)
+- [Cheat Sheet: Control Flow](/cheatsheet/control-flow)
+- [print()](/builtin/print)
+- [input()](/builtin/input)
+- [eval()](/builtin/eval)
+- [exec()](/builtin/exec)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

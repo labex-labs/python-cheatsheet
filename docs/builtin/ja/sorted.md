@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 sorted() - Python チートシート'
 description: 'イテラブルの要素から新しいソート済みリストを返します。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python sorted() ビルトイン関数
-</base-title>
+# Python sorted() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#sorted">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   イテラブルの要素から新しいソート済みリストを返します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#sorted)より**
+>
+> イテラブルの要素から新しいソート済みリストを返します。
 
 ## Introduction
 
@@ -62,10 +55,10 @@ print(sorted_numbers_desc)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">チートシート：リストとタプル</router-link>
-- <router-link to="/cheatsheet/dictionaries">チートシート：辞書</router-link>
-- <router-link to="/cheatsheet/functions">チートシート：関数 (key 引数について)</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/max">max()</router-link>
+- [チートシート：リストとタプル](/cheatsheet/lists-and-tuples)
+- [チートシート：辞書](/cheatsheet/dictionaries)
+- [チートシート：関数 (key 引数について)](/cheatsheet/functions)
+- [list()](/builtin/list)
+- [reversed()](/builtin/reversed)
+- [min()](/builtin/min)
+- [max()](/builtin/max)

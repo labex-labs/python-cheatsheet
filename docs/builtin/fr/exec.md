@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python exec() - Fiche mémo Python'
 description: "Cette fonction permet l'exécution dynamique de code Python. L'objet doit être une chaîne de caractères ou un objet code. S'il s'agit d'une chaîne, elle est analysée comme une suite d'instructions Python qui est ensuite exécutée (sauf erreur de syntaxe) [...]."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-La fonction intégrée Python exec()
-</base-title>
+# La fonction intégrée Python exec()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    À partir de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#exec">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Cette fonction prend en charge l'exécution dynamique de code Python. L'objet doit être soit une chaîne de caractères, soit un objet code. S'il s'agit d'une chaîne, celle-ci est analysée comme une suite d'instructions Python qui est ensuite exécutée (sauf en cas d'erreur de syntaxe) [...].
-  </base-disclaimer-content>
-</base-disclaimer>
+> **À partir de la [documentation Python 3](https://docs.python.org/3/library/functions.html#exec)**
+>
+> Cette fonction prend en charge l'exécution dynamique de code Python. L'objet doit être soit une chaîne de caractères, soit un objet code. S'il s'agit d'une chaîne, celle-ci est analysée comme une suite d'instructions Python qui est ensuite exécutée (sauf en cas d'erreur de syntaxe) [...].
 
 ## Introduction
 
@@ -41,7 +34,7 @@ exec(code_to_execute)
 Hello, exec()!
 ```
 
-La fonction `exec()` peut également être utilisée avec la fonction <router-link to="/builtin/print">print()</router-link> pour afficher la sortie dans la console.
+La fonction `exec()` peut également être utilisée avec la fonction [print()](/builtin/print) pour afficher la sortie dans la console.
 
 ## Exécution de Multiples Instructions
 
@@ -61,7 +54,7 @@ exec(code)
 4
 ```
 
-Dans cet exemple, la fonction `exec()` est utilisée pour exécuter une boucle `for` qui itère sur une <router-link to="/builtin/range">plage</router-link> de nombres et <router-link to="/builtin/print">imprime</router-link> chaque nombre dans la console.
+Dans cet exemple, la fonction `exec()` est utilisée pour exécuter une boucle `for` qui itère sur une [plage](/builtin/range) de nombres et [imprime](/builtin/print) chaque nombre dans la console.
 
 ## Modification des Variables
 
@@ -111,7 +104,7 @@ print(result)
 10
 ```
 
-Dans cet exemple, la fonction `exec()` est utilisée pour créer une fonction dynamique qui prend une liste d'arguments et retourne leur <router-link to="/builtin/sum">somme</router-link>.
+Dans cet exemple, la fonction `exec()` est utilisée pour créer une fonction dynamique qui prend une liste d'arguments et retourne leur [somme](/builtin/sum).
 
 ## Gestion des Erreurs
 
@@ -138,9 +131,9 @@ exec(user_input)  # Caution: This can be a security risk if not properly sanitiz
 
 ## Liens Pertinents
 
-- <router-link :to="'/builtin/compile'">`compile()`</router-link>
-- <router-link :to="'/builtin/eval'">`eval()`</router-link>
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/cheatsheet/exception-handling'">Gestion des Exceptions</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Débogage</router-link>
+- [`compile()`](/builtin/compile)
+- [`eval()`](/builtin/eval)
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [Gestion des Exceptions](/cheatsheet/exception-handling)
+- [Débogage](/cheatsheet/debugging)

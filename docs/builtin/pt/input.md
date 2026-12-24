@@ -3,18 +3,11 @@ title: 'Função Embutida input() do Python - Folha de Dicas Python'
 description: "Se o argumento 'prompt' estiver presente, ele é escrito na saída padrão sem uma nova linha final. A função então lê uma linha da entrada, a converte em uma string (removendo a nova linha final) e a retorna. Quando o EOF é lido, um EOFError é levantado."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in input() do Python
-</base-title>
+# Função built-in input() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#input">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Se o argumento prompt estiver presente, ele é escrito na saída padrão sem uma nova linha final. A função então lê uma linha da entrada, a converte em uma string (removendo uma nova linha final) e a retorna. Quando o EOF é lido, EOFError é levantado.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#input)**
+>
+> Se o argumento prompt estiver presente, ele é escrito na saída padrão sem uma nova linha final. A função então lê uma linha da entrada, a converte em uma string (removendo uma nova linha final) e a retorna. Quando o EOF é lido, EOFError é levantado.
 
 ## Introdução
 
@@ -52,9 +45,9 @@ Hi, Martha
 
 ## Links relevantes
 
-- <router-link :to="'/builtin/print'">print()</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/float'">float()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">Formatação de String</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">Manipulação de Strings</router-link>
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [Formatação de String](/cheatsheet/string-formatting)
+- [Manipulação de Strings](/cheatsheet/manipulating-strings)

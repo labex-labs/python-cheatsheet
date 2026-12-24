@@ -3,20 +3,14 @@ title: 'Python 組み込み関数 breakpoint() - Python チートシート'
 description: 'この関数は、呼び出し箇所でデバッガを起動します。具体的には、引数とキーワード引数をそのまま渡して sys.breakpointhook() を呼び出します。デフォルトでは、sys.breakpointhook() は引数を取らずに pdb.set_trace() を呼び出します。これは、pdb を明示的にインポートしたり、デバッガに入るために入力するコード量を減らすための単なる便利な関数です。ただし、sys.breakpointhook() は別の関数に設定でき、breakpoint() はそれを自動的に呼び出し、選択したデバッガにドロップインできます。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python の組み込み関数 breakpoint()
-</base-title>
+# Python の組み込み関数 breakpoint()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#breakpoint">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    この関数は、呼び出し箇所でデバッガに入ります [...].
-    <br/>
-    Python breakpoint() は指定された行で Python デバッガを呼び出します
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#breakpoint)より**
+>
+> この関数は、呼び出し箇所でデバッガに入ります [...].
+>
+>
+> Python breakpoint() は指定された行で Python デバッガを呼び出します
 
 ## 導入
 
@@ -49,11 +43,11 @@ print(final_sum)
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/debugging">チートシート：デバッグ</router-link>
-- <router-link to="/cheatsheet/control-flow">チートシート：制御フロー</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/exec">exec()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [チートシート：デバッグ](/cheatsheet/debugging)
+- [チートシート：制御フロー](/cheatsheet/control-flow)
+- [print()](/builtin/print)
+- [input()](/builtin/input)
+- [eval()](/builtin/eval)
+- [exec()](/builtin/exec)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

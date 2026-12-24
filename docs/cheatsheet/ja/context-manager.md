@@ -4,11 +4,7 @@ description: 'Python のコンテキストマネージャは広く使われて�
 labUrl: 'https://labex.io/ja/labs/python-python-context-manager-633650?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python コンテキストマネージャ
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python コンテキストマネージャ
 
 Python のコンテキストマネージャは広く使用されていますが、その使用目的を理解している人はほとんどいません。ファイル読み書きで一般的に使用されるこれらのステートメントは、特定のプロセスでのみリソースが使用されることを保証することで、アプリケーションがシステムメモリを節約し、リソース管理を改善するのに役立ちます。
 
@@ -27,17 +23,16 @@ with open(filename) as f:  # 'f' はファイルオブジェクト
 # エラーが発生した場合でも、ここでファイルは自動的に閉じられる
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-1" correct="A">
-<template #question>
-コンテキストマネージャ（<code>with</code>ステートメント）を使用する主な利点は何ですか？
-</template>
+:::quiz cheatsheet-context-manager-1
+コンテキストマネージャ（`with`ステートメント）を使用する主な利点は何ですか？
 
-<BaseQuizOption value="A" correct>A. エラーが発生した場合でも、リソースのクリーンアップを自動的に処理する</BaseQuizOption>
-<BaseQuizOption value="B">B. コードの実行速度を向上させる</BaseQuizOption>
-<BaseQuizOption value="C">C. 複数のファイルを同時に開くことができる</BaseQuizOption>
-<BaseQuizOption value="D">D. すべてのエラーを防ぐ</BaseQuizOption>
-<BaseQuizAnswer>コンテキストマネージャは、例外が発生した場合でも、リソース（ファイルなど）がブロックを終了するときに適切にクリーンアップされることを保証します。これにより、リソースリークやデータ損失を防ぎます。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] エラーが発生した場合でも、リソースのクリーンアップを自動的に処理する
+- [ ] コードの実行速度を向上させる
+- [ ] 複数のファイルを同時に開くことができる
+- [ ] すべてのエラーを防ぐ
+
+コンテキストマネージャは、例外が発生した場合でも、リソース（ファイルなど）がブロックを終了するときに適切にクリーンアップされることを保証します。これにより、リソースリークやデータ損失を防ぎます。
+:::
 
 ブロックの実行が終了するものは何でも、コンテキストマネージャの終了メソッドが呼び出されます。これには例外が含まれ、エラーによって開いているファイルや接続から予期せず終了する場合に役立ちます。ファイルを閉じたり接続を切断したりせずにスクリプトを終了するのは悪い考えであり、データ損失やその他の問題を引き起こす可能性があります。コンテキストマネージャを使用することで、このようにして損害や損失を防ぐための予防措置が常に取られることを保証できます。
 
@@ -90,22 +85,21 @@ test
 --exit--
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-2" correct="B">
-<template #question>
+:::quiz cheatsheet-context-manager-2
 クラスがコンテキストマネージャとして使用されるために実装しなければならないメソッドは何ですか？
-</template>
 
-<BaseQuizOption value="A">A. <code>**init**</code> および <code>**del**</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>**enter**</code> および <code>**exit**</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>open</code> および <code>close</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>start</code> および <code>stop</code></BaseQuizOption>
-<BaseQuizAnswer>クラスベースのコンテキストマネージャは、<code>**enter**</code>（<code>with</code>ブロックに入るときに呼び出される）と<code>**exit**</code>（ブロックを抜けるときに呼び出される）を実装する必要があります。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `__init__` および `__del__`
+- [x] `__enter__` および `__exit__`
+- [ ] `open` および `close`
+- [ ] `start` および `stop`
+
+クラスベースのコンテキストマネージャは、`__enter__`（`with`ブロックに入るときに呼び出される）と`__exit__`（ブロックを抜けるときに呼び出される）を実装する必要があります。
+:::
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/reading-and-writing-files">ファイルの読み書き</router-link>
-- <router-link to="/cheatsheet/exception-handling">例外処理</router-link>
-- <router-link to="/cheatsheet/decorators">デコレータ</router-link>
-- <router-link to="/blog/python-pathlib-essentials">すべての開発者が知っておくべき 10 の必須ファイルシステム操作</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [ファイルの読み書き](/cheatsheet/reading-and-writing-files)
+- [例外処理](/cheatsheet/exception-handling)
+- [デコレータ](/cheatsheet/decorators)
+- [すべての開発者が知っておくべき 10 の必須ファイルシステム操作](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)

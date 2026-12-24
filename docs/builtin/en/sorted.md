@@ -3,18 +3,11 @@ title: Python sorted() built-in function - Python Cheat Sheet
 description: Return a new sorted list from the items in iterable.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python sorted() built-in function
-</base-title>
+# Python sorted() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#sorted">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Return a new sorted list from the items in iterable.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#sorted)**
+>
+> Return a new sorted list from the items in iterable.
 
 ## Introduction
 
@@ -62,10 +55,10 @@ print(sorted_numbers_desc)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Lists and Tuples</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Dictionaries</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Functions (for key argument)</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/min">min()</router-link>
-- <router-link to="/builtin/max">max()</router-link>
+- [Cheat Sheet: Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Dictionaries](/cheatsheet/dictionaries)
+- [Cheat Sheet: Functions (for key argument)](/cheatsheet/functions)
+- [list()](/builtin/list)
+- [reversed()](/builtin/reversed)
+- [min()](/builtin/min)
+- [max()](/builtin/max)

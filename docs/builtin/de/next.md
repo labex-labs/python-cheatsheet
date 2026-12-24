@@ -3,18 +3,11 @@ title: 'Python next()-Funktion – Python Spickzettel'
 description: 'Ruft das nächste Element aus dem Iterator durch Aufruf seiner __next__()-Methode ab. Wenn ein Standardwert angegeben ist, wird dieser zurückgegeben, wenn der Iterator erschöpft ist, andernfalls wird StopIteration ausgelöst.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python next() eingebaute Funktion
-</base-title>
+# Python next() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#next">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Ruft das nächste Element aus dem Iterator ab, indem seine __next__() Methode aufgerufen wird. Wenn default angegeben ist, wird es zurückgegeben, wenn der Iterator erschöpft ist, andernfalls wird StopIteration ausgelöst.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#next)**
+>
+> Ruft das nächste Element aus dem Iterator ab, indem seine __next__() Methode aufgerufen wird. Wenn default angegeben ist, wird es zurückgegeben, wenn der Iterator erschöpft ist, andernfalls wird StopIteration ausgelöst.
 
 ## Einführung
 
@@ -75,9 +68,9 @@ print(next(i))
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Kontrollfluss (for-Schleifen)</router-link>
-- <router-link to="/modules/itertools-module">Modul: itertools</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
+- [Cheat Sheet: Kontrollfluss (for-Schleifen)](/cheatsheet/control-flow)
+- [Modul: itertools](/modules/itertools-module)
+- [iter()](/builtin/iter)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)

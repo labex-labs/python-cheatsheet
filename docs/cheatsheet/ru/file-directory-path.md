@@ -4,25 +4,16 @@ description: 'В Python есть два основных модуля для р�
 labUrl: 'https://labex.io/ru/labs/python-python-file-and-directory-path-manipulation-633657?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Обработка путей к файлам и каталогам
-</base-title>
+# Обработка путей к файлам и каталогам
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-Для глубокого погружения в практические операции с файловой системой ознакомьтесь с нашей статьей в блоге: <router-link to="/blog/python-pathlib-essentials">10 основных операций с файловой системой, которые должен знать каждый разработчик</router-link>.
+Для глубокого погружения в практические операции с файловой системой ознакомьтесь с нашей статьей в блоге: [10 основных операций с файловой системой, которые должен знать каждый разработчик](/blog/python-pathlib-essentials).
 
 В Python есть два основных модуля для работы с путями.
-Один — это модуль <router-link to="/modules/os-module">os.path</router-link>, а другой — модуль <router-link to="/modules/pathlib-module">pathlib</router-link>.
+Один — это модуль [os.path](/modules/os-module), а другой — модуль [pathlib](/modules/pathlib-module).
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib против модуля OS
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>pathlib</code> предоставляет гораздо больше функций, чем перечислено выше, например, получение имени файла, получение расширения файла, чтение/запись файла без его ручного открытия и т. д. См. <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">официальную документацию</a>, если хотите узнать больше.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib против модуля OS**
+>
+> `pathlib` предоставляет гораздо больше функций, чем перечислено выше, например, получение имени файла, получение расширения файла, чтение/запись файла без его ручного открытия и т. д. См. [официальную документацию](https://docs.python.org/3/library/pathlib.html), если хотите узнать больше.
 
 ## Пути в Linux и Windows
 
@@ -58,17 +49,16 @@ usr/bin/spam
 
 Обратите внимание, что разделитель путей отличается между Windows и операционными системами на базе Unix, поэтому вам следует использовать `pathlib` вместо конкатенации строк для объединения путей.
 
-<BaseQuiz id="cheatsheet-file-directory-path-1" correct="B">
-<template #question>
+:::quiz cheatsheet-file-directory-path-1
 Какой правильный способ объединить пути с помощью pathlib в Python?
-</template>
 
-<BaseQuizOption value="A">A. <code>Path('usr') + 'bin' + 'spam'</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>Path('usr') / 'bin' / 'spam'</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>Path('usr').join('bin').join('spam')</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>Path('usr/bin/spam')</code></BaseQuizOption>
-<BaseQuizAnswer>Оператор <code>/</code> является рекомендуемым способом объединения путей с помощью pathlib. Он работает кроссплатформенно и более читабелен, чем конкатенация строк.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `Path('usr') + 'bin' + 'spam'`
+- [x] `Path('usr') / 'bin' / 'spam'`
+- [ ] `Path('usr').join('bin').join('spam')`
+- [ ] `Path('usr/bin/spam')`
+
+Оператор `/` является рекомендуемым способом объединения путей с помощью pathlib. Он работает кроссплатформенно и более читабелен, чем конкатенация строк.
+:::
 
 Объединение путей полезно, если вам нужно создать разные пути к файлам в одном и том же каталоге.
 
@@ -197,17 +187,16 @@ Path('..').is_absolute()
 False
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-2" correct="A">
-<template #question>
-Что вернет <code>Path('/').is_absolute()</code>?
-</template>
+:::quiz cheatsheet-file-directory-path-2
+Что вернет `Path('/').is_absolute()`?
 
-<BaseQuizOption value="A" correct>A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>'/'</code></BaseQuizOption>
-<BaseQuizAnswer>Метод <code>is_absolute()</code> возвращает <code>True</code> для абсолютных путей (тех, которые начинаются с <code>/</code> в Unix или буквы диска в Windows).</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `True`
+- [ ] `False`
+- [ ] `None`
+- [ ] `'/'`
+
+Метод `is_absolute()` возвращает `True` для абсолютных путей (тех, которые начинаются с `/` в Unix или буквы диска в Windows).
+:::
 
 Вы можете извлечь абсолютный путь с помощью `pathlib`:
 
@@ -311,17 +300,16 @@ Path('nonexistentfile').is_file()
 False
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-3" correct="C">
-<template #question>
-Что вернет <code>Path('setup.py').is_file()</code>, если setup.py существует?
-</template>
+:::quiz cheatsheet-file-directory-path-3
+Что вернет `Path('setup.py').is_file()`, если setup.py существует?
 
-<BaseQuizOption value="A">A. <code>'setup.py'</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>None</code></BaseQuizOption>
-<BaseQuizAnswer>Метод <code>is_file()</code> возвращает <code>True</code>, если путь существует и является файлом, и <code>False</code> в противном случае.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'setup.py'`
+- [ ] `False`
+- [x] `True`
+- [ ] `None`
+
+Метод `is_file()` возвращает `True`, если путь существует и является файлом, и `False` в противном случае.
+:::
 
 ### Проверка, является ли путь каталогом
 
@@ -405,14 +393,9 @@ for f in Path('/usr/bin').iterdir():
 
 ## Размеры файлов в каталоге
 
-<base-warning>
-  <base-warning-title>
-    ПРЕДУПРЕЖДЕНИЕ
-  </base-warning-title>
-  <base-warning-content>
-    Сами каталоги также имеют размер! Поэтому вам может понадобиться проверить, является ли путь файлом или каталогом, используя методы, описанные в предыдущем разделе.
-  </base-warning-content>
-</base-warning>
+> **ПРЕДУПРЕЖДЕНИЕ**
+>
+> Сами каталоги также имеют размер! Поэтому вам может понадобиться проверить, является ли путь файлом или каталогом, используя методы, описанные в предыдущем разделе.
 
 Использование `pathlib` в \*nix:
 
@@ -452,17 +435,16 @@ shutil.copy('/tmp/eggs.txt', '/tmp/delicious/eggs2.txt')
 /tmp/delicious/eggs2.txt
 ```
 
-<BaseQuiz id="cheatsheet-file-directory-path-4" correct="D">
-<template #question>
+:::quiz cheatsheet-file-directory-path-4
 Какую функцию следует использовать для копирования всего дерева каталогов, включая все подкаталоги и файлы?
-</template>
 
-<BaseQuizOption value="A">A. <code>shutil.copy()</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>Path.copy()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>os.copy()</code></BaseQuizOption>
-<BaseQuizOption value="D" correct>D. <code>shutil.copytree()</code></BaseQuizOption>
-<BaseQuizAnswer>Функция <code>shutil.copytree()</code> рекурсивно копирует все дерево каталогов, в то время как <code>shutil.copy()</code> копирует только один файл.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `shutil.copy()`
+- [ ] `Path.copy()`
+- [ ] `os.copy()`
+- [x] `shutil.copytree()`
+
+Функция `shutil.copytree()` рекурсивно копирует все дерево каталогов, в то время как `shutil.copy()` копирует только один файл.
+:::
 
 В то время как `shutil.copy()` скопирует один файл, `shutil.copytree()` скопирует всю папку и каждый содержащийся в ней каталог и файл:
 
@@ -514,17 +496,16 @@ shutil.move('/tmp/bacon.txt', '/tmp/eggs')
 - Вызов `Path.rmdir()` удалит папку по указанному пути. Эта папка должна быть пуста от каких-либо файлов или папок.
 - Вызов `shutil.rmtree(path)` удалит папку по указанному пути, а также все содержащиеся в ней файлы и папки.
 
-<BaseQuiz id="cheatsheet-file-directory-path-5" correct="B">
-<template #question>
+:::quiz cheatsheet-file-directory-path-5
 Какой метод может удалить непустой каталог и все его содержимое?
-</template>
 
-<BaseQuizOption value="A">A. <code>Path.rmdir()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>shutil.rmtree()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>Path.unlink()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>os.remove()</code></BaseQuizOption>
-<BaseQuizAnswer>Функция <code>shutil.rmtree()</code> может рекурсивно удалять каталог и все его содержимое. <code>Path.rmdir()</code> работает только с пустыми каталогами.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `Path.rmdir()`
+- [x] `shutil.rmtree()`
+- [ ] `Path.unlink()`
+- [ ] `os.remove()`
+
+Функция `shutil.rmtree()` может рекурсивно удалять каталог и все его содержимое. `Path.rmdir()` работает только с пустыми каталогами.
+:::
 
 ## Обход дерева каталогов
 
@@ -550,6 +531,6 @@ for i in p.rglob('*'):
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Чтение и запись файлов</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 основных операций с файловой системой, которые должен знать каждый разработчик</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [10 основных операций с файловой системой, которые должен знать каждый разработчик](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)

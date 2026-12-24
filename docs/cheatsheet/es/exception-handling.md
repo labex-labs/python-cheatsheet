@@ -4,20 +4,11 @@ description: 'En Python, el manejo de excepciones es el proceso de responder a l
 labUrl: 'https://labex.io/es/labs/python-python-exception-handling-633656?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Manejo de Excepciones en Python
-</base-title>
+# Manejo de Excepciones en Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Exception_handling">Manejo de excepciones</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    En la computación y la programación de computadoras, el manejo de excepciones es el proceso de responder a la ocurrencia de excepciones, condiciones anómalas o excepcionales que requieren un procesamiento especial.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Manejo de excepciones](https://en.wikipedia.org/wiki/Exception_handling)**
+>
+> En la computación y la programación de computadoras, el manejo de excepciones es el proceso de responder a la ocurrencia de excepciones, condiciones anómalas o excepcionales que requieren un procesamiento especial.
 
 Python tiene muchas [excepciones incorporadas](https://docs.python.org/3/library/exceptions.html) que se generan cuando un programa encuentra un error, y la mayoría de las bibliotecas externas, como la popular [Requests](https://requests.readthedocs.io/en/latest), incluyen sus propias [excepciones personalizadas](https://requests.readthedocs.io/en/latest/user/quickstart/#errors-and-exceptions) con las que tendremos que lidiar.
 
@@ -71,17 +62,16 @@ divide(dividend=10, divisor=0)
 No se puede dividir por 0
 ```
 
-<BaseQuiz id="cheatsheet-exception-handling-1" correct="A">
-<template #question>
+:::quiz cheatsheet-exception-handling-1
 ¿Qué palabras clave se utilizan para manejar excepciones en Python?
-</template>
 
-<BaseQuizOption value="A" correct>A. <code>try</code> y <code>except</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>catch</code> y <code>handle</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>error</code> y <code>rescue</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>if</code> y <code>else</code></BaseQuizOption>
-<BaseQuizAnswer>Python usa <code>try</code> para marcar el código que podría generar una excepción, y <code>except</code> para manejar las excepciones específicas que ocurren.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `try` y `except`
+- [ ] `catch` y `handle`
+- [ ] `error` y `rescue`
+- [ ] `if` y `else`
+
+Python usa `try` para marcar el código que podría generar una excepción, y `except` para manejar las excepciones específicas que ocurren.
+:::
 
 ## Manejo de Múltiples excepciones usando un bloque de excepción
 
@@ -121,17 +111,16 @@ divide(dividend=10, divisor=0)
 division by zero
 ```
 
-<BaseQuiz id="cheatsheet-exception-handling-2" correct="B">
-<template #question>
-¿Se pueden manejar múltiples tipos de excepción en un solo bloque <code>except</code>?
-</template>
+:::quiz cheatsheet-exception-handling-2
+¿Se pueden manejar múltiples tipos de excepción en un solo bloque `except`?
 
-<BaseQuizOption value="A">A. No, debes usar bloques <code>except</code> separados para cada tipo de excepción</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Sí, poniéndolos en una tupla como <code>except (Exception1, Exception2)</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Sí, pero solo si están relacionados</BaseQuizOption>
-<BaseQuizOption value="D">D. No, Python no soporta esto</BaseQuizOption>
-<BaseQuizAnswer>Puedes manejar múltiples tipos de excepción en un solo bloque <code>except</code> poniéndolos en una tupla: <code>except (ZeroDivisionError, TypeError) as error:</code></BaseQuizAnswer>
-</BaseQuiz>
+- [ ] No, debes usar bloques `except` separados para cada tipo de excepción
+- [x] Sí, poniéndolos en una tupla como `except (Exception1, Exception2)`
+- [ ] Sí, pero solo si están relacionados
+- [ ] No, Python no soporta esto
+
+Puedes manejar múltiples tipos de excepción en un solo bloque `except` poniéndolos en una tupla: `except (ZeroDivisionError, TypeError) as error:`
+:::
 
 ## Código Finally en el manejo de excepciones
 
@@ -164,17 +153,16 @@ No se puede dividir por 0
 Ejecución finalizada
 ```
 
-<BaseQuiz id="cheatsheet-exception-handling-3" correct="C">
-<template #question>
-¿Cuándo se ejecuta el bloque <code>finally</code>?
-</template>
+:::quiz cheatsheet-exception-handling-3
+¿Cuándo se ejecuta el bloque `finally`?
 
-<BaseQuizOption value="A">A. Solo cuando ocurre una excepción</BaseQuizOption>
-<BaseQuizOption value="B">B. Solo cuando no ocurre ninguna excepción</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Siempre, independientemente de si ocurrió o no una excepción</BaseQuizOption>
-<BaseQuizOption value="D">D. Nunca</BaseQuizOption>
-<BaseQuizAnswer>El bloque <code>finally</code> siempre se ejecuta, haya ocurrido o no una excepción. Es útil para código de limpieza que debe ejecutarse independientemente del resultado.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Solo cuando ocurre una excepción
+- [ ] Solo cuando no ocurre ninguna excepción
+- [x] Siempre, independientemente de si ocurrió o no una excepción
+- [ ] Nunca
+
+El bloque `finally` siempre se ejecuta, haya ocurrido o no una excepción. Es útil para código de limpieza que debe ejecutarse independientemente del resultado.
+:::
 
 ## Excepciones Personalizadas
 
@@ -222,21 +210,20 @@ except MyCustomException:
 Se generó mi excepción personalizada
 ```
 
-<BaseQuiz id="cheatsheet-exception-handling-4" correct="A">
-<template #question>
+:::quiz cheatsheet-exception-handling-4
 ¿Cómo se crea una excepción personalizada en Python?
-</template>
 
-<BaseQuizOption value="A" correct>A. Creando una clase que herede de la clase <code>Exception</code></BaseQuizOption>
-<BaseQuizOption value="B">B. Usando el decorador <code>@exception</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Llamando a <code>Exception.create()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Importándola de un módulo especial</BaseQuizOption>
-<BaseQuizAnswer>Las excepciones personalizadas se crean definiendo una clase que hereda de la clase base <code>Exception</code>. Luego puedes generarlas y manejarlas igual que las excepciones incorporadas.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Creando una clase que herede de la clase `Exception`
+- [ ] Usando el decorador `@exception`
+- [ ] Llamando a `Exception.create()`
+- [ ] Importándola de un módulo especial
+
+Las excepciones personalizadas se crean definiendo una clase que hereda de la clase base `Exception`. Luego puedes generarlas y manejarlas igual que las excepciones incorporadas.
+:::
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/control-flow">Flujo de Control</router-link>
-- <router-link to="/builtin/breakpoint">breakpoint()</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
+- [Flujo de Control](/cheatsheet/control-flow)
+- [breakpoint()](/builtin/breakpoint)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)

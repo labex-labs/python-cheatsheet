@@ -4,11 +4,7 @@ description: "Bien que les gestionnaires de contexte Python soient largement uti
 labUrl: 'https://labex.io/fr/labs/python-python-context-manager-633650?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Gestionnaire de Contexte Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Gestionnaire de Contexte Python
 
 Bien que les gestionnaires de contexte Python soient largement utilisés, peu de gens comprennent l'objectif qui se cache derrière leur utilisation. Ces instructions, couramment utilisées avec la lecture et l'écriture de fichiers, aident l'application à conserver la mémoire système et à améliorer la gestion des ressources en garantissant que des ressources spécifiques ne sont utilisées que pour certains processus.
 
@@ -27,17 +23,16 @@ with open(filename) as f:  # 'f' est l'objet fichier
 # Le fichier est automatiquement fermé ici, même si une erreur s'est produite
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-1" correct="A">
-<template #question>
-Quel est le principal avantage d'utiliser un gestionnaire de contexte (l'instruction <code>with</code>) ?
-</template>
+:::quiz cheatsheet-context-manager-1
+Quel est le principal avantage d'utiliser un gestionnaire de contexte (l'instruction `with`) ?
 
-<BaseQuizOption value="A" correct>A. Gère automatiquement le nettoyage des ressources, même en cas d'erreur</BaseQuizOption>
-<BaseQuizOption value="B">B. Rend le code plus rapide à exécuter</BaseQuizOption>
-<BaseQuizOption value="C">C. Permet d'ouvrir plusieurs fichiers simultanément</BaseQuizOption>
-<BaseQuizOption value="D">D. Empêche toutes les erreurs</BaseQuizOption>
-<BaseQuizAnswer>Les gestionnaires de contexte garantissent que les ressources (comme les fichiers) sont correctement nettoyées lors de la sortie du bloc, même si une exception se produit. Cela prévient les fuites de ressources et la perte de données.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Gère automatiquement le nettoyage des ressources, même en cas d'erreur
+- [ ] Rend le code plus rapide à exécuter
+- [ ] Permet d'ouvrir plusieurs fichiers simultanément
+- [ ] Empêche toutes les erreurs
+
+Les gestionnaires de contexte garantissent que les ressources (comme les fichiers) sont correctement nettoyées lors de la sortie du bloc, même si une exception se produit. Cela prévient les fuites de ressources et la perte de données.
+:::
 
 Tout ce qui met fin à l'exécution du bloc provoque l'appel de la méthode de sortie du gestionnaire de contexte. Cela inclut les exceptions, et peut être utile lorsqu'une erreur vous fait sortir prématurément d'un fichier ou d'une connexion ouverte. Quitter un script sans fermer correctement les fichiers/connexions est une mauvaise pratique, qui peut entraîner une perte de données ou d'autres problèmes. En utilisant un gestionnaire de contexte, vous pouvez vous assurer que des précautions sont toujours prises pour prévenir les dommages ou les pertes de cette manière.
 
@@ -90,22 +85,21 @@ test
 --exit--
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-2" correct="B">
-<template #question>
+:::quiz cheatsheet-context-manager-2
 Quelles méthodes une classe doit-elle implémenter pour être utilisée comme gestionnaire de contexte ?
-</template>
 
-<BaseQuizOption value="A">A. <code>**init**</code> et <code>**del**</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>**enter**</code> et <code>**exit**</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>open</code> et <code>close</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>start</code> et <code>stop</code></BaseQuizOption>
-<BaseQuizAnswer>Un gestionnaire de contexte basé sur une classe doit implémenter <code>**enter**</code> (appelé lors de l'entrée dans le bloc <code>with</code>) et <code>**exit**</code> (appelé lors de la sortie du bloc).</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `__init__` et `__del__`
+- [x] `__enter__` et `__exit__`
+- [ ] `open` et `close`
+- [ ] `start` et `stop`
+
+Un gestionnaire de contexte basé sur une classe doit implémenter `__enter__` (appelé lors de l'entrée dans le bloc `with`) et `__exit__` (appelé lors de la sortie du bloc).
+:::
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Lecture et Écriture de Fichiers</router-link>
-- <router-link to="/cheatsheet/exception-handling">Gestion des Exceptions</router-link>
-- <router-link to="/cheatsheet/decorators">Décorateurs</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 Opérations Essentielles sur le Système de Fichiers que Tout Développeur Devrait Connaître</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Lecture et Écriture de Fichiers](/cheatsheet/reading-and-writing-files)
+- [Gestion des Exceptions](/cheatsheet/exception-handling)
+- [Décorateurs](/cheatsheet/decorators)
+- [10 Opérations Essentielles sur le Système de Fichiers que Tout Développeur Devrait Connaître](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)

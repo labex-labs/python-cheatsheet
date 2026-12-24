@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 aiter() - Python チートシート'
 description: '非同期イテラブルの非同期イテレータを返します。x.__aiter__() の呼び出しと同等です。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python aiter() ビルトイン関数
-</base-title>
+# Python aiter() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#aiter">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    非同期イテラブルの非同期イテレータを返します。x.__aiter__() を呼び出すことと同等です。aiter() は iter() の async 版です。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#aiter)より**
+>
+> 非同期イテラブルの非同期イテレータを返します。x.__aiter__() を呼び出すことと同等です。aiter() は iter() の async 版です。
 
 ## 導入
 
@@ -62,8 +55,8 @@ async def main():
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/control-flow">チートシート：制御フロー (async for)</router-link>
-- <router-link to="/cheatsheet/functions">チートシート：関数 (async def)</router-link>
-- <router-link to="/modules/itertools-module">モジュール：itertools</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
+- [チートシート：制御フロー (async for)](/cheatsheet/control-flow)
+- [チートシート：関数 (async def)](/cheatsheet/functions)
+- [モジュール：itertools](/modules/itertools-module)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)

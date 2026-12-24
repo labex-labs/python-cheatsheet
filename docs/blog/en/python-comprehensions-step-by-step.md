@@ -7,18 +7,7 @@ tags: python, basics
 socialImage: /blog/python-comprehensions.png
 ---
 
-<route lang="yaml">
-meta:
-    layout: article
-    title: 'Python Comprehensions: A step by step Introduction'
-    description: In this short article, we are going to make some for loops and rewrite them, step by step, into comprehensions.
-    date: March 22, 2019
-    updated: July 3, 2022
-    tags: python, basics
-    socialImage: /blog/python-comprehensions.png
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Python Comprehensions: A step by step Introduction" />
+# Python Comprehensions: A step by step Introduction
 
 _List Comprehensions_ are a special kind of syntax that let us create lists out of other lists ([Wikipedia](https://en.wikipedia.org/wiki/List_comprehension), [The Python Tutorial](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)). They are incredibly useful when dealing with numbers and with one or two levels of nested _for loops_, but beyond that, they can become a little too hard to read.
 
@@ -142,7 +131,7 @@ new_list = [
 
 ## Set and Dict Comprehensions
 
-If you learned the basics of _List Comprehensions_... Congratulations! You just did it with <router-link to="/cheatsheet/sets">Sets</router-link> and <router-link to="/cheatsheet/dictionaries">Dictionaries</router-link>.
+If you learned the basics of _List Comprehensions_... Congratulations! You just did it with [Sets](/cheatsheet/sets) and [Dictionaries](/cheatsheet/dictionaries).
 
 ### Set comprehension
 
@@ -180,7 +169,7 @@ If you learned the basics of _List Comprehensions_... Congratulations! You just 
 # {'name': 'Christine', 'age': 98}
 ```
 
-> Recommended Article: [Python Sets: What, Why and How ](https://labex.io/pythoncheatsheet/blog/python-sets-what-why-how).
+> Recommended Article: [Python Sets: What, Why and How ](/blog/python-sets-what-why-how).
 
 ## Conclusion
 

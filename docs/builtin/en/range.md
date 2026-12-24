@@ -3,28 +3,21 @@ title: Python range() built-in function - Python Cheat Sheet
 description: Rather than being a function, range is actually an immutable sequence type, as documented in Ranges and Sequence Types — list, tuple, range.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python range() built-in function
-</base-title>
+# Python range() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#range">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Rather than being a function, range is actually an immutable sequence type, as documented in Ranges and Sequence Types — list, tuple, range.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#range)**
+>
+> Rather than being a function, range is actually an immutable sequence type, as documented in Ranges and Sequence Types — list, tuple, range.
 
 ## Introduction
 
-The `range` type is commonly used in `for` loops to loop a specific number of times. `range` takes in three parameters, `start`, `stop` and `step`. Each parameter must be integers (either built-in <router-link to="/builtin/int">int</router-link> or any object that implements the **index**() special method).
+The `range` type is commonly used in `for` loops to loop a specific number of times. `range` takes in three parameters, `start`, `stop` and `step`. Each parameter must be integers (either built-in [int](/builtin/int) or any object that implements the **index**() special method).
 
 If there is only one parameter, it represents the `stop` parameter. If the `step` parameter is omitted at all, it will default to `1`. If the `start` parameter is omitted, it will default to `0`.
 
 Ranges do support negative indices, but these are interpreted as indexing from the end of the sequence determined by the positive indices.
 
-\*\*\*The advantage of the range type over a regular <router-link to="/builtin/list">list</router-link> or <router-link to="/builtin/tuple">tuple</router-link> is that a range object will always take the same (small) amount of memory, no matter the size of the range it represents
+\*\*\*The advantage of the range type over a regular [list](/builtin/list) or [tuple](/builtin/tuple) is that a range object will always take the same (small) amount of memory, no matter the size of the range it represents
 
 ## Input Parameters
 
@@ -149,13 +142,13 @@ for i in range(1, 0):
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Control Flow (for loops)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Lists and Tuples</router-link>
-- <router-link to="/modules/itertools-module">Module: itertools</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Cheat Sheet: Control Flow (for loops)](/cheatsheet/control-flow)
+- [Cheat Sheet: Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [Module: itertools](/modules/itertools-module)
+- [len()](/builtin/len)
+- [reversed()](/builtin/reversed)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [int()](/builtin/int)

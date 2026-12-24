@@ -3,18 +3,11 @@ title: 'Python chr()-Funktion – Python Spickzettel'
 description: "Gibt den String zurück, der das Zeichen mit dem Unicode-Codepunkt i darstellt. chr(97) gibt 'a' zurück, chr(8364) gibt '€' zurück. Dies ist die Umkehrung von ord()."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python chr()-Funktion (eingebaut)
-</base-title>
+# Python chr()-Funktion (eingebaut)
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#chr">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt den String zurück, der ein Zeichen darstellt, dessen Unicode-Codepunkt die ganze Zahl i ist. Zum Beispiel gibt chr(97) den String 'a' zurück, während chr(8364) den String '€' zurückgibt. Dies ist die Umkehrung von ord().
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#chr)**
+>
+> Gibt den String zurück, der ein Zeichen darstellt, dessen Unicode-Codepunkt die ganze Zahl i ist. Zum Beispiel gibt chr(97) den String 'a' zurück, während chr(8364) den String '€' zurückgibt. Dies ist die Umkehrung von ord().
 
 ## Einführung
 
@@ -52,7 +45,7 @@ Die `chr()`-Funktion kann nützlich sein, wenn man mit Text- und Zeichendaten ar
 
 ## Relevante Links
 
-- <router-link :to="'/builtin/ord'">ord()</router-link>
-- <router-link :to="'/builtin/ascii'">ascii()</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">Strings manipulieren</router-link>
-- <router-link :to="'/blog/python-data-types'">Python Datentypen</router-link>
+- [ord()](/builtin/ord)
+- [ascii()](/builtin/ascii)
+- [Strings manipulieren](/cheatsheet/manipulating-strings)
+- [Python Datentypen](/blog/python-data-types)

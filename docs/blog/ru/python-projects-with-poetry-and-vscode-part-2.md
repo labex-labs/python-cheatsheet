@@ -5,23 +5,11 @@ date: 'April 23, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-2.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Проекты на Python с Poetry и VSCode Часть 2 - Шпаргалка по Python"
-    description: "Во второй части мы добавим нашу виртуальную среду в VSCode, обновим зависимости и интегрируем Flake8, Black и Pytest с редактором."
-    date: "April 23, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-2.jpg"
-</route>
+# Проекты на Python с Poetry и VSCode Часть 2
 
-<blog-title-header :frontmatter="frontmatter" title="Проекты на Python с Poetry и VSCode Часть 2 - Шпаргалка по Python" />
-
-В <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">первой статье</router-link> мы узнали, что такое файл `pyproject.toml` и как с ним работать, использовали [Poetry](https://poetry.eustace.io/) для запуска нового проекта, создания виртуального окружения, а также для добавления и удаления зависимостей. Все это с помощью следующих команд:
+В [первой статье](/blog/python-projects-with-poetry-and-vscode-part-1) мы узнали, что такое файл `pyproject.toml` и как с ним работать, использовали [Poetry](https://poetry.eustace.io/) для запуска нового проекта, создания виртуального окружения, а также для добавления и удаления зависимостей. Все это с помощью следующих команд:
 
 | Command                           | Description                                               |
 | --------------------------------- | --------------------------------------------------------- |
@@ -42,9 +30,9 @@ meta:
   - _Black_
   - _Pytest_
 
-А в <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">третьей статье</router-link> мы напишем пример библиотеки, соберем наш проект с помощью _Poetry_ и опубликуем его на _PyPI_.
+А в [третьей статье](/blog/python-projects-with-poetry-and-vscode-part-3) мы напишем пример библиотеки, соберем наш проект с помощью _Poetry_ и опубликуем его на _PyPI_.
 
-Прежде чем начать, убедитесь, что у вас установлены [VSCode](https://code.visualstudio.com/), добавлено расширение Python и что вы следовали инструкциям и поняли <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">первую статью</router-link> этой серии.
+Прежде чем начать, убедитесь, что у вас установлены [VSCode](https://code.visualstudio.com/), добавлено расширение Python и что вы следовали инструкциям и поняли [первую статью](/blog/python-projects-with-poetry-and-vscode-part-1) этой серии.
 
 ## Настройка Poetry в VSCode
 
@@ -127,7 +115,7 @@ for i in range(5):         # this comment has too many spaces
 
 Если вы серьезно относитесь к программированию, крайне важно научиться тестировать свои проекты. Это невероятно полезный навык, который позволяет писать и поставлять программы с уверенностью, уменьшая вероятность появления катастрофических ошибок после выпуска.
 
-[Pytest](https://docs.pytest.org/en/latest/) — очень популярный и удобный фреймворк для написания тестов. Мы [уже установили его](https://labex.io/pythoncheatsheet/ru/blog/python-projects-with-poetry-and-vscode-part-1#Dependency-Management), поэтому мы также интегрируем его с _VSCode_.
+[Pytest](https://docs.pytest.org/en/latest/) — очень популярный и удобный фреймворк для написания тестов. Мы [уже установили его](/blog/python-projects-with-poetry-and-vscode-part-1#Управление-зависимостями), поэтому мы также интегрируем его с _VSCode_.
 
 Откройте папку **tests** и выберите файл `test_how_long.py`. _Poetry_ уже предоставляет нам первый тест:
 
@@ -173,10 +161,10 @@ pytest
 
 К настоящему моменту мы:
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Запустили новый проект</router-link>, создали виртуальное окружение, а также добавили, удалили и обновили зависимости.
-- Добавили наше [виртуальное окружение в VSCode](#setting-up-poetry-on-vscode), [настроили _Flake8_](#flake8) для _линтования_ нашего кода по мере набора, выбрали [_Black_](#black) в качестве форматера и [включили _Pytest_](#pytest) для визуального запуска наших тестов.
+- [Запустили новый проект](/blog/python-projects-with-poetry-and-vscode-part-1), создали виртуальное окружение, а также добавили, удалили и обновили зависимости.
+- Добавили наше [виртуальное окружение в VSCode](#poetry-vscode), [настроили _Flake8_](#flake8) для _линтования_ нашего кода по мере набора, выбрали [_Black_](#black) в качестве форматера и [включили _Pytest_](#pytest) для визуального запуска наших тестов.
 
-Наконец, в <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">третьей и последней статье</router-link> мы будем:
+Наконец, в [третьей и последней статье](/blog/python-projects-with-poetry-and-vscode-part-3) мы будем:
 
 - Писать пример библиотеки.
 - Собирать наш проект с помощью _Poetry_.

@@ -3,9 +3,7 @@ title: Python Subprocess Module - Python Cheat Sheet
 description: The subprocess module allows us to start and manage system processes.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Subprocess Module
-</base-title>
+# Python Subprocess Module
 
 [Subprocess](https://docs.python.org/3/library/subprocess.html) is a built-in module that allows us to spawn new system processes, connect to their input/output/error streams, and obtain their return codes.
 
@@ -37,14 +35,9 @@ Hello World!
 
 Both will automatically print the output to the terminal.
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Avoid `shell=True` with untrusted input (risk of shell injection).
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Avoid `shell=True` with untrusted input (risk of shell injection).
 
 ## Capturing the Output
 
@@ -123,8 +116,8 @@ Here, both normal output and errors will appear in the file, in the order they a
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Reading and Writing Files</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Cheat Sheet: File & Directory Path</router-link>
-- <router-link to="/cheatsheet/exception-handling">Cheat Sheet: Exception Handling</router-link>
-- <router-link to="/modules/os-module">Module: os</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Cheat Sheet: Reading and Writing Files](/cheatsheet/reading-and-writing-files)
+- [Cheat Sheet: File & Directory Path](/cheatsheet/file-directory-path)
+- [Cheat Sheet: Exception Handling](/cheatsheet/exception-handling)
+- [Module: os](/modules/os-module)
+- [open()](/builtin/open)

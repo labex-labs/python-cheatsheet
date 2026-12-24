@@ -1,0 +1,27 @@
+---
+import { SITE_PATH, type Locale } from '../../shared/site'
+import { articles, readPage } from '../lib/topics'
+import { href, translations } from '../lib/site'
+interface Props { lang: Locale }
+const { lang } = Astro.props
+const { blog, sidebar, home } = translations(lang)
+---
+<article class="blog-index">
+  <nav class="crumbs"><a href={href(lang)}>{home.title}</a> / {sidebar.categories.blog}</nav>
+  <h1 class="display-title">{sidebar.categories.blog}</h1>
+  <p class="description">{blog.description}</p>
+  <div class="mini-grid">
+    {articles.map(({ slug }) => {
+      const { meta, heading } = readPage(lang, slug)
+      return <a class="post-card" href={href(lang, slug)}>
+        {meta.socialImage && <img src={SITE_PATH + meta.socialImage} alt="" loading="lazy"/>}
+        <div>
+          <time datetime={new Date(meta.date!).toISOString()}>{new Date(meta.date!).toLocaleDateString(lang, { dateStyle: 'medium' })}</time>
+          <h2>{heading}</h2>
+          <p>{meta.description}</p>
+          <span>{blog.readArticle} →</span>
+        </div>
+      </a>
+    })}
+  </div>
+</article>

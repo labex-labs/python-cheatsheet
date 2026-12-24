@@ -5,32 +5,15 @@ date: 'April 12, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-1.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Python-Projekte mit Poetry und VSCode Teil 1 - Python Spickzettel"
-    description: "Wir verwenden Poetry, um ein einfaches Projekt zu starten, Abhängigkeiten zu verwalten und es auf PyPI zu veröffentlichen. Außerdem integrieren wir Pytest, Black und Flake8 direkt aus einer virtuellen Umgebung in VSCode."
-    date: "April 12, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-1.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Python-Projekte mit Poetry und VSCode Teil 1 - Python Spickzettel" />
+# Python-Projekte mit Poetry und VSCode Teil 1
 
 Eine virtuelle Umgebung ist eine isolierte Python-Installation, die dazu dient, unsere Basisinstallation nicht mit Bibliotheken zu füllen, die wir möglicherweise nur für ein einziges Projekt verwenden. Sie ermöglicht es uns auch, mehrere Versionen desselben Pakets in verschiedenen Projekten zu verwalten. Wir könnten zum Beispiel Django 4.1 für das eine und 1.9 für das andere benötigen.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python Poetry
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Poetry ist ein Werkzeug zur Verwaltung der Abhängigkeitsinstallation sowie zum Bauen und Verpacken von Python-Paketen. Es benötigt nur eine Datei, um all dies zu erledigen: die neue, <a target="_blank" href="https://www.python.org/dev/peps/pep-0518/">standardisierte</a> <code>pyproject.toml</code>`. Mit anderen Worten, Poetry verwendet <code>pyproject.toml</code>, um <code>setup.py</code>, <code>requirements.txt</code>, <code>setup.cfg</code>, <code>MANIFEST.in</code> und die neu hinzugefügte <code>Pipfile</code> zu ersetzen.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python Poetry**
+>
+> Poetry ist ein Werkzeug zur Verwaltung der Abhängigkeitsinstallation sowie zum Bauen und Verpacken von Python-Paketen. Es benötigt nur eine Datei, um all dies zu erledigen: die neue, [standardisierte](https://www.python.org/dev/peps/pep-0518/) `pyproject.toml``. Mit anderen Worten, Poetry verwendet `pyproject.toml`, um `setup.py`, `requirements.txt`, `setup.cfg`, `MANIFEST.in` und die neu hinzugefügte `Pipfile` zu ersetzen.
 
 In dieser Artikelserie werden wir [Poetry](https://poetry.eustace.io/) verwenden, um unsere Abhängigkeiten zu verwalten, ein einfaches Projekt zu erstellen und es mit einem einzigen Befehl auf [PyPI](https://pypi.org/) zu veröffentlichen.
 
@@ -40,7 +23,7 @@ In diesem ersten Teil werden wir:
 - Eine virtuelle Umgebung erstellen.
 - Abhängigkeiten verwalten.
 
-Im <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">zweiten Artikel</router-link> werden wir:
+Im [zweiten Artikel](/blog/python-projects-with-poetry-and-vscode-part-2) werden wir:
 
 - Unsere virtuelle Umgebung zu [VSCode](https://code.visualstudio.com/) hinzufügen.
 - Unsere Entwicklungsabhängigkeiten integrieren:
@@ -48,7 +31,7 @@ Im <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">zweiten
   - _Black_
   - _Pytest_
 
-Und schließlich werden wir in einem <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">dritten Artikel</router-link>:
+Und schließlich werden wir in einem [dritten Artikel](/blog/python-projects-with-poetry-and-vscode-part-3):
 
 - Eine Beispielbibliothek schreiben.
 - Unser Projekt mit _Poetry_ erstellen.
@@ -93,7 +76,7 @@ how-long
     └── test_how_long.py
 ```
 
-Eine umfassende Anleitung zur Handhabung von Datei- und Verzeichnispfaden, die für die Verwaltung von Projektstrukturen unerlässlich ist, finden Sie auf der Seite <router-link to="/cheatsheet/file-directory-path">Datei- und Verzeichnispfade</router-link>.
+Eine umfassende Anleitung zur Handhabung von Datei- und Verzeichnispfaden, die für die Verwaltung von Projektstrukturen unerlässlich ist, finden Sie auf der Seite [Datei- und Verzeichnispfade](/cheatsheet/file-directory-path).
 
 > Hinweis: Um Ihr Projekt veröffentlichen zu können, benötigen Sie einen verfügbaren Namen. Verwenden Sie die [PyPI](https://pypi.org/)-Suche dafür.
 
@@ -225,6 +208,6 @@ In diesem ersten Teil haben wir ein neues Projekt gestartet, eine virtuelle Umge
 | `poetry remove -D [paketname]` | Ein Entwicklungs-Paket aus einer virtuellen Umgebung entfernen. |
 | `poetry self:update`           | Poetry auf die neueste stabile Version aktualisieren.           |
 
-In einem <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">zweiten Artikel</router-link> werden wir weitere _Poetry_-Befehle sehen, unsere virtuelle Umgebung zu _VSCode_ hinzufügen und die installierten Entwicklungspakete verwenden, um unseren Code im Editor zu linten (Flake8), zu formatieren (Black) und zu testen (Pytest). Schließlich werden wir in einem dritten einen Beispielbibliothek schreiben und auf _PyPI_ veröffentlichen.
+In einem [zweiten Artikel](/blog/python-projects-with-poetry-and-vscode-part-2) werden wir weitere _Poetry_-Befehle sehen, unsere virtuelle Umgebung zu _VSCode_ hinzufügen und die installierten Entwicklungspakete verwenden, um unseren Code im Editor zu linten (Flake8), zu formatieren (Black) und zu testen (Pytest). Schließlich werden wir in einem dritten einen Beispielbibliothek schreiben und auf _PyPI_ veröffentlichen.
 
 Irgendwelche Zweifel oder Vorschläge? Bitte hinterlassen Sie einen Kommentar.

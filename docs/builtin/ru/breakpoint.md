@@ -3,20 +3,14 @@ title: 'Встроенная функция Python breakpoint() - Шпаргал
 description: 'Эта функция переводит вас в отладчик в месте вызова. Она вызывает sys.breakpointhook(), передавая аргументы. По умолчанию sys.breakpointhook() вызывает pdb.set_trace(). Это удобная функция, позволяющая войти в отладчик без явного импорта pdb. Однако sys.breakpointhook() можно настроить на другую функцию, и breakpoint() будет автоматически вызывать ее.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python breakpoint()
-</base-title>
+# Встроенная функция Python breakpoint()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#breakpoint">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Эта функция переводит вас в отладчик по месту вызова [...].
-    <br/>
-    Python breakpoint() вызывает отладчик Python по заданной строке
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#breakpoint)**
+>
+> Эта функция переводит вас в отладчик по месту вызова [...].
+>
+>
+> Python breakpoint() вызывает отладчик Python по заданной строке
 
 ## Введение
 
@@ -49,11 +43,11 @@ print(final_sum)
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/debugging">Шпаргалка: Отладка (Debugging)</router-link>
-- <router-link to="/cheatsheet/control-flow">Шпаргалка: Управление потоком (Control Flow)</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/exec">exec()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [Шпаргалка: Отладка (Debugging)](/cheatsheet/debugging)
+- [Шпаргалка: Управление потоком (Control Flow)](/cheatsheet/control-flow)
+- [print()](/builtin/print)
+- [input()](/builtin/input)
+- [eval()](/builtin/eval)
+- [exec()](/builtin/exec)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

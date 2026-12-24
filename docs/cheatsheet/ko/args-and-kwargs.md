@@ -4,22 +4,13 @@ description: 'args 와 kwargs 는 어려워 보일 수 있지만, 사실 이해�
 labUrl: 'https://labex.io/ko/labs/python-python-args-and-kwargs-633646?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Args 및 Kwargs
-</base-title>
+# Python Args 및 Kwargs
 
-<base-lab-url :url="frontmatter.labUrl" />
+> **[Python args and kwargs Made Easy](https://docs.python.org/3/tutorial/index.html)**
+>
+> `*args` 및 `**kwargs`는 무서울 수 있지만, 사실 이해하기 어렵지 않으며 함수에 많은 유연성을 부여할 수 있는 힘을 가지고 있습니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://docs.python.org/3/tutorial/index.html">Python args and kwargs Made Easy</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>*args</code> 및 <code>**kwargs</code>는 무서울 수 있지만, 사실 이해하기 어렵지 않으며 함수에 많은 유연성을 부여할 수 있는 힘을 가지고 있습니다.
-  </base-disclaimer-content>
-</base-disclaimer>
-
-더 깊은 소개를 원하시면 <router-link to="/blog/python-easy-args-kwargs">Python \*args 및 \*\*kwargs 쉽게 사용하기</router-link> 문서를 읽어보세요.
+더 깊은 소개를 원하시면 [Python \*args 및 \*\*kwargs 쉽게 사용하기](/blog/python-easy-args-kwargs) 문서를 읽어보세요.
 
 ## Args 및 Kwargs
 
@@ -43,14 +34,9 @@ some_function(arg, key1=arg1)
 some_function()
 ```
 
-<base-warning>
-  <base-warning-title>
-    Python 관례
-  </base-warning-title>
-  <base-warning-content>
-    <code>*args</code>와 <code>**kwargs</code>라는 단어는 관례입니다. 인터프리터에 의해 강제되는 것은 아니지만 Python 커뮤니티에서는 좋은 습관으로 간주됩니다.
-  </base-warning-content>
-</base-warning>
+> **Python 관례**
+>
+> `*args`와 `**kwargs`라는 단어는 관례입니다. 인터프리터에 의해 강제되는 것은 아니지만 Python 커뮤니티에서는 좋은 습관으로 간주됩니다.
 
 ## args
 
@@ -69,17 +55,16 @@ some_function('arg1', 'arg2', 'arg3')
 Arguments passed: ('arg1', 'arg2', 'arg3') as <class 'tuple'>
 ```
 
-<BaseQuiz id="cheatsheet-args-and-kwargs-1" correct="B">
-<template #question>
-<code>*args</code>는 인수를 어떤 데이터 타입으로 수집합니까?
-</template>
+:::quiz cheatsheet-args-and-kwargs-1
+`*args`는 인수를 어떤 데이터 타입으로 수집합니까?
 
-<BaseQuizOption value="A">A. 리스트</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 튜플</BaseQuizOption>
-<BaseQuizOption value="C">C. 딕셔너리</BaseQuizOption>
-<BaseQuizOption value="D">D. 집합</BaseQuizOption>
-<BaseQuizAnswer><code>\*args</code> 매개변수는 위치 인수를 튜플로 수집합니다. 이를 통해 함수는 임의의 수의 위치 인수를 허용할 수 있습니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 리스트
+- [x] 튜플
+- [ ] 딕셔너리
+- [ ] 집합
+
+`*args` 매개변수는 위치 인수를 튜플로 수집합니다. 이를 통해 함수는 임의의 수의 위치 인수를 허용할 수 있습니다.
+:::
 
 ## kwargs
 
@@ -98,23 +83,22 @@ some_function(key1='arg1', key2='arg2')
 keywords: {'key1': 'arg1', 'key2': 'arg2'} as <class 'dict'>
 ```
 
-<BaseQuiz id="cheatsheet-args-and-kwargs-2" correct="C">
-<template #question>
-<code>**kwargs</code>는 인수를 어떤 데이터 타입으로 수집합니까?
-</template>
+:::quiz cheatsheet-args-and-kwargs-2
+`**kwargs`는 인수를 어떤 데이터 타입으로 수집합니까?
 
-<BaseQuizOption value="A">A. 리스트</BaseQuizOption>
-<BaseQuizOption value="B">B. 튜플</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 딕셔너리</BaseQuizOption>
-<BaseQuizOption value="D">D. 집합</BaseQuizOption>
-<BaseQuizAnswer><code>\*\*kwargs</code> 매개변수는 키워드 인수를 딕셔너리로 수집합니다. 이를 통해 함수는 임의의 수의 키워드 인수를 허용할 수 있습니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 리스트
+- [ ] 튜플
+- [x] 딕셔너리
+- [ ] 집합
+
+`**kwargs` 매개변수는 키워드 인수를 딕셔너리로 수집합니다. 이를 통해 함수는 임의의 수의 키워드 인수를 허용할 수 있습니다.
+:::
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/functions">함수</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">리스트 및 튜플</router-link>
-- <router-link to="/cheatsheet/dictionaries">Python 딕셔너리</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args 및 \*\*kwargs 쉽게 사용하기</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [함수](/cheatsheet/functions)
+- [리스트 및 튜플](/cheatsheet/lists-and-tuples)
+- [Python 딕셔너리](/cheatsheet/dictionaries)
+- [Python \*args 및 \*\*kwargs 쉽게 사용하기](/blog/python-easy-args-kwargs)
+- [tuple()](/builtin/tuple)
+- [dict()](/builtin/dict)

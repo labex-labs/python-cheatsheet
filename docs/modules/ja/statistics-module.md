@@ -3,9 +3,7 @@ title: "Python Statistics モジュール - Python チートシート"
 description: "`statistics` モジュールは、平均値、中央値、その他の記述統計を計算するための簡単なツールを提供します。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Statistics モジュール
-</base-title>
+# Python Statistics モジュール
 
 `statistics` モジュールは、平均値、中央値、その他の記述統計を計算するための簡単なツールを提供します。
 
@@ -114,6 +112,6 @@ StatisticsError
 
 ## 関連リンク
 
-- <router-link to="/modules/math-module">モジュール: math</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">チートシート: リストとタプル</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [モジュール: math](/modules/math-module)
+- [チートシート: リストとタプル](/cheatsheet/lists-and-tuples)
+- [round()](/builtin/round)

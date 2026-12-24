@@ -1,14 +1,10 @@
 ---
 title: Python JSON and YAML - Python Cheat Sheet
-description: JSON stands for JavaScript Object Notation and is a lightweight format for storing and transporting data. JSON is often used when data is sent from a server to a web page.
+description: "Read and write JSON and YAML in Python. Compare the two formats and see how to convert structured data to and from Python objects."
 labUrl: https://labex.io/labs/python-python-json-and-yaml-633659?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-JSON and YAML
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# JSON and YAML
 
 ## JSON
 
@@ -32,17 +28,16 @@ with open("filename.json", "w") as f:  # Open file in write mode
     json.dump(content, f, indent=2)  # Write JSON with 2-space indentation
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-1" correct="B">
-<template #question>
+:::quiz cheatsheet-json-yaml-1
 Which function is used to write a Python dictionary to a JSON file?
-</template>
 
-<BaseQuizOption value="A">A. <code>json.write()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>json.dump()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>json.save()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>json.export()</code></BaseQuizOption>
-<BaseQuizAnswer>The <code>json.dump()</code> function writes a Python object (like a dictionary) to a JSON file. <code>json.load()</code> is used to read JSON files.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `json.write()`
+- [x] `json.dump()`
+- [ ] `json.save()`
+- [ ] `json.export()`
+
+The `json.dump()` function writes a Python object (like a dictionary) to a JSON file. `json.load()` is used to read JSON files.
+:::
 
 ## YAML
 
@@ -69,17 +64,16 @@ with open("filename.yaml") as f:
     yaml.load(f)  # Parse YAML and return Python dict/list
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-2" correct="C">
-<template #question>
+:::quiz cheatsheet-json-yaml-2
 What is one advantage of YAML over JSON?
-</template>
 
-<BaseQuizOption value="A">A. YAML files are smaller</BaseQuizOption>
-<BaseQuizOption value="B">B. YAML is faster to parse</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. YAML allows comments and is more human-readable</BaseQuizOption>
-<BaseQuizOption value="D">D. YAML is built into Python</BaseQuizOption>
-<BaseQuizAnswer>YAML allows comments and is more human-readable than JSON, making it a convenient choice for configuration files that humans need to edit.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] YAML files are smaller
+- [ ] YAML is faster to parse
+- [x] YAML allows comments and is more human-readable
+- [ ] YAML is built into Python
+
+YAML allows comments and is more human-readable than JSON, making it a convenient choice for configuration files that humans need to edit.
+:::
 
 ## Anyconfig
 
@@ -99,23 +93,22 @@ import anyconfig
 conf1 = anyconfig.load("/path/to/foo/conf.d/a.yml")  # Auto-detects format
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-3" correct="A">
-<template #question>
+:::quiz cheatsheet-json-yaml-3
 What does the anyconfig library allow you to do?
-</template>
 
-<BaseQuizOption value="A" correct>A. Load configuration files in various formats (JSON, YAML, TOML) without specifying the format</BaseQuizOption>
-<BaseQuizOption value="B">B. Convert between different configuration formats</BaseQuizOption>
-<BaseQuizOption value="C">C. Validate configuration file syntax</BaseQuizOption>
-<BaseQuizOption value="D">D. Encrypt configuration files</BaseQuizOption>
-<BaseQuizAnswer>The anyconfig library abstracts the underlying configuration file format, allowing you to load Python dictionaries from JSON, YAML, TOML, and other formats without needing to know which format is being used.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Load configuration files in various formats (JSON, YAML, TOML) without specifying the format
+- [ ] Convert between different configuration formats
+- [ ] Validate configuration file syntax
+- [ ] Encrypt configuration files
+
+The anyconfig library abstracts the underlying configuration file format, allowing you to load Python dictionaries from JSON, YAML, TOML, and other formats without needing to know which format is being used.
+:::
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Reading and Writing Files</router-link>
-- <router-link to="/cheatsheet/dictionaries">Python Dictionaries</router-link>
-- <router-link to="/modules/json-module">The json Module</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 Essential File System Operations Every Developer Should Know</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Reading and Writing Files](/cheatsheet/reading-and-writing-files)
+- [Python Dictionaries](/cheatsheet/dictionaries)
+- [The json Module](/modules/json-module)
+- [10 Essential File System Operations Every Developer Should Know](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)
+- [dict()](/builtin/dict)

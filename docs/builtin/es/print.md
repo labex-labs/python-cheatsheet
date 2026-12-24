@@ -3,18 +3,11 @@ title: 'Función integrada print() de Python - Hoja de trucos de Python'
 description: 'Imprime objetos en el archivo de flujo de texto, separados por sep y seguidos por end. sep, end, file y flush, si están presentes, deben darse como argumentos de palabra clave.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada print() de Python
-</base-title>
+# Función incorporada print() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#print">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Imprime objetos en el flujo de texto archivo, separados por sep y seguidos por end. sep, end, file y flush, si están presentes, deben darse como argumentos de palabra clave.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#print)**
+>
+> Imprime objetos en el flujo de texto archivo, separados por sep y seguidos por end. sep, end, file y flush, si están presentes, deben darse como argumentos de palabra clave.
 
 ## Introducción
 
@@ -65,10 +58,10 @@ cats,dogs,mice
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: Formato de Cadenas</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: Manipulación de Cadenas</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
+- [Cheat Sheet: Formato de Cadenas](/cheatsheet/string-formatting)
+- [Cheat Sheet: Manipulación de Cadenas](/cheatsheet/manipulating-strings)
+- [format()](/builtin/format)
+- [input()](/builtin/input)
+- [open()](/builtin/open)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)

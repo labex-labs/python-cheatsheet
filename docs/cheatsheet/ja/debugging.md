@@ -4,20 +4,11 @@ description: 'コンピュータプログラミングおよびソフトウェア
 labUrl: 'https://labex.io/ja/labs/python-python-debugging-633653?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python デバッグ
-</base-title>
+# Python デバッグ
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Debugging">バグの発見と修正</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    コンピュータープログラミングおよびソフトウェア開発において、デバッグとは、コンピュータープログラム、ソフトウェア、またはシステム内のバグ（欠陥または動作を妨げる問題）を見つけ、解決するプロセスです。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[バグの発見と修正](https://en.wikipedia.org/wiki/Debugging)**
+>
+> コンピュータープログラミングおよびソフトウェア開発において、デバッグとは、コンピュータープログラム、ソフトウェア、またはシステム内のバグ（欠陥または動作を妨げる問題）を見つけ、解決するプロセスです。
 
 ## 例外を発生させる (Raising Exceptions)
 
@@ -39,17 +30,16 @@ Traceback (most recent call last):
 Exception: This is the error message.
 ```
 
-<BaseQuiz id="cheatsheet-debugging-1" correct="B">
-<template #question>
+:::quiz cheatsheet-debugging-1
 Python で例外を手動で発生させるために使用されるキーワードは何ですか？
-</template>
 
-<BaseQuizOption value="A">A. <code>throw</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>raise</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>error</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>exception</code></BaseQuizOption>
-<BaseQuizAnswer>Python で例外を手動で発生させるには、<code>raise</code> キーワードが使用されます。組み込みの例外またはカスタム例外を発生させることができます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `throw`
+- [x] `raise`
+- [ ] `error`
+- [ ] `exception`
+
+Python で例外を手動で発生させるには、`raise` キーワードが使用されます。組み込みの例外またはカスタム例外を発生させることができます。
+:::
 
 通常、例外を処理する方法を知っているのは、関数を呼び出すコードであり、関数自体ではありません。そのため、関数内で `raise` ステートメントを、関数を呼び出すコード内で `try` および `except` ステートメントをよく見かけることになります。
 
@@ -143,17 +133,16 @@ Traceback (most recent call last):
 AssertionError: The pod bay doors need to be "open".
 ```
 
-<BaseQuiz id="cheatsheet-debugging-2" correct="C">
-<template #question>
-<code>assert</code> ステートメントが失敗するとどうなりますか？
-</template>
+:::quiz cheatsheet-debugging-2
+`assert` ステートメントが失敗するとどうなりますか？
 
-<BaseQuizOption value="A">A. プログラムの実行が継続される</BaseQuizOption>
-<BaseQuizOption value="B">B. 警告が出力される</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>AssertionError</code> が発生し、プログラムはクラッシュするはずである</BaseQuizOption>
-<BaseQuizOption value="D">D. 条件が自動的に修正される</BaseQuizOption>
-<BaseQuizAnswer><code>assert</code> ステートメントが失敗すると、<code>AssertionError</code> が発生します。例外とは異なり、アサートステートメントは try-except で処理されるべきではありません。アサートが失敗した場合、バグを迅速に見つけるためにプログラムはクラッシュする必要があります。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] プログラムの実行が継続される
+- [ ] 警告が出力される
+- [x] `AssertionError` が発生し、プログラムはクラッシュするはずである
+- [ ] 条件が自動的に修正される
+
+`assert` ステートメントが失敗すると、`AssertionError` が発生します。例外とは異なり、アサートステートメントは try-except で処理されるべきではありません。アサートが失敗した場合、バグを迅速に見つけるためにプログラムはクラッシュする必要があります。
+:::
 
 平たく言えば、アサートステートメントは「この条件が真であると主張する。そうでなければ、プログラムのどこかにバグがある」という意味です。例外とは異なり、コードはアサートステートメントを try や except で処理すべきではありません。アサートが失敗した場合、プログラムはクラッシュする必要があります。このようにすぐに失敗させることで、バグの元の原因と、最初にバグに気づくまでの時間を短縮できます。これにより、バグの原因となっているコードを見つける前に確認しなければならないコードの量が少なくなります。
 
@@ -170,17 +159,16 @@ import logging
 logging.basicConfig(level=logging.DEBUG, format=' %(asctime)s - %(levelname)s- %(message)s')
 ```
 
-<BaseQuiz id="cheatsheet-debugging-3" correct="A">
-<template #question>
-Python における<code>logging</code>モジュールの目的は何ですか？
-</template>
+:::quiz cheatsheet-debugging-3
+Python における`logging`モジュールの目的は何ですか？
 
-<BaseQuizOption value="A" correct>A. デバッグと監視のためにプログラム実行に関する情報を記録すること</BaseQuizOption>
-<BaseQuizOption value="B">B. エラーの発生を防ぐこと</BaseQuizOption>
-<BaseQuizOption value="C">C. プログラムの実行速度を向上させること</BaseQuizOption>
-<BaseQuizOption value="D">D. ログメッセージを暗号化すること</BaseQuizOption>
-<BaseQuizAnswer><code>logging</code>モジュールを使用すると、プログラムの実行に関する情報を異なるレベル（DEBUG、INFO、WARNING、ERROR、CRITICAL）で記録でき、デバッグや監視に役立ちます。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] デバッグと監視のためにプログラム実行に関する情報を記録すること
+- [ ] エラーの発生を防ぐこと
+- [ ] プログラムの実行速度を向上させること
+- [ ] ログメッセージを暗号化すること
+
+`logging`モジュールを使用すると、プログラムの実行に関する情報を異なるレベル（DEBUG、INFO、WARNING、ERROR、CRITICAL）で記録でき、デバッグや監視に役立ちます。
+:::
 
 例えば、数値の階乗を計算する関数を作成したとします。数学では、階乗 4 は 1 × 2 × 3 × 4、つまり 24 です。階乗 7 は 1 × 2 × 3 × 4 × 5 × 6 × 7、つまり 5,040 です。新しいファイルエディタウィンドウを開き、以下のコードを入力してください。これにはバグがありますが、何が問題なのかを把握するのに役立つように、いくつかのログメッセージも入力します。プログラムを factorialLog.py として保存します。
 
@@ -228,17 +216,16 @@ logging.debug('End of program')
 | `ERROR`    | `logging.error()`    | プログラムが何らかの処理に失敗したことを記録するために使用されます。                                               |
 | `CRITICAL` | `logging.critical()` | 最高レベル。プログラムの実行全体を停止させた、または停止させようとしている致命的なエラーを示すために使用されます。 |
 
-<BaseQuiz id="cheatsheet-debugging-4" correct="D">
-<template #question>
+:::quiz cheatsheet-debugging-4
 Python における最も低いロギングレベルは何ですか？
-</template>
 
-<BaseQuizOption value="A">A. <code>INFO</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>WARNING</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>ERROR</code></BaseQuizOption>
-<BaseQuizOption value="D" correct>D. <code>DEBUG</code></BaseQuizOption>
-<BaseQuizAnswer>ロギングレベルは、低い方から高い方へ、<code>DEBUG</code>、<code>INFO</code>、<code>WARNING</code>、<code>ERROR</code>、<code>CRITICAL</code> の順です。<code>DEBUG</code> が最も低いレベルで、詳細な診断情報に使用されます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `INFO`
+- [ ] `WARNING`
+- [ ] `ERROR`
+- [x] `DEBUG`
+
+ロギングレベルは、低い方から高い方へ、`DEBUG`、`INFO`、`WARNING`、`ERROR`、`CRITICAL` の順です。`DEBUG` が最も低いレベルで、詳細な診断情報に使用されます。
+:::
 
 ## ロギングの無効化
 
@@ -270,19 +257,18 @@ import logging
 logging.basicConfig(filename='myProgramLog.txt', level=logging.DEBUG, format='%(asctime)s - %(levelname)s - %(message)s')
 ```
 
-<BaseQuiz id="cheatsheet-debugging-5" correct="B">
-<template #question>
+:::quiz cheatsheet-debugging-5
 ログメッセージを画面に表示する代わりにファイルに書き込むにはどうすればよいですか？
-</template>
 
-<BaseQuizOption value="A">A. <code>logging.file()</code> を使用する</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>logging.basicConfig()</code> に <code>filename</code> パラメータを渡す</BaseQuizOption>
-<BaseQuizOption value="C">C. <code>logging.write()</code> を使用する</BaseQuizOption>
-<BaseQuizOption value="D">D. ログは常に自動的にファイルに書き込まれる</BaseQuizOption>
-<BaseQuizAnswer>ログメッセージをファイルに書き込むには、<code>logging.basicConfig()</code> に <code>filename</code> パラメータを渡します。これにより、すべてのログメッセージが画面に表示される代わりに、指定されたファイルに書き込まれます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `logging.file()` を使用する
+- [x] `logging.basicConfig()` に `filename` パラメータを渡す
+- [ ] `logging.write()` を使用する
+- [ ] ログは常に自動的にファイルに書き込まれる
+
+ログメッセージをファイルに書き込むには、`logging.basicConfig()` に `filename` パラメータを渡します。これにより、すべてのログメッセージが画面に表示される代わりに、指定されたファイルに書き込まれます。
+:::
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/exception-handling">例外処理</router-link>
-- <router-link to="/builtin/breakpoint">breakpoint()</router-link>
+- [例外処理](/cheatsheet/exception-handling)
+- [breakpoint()](/builtin/breakpoint)

@@ -3,24 +3,17 @@ title: 'Função Embutida Python repr() - Guia Rápido Python'
 description: 'Retorna uma string contendo uma representação imprimível de um objeto. Para muitos tipos, esta função tenta retornar uma string que produziria um objeto com o mesmo valor quando passada para eval(); caso contrário, a representação é uma string entre colchetes angulares que contém o nome do tipo do objeto juntamente com informações adicionais, frequentemente incluindo o nome e o endereço do objeto. Uma classe pode controlar o que esta função retorna para suas instâncias definindo um método __repr__().'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in Python repr()
-</base-title>
+# Função built-in Python repr()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#repr">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retorna uma string contendo uma representação imprimível de um objeto. Para muitos tipos, esta função tenta retornar uma string que produziria um objeto com o mesmo valor quando passada para eval(); caso contrário, a representação é uma string entre colchetes angulares que contém o nome do tipo do objeto juntamente com informações adicionais, muitas vezes incluindo o nome e o endereço do objeto. Uma classe pode controlar o que esta função retorna para suas instâncias definindo um método __repr__().
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#repr)**
+>
+> Retorna uma string contendo uma representação imprimível de um objeto. Para muitos tipos, esta função tenta retornar uma string que produziria um objeto com o mesmo valor quando passada para eval(); caso contrário, a representação é uma string entre colchetes angulares que contém o nome do tipo do objeto juntamente com informações adicionais, muitas vezes incluindo o nome e o endereço do objeto. Uma classe pode controlar o que esta função retorna para suas instâncias definindo um método __repr__().
 
 ## Introdução
 
-A função `repr()` retorna uma string contendo uma representação imprimível de um objeto. O objetivo de `repr()` é ser inequívoco. Para muitos tipos, `repr()` retorna uma string que pode ser executada por <router-link to="/builtin/eval">eval()</router-link> para criar um objeto idêntico.
+A função `repr()` retorna uma string contendo uma representação imprimível de um objeto. O objetivo de `repr()` é ser inequívoco. Para muitos tipos, `repr()` retorna uma string que pode ser executada por [eval()](/builtin/eval) para criar um objeto idêntico.
 
-Isso é diferente de <router-link to="/builtin/str">str()</router-link>, que se destina a ser legível por humanos.
+Isso é diferente de [str()](/builtin/str), que se destina a ser legível por humanos.
 
 ### Exemplo
 
@@ -54,10 +47,10 @@ Person(name='John')
 
 ## Links Relevantes
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: Noções Básicas de OOP</router-link>
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Depuração (Debugging)</router-link>
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: Formatação de Strings</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
+- [Cheat Sheet: Noções Básicas de OOP](/cheatsheet/oop-basics)
+- [Cheat Sheet: Depuração (Debugging)](/cheatsheet/debugging)
+- [Cheat Sheet: Formatação de Strings](/cheatsheet/string-formatting)
+- [str()](/builtin/str)
+- [ascii()](/builtin/ascii)
+- [eval()](/builtin/eval)
+- [format()](/builtin/format)

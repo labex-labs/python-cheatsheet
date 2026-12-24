@@ -3,18 +3,11 @@ title: 'Fonction intégrée zip() de Python - Aide-mémoire Python'
 description: 'Itérer en parallèle sur plusieurs itérables, produisant des tuples avec un élément de chacun.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python zip()
-</base-title>
+# Fonction intégrée Python zip()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    À partir de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#zip">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Itérer sur plusieurs itérables en parallèle, produisant des tuples avec un élément de chacun d'eux.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **À partir de la [documentation Python 3](https://docs.python.org/3/library/functions.html#zip)**
+>
+> Itérer sur plusieurs itérables en parallèle, produisant des tuples avec un élément de chacun d'eux.
 
 ## Introduction
 
@@ -123,12 +116,12 @@ print(summed)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples/">Listes et Tuples</router-link>
-- <router-link to="/cheatsheet/comprehensions/">Compréhensions</router-link>
-- <router-link to="/builtin/slice/">slice()</router-link>
-- <router-link to="/builtin/sorted/">sorted()</router-link>
-- <router-link to="/builtin/sum/">sum()</router-link>
-- <router-link to="/builtin/map/">map()</router-link>
-- <router-link to="/builtin/filter/">filter()</router-link>
-- <router-link to="/builtin/enumerate/">enumerate()</router-link>
-- <router-link to="/modules/itertools-module/">Module itertools</router-link>
+- [Listes et Tuples](/cheatsheet/lists-and-tuples/)
+- [Compréhensions](/cheatsheet/comprehensions/)
+- [slice()](/builtin/slice/)
+- [sorted()](/builtin/sorted/)
+- [sum()](/builtin/sum/)
+- [map()](/builtin/map/)
+- [filter()](/builtin/filter/)
+- [enumerate()](/builtin/enumerate/)
+- [Module itertools](/modules/itertools-module/)

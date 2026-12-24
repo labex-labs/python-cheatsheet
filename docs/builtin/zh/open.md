@@ -3,18 +3,11 @@ title: 'Python open() 内置函数 - Python 速查表'
 description: '打开文件并返回相应的文件对象。如果文件无法打开，则会引发 OSError。有关如何使用此函数的更多示例，请参阅读写文件。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python open() 内置函数
-</base-title>
+# Python open() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#open">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   打开文件并返回一个相应的文件对象。如果文件无法打开，将引发 OSError。有关如何使用此函数的更多示例，请参阅 <router-link to="/cheatsheet/file-directory-path">读取和写入文件</router-link>。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#open)**
+>
+> 打开文件并返回一个相应的文件对象。如果文件无法打开，将引发 OSError。有关如何使用此函数的更多示例，请参阅 [读取和写入文件](/cheatsheet/file-directory-path)。
 
 ## 简介
 
@@ -49,9 +42,9 @@ My second line
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/reading-and-writing-files">备忘单：读取和写入文件</router-link>
-- <router-link to="/cheatsheet/file-directory-path">备忘单：文件和目录路径</router-link>
-- <router-link to="/cheatsheet/context-manager">备忘单：上下文管理器 (with 语句)</router-link>
-- <router-link to="/blog/python-pathlib-essentials">博客：Pathlib 基础知识</router-link>
-- <router-link to="/modules/os-module">模块：os</router-link>
-- <router-link to="/modules/pathlib-module">模块：pathlib</router-link>
+- [备忘单：读取和写入文件](/cheatsheet/reading-and-writing-files)
+- [备忘单：文件和目录路径](/cheatsheet/file-directory-path)
+- [备忘单：上下文管理器 (with 语句)](/cheatsheet/context-manager)
+- [博客：Pathlib 基础知识](/blog/python-pathlib-essentials)
+- [模块：os](/modules/os-module)
+- [模块：pathlib](/modules/pathlib-module)

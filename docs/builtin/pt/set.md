@@ -3,18 +3,11 @@ title: 'Função Embutida set() do Python - Folha de Dicas Python'
 description: 'Retorna um novo objeto set, opcionalmente com elementos retirados de um iterável. set é uma classe embutida. Consulte set e Tipos de Conjunto — set, frozenset para documentação sobre esta classe.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in Python set()
-</base-title>
+# Função built-in Python set()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#set">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retorna um novo objeto set, opcionalmente com elementos retirados de um iterável. set é uma classe built-in. Veja <router-link to="/cheatsheet/sets">set</router-link> e Set Types — set, frozenset para documentação sobre esta classe.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#set)**
+>
+> Retorna um novo objeto set, opcionalmente com elementos retirados de um iterável. set é uma classe built-in. Veja [set](/cheatsheet/sets) e Set Types — set, frozenset para documentação sobre esta classe.
 
 ## Introdução
 
@@ -47,11 +40,11 @@ print(my_set)
 
 ## Links Relevantes
 
-- <router-link to="/cheatsheet/sets">Cheat Sheet: Sets</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprehensions</router-link>
-- <router-link to="/blog/python-sets-what-why-how">Blog: Python Sets - O Que, Por Que, Como</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Dados Python</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/frozenset">frozenset()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
+- [Cheat Sheet: Sets](/cheatsheet/sets)
+- [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
+- [Blog: Python Sets - O Que, Por Que, Como](/blog/python-sets-what-why-how)
+- [Blog: Tipos de Dados Python](/blog/python-data-types)
+- [len()](/builtin/len)
+- [frozenset()](/builtin/frozenset)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)

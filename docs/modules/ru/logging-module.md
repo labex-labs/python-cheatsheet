@@ -3,9 +3,7 @@ title: "Модуль Logging Python - Шпаргалка Python"
 description: "Модуль `logging` позволяет последовательно записывать сообщения debug, info, warning, error и exception."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Logging Python
-</base-title>
+# Модуль Logging Python
 
 Модуль `logging` позволяет последовательно записывать сообщения debug, info, warning, error и exception.
 
@@ -107,6 +105,6 @@ ZeroDivisionError: division by zero
 
 ## Ссылки по теме
 
-- <router-link to="/cheatsheet/debugging">Шпаргалка: отладка</router-link>
-- <router-link to="/cheatsheet/exception-handling">Шпаргалка: обработка исключений</router-link>
-- <router-link to="/modules/sys-module">Модуль: sys</router-link>
+- [Шпаргалка: отладка](/cheatsheet/debugging)
+- [Шпаргалка: обработка исключений](/cheatsheet/exception-handling)
+- [Модуль: sys](/modules/sys-module)

@@ -1,19 +1,16 @@
 {
   "sidebar": {
-    "introduction": "简介",
-    "cheatsheet": "速查表",
-    "standardLibrary": "标准库",
-    "builtinFunctions": "内置函数",
-    "gettingStarted": "入门指南"
+    "all": "Python 速查表",
+    "categories": {
+      "cheatsheet": "速查表",
+      "modules": "标准库",
+      "builtin": "内置函数",
+      "blog": "博客"
+    }
   },
   "navbar": {
-    "blog": "博客",
-    "pythonCheatsheetPdf": "Python 速查表 PDF",
-    "repositoryLink": "Python 速查表仓库",
+    "cheatsheets": "Python 速查表",
     "login": "登录"
-  },
-  "footer": {
-    "moreCheatsheets": "更多速查表"
   },
   "mobile": {
     "openNavigation": "打开导航",
@@ -22,7 +19,7 @@
   },
   "common": {
     "language": "语言",
-    "practiceInLabexVm": "在 LabEx VM 中练习",
+    "downloadPdf": "下载 PDF",
     "previousPage": "上一页",
     "nextPage": "下一页",
     "localeNames": {
@@ -35,7 +32,14 @@
       "ru": "Русский",
       "ko": "한국어",
       "pt": "Português"
-    }
+    },
+    "contents": "本页目录",
+    "practice": "在 LabEx VM 中练习",
+    "share": "分享",
+    "breadcrumb": "面包屑导航",
+    "edit": "在 GitHub 上编辑",
+    "onePage": "单页版",
+    "ninePages": "9 页版"
   },
   "error404": {
     "title": "404 未找到",
@@ -46,88 +50,31 @@
   },
   "home": {
     "title": "Python 速查表",
-    "anyoneCanForget": "任何人都可能忘记如何",
-    "makeCharacterClasses": "为正则表达式创建字符类",
-    "forRegex": "，",
-    "sliceAList": "切片列表",
-    "orDoA": "或执行",
-    "forLoop": "for 循环",
-    "description": "这个 Python 速查表试图为初学者和高级开发者提供基本参考，降低新手的入门门槛，并帮助老手重温旧技巧。查看所有",
-    "contributors": "贡献者",
-    "onGithub": "在 GitHub 上。",
-    "cardLinks": {
-      "viewOnGithub": "在 GitHub 上查看",
-      "viewOnGithubDesc": "如果您觉得这个项目有用，请在 GitHub 上点个星标。",
-      "pythonPlayground": "Python Playground",
-      "pythonPlaygroundDesc": "在交互式在线环境中尝试 Python 代码。",
-      "pythonCourse": "Python 课程",
-      "pythonCourseDesc": "通过交互式实践实验室学习 Python，掌握 Python 编程。",
-      "contribute": "贡献",
-      "contributeDesc": "了解为 Python 速查表做贡献是多么容易。",
-      "blog": "博客",
-      "blogDesc": "阅读关于 Python 及其生态系统的详细文章。",
-      "changelog": "更新日志",
-      "changelogDesc": "查看新功能、修复内容和即将推出的内容。"
-    },
-    "disclaimer": {
-      "title": "Python 速查表现在已成为 LabEx 的一部分！",
-      "content": "现已推出交互式实验室、PDF 下载、内置函数模块、测验题目和多语言支持（🇨🇳 🇯🇵 🇪🇸 🇩🇪 🇫🇷 🇵🇹 🇰🇷 🇷🇺），同时保持一如既往的开源和免费。"
-    }
-  },
-  "blog": {
-    "previous": "上一页",
-    "newerPosts": "更新的文章",
-    "next": "下一页",
-    "olderPosts": "更早的文章",
-    "readArticle": "阅读文章",
-    "title": "博客 - Python 速查表",
-    "description": "这些文章深入探讨了 Python 速查表的内容。"
-  },
-  "navigation": {
-    "cheatsheet": {
-      "basics": "基础",
-      "built-in-functions": "内置函数",
-      "control-flow": "控制流",
-      "functions": "函数",
-      "lists-and-tuples": "列表和元组",
-      "dictionaries": "字典",
-      "sets": "集合",
-      "comprehensions": "推导式",
-      "manipulating-strings": "字符串操作",
-      "string-formatting": "字符串格式化",
-      "regular-expressions": "正则表达式",
-      "file-directory-path": "文件和目录路径",
-      "reading-and-writing-files": "读写文件",
-      "json-yaml": "JSON 和 YAML",
-      "exception-handling": "异常处理",
-      "debugging": "调试",
-      "args-and-kwargs": "Args 和 kwargs",
-      "decorators": "装饰器",
-      "context-manager": "上下文管理器",
-      "oop-basics": "面向对象编程",
-      "dataclasses": "数据类",
-      "setup-py": "setup.py",
-      "main": "主程序：顶层脚本",
-      "virtual-environments": "虚拟环境"
-    },
-    "modules": {
-      "copy-module": "Copy",
-      "csv-module": "CSV",
-      "datetime-module": "Datetime",
-      "itertools-module": "Itertools",
-      "json-module": "JSON",
-      "os-module": "OS",
-      "pathlib-module": "Pathlib",
-      "random-module": "Random",
-      "shelve-module": "Shelve",
-      "zipfile-module": "Zipfile"
-    }
+    "metaTitle": "Python 速查表 – Python 3 语法、示例与 PDF | LabEx",
+    "description": "速查 Python 3 列表、字符串、循环和函数的常用语法，复制示例、查看输出，或下载 PDF。",
+    "viewOnGithub": "在 GitHub 上查看",
+    "directory": "Python 参考手册",
+    "cards": [
+      "数字",
+      "字符串",
+      "列表",
+      "字典",
+      "集合",
+      "流程控制",
+      "函数",
+      "推导式",
+      "文件与路径"
+    ],
+    "playground": "Python Playground",
+    "course": "Python 课程",
+    "contribute": "贡献",
+    "changelog": "更新日志",
+    "more": "更多速查表",
+    "contributors": "贡献者"
   },
   "codeBlock": {
     "copy": "复制",
-    "copied": "已复制",
-    "expand": "展开",
-    "collapse": "折叠"
+    "copied": "已复制"
   },
   "quiz": {
     "label": "测验",
@@ -143,9 +90,88 @@
     "loginRefreshDesc": "登录后请刷新当前页面以继续",
     "refresh": "刷新"
   },
-  "meta": {
-    "title": "Python 速查表 – Python 初学者基础",
-    "description": "最完整的在线 Python 速查表。通过交互式实验逐步学习，下载免费 PDF 速查表，探索适合初学者的 Python 指南。",
-    "keywords": "python 速查表，python cheat sheet, python 基础，python 语法指南，python 参考，学习 python, python pdf 速查表"
+  "footer": {
+    "learn": "学习",
+    "playgrounds": "在线环境",
+    "paths": "学习路径",
+    "resources": "资源与支持",
+    "challenges": "挑战",
+    "pythonLab": "在线 Python",
+    "gitLab": "在线 Git",
+    "blog": "博客",
+    "teams": "团队版",
+    "pricing": "定价",
+    "terminal": "在线 Linux 终端",
+    "kali": "在线 Kali Linux",
+    "dockerLab": "在线 Docker",
+    "kubernetesLab": "在线 Kubernetes",
+    "security": "网络安全",
+    "allPaths": "全部学习路径",
+    "labs": "免费实验",
+    "tutorials": "教程",
+    "exercises": "练习",
+    "flashcards": "闪卡",
+    "forum": "论坛",
+    "support": "帮助中心",
+    "slogan": "动手实验学习 Linux、DevOps 和网络安全",
+    "explore": "探索 LabEx"
+  },
+  "tools": {
+    "quick": "常用速查",
+    "search": "搜索",
+    "find": "搜索 Python 主题和函数",
+    "nothing": "没有找到结果，试试其他关键词。",
+    "error": "搜索加载失败，请重新打开。",
+    "close": "关闭",
+    "theme": "深色模式",
+    "reader": "阅读模式",
+    "exit": "退出阅读模式",
+    "smaller": "缩小字号",
+    "larger": "放大字号",
+    "top": "返回顶部",
+    "link": "链接已复制",
+    "failed": "复制失败",
+    "section": "跳转到章节",
+    "skip": "跳到正文",
+    "task": "操作",
+    "example": "示例",
+    "copyLink": "复制链接",
+    "print": "打印",
+    "output": "输出"
+  },
+  "blog": {
+    "previous": "上一页",
+    "newerPosts": "更新的文章",
+    "next": "下一页",
+    "olderPosts": "更早的文章",
+    "readArticle": "阅读文章",
+    "title": "博客 - Python 速查表",
+    "description": "这些文章深入探讨了 Python 速查表的内容。"
+  },
+  "navigation": {
+    "basics": "基础",
+    "built-in-functions": "内置函数",
+    "control-flow": "控制流",
+    "functions": "函数",
+    "lists-and-tuples": "列表和元组",
+    "dictionaries": "字典",
+    "sets": "集合",
+    "comprehensions": "推导式",
+    "manipulating-strings": "字符串操作",
+    "string-formatting": "字符串格式化",
+    "regular-expressions": "正则表达式",
+    "file-directory-path": "文件和目录路径",
+    "reading-and-writing-files": "读写文件",
+    "json-yaml": "JSON 和 YAML",
+    "exception-handling": "异常处理",
+    "debugging": "调试",
+    "args-and-kwargs": "Args 和 kwargs",
+    "decorators": "装饰器",
+    "context-manager": "上下文管理器",
+    "oop-basics": "面向对象编程",
+    "dataclasses": "数据类",
+    "packaging": "打包",
+    "main": "主程序：顶层脚本",
+    "virtual-environments": "虚拟环境"
   }
 }

@@ -4,31 +4,17 @@ description: 'Python 3.6 以降を使用している場合、文字列のフォ�
 labUrl: 'https://labex.io/ja/labs/python-python-string-formatting-633667?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 文字列フォーマット
-</base-title>
+# Python 文字列フォーマット
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    ここで説明されているフォーマット操作 (<b>% 演算子</b>) は、多くの一般的なエラーの原因となるさまざまな特異性を示します [...]. 新しい <a href="#formatted-string-literals-or-f-strings">フォーマット済み文字列リテラル</a> [...] を使用すると、これらのエラーを回避できます。これらの代替手段は、テキストのフォーマットに対して、より強力で、柔軟で、拡張性の高いアプローチも提供します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting)より**
+>
+> ここで説明されているフォーマット操作 (**% 演算子**) は、多くの一般的なエラーの原因となるさまざまな特異性を示します [...]. 新しい [フォーマット済み文字列リテラル](#formatted-string-literals-or-f-strings) [...] を使用すると、これらのエラーを回避できます。これらの代替手段は、テキストのフォーマットに対して、より強力で、柔軟で、拡張性の高いアプローチも提供します。
 
 ## % operator
 
-<base-warning>
-  <base-warning-title>
-    文字列リテラルを優先する
-  </base-warning-title>
-  <base-warning-content>
-    新しいコードでは、<code>%</code> 演算子よりも <a href="#strformat">str.format</a> または <a href="#formatted-string-literals-or-f-strings">フォーマット済み文字列リテラル</a> (Python 3.6+) の使用が強く推奨されます。
-  </base-warning-content>
-</base-warning>
+> **文字列リテラルを優先する**
+>
+> 新しいコードでは、`%` 演算子よりも [str.format](#strformat) または [フォーマット済み文字列リテラル](#formatted-string-literals-or-f-strings) (Python 3.6+) の使用が強く推奨されます。
 
 ```python
 # % operator: 旧スタイルの文字列フォーマット (新規コードには非推奨)
@@ -79,14 +65,9 @@ age = 20
 
 Python 3.6+ を使用している場合、文字列の `f-Strings` が文字列をフォーマットするための推奨される方法です。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://docs.python.org/3/reference/lexical_analysis.html#f-strings">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    フォーマット済み文字列リテラル、または f-string は、<code>f</code> または <code>F</code> で始まる文字列リテラルです。これらの文字列には、波括弧 <code>{}</code> で区切られた式を含む置換フィールドを含めることができます。他の文字列リテラルは常に定数値を持つ一方、フォーマット済み文字列は実行時に評価される式です。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)より**
+>
+> フォーマット済み文字列リテラル、または f-string は、`f` または `F` で始まる文字列リテラルです。これらの文字列には、波括弧 `{}` で区切られた式を含む置換フィールドを含めることができます。他の文字列リテラルは常に定数値を持つ一方、フォーマット済み文字列は実行時に評価される式です。
 
 ```python
 # f-string: 文字列をフォーマットするための推奨される方法 (Python 3.6+)
@@ -98,17 +79,16 @@ f'Hello {name}!'  # f プレフィックスにより {} 内に式を含めるこ
 'Hello Elizabeth!'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-1" correct="B">
-<template #question>
+:::quiz cheatsheet-string-formatting-1
 Python の f-string に使用されるプレフィックスは何ですか？
-</template>
 
-<BaseQuizOption value="A">A. <code>fmt</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>f</code> または <code>F</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>format</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>str</code></BaseQuizOption>
-<BaseQuizAnswer>f-string は、開始引用符の前に <code>f</code> または <code>F</code> でプレフィックスが付けられます。波括弧 <code>{}</code> 内に式を埋め込むことができます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `fmt`
+- [x] `f` または `F`
+- [ ] `format`
+- [ ] `str`
+
+f-string は、開始引用符の前に `f` または `F` でプレフィックスが付けられます。波括弧 `{}` 内に式を埋め込むことができます。
+:::
 
 インライン計算を行うことも可能です。
 
@@ -204,17 +184,16 @@ f"{a:.2f}"
 '3.14'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-2" correct="C">
-<template #question>
-<code>f"{a:.2f}"</code> は何を行いますか？
-</template>
+:::quiz cheatsheet-string-formatting-2
+`f"{a:.2f}"` は何を行いますか？
 
-<BaseQuizOption value="A">A. 数値を最も近い整数に丸める</BaseQuizOption>
-<BaseQuizOption value="B">B. パーセンテージとしてフォーマットする</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 数値を小数点以下 2 桁の浮動小数点数としてフォーマットする</BaseQuizOption>
-<BaseQuizOption value="D">D. 科学的記数法に変換する</BaseQuizOption>
-<BaseQuizAnswer>フォーマット指定子 <code>:.2f</code> は、数値を小数点以下 2 桁の浮動小数点数としてフォーマットします。<code>.2</code> は精度を、<code>f</code> は浮動小数点形式を指定します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 数値を最も近い整数に丸める
+- [ ] パーセンテージとしてフォーマットする
+- [x] 数値を小数点以下 2 桁の浮動小数点数としてフォーマットする
+- [ ] 科学的記数法に変換する
+
+フォーマット指定子 `:.2f` は、数値を小数点以下 2 桁の浮動小数点数としてフォーマットします。`.2` は精度を、`f` は浮動小数点形式を指定します。
+:::
 
 パーセンテージとして表示
 
@@ -262,10 +241,10 @@ t.substitute(name=name)
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/manipulating-strings">文字列の操作</router-link>
-- <router-link to="/blog/python-data-types">Python データ型ブログ投稿</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
+- [文字列の操作](/cheatsheet/manipulating-strings)
+- [Python データ型ブログ投稿](/blog/python-data-types)
+- [format()](/builtin/format)
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [ascii()](/builtin/ascii)

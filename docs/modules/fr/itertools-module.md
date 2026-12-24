@@ -3,21 +3,14 @@ title: 'Module Python Itertools - Fiche Mémo Python'
 description: "Le module itertools regroupe des outils conçus pour être rapides et économes en mémoire lors de la manipulation d'itérateurs (listes, dictionnaires, etc.)."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Python _itertools_
-</base-title>
+# Module Python _itertools_
 
-Le module _itertools_ est une collection d'outils destinés à être rapides et à utiliser la mémoire efficacement lors de la manipulation d'itérateurs (comme les <router-link to="/cheatsheet/lists-and-tuples">listes</router-link> ou les <router-link to="/cheatsheet/dictionaries">dictionnaires</router-link>).
+Le module _itertools_ est une collection d'outils destinés à être rapides et à utiliser la mémoire efficacement lors de la manipulation d'itérateurs (comme les [listes](/cheatsheet/lists-and-tuples) ou les [dictionnaires](/cheatsheet/dictionaries)).
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    À partir de la <a href="https://docs.python.org/3/library/itertools.html">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Le module standardise un ensemble de base d'outils rapides et économes en mémoire qui sont utiles en eux-mêmes ou en combinaison.
-    Ensemble, ils forment une « algèbre d'itérateurs » permettant de construire des outils spécialisés de manière succincte et efficace en Python pur.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **À partir de la [documentation Python 3](https://docs.python.org/3/library/itertools.html)**
+>
+> Le module standardise un ensemble de base d'outils rapides et économes en mémoire qui sont utiles en eux-mêmes ou en combinaison.
+> Ensemble, ils forment une « algèbre d'itérateurs » permettant de construire des outils spécialisés de manière succincte et efficace en Python pur.
 
 Le module _itertools_ fait partie de la bibliothèque standard et doit être importé. Certains exemples utilisent également le module `operator`.
 
@@ -571,15 +564,15 @@ for each in itertools.zip_longest(colors, data, fillvalue=None):
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet : Flux de contrôle (boucles for)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet : Listes et Tuples</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet : Compréhensions</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet : Fonctions (Générateurs)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Blog : Compréhensions Python étape par étape</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/range">range()</router-link>
+- [Cheat Sheet : Flux de contrôle (boucles for)](/cheatsheet/control-flow)
+- [Cheat Sheet : Listes et Tuples](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet : Compréhensions](/cheatsheet/comprehensions)
+- [Cheat Sheet : Fonctions (Générateurs)](/cheatsheet/functions)
+- [Blog : Compréhensions Python étape par étape](/blog/python-comprehensions-step-by-step)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)
+- [enumerate()](/builtin/enumerate)
+- [range()](/builtin/range)

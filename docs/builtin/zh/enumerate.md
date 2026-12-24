@@ -3,18 +3,11 @@ title: 'Python enumerate() 内置函数 - Python 速查表'
 description: '返回一个枚举对象。iterable 必须是序列、迭代器或支持迭代的其他对象。enumerate() 返回的迭代器的 __next__() 方法返回一个元组，其中包含一个计数（从 start 开始，默认为 0）和从迭代 iterable 中获取的值。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python enumerate() 内置函数
-</base-title>
+# Python enumerate() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#enumerate">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   返回一个 enumerate 对象。iterable 必须是一个序列、一个迭代器或支持迭代的其它对象。enumerate() 返回的迭代器的 __next__() 方法返回一个元组，其中包含一个计数（从 start 开始，默认为 0）和从迭代 iterable 中获取的值。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#enumerate)**
+>
+> 返回一个 enumerate 对象。iterable 必须是一个序列、一个迭代器或支持迭代的其它对象。enumerate() 返回的迭代器的 __next__() 方法返回一个元组，其中包含一个计数（从 start 开始，默认为 0）和从迭代 iterable 中获取的值。
 
 ## 简介
 
@@ -58,9 +51,9 @@ Index: 4, Item: 5
 
 ## 相关链接
 
-- <router-link :to="'/cheatsheet/control-flow'">控制流</router-link>
-- <router-link :to="'/builtin/iter'">iter()</router-link>
-- <router-link :to="'/builtin/next'">next()</router-link>
-- <router-link :to="'/cheatsheet/lists-and-tuples'">列表和元组</router-link>
-- <router-link :to="'/builtin/zip'">zip()</router-link>
-- <router-link :to="'/builtin/range'">range()</router-link>
+- [控制流](/cheatsheet/control-flow)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [列表和元组](/cheatsheet/lists-and-tuples)
+- [zip()](/builtin/zip)
+- [range()](/builtin/range)

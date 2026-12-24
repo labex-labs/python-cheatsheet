@@ -5,21 +5,9 @@ date: 'March 22, 2019'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/python-comprehensions.png'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Python Comprehensions: Eine Schritt-für-Schritt-Einführung - Python Spickzettel"
-    description: "In diesem kurzen Artikel werden wir einige For-Schleifen erstellen und sie Schritt für Schritt in Comprehensions umschreiben."
-    date: "March 22, 2019"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/python-comprehensions.png"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Python Comprehensions: Eine Schritt-für-Schritt-Einführung - Python Spickzettel" />
+# Python Comprehensions: Eine Schritt-für-Schritt-Einführung
 
 _List Comprehensions_ sind eine spezielle Syntax, mit der wir Listen aus anderen Listen erstellen können ([Wikipedia](https://en.wikipedia.org/wiki/List_comprehension), [The Python Tutorial](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)). Sie sind unglaublich nützlich beim Umgang mit Zahlen und mit ein oder zwei Ebenen verschachtelter _For Loops_, aber darüber hinaus können sie etwas zu schwer lesbar werden.
 
@@ -143,7 +131,7 @@ new_list = [
 
 ## Set- und Dict-Comprehensions
 
-Wenn Sie die Grundlagen der _List Comprehensions_ gelernt haben... Herzlichen Glückwunsch! Sie haben dies gerade mit <router-link to="/cheatsheet/sets">Sets</router-link> und <router-link to="/cheatsheet/dictionaries">Dictionaries</router-link> getan.
+Wenn Sie die Grundlagen der _List Comprehensions_ gelernt haben... Herzlichen Glückwunsch! Sie haben dies gerade mit [Sets](/cheatsheet/sets) und [Dictionaries](/cheatsheet/dictionaries) getan.
 
 ### Set comprehension
 
@@ -181,7 +169,7 @@ Wenn Sie die Grundlagen der _List Comprehensions_ gelernt haben... Herzlichen Gl
 # {'name': 'Christine', 'age': 98}
 ```
 
-> Empfohlener Artikel: [Python Sets: Was, Warum und Wie ](https://labex.io/pythoncheatsheet/de/blog/python-sets-what-why-how).
+> Empfohlener Artikel: [Python Sets: Was, Warum und Wie ](/blog/python-sets-what-why-how).
 
 ## Fazit
 

@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 int() - Python チートシート'
 description: '数値または文字列 x から整数オブジェクトを構築して返します。引数がない場合は 0 を返します。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python int() ビルトイン関数
-</base-title>
+# Python int() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#int">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   数値または文字列 x から整数オブジェクトを構築して返します。引数が指定されない場合は 0 を返します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#int)より**
+>
+> 数値または文字列 x から整数オブジェクトを構築して返します。引数が指定されない場合は 0 を返します。
 
 ## Introduction
 
@@ -57,11 +50,11 @@ int()
 
 ## Relevant links
 
-- <router-link :to="'/builtin/float'">float()</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/hex'">hex()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/blog/python-data-types'">Python Data Types</router-link>
-- <router-link :to="'/builtin/bool'">bool()</router-link>
-- <router-link :to="'/builtin/complex'">complex()</router-link>
+- [float()](/builtin/float)
+- [str()](/builtin/str)
+- [hex()](/builtin/hex)
+- [oct()](/builtin/oct)
+- [bin()](/builtin/bin)
+- [Python Data Types](/blog/python-data-types)
+- [bool()](/builtin/bool)
+- [complex()](/builtin/complex)

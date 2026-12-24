@@ -3,18 +3,11 @@ title: Python type() built-in function - Python Cheat Sheet
 description: With one argument, return the type of an object. The return value is a type object and generally the same object as returned by object.__class__.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python type() built-in function
-</base-title>
+# Python type() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#type">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    With one argument, return the type of an object. The return value is a type object and generally the same object as returned by object.__class__.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#type)**
+>
+> With one argument, return the type of an object. The return value is a type object and generally the same object as returned by object.__class__.
 
 ## Introduction
 
@@ -44,13 +37,13 @@ type({'a': 1, 'b': 2})
 
 ## Relevant links
 
-- <router-link to="/blog/python-data-types/">Python Data Types</router-link>
-- <router-link to="/builtin/isinstance/">isinstance()</router-link>
-- <router-link to="/builtin/issubclass/">issubclass()</router-link>
-- <router-link to="/builtin/str/">str()</router-link>
-- <router-link to="/builtin/int/">int()</router-link>
-- <router-link to="/builtin/float/">float()</router-link>
-- <router-link to="/builtin/list/">list()</router-link>
-- <router-link to="/builtin/tuple/">tuple()</router-link>
-- <router-link to="/builtin/dict/">dict()</router-link>
-- <router-link to="/builtin/set/">set()</router-link>
+- [Python Data Types](/blog/python-data-types/)
+- [isinstance()](/builtin/isinstance/)
+- [issubclass()](/builtin/issubclass/)
+- [str()](/builtin/str/)
+- [int()](/builtin/int/)
+- [float()](/builtin/float/)
+- [list()](/builtin/list/)
+- [tuple()](/builtin/tuple/)
+- [dict()](/builtin/dict/)
+- [set()](/builtin/set/)

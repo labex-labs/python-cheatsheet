@@ -3,24 +3,18 @@ title: 'Módulo Pathlib de Python - Hoja de Trucos de Python'
 description: 'El módulo pathlib, introducido en Python 3.4, ofrece una forma orientada a objetos para gestionar rutas del sistema de archivos.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Python Pathlib
-</base-title>
+# Módulo Python Pathlib
 
-Para una inmersión profunda en operaciones prácticas del sistema de archivos, consulte nuestra publicación de blog: <router-link to="/blog/python-pathlib-essentials">10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer</router-link>.
+Para una inmersión profunda en operaciones prácticas del sistema de archivos, consulte nuestra publicación de blog: [10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer](/blog/python-pathlib-essentials).
 
 El módulo `pathlib` se agregó en Python 3.4, ofreciendo una forma orientada a objetos para manejar rutas del sistema de archivos.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib frente al Módulo OS
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>pathlib</code> proporciona mucha más funcionalidad que las del módulo <code>os</code> y las enumeradas aquí, como obtener el nombre del archivo, obtener la extensión del archivo, leer/escribir un archivo sin abrirlo manualmente, etc. Consulte la <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">documentación oficial</a> si tiene la intención de saber más.
-    <br>
-    Para una mirada más profunda a ambos, consulte la página <router-link to="/cheatsheet/file-directory-path">Rutas de Archivos y Directorios</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib frente al Módulo OS**
+>
+> `pathlib` proporciona mucha más funcionalidad que las del módulo `os` y las enumeradas aquí, como obtener el nombre del archivo, obtener la extensión del archivo, leer/escribir un archivo sin abrirlo manualmente, etc. Consulte la [documentación oficial](https://docs.python.org/3/library/pathlib.html) si tiene la intención de saber más.
+>
+>
+> Para una mirada más profunda a ambos, consulte la página [Rutas de Archivos y Directorios](/cheatsheet/file-directory-path).
 
 ## Rutas de Linux y Windows
 

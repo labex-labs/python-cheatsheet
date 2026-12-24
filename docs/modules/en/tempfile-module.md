@@ -3,9 +3,7 @@ title: Python Tempfile Module - Python Cheat Sheet
 description: The tempfile module creates temporary files and directories safely.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Tempfile Module
-</base-title>
+# Python Tempfile Module
 
 The `tempfile` module creates temporary files and directories safely.
 
@@ -87,6 +85,6 @@ True
 
 ## Relevant links
 
-- <router-link to="/modules/pathlib-module">Module: pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet: Reading and Writing Files</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Module: pathlib](/modules/pathlib-module)
+- [Cheat Sheet: Reading and Writing Files](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

@@ -3,22 +3,15 @@ title: 'Función incorporada reversed() de Python - Hoja de trucos de Python'
 description: 'Devuelve un iterador inverso. seq debe ser un objeto que tenga un método __reversed__() o que admita el protocolo de secuencia (el método __len__() y el método __getitem__() con argumentos enteros que comiencen en 0).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada Python reversed()
-</base-title>
+# Función incorporada Python reversed()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#reversed">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Devuelve un iterador inverso. seq debe ser un objeto que tenga un método __reversed__() o que admita el protocolo de secuencia (el método __len__() y el método __getitem__() con argumentos enteros que comienzan en 0).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#reversed)**
+>
+> Devuelve un iterador inverso. seq debe ser un objeto que tenga un método __reversed__() o que admita el protocolo de secuencia (el método __len__() y el método __getitem__() con argumentos enteros que comienzan en 0).
 
 ## Introducción
 
-La función `reversed()` devuelve un iterador inverso. Esto significa que se puede utilizar para recorrer una secuencia (como una <router-link to="/builtin/list">lista</router-link>, <router-link to="/builtin/tuple">tupla</router-link> o <router-link to="/builtin/str">cadena</router-link>) en orden inverso. No modifica la secuencia original, sino que proporciona un nuevo iterador que produce elementos de final a principio.
+La función `reversed()` devuelve un iterador inverso. Esto significa que se puede utilizar para recorrer una secuencia (como una [lista](/builtin/list), [tupla](/builtin/tuple) o [cadena](/builtin/str)) en orden inverso. No modifica la secuencia original, sino que proporciona un nuevo iterador que produce elementos de final a principio.
 
 ### Ejemplos
 
@@ -66,10 +59,10 @@ print(next(i))
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Control de Flujo (bucles for)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas y Tuplas</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
+- [Cheat Sheet: Control de Flujo (bucles for)](/cheatsheet/control-flow)
+- [Cheat Sheet: Listas y Tuplas](/cheatsheet/lists-and-tuples)
+- [sorted()](/builtin/sorted)
+- [len()](/builtin/len)
+- [next()](/builtin/next)
+- [list()](/builtin/list)
+- [iter()](/builtin/iter)

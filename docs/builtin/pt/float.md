@@ -3,24 +3,17 @@ title: 'Função Embutida float() do Python - Folha de Dicas Python'
 description: 'Retorna um número de ponto flutuante construído a partir de um número ou string x.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in float() do Python
-</base-title>
+# Função built-in float() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#float">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retorna um número de ponto flutuante construído a partir de um número ou string x.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#float)**
+>
+> Retorna um número de ponto flutuante construído a partir de um número ou string x.
 
 ## Introdução
 
 A função `float()` em Python é uma função built-in que permite converter um número ou uma string contendo um número em um número de ponto flutuante. Isso é particularmente útil quando você precisa realizar operações aritméticas que exigem precisão decimal.
 
-A função <router-link to="/builtin/float">float()</router-link> retorna um número de ponto flutuante a partir de um número ou uma string.
+A função [float()](/builtin/float) retorna um número de ponto flutuante a partir de um número ou uma string.
 
 ## Exemplos
 
@@ -36,9 +29,9 @@ float(10)
 
 ## Links relevantes
 
-- <router-link :to="'/builtin/int/'">int()</router-link>
-- <router-link :to="'/builtin/complex/'">complex()</router-link>
-- <router-link :to="'/blog/python-data-types/'">Tipos de Dados Python</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/round'">round()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">Formatação de Strings</router-link>
+- [int()](/builtin/int/)
+- [complex()](/builtin/complex/)
+- [Tipos de Dados Python](/blog/python-data-types/)
+- [str()](/builtin/str)
+- [round()](/builtin/round)
+- [Formatação de Strings](/cheatsheet/string-formatting)

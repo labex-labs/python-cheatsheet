@@ -3,22 +3,16 @@ title: 'Module OS Python - Aide-mémoire Python'
 description: "Ce module offre une manière portable d'utiliser les fonctionnalités dépendantes du système d'exploitation."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module OS Python
-</base-title>
+# Module OS Python
 
 Ce module fournit une manière portable d'utiliser des fonctionnalités dépendantes du système d'exploitation.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib vs Module OS
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Le module <router-link to="/modules/pathlib-module">pathlib</router-link> fournit beaucoup plus de fonctionnalités que celles énumérées ici, comme obtenir le nom de fichier, obtenir l'extension de fichier, lire/écrire un fichier sans l'ouvrir manuellement, etc. Consultez la <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">documentation officielle</a> si vous souhaitez en savoir plus.
-    <br>
-    Pour un examen plus approfondi des deux, consultez la page <router-link to="/cheatsheet/file-directory-path">Cheat Sheet : Chemins de fichiers et de répertoires</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib vs Module OS**
+>
+> Le module [pathlib](/modules/pathlib-module) fournit beaucoup plus de fonctionnalités que celles énumérées ici, comme obtenir le nom de fichier, obtenir l'extension de fichier, lire/écrire un fichier sans l'ouvrir manuellement, etc. Consultez la [documentation officielle](https://docs.python.org/3/library/pathlib.html) si vous souhaitez en savoir plus.
+>
+>
+> Pour un examen plus approfondi des deux, consultez la page [Cheat Sheet : Chemins de fichiers et de répertoires](/cheatsheet/file-directory-path).
 
 ## Chemins Linux et Windows
 
@@ -280,14 +274,9 @@ os.listdir('/usr/bin')
 
 ## Tailles de fichiers de répertoire
 
-<base-warning>
-  <base-warning-title>
-    AVERTISSEMENT
-  </base-warning-title>
-  <base-warning-content>
-    Les répertoires eux-mêmes ont également une taille ! Vous voudrez peut-être vérifier si un chemin est un fichier ou un répertoire en utilisant les méthodes discutées dans la section précédente.
-  </base-warning-content>
-</base-warning>
+> **AVERTISSEMENT**
+>
+> Les répertoires eux-mêmes ont également une taille ! Vous voudrez peut-être vérifier si un chemin est un fichier ou un répertoire en utilisant les méthodes discutées dans la section précédente.
 
 ```python
 import os
@@ -346,9 +335,9 @@ FICHIER DANS /tmp/delicious/walnut/waffles: butter.txt
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/file-directory-path">Cheat Sheet : Chemins de fichiers et de répertoires</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Cheat Sheet : Lecture et écriture de fichiers</router-link>
-- <router-link to="/blog/python-pathlib-essentials">Blog : Essentiels de Pathlib</router-link>
-- <router-link to="/modules/pathlib-module">Module : pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Cheat Sheet : Chemins de fichiers et de répertoires](/cheatsheet/file-directory-path)
+- [Cheat Sheet : Lecture et écriture de fichiers](/cheatsheet/reading-and-writing-files)
+- [Blog : Essentiels de Pathlib](/blog/python-pathlib-essentials)
+- [Module : pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [str()](/builtin/str)

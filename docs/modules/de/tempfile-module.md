@@ -3,9 +3,7 @@ title: "Python Tempfile Modul - Python Spickzettel"
 description: "Das `tempfile`-Modul erstellt temporäre Dateien und Verzeichnisse sicher."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Tempfile Modul
-</base-title>
+# Python Tempfile Modul
 
 Das `tempfile`-Modul erstellt temporäre Dateien und Verzeichnisse sicher.
 
@@ -87,6 +85,6 @@ True
 
 ## Relevante Links
 
-- <router-link to="/modules/pathlib-module">Modul: pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Spickzettel: Lesen und Schreiben von Dateien</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Modul: pathlib](/modules/pathlib-module)
+- [Spickzettel: Lesen und Schreiben von Dateien](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

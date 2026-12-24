@@ -3,9 +3,7 @@ title: "Python Collections 模块 - Python 速查表"
 description: "`collections` 模块提供了一些专用的容器数据类型，例如 `Counter`、`defaultdict` 和 `deque`。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Collections 模块
-</base-title>
+# Python Collections 模块
 
 `collections` 模块提供了 `Counter`、`defaultdict` 和 `deque` 等专用容器数据类型。
 
@@ -122,7 +120,7 @@ deque(['docs', 'blog', 'contact'], maxlen=3)
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/lists-and-tuples">速查表：列表和元组</router-link>
-- <router-link to="/cheatsheet/dictionaries">速查表：字典</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [速查表：列表和元组](/cheatsheet/lists-and-tuples)
+- [速查表：字典](/cheatsheet/dictionaries)
+- [list()](/builtin/list)
+- [dict()](/builtin/dict)

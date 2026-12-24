@@ -3,18 +3,11 @@ title: 'Función incorporada eval() de Python - Hoja de trucos de Python'
 description: 'Los argumentos son una cadena y diccionarios opcionales de globales y locales. Si se proporcionan, globales debe ser un diccionario. Si se proporciona, locales puede ser cualquier objeto de mapeo.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada Python eval()
-</base-title>
+# Función incorporada Python eval()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#eval">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Los argumentos son una cadena y opcionalmente globals y locals. Si se proporcionan, globals debe ser un diccionario. Si se proporciona, locals puede ser cualquier objeto de mapeo.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#eval)**
+>
+> Los argumentos son una cadena y opcionalmente globals y locals. Si se proporcionan, globals debe ser un diccionario. Si se proporciona, locals puede ser cualquier objeto de mapeo.
 
 ## Introducción
 
@@ -47,12 +40,12 @@ eval('x == 10')
 True
 ```
 
-La función `eval()` también se puede utilizar con la función <router-link to="/builtin/print">print()</router-link> para mostrar la salida en la consola.
+La función `eval()` también se puede utilizar con la función [print()](/builtin/print) para mostrar la salida en la consola.
 
 ## Enlaces relevantes
 
-- <router-link :to="'/builtin/compile'">`compile()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Depuración</router-link>
+- [`compile()`](/builtin/compile)
+- [`exec()`](/builtin/exec)
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [Depuración](/cheatsheet/debugging)

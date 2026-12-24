@@ -3,7 +3,7 @@ import typography from '@tailwindcss/typography'
 
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: ['./index.html', './src/**/*.{vue,js,ts,jsx,tsx}'],
+  content: ['./src/**/*.{astro,ts}'],
   darkMode: 'class',
   theme: {
     fontSize: {
@@ -23,55 +23,31 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ['Inter', ...defaultTheme.fontFamily.sans],
-        display: ['Lexend', ...defaultTheme.fontFamily.sans],
+        sans: ['DM Sans', ...defaultTheme.fontFamily.sans],
+        display: ['DM Sans', ...defaultTheme.fontFamily.sans],
       },
       maxWidth: {
         '8xl': '88rem',
       },
       colors: {
+        paper: 'var(--paper)',
+        surface: 'var(--surface)',
+        ink: 'var(--ink)',
+        body: 'var(--body)',
+        muted: 'var(--muted)',
+        line: 'var(--line)',
+        soft: 'var(--soft)',
+        accent: 'var(--accent)',
         primary: {
-          50: '#eef4ff',
-          100: '#e0e9ff',
-          200: '#c7d7fe',
-          300: '#a4bdfc',
-          400: '#8199f9',
-          500: '#2e7eee',
-          600: '#1d5fd6',
-          700: '#1849b5',
-          800: '#193d94',
-          900: '#1a377a',
-          950: '#0f2149',
+          50: '#f0f6eb', 100: '#e2f0da', 200: '#c4debb', 300: '#a4cd9b', 400: '#94c68c',
+          500: '#527954', 600: '#416245', 700: '#314f36', 800: '#283f2c', 900: '#1e3523', 950: '#17281b',
         },
-        secondary: {
-          50: '#f0f4ff',
-          100: '#e5ebff',
-          200: '#d0d9ff',
-          300: '#aab8ff',
-          400: '#7d8eff',
-          500: '#5c6ef5',
-          600: '#4a55e8',
-          700: '#3d44d4',
-          800: '#3439b0',
-          900: '#323890',
-          950: '#1e2162',
-        },
-        accent: {
-          50: '#eff6ff',
-          100: '#dbeafe',
-          200: '#bfdbfe',
-          300: '#93c5fd',
-          400: '#60a5fa',
-          500: '#3b82f6',
-          600: '#2563eb',
-          700: '#1d4ed8',
-          800: '#1e40af',
-          900: '#1e3a8a',
-          950: '#172554',
+        slate: {
+          50: '#f8f9f5', 100: '#efefe8', 200: '#dcded3', 300: '#c5cbbb', 400: '#a6afa0',
+          500: '#687164', 600: '#535d50', 700: '#414a3f', 800: '#2d352d', 900: '#20251f', 950: '#141914',
         },
       },
     },
   },
-  safelist: ['text-slate-400'],
   plugins: [typography],
 }

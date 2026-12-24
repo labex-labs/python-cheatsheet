@@ -3,28 +3,21 @@ title: 'Função Integrada range() do Python - Folha de Dicas Python'
 description: 'Em vez de ser uma função, range é na verdade um tipo de sequência imutável, conforme documentado em Ranges and Sequence Types — list, tuple, range.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in Python range()
-</base-title>
+# Função built-in Python range()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#range">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Em vez de ser uma função, range é na verdade um tipo de sequência imutável, conforme documentado em Ranges and Sequence Types — list, tuple, range.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#range)**
+>
+> Em vez de ser uma função, range é na verdade um tipo de sequência imutável, conforme documentado em Ranges and Sequence Types — list, tuple, range.
 
 ## Introdução
 
-O tipo `range` é comumente usado em loops `for` para iterar um número específico de vezes. `range` aceita três parâmetros, `start`, `stop` e `step`. Cada parâmetro deve ser um inteiro (seja o <router-link to="/builtin/int">int</router-link> built-in ou qualquer objeto que implemente o método especial **index**()).
+O tipo `range` é comumente usado em loops `for` para iterar um número específico de vezes. `range` aceita três parâmetros, `start`, `stop` e `step`. Cada parâmetro deve ser um inteiro (seja o [int](/builtin/int) built-in ou qualquer objeto que implemente o método especial **index**()).
 
 Se houver apenas um parâmetro, ele representa o parâmetro `stop`. Se o parâmetro `step` for omitido, ele terá o valor padrão de `1`. Se o parâmetro `start` for omitido, ele terá o valor padrão de `0`.
 
 Ranges suportam índices negativos, mas estes são interpretados como indexação a partir do final da sequência determinada pelos índices positivos.
 
-\*\*\*A vantagem do tipo range sobre uma <router-link to="/builtin/list">list</router-link> ou <router-link to="/builtin/tuple">tuple</router-link> regular é que um objeto range sempre ocupará a mesma (pequena) quantidade de memória, independentemente do tamanho do intervalo que ele representa.
+\*\*\*A vantagem do tipo range sobre uma [list](/builtin/list) ou [tuple](/builtin/tuple) regular é que um objeto range sempre ocupará a mesma (pequena) quantidade de memória, independentemente do tamanho do intervalo que ele representa.
 
 ## Parâmetros de Entrada
 
@@ -149,13 +142,13 @@ for i in range(1, 0):
 
 ## Links Relevantes
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Controle de Fluxo (loops for)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas e Tuplas</router-link>
-- <router-link to="/modules/itertools-module">Módulo: itertools</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Cheat Sheet: Controle de Fluxo (loops for)](/cheatsheet/control-flow)
+- [Cheat Sheet: Listas e Tuplas](/cheatsheet/lists-and-tuples)
+- [Módulo: itertools](/modules/itertools-module)
+- [len()](/builtin/len)
+- [reversed()](/builtin/reversed)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [int()](/builtin/int)

@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "module": "ESNext",
+    "target": "ESNext",
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": [],
+    "lib": ["ESNext"]
+  },
+  "include": ["*.ts", ".cloudflare/types/index.d.ts"],
+  "exclude": ["wrangler.config.ts"]
+}

@@ -3,18 +3,11 @@ title: 'Python Zipfile モジュール - Python チートシート'
 description: 'ZIP ファイルの作成、読み取り、書き込み、追加、一覧表示を行うツールを提供します。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Zipfile モジュール
-</base-title>
+# Python Zipfile モジュール
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/zipfile.html">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   このモジュールは、ZIP ファイルを作成、読み取り、書き込み、追加、および一覧表示するためのツールを提供します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/zipfile.html)より**
+>
+> このモジュールは、ZIP ファイルを作成、読み取り、書き込み、追加、および一覧表示するためのツールを提供します。
 
 ## ZIP ファイルの読み取り
 
@@ -131,10 +124,10 @@ Uncompressed: 76 bytes
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/reading-and-writing-files">チートシート：ファイルの読み書き</router-link>
-- <router-link to="/cheatsheet/file-directory-path">チートシート：ファイルとディレクトリのパス</router-link>
-- <router-link to="/cheatsheet/context-manager">チートシート：コンテキストマネージャ</router-link>
-- <router-link to="/modules/os-module">モジュール：os</router-link>
-- <router-link to="/modules/pathlib-module">モジュール：pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/bytes">bytes()</router-link>
+- [チートシート：ファイルの読み書き](/cheatsheet/reading-and-writing-files)
+- [チートシート：ファイルとディレクトリのパス](/cheatsheet/file-directory-path)
+- [チートシート：コンテキストマネージャ](/cheatsheet/context-manager)
+- [モジュール：os](/modules/os-module)
+- [モジュール：pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [bytes()](/builtin/bytes)

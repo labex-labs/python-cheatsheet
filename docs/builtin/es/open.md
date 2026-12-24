@@ -3,18 +3,11 @@ title: 'Función integrada open() de Python - Hoja de trucos de Python'
 description: 'Abre un archivo y devuelve un objeto de archivo correspondiente. Si el archivo no se puede abrir, se genera un OSError. Consulte Lectura y escritura de archivos para obtener más ejemplos de cómo usar esta función.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada open() de Python
-</base-title>
+# Función incorporada open() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#open">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Abre un archivo y devuelve un objeto de archivo correspondiente. Si el archivo no se puede abrir, se genera un OSError. Consulte <router-link to="/cheatsheet/file-directory-path">Lectura y Escritura de Archivos</router-link> para obtener más ejemplos de cómo usar esta función.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#open)**
+>
+> Abre un archivo y devuelve un objeto de archivo correspondiente. Si el archivo no se puede abrir, se genera un OSError. Consulte [Lectura y Escritura de Archivos](/cheatsheet/file-directory-path) para obtener más ejemplos de cómo usar esta función.
 
 ## Introducción
 
@@ -49,9 +42,9 @@ Mi segunda línea
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Hoja de trucos: Lectura y Escritura de Archivos</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Hoja de trucos: Ruta de Archivo y Directorio</router-link>
-- <router-link to="/cheatsheet/context-manager">Hoja de trucos: Gestores de Contexto (declaración with)</router-link>
-- <router-link to="/blog/python-pathlib-essentials">Blog: Fundamentos de Pathlib</router-link>
-- <router-link to="/modules/os-module">Módulo: os</router-link>
-- <router-link to="/modules/pathlib-module">Módulo: pathlib</router-link>
+- [Hoja de trucos: Lectura y Escritura de Archivos](/cheatsheet/reading-and-writing-files)
+- [Hoja de trucos: Ruta de Archivo y Directorio](/cheatsheet/file-directory-path)
+- [Hoja de trucos: Gestores de Contexto (declaración with)](/cheatsheet/context-manager)
+- [Blog: Fundamentos de Pathlib](/blog/python-pathlib-essentials)
+- [Módulo: os](/modules/os-module)
+- [Módulo: pathlib](/modules/pathlib-module)

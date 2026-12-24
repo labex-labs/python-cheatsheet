@@ -4,37 +4,23 @@ description: 'Python vem com vários tipos de dados nativos para nos ajudar a or
 labUrl: 'https://labex.io/pt/labs/python-python-sets-633665?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Conjuntos Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Conjuntos Python
 
 Python vem equipado com vários tipos de dados integrados para nos ajudar a organizar nossos dados. Essas estruturas incluem listas, dicionários, tuplas e **conjuntos** (sets).
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da documentação do Python 3 <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#sets">documentação</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Um conjunto é uma coleção não ordenada sem elementos duplicados. Usos básicos incluem teste de pertinência e eliminação de entradas duplicadas.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da documentação do Python 3 [documentação](https://docs.python.org/3/tutorial/datastructures.html#sets)**
+>
+> Um conjunto é uma coleção não ordenada sem elementos duplicados. Usos básicos incluem teste de pertinência e eliminação de entradas duplicadas.
 
-Leia <router-link to="/blog/python-sets-what-why-how">Python Sets: What, Why and How</router-link> para uma referência mais aprofundada.
+Leia [Python Sets: What, Why and How](/blog/python-sets-what-why-how) para uma referência mais aprofundada.
 
 ## Inicializando um conjunto
 
 Existem duas maneiras de criar conjuntos: usando chaves `{}` e a função integrada `set()`
 
-<base-warning>
-  <base-warning-title>
-    Conjuntos Vazios
-  </base-warning-title>
-  <base-warning-content>
-    Ao criar um conjunto, certifique-se de não usar chaves vazias <code>{}</code> ou você obterá um dicionário vazio em vez disso.
-  </base-warning-content>
-</base-warning>
+> **Conjuntos Vazios**
+>
+> Ao criar um conjunto, certifique-se de não usar chaves vazias `{}` ou você obterá um dicionário vazio em vez disso.
 
 ```python
 # Create set using curly braces or set() function
@@ -64,17 +50,16 @@ s  # Returns {1, 2, 3, 4}
 {1, 2, 3, 4}
 ```
 
-<BaseQuiz id="cheatsheet-sets-1" correct="A">
-<template #question>
+:::quiz cheatsheet-sets-1
 What happens when you create a set with duplicate values?
-</template>
 
-<BaseQuizOption value="A" correct>A. Duplicates are automatically removed</BaseQuizOption>
-<BaseQuizOption value="B">B. An error is raised</BaseQuizOption>
-<BaseQuizOption value="C">C. The set keeps all duplicates</BaseQuizOption>
-<BaseQuizOption value="D">D. Only the first occurrence is kept</BaseQuizOption>
-<BaseQuizAnswer>Sets automatically remove duplicate values. A set is an unordered collection with no duplicate elements.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Duplicates are automatically removed
+- [ ] An error is raised
+- [ ] The set keeps all duplicates
+- [ ] Only the first occurrence is kept
+
+Sets automatically remove duplicate values. A set is an unordered collection with no duplicate elements.
+:::
 
 E como um tipo de dado não ordenado, eles não podem ser indexados.
 
@@ -159,17 +144,16 @@ s
 s.discard(3)
 ```
 
-<BaseQuiz id="cheatsheet-sets-2" correct="C">
-<template #question>
-What is the difference between <code>remove()</code> and <code>discard()</code> methods for sets?
-</template>
+:::quiz cheatsheet-sets-2
+What is the difference between `remove()` and `discard()` methods for sets?
 
-<BaseQuizOption value="A">A. <code>remove()</code> removes one element, <code>discard()</code> removes all</BaseQuizOption>
-<BaseQuizOption value="B">B. There is no difference</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>remove()</code> raises an error if element doesn't exist, <code>discard()</code> does not</BaseQuizOption>
-<BaseQuizOption value="D">D. <code>remove()</code> is faster</BaseQuizOption>
-<BaseQuizAnswer>Both methods remove an element from a set, but <code>remove()</code> raises a <code>KeyError</code> if the element doesn't exist, while <code>discard()</code> does nothing if the element is missing.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `remove()` removes one element, `discard()` removes all
+- [ ] There is no difference
+- [x] `remove()` raises an error if element doesn't exist, `discard()` does not
+- [ ] `remove()` is faster
+
+Both methods remove an element from a set, but `remove()` raises a `KeyError` if the element doesn't exist, while `discard()` does nothing if the element is missing.
+:::
 
 ## set union
 
@@ -202,17 +186,16 @@ s1.intersection(s2, s3)  # or 's1 & s2 & s3' - returns {3}
 {3}
 ```
 
-<BaseQuiz id="cheatsheet-sets-3" correct="B">
-<template #question>
-What does <code>intersection()</code> return for sets?
-</template>
+:::quiz cheatsheet-sets-3
+What does `intersection()` return for sets?
 
-<BaseQuizOption value="A">A. All elements from all sets</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Only elements that are common to all sets</BaseQuizOption>
-<BaseQuizOption value="C">C. Elements in the first set but not in others</BaseQuizOption>
-<BaseQuizOption value="D">D. Elements in either set but not both</BaseQuizOption>
-<BaseQuizAnswer>The <code>intersection()</code> method returns a set containing only elements that are present in all the sets being compared.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] All elements from all sets
+- [x] Only elements that are common to all sets
+- [ ] Elements in the first set but not in others
+- [ ] Elements in either set but not both
+
+The `intersection()` method returns a set containing only elements that are present in all the sets being compared.
+:::
 
 ## set difference
 
@@ -253,21 +236,20 @@ s1.symmetric_difference(s2)  # or 's1 ^ s2' - returns {1, 4}
 {1, 4}
 ```
 
-<BaseQuiz id="cheatsheet-sets-4" correct="D">
-<template #question>
-What does <code>symmetric_difference()</code> return for two sets?
-</template>
+:::quiz cheatsheet-sets-4
+What does `symmetric_difference()` return for two sets?
 
-<BaseQuizOption value="A">A. All elements from both sets</BaseQuizOption>
-<BaseQuizOption value="B">B. Only elements common to both sets</BaseQuizOption>
-<BaseQuizOption value="C">C. Elements in the first set but not in the second</BaseQuizOption>
-<BaseQuizOption value="D" correct>D. Elements in either set, but not in both</BaseQuizOption>
-<BaseQuizAnswer>The <code>symmetric_difference()</code> method returns a set containing elements that are in either set, but not in both sets.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] All elements from both sets
+- [ ] Only elements common to both sets
+- [ ] Elements in the first set but not in the second
+- [x] Elements in either set, but not in both
+
+The `symmetric_difference()` method returns a set containing elements that are in either set, but not in both sets.
+:::
 
 ## Links relevantes
 
-- <router-link to="/blog/python-data-types">Python Data Types Blog Post</router-link>
-- <router-link to="/blog/python-sets-what-why-how">Python Sets: What, Why and How</router-link>
-- <router-link to="/cheatsheet/dictionaries">Python Dictionaries</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Python Lists and Tuples</router-link>
+- [Python Data Types Blog Post](/blog/python-data-types)
+- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
+- [Python Dictionaries](/cheatsheet/dictionaries)
+- [Python Lists and Tuples](/cheatsheet/lists-and-tuples)

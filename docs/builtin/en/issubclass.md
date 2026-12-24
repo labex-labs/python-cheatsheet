@@ -3,18 +3,11 @@ title: Python issubclass() built-in function - Python Cheat Sheet
 description: Return True if class is a subclass (direct, indirect, or virtual) of classinfo. A class is considered a subclass of itself. classinfo may be a tuple of class objects (or recursively, other such tuples) or a Union Type, in which case return True if class is a subclass of any entry in classinfo. In any other case, a TypeError exception is raised.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python issubclass() built-in function
-</base-title>
+# Python issubclass() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#issubclass">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Return True if class is a subclass (direct, indirect, or virtual) of classinfo. A class is considered a subclass of itself. classinfo may be a tuple of class objects (or recursively, other such tuples) or a Union Type, in which case return True if class is a subclass of any entry in classinfo. In any other case, a TypeError exception is raised.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#issubclass)**
+>
+> Return True if class is a subclass (direct, indirect, or virtual) of classinfo. A class is considered a subclass of itself. classinfo may be a tuple of class objects (or recursively, other such tuples) or a Union Type, in which case return True if class is a subclass of any entry in classinfo. In any other case, a TypeError exception is raised.
 
 ## Introduction
 
@@ -40,7 +33,7 @@ False
 
 ## Relevant links
 
-- <router-link :to="'/builtin/isinstance'">`isinstance()`</router-link>
-- <router-link :to="'/builtin/type'">`type()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Basics</router-link>
-- <router-link :to="'/builtin/object'">`object()`</router-link>
+- [`isinstance()`](/builtin/isinstance)
+- [`type()`](/builtin/type)
+- [OOP Basics](/cheatsheet/oop-basics)
+- [`object()`](/builtin/object)

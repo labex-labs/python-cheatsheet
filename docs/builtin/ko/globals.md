@@ -3,18 +3,11 @@ title: 'Python 내장 함수 globals() - 파이썬 치트 시트'
 description: '현재 모듈 네임스페이스를 구현하는 딕셔너리를 반환합니다. 함수 내 코드의 경우, 함수가 정의될 때 설정되며 호출 위치에 관계없이 동일하게 유지됩니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python globals() 내장 함수
-</base-title>
+# Python globals() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#globals">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   현재 모듈 네임스페이스를 구현하는 딕셔너리를 반환합니다. 함수 내 코드의 경우, 이 딕셔너리는 함수가 정의될 때 설정되며 함수가 호출되는 위치에 관계없이 동일하게 유지됩니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#globals)에서 발췌**
+>
+> 현재 모듈 네임스페이스를 구현하는 딕셔너리를 반환합니다. 함수 내 코드의 경우, 이 딕셔너리는 함수가 정의될 때 설정되며 함수가 호출되는 위치에 관계없이 동일하게 유지됩니다.
 
 ## 소개
 
@@ -61,8 +54,8 @@ This was created dynamically
 
 ## 관련 링크
 
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/eval'">`eval()`</router-link>
-- <router-link :to="'/cheatsheet/functions'">함수</router-link>
+- [`locals()`](/builtin/locals)
+- [`dir()`](/builtin/dir)
+- [`exec()`](/builtin/exec)
+- [`eval()`](/builtin/eval)
+- [함수](/cheatsheet/functions)

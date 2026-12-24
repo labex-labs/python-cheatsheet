@@ -5,21 +5,9 @@ date: 'March 22, 2019'
 updated: 'July 3, 2022'
 tags: 'python, basics'
 socialImage: '/blog/python-comprehensions.png'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "파이썬 컴프리헨션: 단계별 소개 - 파이썬 치트 시트"
-    description: "이 짧은 글에서는 for 루프를 작성하고 단계별로 컴프리헨션으로 다시 작성하는 방법을 알아봅니다."
-    date: "March 22, 2019"
-    updated: "July 3, 2022"
-    tags: "python, basics"
-    socialImage: "/blog/python-comprehensions.png"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="파이썬 컴프리헨션: 단계별 소개 - 파이썬 치트 시트" />
+# 파이썬 컴프리헨션: 단계별 소개
 
 *List Comprehensions*는 다른 리스트로부터 리스트를 생성할 수 있게 해주는 특별한 종류의 구문입니다 ([Wikipedia](https://en.wikipedia.org/wiki/List_comprehension), [The Python Tutorial](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)). 이는 숫자를 다룰 때와 한두 단계의 중첩된 *for loops*를 다룰 때 매우 유용하지만, 그 이상이 되면 읽기가 다소 어려워질 수 있습니다.
 
@@ -143,7 +131,7 @@ new_list = [
 
 ## Set 및 Dict 컴프리헨션
 
-*List Comprehensions*의 기본 사항을 익히셨다면... 축하합니다! <router-link to="/cheatsheet/sets">Sets</router-link>와 <router-link to="/cheatsheet/dictionaries">Dictionaries</router-link>에 대해서도 방금 배운 것입니다.
+*List Comprehensions*의 기본 사항을 익히셨다면... 축하합니다! [Sets](/cheatsheet/sets)와 [Dictionaries](/cheatsheet/dictionaries)에 대해서도 방금 배운 것입니다.
 
 ### Set 컴프리헨션
 
@@ -181,7 +169,7 @@ new_list = [
 # {'name': 'Christine', 'age': 98}
 ```
 
-> 추천 기사: [Python Sets: What, Why and How ](https://labex.io/pythoncheatsheet/ko/blog/python-sets-what-why-how).
+> 추천 기사: [Python Sets: What, Why and How ](/blog/python-sets-what-why-how).
 
 ## 결론
 

@@ -3,18 +3,11 @@ title: Python list() built-in function - Python Cheat Sheet
 description: Rather than being a function, list is actually a mutable sequence type, as documented in Lists and Sequence Types — list, tuple, range.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python list() built-in function
-</base-title>
+# Python list() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#list">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Rather than being a function, list is actually a mutable sequence type, as documented in Lists and Sequence Types — <router-link to="/builtin/list">list</router-link>, <router-link to="/builtin/tuple">tuple</router-link>, <router-link to="/builtin/range">range</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#list)**
+>
+> Rather than being a function, list is actually a mutable sequence type, as documented in Lists and Sequence Types — [list](/builtin/list), [tuple](/builtin/tuple), [range](/builtin/range).
 
 ## Introduction
 
@@ -37,11 +30,11 @@ print(l)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Lists and Tuples</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprehensions</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Blog: Python Comprehensions Step-by-Step</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Data Types</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
+- [Cheat Sheet: Lists and Tuples](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
+- [Blog: Python Comprehensions Step-by-Step](/blog/python-comprehensions-step-by-step)
+- [Blog: Python Data Types](/blog/python-data-types)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)

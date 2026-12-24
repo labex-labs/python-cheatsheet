@@ -4,24 +4,15 @@ description: 'リスト内包表記はリストを簡潔に作成する方法を
 labUrl: 'https://labex.io/ja/labs/python-python-comprehensions-633649?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 内包表記
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python 内包表記
 
 リスト内包表記は、他のリストからリストを作成できる特殊な構文であり、数値や 1 つまたは 2 つのネストされた for ループを扱う場合に非常に役立ちます。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python 3 の<a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions">チュートリアル</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    リスト内包表記は、リストを作成するための簡潔な方法を提供します。[...] または、特定の条件を満たすそれらの要素のサブシーケンスを作成します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python 3 の[チュートリアル](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)より**
+>
+> リスト内包表記は、リストを作成するための簡潔な方法を提供します。[...] または、特定の条件を満たすそれらの要素のサブシーケンスを作成します。
 
-より詳細な入門については、<router-link to="/blog/python-comprehensions-step-by-step">Python 内包表記：ステップバイステップ入門</router-link>をお読みください。
+より詳細な入門については、[Python 内包表記：ステップバイステップ入門](/blog/python-comprehensions-step-by-step)をお読みください。
 
 ## リスト内包表記
 
@@ -57,17 +48,16 @@ new_list
 ['Charles', 'Susan', 'Patrick', 'George']
 ```
 
-<BaseQuiz id="cheatsheet-comprehensions-1" correct="A">
-<template #question>
+:::quiz cheatsheet-comprehensions-1
 リスト内包表記の基本的な構文は何ですか？
-</template>
 
-<BaseQuizOption value="A" correct>A. <code>[expression for item in iterable]</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>(expression for item in iterable)</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>{expression for item in iterable}</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>expression for item in iterable</code></BaseQuizOption>
-<BaseQuizAnswer>リスト内包表記は角括弧 <code>[]</code> を使用し、構文は <code>[expression for item in iterable]</code> です。これにより、各アイテムに式を適用して新しいリストが作成されます。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `[expression for item in iterable]`
+- [ ] `(expression for item in iterable)`
+- [ ] `{expression for item in iterable}`
+- [ ] `expression for item in iterable`
+
+リスト内包表記は角括弧 `[]` を使用し、構文は `[expression for item in iterable]` です。これにより、各アイテムに式を適用して新しいリストが作成されます。
+:::
 
 数値でも同じことができます。
 
@@ -115,17 +105,16 @@ print(new_list)
 ['Charles', 'Carol']
 ```
 
-<BaseQuiz id="cheatsheet-comprehensions-2" correct="B">
-<template #question>
-リスト内包表記で<code>if</code>条件はどこに配置されますか？
-</template>
+:::quiz cheatsheet-comprehensions-2
+リスト内包表記で`if`条件はどこに配置されますか？
 
-<BaseQuizOption value="A">A. <code>for</code>キーワードの前</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>for</code>句の後</BaseQuizOption>
-<BaseQuizOption value="C">C. 式の中</BaseQuizOption>
-<BaseQuizOption value="D">D. 角括弧の前</BaseQuizOption>
-<BaseQuizAnswer>リスト内包表記では、<code>if</code>条件は<code>for</code>句の後に来ます：<code>[expression for item in iterable if condition]</code>。これにより、条件に基づいてアイテムがフィルタリングされます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `for`キーワードの前
+- [x] `for`句の後
+- [ ] 式の中
+- [ ] 角括弧の前
+
+リスト内包表記では、`if`条件は`for`句の後に来ます：`[expression for item in iterable if condition]`。これにより、条件に基づいてアイテムがフィルタリングされます。
+:::
 
 リスト内包表記で `if-else` ステートメントを使用するには：
 
@@ -141,14 +130,9 @@ print(new_list)
 [1, 4, 3, 8, 5, 12]
 ```
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    セット内包表記と辞書内包表記
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>list</code>内包表記の基本は、<b>set</b>（集合）と<b>dictionary</b>（辞書）にも適用されます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **セット内包表記と辞書内包表記**
+>
+> `list`内包表記の基本は、**set**（集合）と**dictionary**（辞書）にも適用されます。
 
 ## セット内包表記
 
@@ -176,17 +160,16 @@ c = {'name': 'Pooka', 'age': 5}
 {'Pooka': 'name', 5: 'age'}
 ```
 
-<BaseQuiz id="cheatsheet-comprehensions-3" correct="C">
-<template #question>
+:::quiz cheatsheet-comprehensions-3
 辞書内包表記に使用される構文は何ですか？
-</template>
 
-<BaseQuizOption value="A">A. <code>[key: value for item in iterable]</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>(key: value for item in iterable)</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>{key_expression: value_expression for item in iterable}</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>{key, value for item in iterable}</code></BaseQuizOption>
-<BaseQuizAnswer>辞書内包表記は波括弧 <code>{}</code> を使用し、構文は <code>{key_expression: value_expression for item in iterable}</code> です。これはリスト内包表記に似ていますが、キーと値のペアを使用します。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `[key: value for item in iterable]`
+- [ ] `(key: value for item in iterable)`
+- [x] `{key_expression: value_expression for item in iterable}`
+- [ ] `{key, value for item in iterable}`
+
+辞書内包表記は波括弧 `{}` を使用し、構文は `{key_expression: value_expression for item in iterable}` です。これはリスト内包表記に似ていますが、キーと値のペアを使用します。
+:::
 
 辞書からリスト内包表記を生成できます。
 
@@ -202,9 +185,9 @@ c = {'name': 'Pooka', 'age': 5}
 
 ## 関連リンク
 
-- <router-link to="/blog/python-comprehensions-step-by-step">Python 内包表記：ステップバイステップ入門</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Python リストとタプル</router-link>
-- <router-link to="/cheatsheet/sets">Python セット</router-link>
-- <router-link to="/cheatsheet/dictionaries">Python 辞書</router-link>
-- <router-link to="/blog/python-sets-what-why-how">Python セット：何、なぜ、どのように</router-link>
-- <router-link to="/blog/python-data-types">Python データ型ブログ記事</router-link>
+- [Python 内包表記：ステップバイステップ入門](/blog/python-comprehensions-step-by-step)
+- [Python リストとタプル](/cheatsheet/lists-and-tuples)
+- [Python セット](/cheatsheet/sets)
+- [Python 辞書](/cheatsheet/dictionaries)
+- [Python セット：何、なぜ、どのように](/blog/python-sets-what-why-how)
+- [Python データ型ブログ記事](/blog/python-data-types)

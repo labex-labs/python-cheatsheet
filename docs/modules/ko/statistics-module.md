@@ -3,9 +3,7 @@ title: "Python Statistics 모듈 - Python 치트시트"
 description: "`statistics` 모듈은 평균, 중앙값, 기타 기술 통계를 계산하는 간단한 도구를 제공합니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Statistics 모듈
-</base-title>
+# Python Statistics 모듈
 
 `statistics` 모듈은 평균, 중앙값, 기타 기술 통계를 계산하는 간단한 도구를 제공합니다.
 
@@ -114,6 +112,6 @@ StatisticsError
 
 ## 관련 링크
 
-- <router-link to="/modules/math-module">모듈: math</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">치트시트: 리스트와 튜플</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [모듈: math](/modules/math-module)
+- [치트시트: 리스트와 튜플](/cheatsheet/lists-and-tuples)
+- [round()](/builtin/round)

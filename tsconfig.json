@@ -1,44 +1,5 @@
 {
-  "compilerOptions": {
-    "baseUrl": ".",
-    "module": "ESNext",
-    "target": "ESNext",
-    "lib": [
-      "DOM",
-      "ESNext"
-    ],
-    "strict": true,
-    "esModuleInterop": true,
-    "jsx": "preserve",
-    "skipLibCheck": true,
-    "moduleResolution": "node",
-    "resolveJsonModule": true,
-    "noUnusedLocals": true,
-    "strictNullChecks": true,
-    "allowJs": true,
-    "forceConsistentCasingInFileNames": true,
-    "types": [
-      "vitest",
-      "vite/client",
-      "vite-plugin-pages/client",
-      "vite-plugin-vue-layouts/client",
-    ],
-    "paths": {
-      "~/*": [
-        "src/*",
-      ]
-    }
-  },
-  "exclude": [
-    "dist",
-    "node_modules",
-    "postcss.config.js",
-    "tailwind.config.js",
-    "eslint.config.js",
-    "coverage",
-    "cheatsheet",
-  ],
-  "typeRoots": [
-    "./src/types"
-  ]
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "src/**/*", "shared/**/*", "tests/**/*", "astro.config.ts", "worker/wrangler.config.ts"],
+  "exclude": ["dist"]
 }

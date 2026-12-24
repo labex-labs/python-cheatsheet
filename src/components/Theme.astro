@@ -1,0 +1,8 @@
+---
+import Icon from './Icon.astro'
+interface Props { label: string }
+const { label } = Astro.props
+---
+<button type="button" data-theme role="switch" aria-label={label} title={label} aria-checked="false" class="icon-button">
+  <Icon name="moon" /><Icon name="sun" size={21} />
+</button>

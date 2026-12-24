@@ -3,9 +3,7 @@ title: "Módulo Hashlib de Python - Hoja de trucos de Python"
 description: "El módulo `hashlib` proporciona funciones hash seguras como SHA-256 y MD5."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Hashlib de Python
-</base-title>
+# Módulo Hashlib de Python
 
 El módulo `hashlib` proporciona funciones hash seguras como SHA-256 y MD5.
 
@@ -99,17 +97,12 @@ path.unlink()
 b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Para código nuevo, prefiere algoritmos modernos como SHA-256 o SHA-512. MD5 y SHA-1 siguen siendo útiles para sumas de comprobación, pero no son adecuados para usos sensibles a la seguridad.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Para código nuevo, prefiere algoritmos modernos como SHA-256 o SHA-512. MD5 y SHA-1 siguen siendo útiles para sumas de comprobación, pero no son adecuados para usos sensibles a la seguridad.
 
 ## Enlaces relacionados
 
-- <router-link to="/modules/pathlib-module">Module: pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Hoja de trucos: Leer y escribir archivos</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Module: pathlib](/modules/pathlib-module)
+- [Hoja de trucos: Leer y escribir archivos](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

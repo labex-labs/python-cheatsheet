@@ -1,14 +1,10 @@
 ---
 title: Python Context Manager - Python Cheat Sheet
-description: While Python's context managers are widely used, few understand the purpose behind their use. These statements, commonly used with reading and writing files, assist the application in conserving system memory and improve resource management by ensuring specific resources are only in use for certain processes.
+description: "Use with to manage resources in Python. See how a context manager handles cleanup and how to implement one with a function or a class."
 labUrl: https://labex.io/labs/python-python-context-manager-633650?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Context Manager
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python Context Manager
 
 While Python's context managers are widely used, few understand the purpose behind their use. These statements, commonly used with reading and writing files, assist the application in conserving system memory and improve resource management by ensuring specific resources are only in use for certain processes.
 
@@ -27,17 +23,16 @@ with open(filename) as f:  # 'f' is the file object
 # File is automatically closed here, even if an error occurred
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-1" correct="A">
-<template #question>
-What is the main benefit of using a context manager (the <code>with</code> statement)?
-</template>
+:::quiz cheatsheet-context-manager-1
+What is the main benefit of using a context manager (the `with` statement)?
 
-<BaseQuizOption value="A" correct>A. Automatically handles resource cleanup, even if an error occurs</BaseQuizOption>
-<BaseQuizOption value="B">B. Makes code execute faster</BaseQuizOption>
-<BaseQuizOption value="C">C. Allows multiple files to be opened simultaneously</BaseQuizOption>
-<BaseQuizOption value="D">D. Prevents all errors</BaseQuizOption>
-<BaseQuizAnswer>Context managers ensure that resources (like files) are properly cleaned up when exiting the block, even if an exception occurs. This prevents resource leaks and data loss.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Automatically handles resource cleanup, even if an error occurs
+- [ ] Makes code execute faster
+- [ ] Allows multiple files to be opened simultaneously
+- [ ] Prevents all errors
+
+Context managers ensure that resources (like files) are properly cleaned up when exiting the block, even if an exception occurs. This prevents resource leaks and data loss.
+:::
 
 Anything that ends execution of the block causes the context manager's exit method to be called. This includes exceptions, and can be useful when an error causes you to prematurely exit an open file or connection. Exiting a script without properly closing files/connections is a bad idea, that may cause data loss or other problems. By using a context manager, you can ensure that precautions are always taken to prevent damage or loss in this way.
 
@@ -90,22 +85,21 @@ test
 --exit--
 ```
 
-<BaseQuiz id="cheatsheet-context-manager-2" correct="B">
-<template #question>
+:::quiz cheatsheet-context-manager-2
 What methods must a class implement to be used as a context manager?
-</template>
 
-<BaseQuizOption value="A">A. <code>**init**</code> and <code>**del**</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>**enter**</code> and <code>**exit**</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>open</code> and <code>close</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>start</code> and <code>stop</code></BaseQuizOption>
-<BaseQuizAnswer>A class-based context manager must implement <code>**enter**</code> (called when entering the <code>with</code> block) and <code>**exit**</code> (called when exiting the block).</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `__init__` and `__del__`
+- [x] `__enter__` and `__exit__`
+- [ ] `open` and `close`
+- [ ] `start` and `stop`
+
+A class-based context manager must implement `__enter__` (called when entering the `with` block) and `__exit__` (called when exiting the block).
+:::
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Reading and Writing Files</router-link>
-- <router-link to="/cheatsheet/exception-handling">Exception Handling</router-link>
-- <router-link to="/cheatsheet/decorators">Decorators</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 Essential File System Operations Every Developer Should Know</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Reading and Writing Files](/cheatsheet/reading-and-writing-files)
+- [Exception Handling](/cheatsheet/exception-handling)
+- [Decorators](/cheatsheet/decorators)
+- [10 Essential File System Operations Every Developer Should Know](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)

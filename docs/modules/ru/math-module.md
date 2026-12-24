@@ -3,9 +3,7 @@ title: "Модуль Math Python - Шпаргалка Python"
 description: "Модуль `math` предоставляет математические функции вроде `sqrt`, `ceil`, `floor`, `pi` и `isclose`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Math Python
-</base-title>
+# Модуль Math Python
 
 Модуль `math` предоставляет математические функции вроде `sqrt`, `ceil`, `floor`, `pi` и `isclose`.
 
@@ -13,7 +11,7 @@ description: "Модуль `math` предоставляет математич�
 import math
 ```
 
-Функции в `math` работают с обычными числами и возвращают `int` или `float`. Для списков чисел смотрите модуль <router-link to="/modules/statistics-module">statistics</router-link>.
+Функции в `math` работают с обычными числами и возвращают `int` или `float`. Для списков чисел смотрите модуль [statistics](/modules/statistics-module).
 
 ## Базовые функции
 
@@ -95,6 +93,6 @@ print(math.gcd(12, 18))
 
 ## Ссылки по теме
 
-- <router-link to="/modules/statistics-module">Модуль: statistics</router-link>
-- <router-link to="/cheatsheet/basics">Шпаргалка: основы</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [Модуль: statistics](/modules/statistics-module)
+- [Шпаргалка: основы](/cheatsheet/basics)
+- [round()](/builtin/round)

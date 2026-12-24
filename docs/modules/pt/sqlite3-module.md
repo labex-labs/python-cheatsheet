@@ -3,9 +3,7 @@ title: "Módulo SQLite3 do Python - Folha de Referência Python"
 description: "O módulo `sqlite3` permite usar bancos de dados SQLite diretamente do Python, sem um servidor de banco de dados separado."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo SQLite3 do Python
-</base-title>
+# Módulo SQLite3 do Python
 
 O módulo `sqlite3` permite usar bancos de dados SQLite diretamente do Python, sem um servidor de banco de dados separado.
 
@@ -46,14 +44,9 @@ connection.commit()
 
 Use placeholders em vez de montar strings SQL manualmente.
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    Não construa consultas SQL concatenando entrada do usuário. Use placeholders como <code>?</code> para evitar problemas de SQL injection.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> Não construa consultas SQL concatenando entrada do usuário. Use placeholders como `?` para evitar problemas de SQL injection.
 
 ## Consultando linhas
 
@@ -105,6 +98,6 @@ print(rows)
 
 ## Links relacionados
 
-- <router-link to="/modules/json-module">Módulo: json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Folha de Referência: Leitura e escrita de arquivos</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Módulo: json](/modules/json-module)
+- [Folha de Referência: Leitura e escrita de arquivos](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

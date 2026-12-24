@@ -3,18 +3,11 @@ title: 'Встроенная функция Python chr() - Справочник 
 description: "Возвращает строку, представляющую символ, чей код точки Unicode равен целому числу i. Например, chr(97) возвращает строку 'a', а chr(8364) возвращает '€'. Это обратная функция к ord()."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python chr()
-</base-title>
+# Встроенная функция Python chr()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#chr">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает строку, представляющую символ, порядковый номер Unicode которого равен целому числу i. Например, chr(97) возвращает строку 'a', а chr(8364) возвращает строку '€'. Это обратная операция для ord().
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#chr)**
+>
+> Возвращает строку, представляющую символ, порядковый номер Unicode которого равен целому числу i. Например, chr(97) возвращает строку 'a', а chr(8364) возвращает строку '€'. Это обратная операция для ord().
 
 ## Введение
 
@@ -52,7 +45,7 @@ print(ord('x'))
 
 ## Связанные ссылки
 
-- <router-link :to="'/builtin/ord'">ord()</router-link>
-- <router-link :to="'/builtin/ascii'">ascii()</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">Манипулирование строками</router-link>
-- <router-link :to="'/blog/python-data-types'">Типы данных Python</router-link>
+- [ord()](/builtin/ord)
+- [ascii()](/builtin/ascii)
+- [Манипулирование строками](/cheatsheet/manipulating-strings)
+- [Типы данных Python](/blog/python-data-types)

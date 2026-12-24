@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 all() - Python チートシート'
 description: 'イテラブルの全要素が真である場合に True を返す（イテラブルが空の場合も True）。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python all() ビルトイン関数
-</base-title>
+# Python all() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#all">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    イテラブルのすべての要素が真である場合（またはイテラブルが空の場合）に True を返します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#all)より**
+>
+> イテラブルのすべての要素が真である場合（またはイテラブルが空の場合）に True を返します。
 
 ## Introduction
 
@@ -45,12 +38,12 @@ True
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Control Flow</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprehensions</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Data Types</router-link>
-- <router-link to="/builtin/any">any()</router-link>
-- <router-link to="/builtin/bool">bool()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Cheat Sheet: Control Flow](/cheatsheet/control-flow)
+- [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
+- [Blog: Python Data Types](/blog/python-data-types)
+- [any()](/builtin/any)
+- [bool()](/builtin/bool)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)

@@ -3,18 +3,11 @@ title: 'Python hex() 내장 함수 - Python 치트 시트'
 description: "정수를 '0x' 접두사가 붙은 소문자 16 진수 문자열로 변환합니다. x 가 Python int 객체가 아닌 경우, 정수를 반환하는 __index__() 메서드를 정의해야 합니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python hex() 내장 함수
-</base-title>
+# Python hex() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#hex">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   정수 (integer) 를 "0x" 접두사가 붙은 소문자 16 진수 문자열로 변환합니다. x 가 Python int 객체가 아닌 경우, 정수를 반환하는 __index__() 메서드를 정의해야 합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#hex)에서 발췌**
+>
+> 정수 (integer) 를 "0x" 접두사가 붙은 소문자 16 진수 문자열로 변환합니다. x 가 Python int 객체가 아닌 경우, 정수를 반환하는 __index__() 메서드를 정의해야 합니다.
 
 ## Introduction
 
@@ -38,9 +31,9 @@ hex(1000)
 
 ## Relevant links
 
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">문자열 포매팅</router-link>
-- <router-link :to="'/blog/python-data-types'">Python 데이터 타입</router-link>
-- <router-link :to="'/builtin/format'">format()</router-link>
+- [bin()](/builtin/bin)
+- [int()](/builtin/int)
+- [oct()](/builtin/oct)
+- [문자열 포매팅](/cheatsheet/string-formatting)
+- [Python 데이터 타입](/blog/python-data-types)
+- [format()](/builtin/format)

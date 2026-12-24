@@ -3,18 +3,11 @@ title: 'Python dir() 内置函数 - Python 速查表'
 description: '不带参数时，返回当前局部作用域中的名称列表。带参数时，尝试返回该对象的所有有效属性列表。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python dir() 内置函数
-</base-title>
+# Python dir() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#dir">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   不带参数时，返回当前局部作用域中的名称列表。带参数时，尝试返回该对象的所有有效属性列表。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#dir)**
+>
+> 不带参数时，返回当前局部作用域中的名称列表。带参数时，尝试返回该对象的所有有效属性列表。
 
 ## 简介
 
@@ -94,9 +87,9 @@ print([name for name in dir(math) if not name.startswith("__")])
 
 ## 相关链接
 
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/getattr'">`getattr()`</router-link>
-- <router-link :to="'/cheatsheet/debugging'">调试</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP 基础</router-link>
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [`hasattr()`](/builtin/hasattr)
+- [`getattr()`](/builtin/getattr)
+- [调试](/cheatsheet/debugging)
+- [OOP 基础](/cheatsheet/oop-basics)

@@ -3,9 +3,7 @@ title: "Python urllib.request モジュール - Python チートシート"
 description: "`urllib.request` モジュールを使うと、Python 標準ライブラリで URL からデータを取得できます。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python urllib.request モジュール
-</base-title>
+# Python urllib.request モジュール
 
 `urllib.request` モジュールを使うと、Python 標準ライブラリで URL からデータを取得できます。
 
@@ -63,17 +61,12 @@ print(response.read().decode('utf-8'))
 ok
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    ネットワーク呼び出しは、さまざまな理由で失敗することがあります。<code>urllib.error.URLError</code> などの例外を処理し、信頼できない URL を取得するときは注意してください。
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> ネットワーク呼び出しは、さまざまな理由で失敗することがあります。`urllib.error.URLError` などの例外を処理し、信頼できない URL を取得するときは注意してください。
 
 ## 関連リンク
 
-- <router-link to="/modules/json-module">モジュール: json</router-link>
-- <router-link to="/cheatsheet/exception-handling">チートシート: 例外処理</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">チートシート: ファイルの読み書き</router-link>
+- [モジュール: json](/modules/json-module)
+- [チートシート: 例外処理](/cheatsheet/exception-handling)
+- [チートシート: ファイルの読み書き](/cheatsheet/reading-and-writing-files)

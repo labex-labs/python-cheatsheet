@@ -3,20 +3,14 @@ title: Python breakpoint() built-in function - Python Cheat Sheet
 description: This function drops you into the debugger at the call site. Specifically, it calls sys.breakpointhook(), passing args and kws straight through. By default, sys.breakpointhook() calls pdb.set_trace() expecting no arguments. In this case, it is purely a convenience function so you don’t have to explicitly import pdb or type as much code to enter the debugger. However, sys.breakpointhook() can be set to some other function and breakpoint() will automatically call that, allowing you to drop into the debugger of choice.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python breakpoint() built-in function
-</base-title>
+# Python breakpoint() built-in function
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    From the <a target="_blank" href="https://docs.python.org/3/library/functions.html#breakpoint">Python 3 documentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    This function drops you into the debugger at the call site [...].
-    <br/>
-    Python breakpoint() calls Python debugger at a given line
-  </base-disclaimer-content>
-</base-disclaimer>
+> **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#breakpoint)**
+>
+> This function drops you into the debugger at the call site [...].
+>
+>
+> Python breakpoint() calls Python debugger at a given line
 
 ## Introduction
 
@@ -49,11 +43,11 @@ print(final_sum)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Debugging</router-link>
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Control Flow</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/exec">exec()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [Cheat Sheet: Debugging](/cheatsheet/debugging)
+- [Cheat Sheet: Control Flow](/cheatsheet/control-flow)
+- [print()](/builtin/print)
+- [input()](/builtin/input)
+- [eval()](/builtin/eval)
+- [exec()](/builtin/exec)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

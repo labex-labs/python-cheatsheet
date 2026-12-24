@@ -3,9 +3,7 @@ title: "Python Functools Modul - Python Spickzettel"
 description: "Das `functools`-Modul enthält Werkzeuge für höherstufige Funktionen wie `partial`, `reduce` und `lru_cache`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Functools Modul
-</base-title>
+# Python Functools Modul
 
 Das `functools`-Modul enthält Werkzeuge für höherstufige Funktionen wie `partial`, `reduce` und `lru_cache`.
 
@@ -110,6 +108,6 @@ True
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/functions">Spickzettel: Funktionen</router-link>
-- <router-link to="/cheatsheet/decorators">Spickzettel: Dekoratoren</router-link>
-- <router-link to="/modules/itertools-module">Modul: itertools</router-link>
+- [Spickzettel: Funktionen](/cheatsheet/functions)
+- [Spickzettel: Dekoratoren](/cheatsheet/decorators)
+- [Modul: itertools](/modules/itertools-module)

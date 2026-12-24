@@ -3,9 +3,7 @@ title: Python Logging Module - Python Cheat Sheet
 description: The logging module lets you record debug, info, warning, error, and exception messages in a consistent way.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Logging Module
-</base-title>
+# Python Logging Module
 
 The `logging` module lets you record debug, info, warning, error, and exception messages in a consistent way.
 
@@ -107,6 +105,6 @@ ZeroDivisionError: division by zero
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Debugging</router-link>
-- <router-link to="/cheatsheet/exception-handling">Cheat Sheet: Exception Handling</router-link>
-- <router-link to="/modules/sys-module">Module: sys</router-link>
+- [Cheat Sheet: Debugging](/cheatsheet/debugging)
+- [Cheat Sheet: Exception Handling](/cheatsheet/exception-handling)
+- [Module: sys](/modules/sys-module)

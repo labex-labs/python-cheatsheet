@@ -3,18 +3,11 @@ title: 'Встроенная функция Python slice() - Шпаргалка 
 description: 'Возвращает объект среза, представляющий набор индексов, указанных с помощью range(start, stop, step). Аргументы start и step по умолчанию равны None. Объекты среза имеют атрибуты данных только для чтения start, stop и step, которые просто возвращают значения аргументов (или их значения по умолчанию).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python slice()
-</base-title>
+# Встроенная функция Python slice()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#slice">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает объект среза, представляющий набор индексов, заданных с помощью range(start, stop, step). Аргументы start и step по умолчанию равны None. Объекты slice имеют доступные только для чтения атрибуты данных start, stop и step, которые просто возвращают значения аргументов (или их значения по умолчанию).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#slice)**
+>
+> Возвращает объект среза, представляющий набор индексов, заданных с помощью range(start, stop, step). Аргументы start и step по умолчанию равны None. Объекты slice имеют доступные только для чтения атрибуты данных start, stop и step, которые просто возвращают значения аргументов (или их значения по умолчанию).
 
 ## Introduction
 
@@ -62,15 +55,15 @@ print(spam2)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Шпаргалка: Списки и кортежи</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Шпаргалка: Манипулирование строками</router-link>
-- <router-link to="/cheatsheet/comprehensions">Шпаргалка: Генераторы (Comprehensions)</router-link>
-- <router-link to="/modules/itertools-module">Модуль: itertools (islice)</router-link>
-- <router-link to="/builtin/range">range()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
+- [Шпаргалка: Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [Шпаргалка: Манипулирование строками](/cheatsheet/manipulating-strings)
+- [Шпаргалка: Генераторы (Comprehensions)](/cheatsheet/comprehensions)
+- [Модуль: itertools (islice)](/modules/itertools-module)
+- [range()](/builtin/range)
+- [len()](/builtin/len)
+- [reversed()](/builtin/reversed)
+- [sorted()](/builtin/sorted)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)

@@ -1,0 +1,106 @@
+---
+import { type Locale } from '../../shared/site'
+import { collectionHref, href, translations, topicName } from '../lib/site'
+import { groups } from '../lib/topics'
+import { examples } from '../lib/examples'
+import Python from './icons/Python.astro'
+import Pdf from './Pdf.astro'
+import Icon from './Icon.astro'
+interface Props { lang: Locale }
+const { lang } = Astro.props
+// A redirect preserves the browser fragment. Match the former collection headings in each language.
+const [basics, values, operations, functions, related] = {
+  en: ['python-basics', 'values-and-collections', 'common-operations', 'functions', 'relevant-links'],
+  zh: ['python', '数据类型与集合', '常用操作', '函数', '相关链接'],
+  es: ['fundamentos-de-python', 'valores-y-colecciones', 'operaciones-comunes', 'funciones', 'enlaces-relevantes'],
+  fr: ['bases-de-python', 'valeurs-et-collections', 'operations-courantes', 'fonctions', 'liens-pertinents'],
+  de: ['python-grundlagen', 'werte-und-sammlungen', 'haufige-aufgaben', 'funktionen', 'relevante-links'],
+  ja: ['python', '値とコレクション', '基本操作', '関数', '関連リンク'],
+  ru: ['python', 'Значения-и-коллекции', 'Частые-операции', 'Функции', 'Соответствующие-ссылки'],
+  ko: ['python', '값과-컬렉션', '기본-연산', '함수', '관련-링크'],
+  pt: ['fundamentos-de-python', 'valores-e-colecoes', 'operacoes-comuns', 'funcoes', 'links-relevantes'],
+}[lang]
+const cardAnchors: Record<string, string> = { numbers: values, lists: operations, functions }
+const relatedSheets = [
+  ['pandas', 'Pandas'], ['javascript', 'JavaScript'], ['git', 'Git'], ['linux', 'Linux'],
+  ['shell', 'Shell'], ['web-development', 'Web Development'], ['datascience', 'Data Science'],
+  ['docker', 'Docker'], ['regex', 'Regex'],
+]
+
+// Bookmarks from the original single-page reference land on the matching chapter link.
+const bookmarks: Record<string, string> = {
+  'cheatsheet/dictionaries': 'Dictionaries-and-Structuring-Data',
+  'cheatsheet/lists-and-tuples': 'Tuple-Data-Type',
+  'cheatsheet/functions': 'Functions',
+  'cheatsheet/args-and-kwargs': 'args-and-kwargs',
+  'cheatsheet/string-formatting': 'Formatted-String-Literals-or-f-strings',
+}
+const { home, common, tools, sidebar, codeBlock } = translations(lang)
+---
+<article class="home">
+  <div class="opening" id="python-cheatsheet">
+    <div>
+      <h1 class="display-title">{home.title}</h1>
+      <p class="description">{home.description}</p>
+      <div class="hero-actions">
+        <button data-search class="hero-search" aria-haspopup="dialog" aria-keyshortcuts="/ Control+k Meta+k">
+          <Icon name="search" size={21}/>{tools.find}<kbd>/</kbd>
+        </button>
+        <Pdf {lang} />
+      </div>
+    </div>
+    <div class="art"><Python /></div>
+  </div>
+  <div class="index-heading" id="getting-started">
+    <h2 id="quick-reference">{tools.quick}</h2>
+    <a href="#directory">{home.directory} <Icon name="down" size={16}/></a>
+  </div>
+  <div class="mini-grid" id={basics}>
+    {examples.map(({id, symbol, topic, rows}, i) => (
+      <section id={id} class="mini">
+        <h3 id={cardAnchors[id] !== id ? cardAnchors[id] : undefined}><a href={href(lang, 'cheatsheet/' + topic)}><span aria-hidden="true">{symbol}</span>{home.cards[i]}<span aria-hidden="true">→</span></a></h3>
+        <ul>
+          {rows.map(([code, result]) => (
+            <li>
+              <code>{code}</code>
+              <samp><span aria-hidden="true">→ </span><span class="sr-only">{tools.output} </span>{result}</samp>
+              <button class="icon-button" data-copy aria-label={codeBlock.copy + ' ' + code} title={codeBlock.copy}>
+                <Icon name="copy" size={15}/><Icon name="check" size={15}/>
+              </button>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+  <div id="directory">
+    <div class="index-heading">
+      <h2>{home.directory}</h2>
+      <a href={href(lang, 'blog')}>{sidebar.categories.blog} →</a>
+    </div>
+    <nav class="jump-links" aria-label={common.contents}>
+      {groups.map(({ id, items }) => <a href={'#' + id}>{sidebar.categories[id]} <span>{items.length}</span></a>)}
+    </nav>
+    {groups.map(({ id, items }) => (
+      <section class="directory-group" id={id}>
+        <h3>{sidebar.categories[id]}</h3>
+        <ul>
+          {items.map(item => <li><a id={bookmarks[item.slug]} href={href(lang, item.slug)}>{topicName(lang, item)}</a></li>)}
+        </ul>
+      </section>
+    ))}
+  </div>
+  <section class="related" id={related}>
+    <h2><a href={collectionHref(lang)}>{home.more} →</a></h2>
+    <nav class="jump-links" aria-label={home.more}>
+      {relatedSheets.map(([slug, label]) => <a href={collectionHref(lang, slug)}>{label}</a>)}
+    </nav>
+  </section>
+  <nav id="contributors" class="project-links" aria-label={home.title}>
+    <a href="https://labex.io/learn/python">{home.course} ↗</a>
+    <a href="https://labex.io/labs/python-use-vs-code-for-python-development-585783?course=python-cheatsheet">{home.playground} ↗</a>
+    <a href={href(lang, 'contributing')}>{home.contribute}</a>
+    <a href="https://github.com/labex-labs/python-cheatsheet/blob/master/contributors/contributors.json">{home.contributors} ↗</a>
+    <a href={href(lang, 'changelog')}>{home.changelog}</a>
+  </nav>
+</article>

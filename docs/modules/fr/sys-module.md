@@ -3,9 +3,7 @@ title: "Module Sys Python - Aide-mémoire Python"
 description: "Le module `sys` donne accès à des détails d’exécution Python comme les arguments de ligne de commande, le chemin d’importation et la version courante de l’interpréteur."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Sys Python
-</base-title>
+# Module Sys Python
 
 Le module `sys` donne accès à des détails d’exécution Python comme les arguments de ligne de commande, le chemin d’importation et la version courante de l’interpréteur.
 
@@ -32,7 +30,7 @@ main.py
 ['--debug', 'app']
 ```
 
-Pour de vraies applications en ligne de commande, préférez <router-link to="/modules/argparse-module">argparse</router-link>. Il repose sur la même idée, mais ajoute la validation et des messages d’aide.
+Pour de vraies applications en ligne de commande, préférez [argparse](/modules/argparse-module). Il repose sur la même idée, mais ajoute la validation et des messages d’aide.
 
 ## Version de Python
 
@@ -99,6 +97,6 @@ except SystemExit as exc:
 
 ## Liens pertinents
 
-- <router-link to="/modules/argparse-module">Module : argparse</router-link>
-- <router-link to="/modules/subprocess-module">Module : subprocess</router-link>
-- <router-link to="/cheatsheet/main">Aide-mémoire : Main : Script de niveau supérieur</router-link>
+- [Module : argparse](/modules/argparse-module)
+- [Module : subprocess](/modules/subprocess-module)
+- [Aide-mémoire : Main : Script de niveau supérieur](/cheatsheet/main)

@@ -4,13 +4,9 @@ description: "Pour lire ou écrire dans un fichier en Python, utilisez l'instruc
 labUrl: 'https://labex.io/fr/labs/python-python-reading-and-writing-files-633663?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Lecture et Écriture de Fichiers
-</base-title>
+# Lecture et Écriture de Fichiers
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-Pour un examen plus approfondi de la manipulation des chemins de fichiers et de répertoires, consultez la page <router-link to="/cheatsheet/file-directory-path">Chemins de Fichiers et de Répertoires</router-link>.
+Pour un examen plus approfondi de la manipulation des chemins de fichiers et de répertoires, consultez la page [Chemins de Fichiers et de Répertoires](/cheatsheet/file-directory-path).
 
 ## Le processus de lecture/écriture de fichiers
 
@@ -32,17 +28,16 @@ hello_content
 'Hello World!'
 ```
 
-<BaseQuiz id="cheatsheet-reading-and-writing-files-1" correct="A">
-<template #question>
-Quel est l'avantage principal d'utiliser l'instruction <code>with</code> lors de l'ouverture de fichiers ?
-</template>
+:::quiz cheatsheet-reading-and-writing-files-1
+Quel est l'avantage principal d'utiliser l'instruction `with` lors de l'ouverture de fichiers ?
 
-<BaseQuizOption value="A" correct>A. Le fichier est automatiquement fermé une fois terminé, même si une erreur se produit</BaseQuizOption>
-<BaseQuizOption value="B">B. Les fichiers s'ouvrent plus rapidement</BaseQuizOption>
-<BaseQuizOption value="C">C. Les fichiers peuvent être ouverts en mode lecture et écriture simultanément</BaseQuizOption>
-<BaseQuizOption value="D">D. Les fichiers sont automatiquement compressés</BaseQuizOption>
-<BaseQuizAnswer>L'instruction <code>with</code> garantit que le fichier est automatiquement fermé lorsque le bloc se termine, même si une exception se produit. Cela aide à gérer correctement les ressources.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Le fichier est automatiquement fermé une fois terminé, même si une erreur se produit
+- [ ] Les fichiers s'ouvrent plus rapidement
+- [ ] Les fichiers peuvent être ouverts en mode lecture et écriture simultanément
+- [ ] Les fichiers sont automatiquement compressés
+
+L'instruction `with` garantit que le fichier est automatiquement fermé lorsque le bloc se termine, même si une exception se produit. Cela aide à gérer correctement les ressources.
+:::
 
 Alternativement, vous pouvez utiliser la méthode _readlines()_ pour obtenir une liste de valeurs de chaînes de caractères à partir du fichier, une chaîne pour chaque ligne de texte :
 
@@ -109,22 +104,21 @@ Hello world!
 Bacon is not a vegetable.
 ```
 
-<BaseQuiz id="cheatsheet-reading-and-writing-files-2" correct="B">
-<template #question>
-Quelle est la différence entre ouvrir un fichier avec le mode <code>'w'</code> et le mode <code>'a'</code> ?
-</template>
+:::quiz cheatsheet-reading-and-writing-files-2
+Quelle est la différence entre ouvrir un fichier avec le mode `'w'` et le mode `'a'` ?
 
-<BaseQuizOption value="A">A. <code>'w'</code> est pour la lecture, <code>'a'</code> est pour l'écriture</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>'w'</code> écrase le fichier, <code>'a'</code> ajoute au fichier</BaseQuizOption>
-<BaseQuizOption value="C">C. <code>'w'</code> est pour Windows, <code>'a'</code> est pour Apple</BaseQuizOption>
-<BaseQuizOption value="D">D. Il n'y a pas de différence</BaseQuizOption>
-<BaseQuizAnswer>Le mode <code>'w'</code> ouvre le fichier en écriture et écrase tout contenu existant. Le mode <code>'a'</code> ouvre le fichier pour l'ajout, ajoutant du nouveau contenu à la fin du fichier.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'w'` est pour la lecture, `'a'` est pour l'écriture
+- [x] `'w'` écrase le fichier, `'a'` ajoute au fichier
+- [ ] `'w'` est pour Windows, `'a'` est pour Apple
+- [ ] Il n'y a pas de différence
+
+Le mode `'w'` ouvre le fichier en écriture et écrase tout contenu existant. Le mode `'a'` ouvre le fichier pour l'ajout, ajoutant du nouveau contenu à la fin du fichier.
+:::
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/file-directory-path">Chemins de Fichiers et de Répertoires</router-link>
-- <router-link to="/cheatsheet/json-yaml">JSON et YAML</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 Opérations Essentielles du Système de Fichiers que Tout Développeur Devrait Connaître</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
+- [Chemins de Fichiers et de Répertoires](/cheatsheet/file-directory-path)
+- [JSON et YAML](/cheatsheet/json-yaml)
+- [10 Opérations Essentielles du Système de Fichiers que Tout Développeur Devrait Connaître](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)
+- [print()](/builtin/print)

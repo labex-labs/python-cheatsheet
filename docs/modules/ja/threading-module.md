@@ -3,9 +3,7 @@ title: "Python Threading モジュール - Python チートシート"
 description: "`threading` モジュールを使うと、同じプロセス内で複数のスレッドを実行し、ロックで調整できます。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Threading モジュール
-</base-title>
+# Python Threading モジュール
 
 `threading` モジュールを使うと、同じプロセス内で複数のスレッドを実行し、ロックで調整できます。
 
@@ -105,6 +103,6 @@ print(sorted(results))
 
 ## 関連リンク
 
-- <router-link to="/modules/subprocess-module">モジュール: subprocess</router-link>
-- <router-link to="/cheatsheet/functions">チートシート: 関数</router-link>
-- <router-link to="/cheatsheet/context-manager">チートシート: コンテキストマネージャー</router-link>
+- [モジュール: subprocess](/modules/subprocess-module)
+- [チートシート: 関数](/cheatsheet/functions)
+- [チートシート: コンテキストマネージャー](/cheatsheet/context-manager)

@@ -3,18 +3,11 @@ title: 'Встроенная функция Python hash() - Шпаргалка �
 description: 'Возвращает хеш-значение объекта (если оно существует). Хеш-значения — это целые числа. Они используются для быстрого сравнения ключей словаря при поиске в словаре. Равные по значению числовые значения имеют одинаковое хеш-значение (даже если они разных типов, как в случае с 1 и 1.0).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python hash()
-</base-title>
+# Встроенная функция Python hash()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#hash">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает хеш-значение объекта (если оно у него есть). Хеш-значения являются целыми числами. Они используются для быстрого сравнения ключей словаря во время поиска в словаре. Числовые значения, которые сравниваются как равные, имеют одинаковое хеш-значение (даже если они разных типов, как в случае с 1 и 1.0).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#hash)**
+>
+> Возвращает хеш-значение объекта (если оно у него есть). Хеш-значения являются целыми числами. Они используются для быстрого сравнения ключей словаря во время поиска в словаре. Числовые значения, которые сравниваются как равные, имеют одинаковое хеш-значение (даже если они разных типов, как в случае с 1 и 1.0).
 
 ## Введение
 
@@ -52,9 +45,9 @@ unhashable type: 'list'
 
 ## Связанные ссылки
 
-- <router-link :to="'/cheatsheet/dictionaries'">Словари</router-link>
-- <router-link :to="'/builtin/id'">id()</router-link>
-- <router-link :to="'/cheatsheet/sets'">Множества</router-link>
-- <router-link :to="'/blog/python-sets-what-why-how'">Множества Python: Что, Зачем и Как</router-link>
-- <router-link :to="'/builtin/frozenset'">frozenset()</router-link>
-- <router-link :to="'/builtin/object'">object()</router-link>
+- [Словари](/cheatsheet/dictionaries)
+- [id()](/builtin/id)
+- [Множества](/cheatsheet/sets)
+- [Множества Python: Что, Зачем и Как](/blog/python-sets-what-why-how)
+- [frozenset()](/builtin/frozenset)
+- [object()](/builtin/object)

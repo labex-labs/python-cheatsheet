@@ -3,9 +3,7 @@ title: "Módulo re de Python - Hoja de trucos de Python"
 description: "El módulo `re` te permite buscar, comparar, dividir y reemplazar texto usando expresiones regulares."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo re de Python
-</base-title>
+# Módulo re de Python
 
 El módulo `re` te permite buscar, comparar, dividir y reemplazar texto usando expresiones regulares.
 
@@ -112,6 +110,6 @@ No match
 
 ## Enlaces relacionados
 
-- <router-link to="/cheatsheet/regular-expressions">Hoja de trucos: Expresiones regulares</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Hoja de trucos: Manipulación de cadenas</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Hoja de trucos: Expresiones regulares](/cheatsheet/regular-expressions)
+- [Hoja de trucos: Manipulación de cadenas](/cheatsheet/manipulating-strings)
+- [str()](/builtin/str)

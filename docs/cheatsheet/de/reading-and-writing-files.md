@@ -4,13 +4,9 @@ description: 'Zum Lesen/Schreiben in eine Datei in Python verwenden Sie die with
 labUrl: 'https://labex.io/de/labs/python-python-reading-and-writing-files-633663?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Dateien lesen und schreiben
-</base-title>
+# Dateien lesen und schreiben
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-Für eine eingehendere Betrachtung der Manipulation von Datei- und Verzeichnispfaden siehe die Seite <router-link to="/cheatsheet/file-directory-path">Datei- und Verzeichnispfade</router-link>.
+Für eine eingehendere Betrachtung der Manipulation von Datei- und Verzeichnispfaden siehe die Seite [Datei- und Verzeichnispfade](/cheatsheet/file-directory-path).
 
 ## Der Prozess des Datei lesens/schreibens
 
@@ -32,17 +28,16 @@ hello_content
 'Hello World!'
 ```
 
-<BaseQuiz id="cheatsheet-reading-and-writing-files-1" correct="A">
-<template #question>
-Was ist der Hauptvorteil der Verwendung der <code>with</code>-Anweisung beim Öffnen von Dateien?
-</template>
+:::quiz cheatsheet-reading-and-writing-files-1
+Was ist der Hauptvorteil der Verwendung der `with`-Anweisung beim Öffnen von Dateien?
 
-<BaseQuizOption value="A" correct>A. Die Datei wird automatisch geschlossen, wenn sie fertig ist, auch wenn ein Fehler auftritt</BaseQuizOption>
-<BaseQuizOption value="B">B. Dateien öffnen schneller</BaseQuizOption>
-<BaseQuizOption value="C">C. Dateien können gleichzeitig im Lese- und Schreibmodus geöffnet werden</BaseQuizOption>
-<BaseQuizOption value="D">D. Dateien werden automatisch komprimiert</BaseQuizOption>
-<BaseQuizAnswer>Die <code>with</code>-Anweisung stellt sicher, dass die Datei automatisch geschlossen wird, wenn der Block verlassen wird, auch wenn eine Ausnahme auftritt. Dies hilft bei der ordnungsgemäßen Verwaltung der Ressourcen.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Die Datei wird automatisch geschlossen, wenn sie fertig ist, auch wenn ein Fehler auftritt
+- [ ] Dateien öffnen schneller
+- [ ] Dateien können gleichzeitig im Lese- und Schreibmodus geöffnet werden
+- [ ] Dateien werden automatisch komprimiert
+
+Die `with`-Anweisung stellt sicher, dass die Datei automatisch geschlossen wird, wenn der Block verlassen wird, auch wenn eine Ausnahme auftritt. Dies hilft bei der ordnungsgemäßen Verwaltung der Ressourcen.
+:::
 
 Alternativ können Sie die Methode _readlines()_ verwenden, um eine Liste von String-Werten aus der Datei zu erhalten, einen String für jede Textzeile:
 
@@ -109,22 +104,21 @@ Hello world!
 Bacon is not a vegetable.
 ```
 
-<BaseQuiz id="cheatsheet-reading-and-writing-files-2" correct="B">
-<template #question>
-Was ist der Unterschied zwischen dem Öffnen einer Datei mit dem Modus <code>'w'</code> und dem Modus <code>'a'</code>?
-</template>
+:::quiz cheatsheet-reading-and-writing-files-2
+Was ist der Unterschied zwischen dem Öffnen einer Datei mit dem Modus `'w'` und dem Modus `'a'`?
 
-<BaseQuizOption value="A">A. <code>'w'</code> ist zum Lesen, <code>'a'</code> ist zum Schreiben</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>'w'</code> überschreibt die Datei, <code>'a'</code> hängt an die Datei an</BaseQuizOption>
-<BaseQuizOption value="C">C. <code>'w'</code> ist für Windows, <code>'a'</code> ist für Apple</BaseQuizOption>
-<BaseQuizOption value="D">D. Es gibt keinen Unterschied</BaseQuizOption>
-<BaseQuizAnswer>Modus <code>'w'</code> öffnet die Datei zum Schreiben und überschreibt vorhandene Inhalte. Modus <code>'a'</code> öffnet die Datei zum Anhängen und fügt neue Inhalte am Ende der Datei hinzu.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'w'` ist zum Lesen, `'a'` ist zum Schreiben
+- [x] `'w'` überschreibt die Datei, `'a'` hängt an die Datei an
+- [ ] `'w'` ist für Windows, `'a'` ist für Apple
+- [ ] Es gibt keinen Unterschied
+
+Modus `'w'` öffnet die Datei zum Schreiben und überschreibt vorhandene Inhalte. Modus `'a'` öffnet die Datei zum Anhängen und fügt neue Inhalte am Ende der Datei hinzu.
+:::
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/file-directory-path">Datei- und Verzeichnispfade</router-link>
-- <router-link to="/cheatsheet/json-yaml">JSON und YAML</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 wesentliche Dateisystemoperationen, die jeder Entwickler kennen sollte</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
+- [Datei- und Verzeichnispfade](/cheatsheet/file-directory-path)
+- [JSON und YAML](/cheatsheet/json-yaml)
+- [10 wesentliche Dateisystemoperationen, die jeder Entwickler kennen sollte](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)
+- [print()](/builtin/print)

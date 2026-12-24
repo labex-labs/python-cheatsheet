@@ -4,11 +4,7 @@ description: 'JSON (Notación de Objetos JavaScript) es un formato ligero para a
 labUrl: 'https://labex.io/es/labs/python-python-json-and-yaml-633659?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-JSON y YAML
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# JSON y YAML
 
 ## JSON
 
@@ -32,17 +28,16 @@ with open("filename.json", "w") as f:  # Abrir archivo en modo escritura
     json.dump(content, f, indent=2)  # Escribir JSON con sangría de 2 espacios
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-1" correct="B">
-<template #question>
+:::quiz cheatsheet-json-yaml-1
 ¿Qué función se utiliza para escribir un diccionario de Python en un archivo JSON?
-</template>
 
-<BaseQuizOption value="A">A. <code>json.write()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>json.dump()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>json.save()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>json.export()</code></BaseQuizOption>
-<BaseQuizAnswer>La función <code>json.dump()</code> escribe un objeto de Python (como un diccionario) en un archivo JSON. <code>json.load()</code> se utiliza para leer archivos JSON.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `json.write()`
+- [x] `json.dump()`
+- [ ] `json.save()`
+- [ ] `json.export()`
+
+La función `json.dump()` escribe un objeto de Python (como un diccionario) en un archivo JSON. `json.load()` se utiliza para leer archivos JSON.
+:::
 
 ## YAML
 
@@ -68,17 +63,16 @@ with open("filename.yaml") as f:
     yaml.load(f)  # Analizar YAML y devolver dict/lista de Python
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-2" correct="C">
-<template #question>
+:::quiz cheatsheet-json-yaml-2
 ¿Cuál es una ventaja de YAML sobre JSON?
-</template>
 
-<BaseQuizOption value="A">A. Los archivos YAML son más pequeños</BaseQuizOption>
-<BaseQuizOption value="B">B. YAML se analiza más rápido</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. YAML permite comentarios y es más legible para humanos</BaseQuizOption>
-<BaseQuizOption value="D">D. YAML está integrado en Python</BaseQuizOption>
-<BaseQuizAnswer>YAML permite comentarios y es más legible para humanos que JSON, lo que lo convierte en una opción conveniente para archivos de configuración que los humanos necesitan editar.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Los archivos YAML son más pequeños
+- [ ] YAML se analiza más rápido
+- [x] YAML permite comentarios y es más legible para humanos
+- [ ] YAML está integrado en Python
+
+YAML permite comentarios y es más legible para humanos que JSON, lo que lo convierte en una opción conveniente para archivos de configuración que los humanos necesitan editar.
+:::
 
 ## Anyconfig
 
@@ -98,23 +92,22 @@ import anyconfig
 conf1 = anyconfig.load("/path/to/foo/conf.d/a.yml")  # Auto-detecta el formato
 ```
 
-<BaseQuiz id="cheatsheet-json-yaml-3" correct="A">
-<template #question>
+:::quiz cheatsheet-json-yaml-3
 ¿Qué permite hacer la librería anyconfig?
-</template>
 
-<BaseQuizOption value="A" correct>A. Cargar archivos de configuración en varios formatos (JSON, YAML, TOML) sin especificar el formato</BaseQuizOption>
-<BaseQuizOption value="B">B. Convertir entre diferentes formatos de configuración</BaseQuizOption>
-<BaseQuizOption value="C">C. Validar la sintaxis de los archivos de configuración</BaseQuizOption>
-<BaseQuizOption value="D">D. Cifrar archivos de configuración</BaseQuizOption>
-<BaseQuizAnswer>La librería anyconfig abstrae el formato subyacente del archivo de configuración, permitiéndole cargar diccionarios de Python desde JSON, YAML, TOML y otros formatos sin necesidad de saber qué formato se está utilizando.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Cargar archivos de configuración en varios formatos (JSON, YAML, TOML) sin especificar el formato
+- [ ] Convertir entre diferentes formatos de configuración
+- [ ] Validar la sintaxis de los archivos de configuración
+- [ ] Cifrar archivos de configuración
+
+La librería anyconfig abstrae el formato subyacente del archivo de configuración, permitiéndole cargar diccionarios de Python desde JSON, YAML, TOML y otros formatos sin necesidad de saber qué formato se está utilizando.
+:::
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Lectura y Escritura de Archivos</router-link>
-- <router-link to="/cheatsheet/dictionaries">Diccionarios de Python</router-link>
-- <router-link to="/modules/json-module">El Módulo json</router-link>
-- <router-link to="/blog/python-pathlib-essentials">10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Lectura y Escritura de Archivos](/cheatsheet/reading-and-writing-files)
+- [Diccionarios de Python](/cheatsheet/dictionaries)
+- [El Módulo json](/modules/json-module)
+- [10 Operaciones Esenciales del Sistema de Archivos que Todo Desarrollador Debe Conocer](/blog/python-pathlib-essentials)
+- [open()](/builtin/open)
+- [dict()](/builtin/dict)

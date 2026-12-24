@@ -3,9 +3,7 @@ title: "Модуль Sys Python - Шпаргалка Python"
 description: "Модуль `sys` дает доступ к деталям выполнения Python, таким как аргументы командной строки, путь импорта и текущая версия интерпретатора."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Sys Python
-</base-title>
+# Модуль Sys Python
 
 Модуль `sys` дает доступ к деталям выполнения Python, таким как аргументы командной строки, путь импорта и текущая версия интерпретатора.
 
@@ -32,7 +30,7 @@ main.py
 ['--debug', 'app']
 ```
 
-Для настоящих приложений командной строки лучше использовать <router-link to="/modules/argparse-module">argparse</router-link>. Он основан на той же идее, но дает проверку и справку.
+Для настоящих приложений командной строки лучше использовать [argparse](/modules/argparse-module). Он основан на той же идее, но дает проверку и справку.
 
 ## Версия Python
 
@@ -99,6 +97,6 @@ except SystemExit as exc:
 
 ## Ссылки по теме
 
-- <router-link to="/modules/argparse-module">Модуль: argparse</router-link>
-- <router-link to="/modules/subprocess-module">Модуль: subprocess</router-link>
-- <router-link to="/cheatsheet/main">Шпаргалка: Main: скрипт верхнего уровня</router-link>
+- [Модуль: argparse](/modules/argparse-module)
+- [Модуль: subprocess](/modules/subprocess-module)
+- [Шпаргалка: Main: скрипт верхнего уровня](/cheatsheet/main)

@@ -4,31 +4,17 @@ description: 'Wenn Sie Python 3.6+ verwenden, sind String-f-Strings die empfohle
 labUrl: 'https://labex.io/de/labs/python-python-string-formatting-633667?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Stringformatierung
-</base-title>
+# Python Stringformatierung
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a href="https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Die hier beschriebenen Formatierungsoperationen (<b>% Operator</b>) weisen eine Vielzahl von Eigenheiten auf, die zu einer Reihe häufiger Fehler führen [...]. Die Verwendung der neueren <a href="#formatted-string-literals-or-f-strings">formatierten String-Literale</a> [...] hilft, diese Fehler zu vermeiden. Diese Alternativen bieten auch leistungsfähigere, flexiblere und erweiterbarere Ansätze zur Textformatierung.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting)**
+>
+> Die hier beschriebenen Formatierungsoperationen (**% Operator**) weisen eine Vielzahl von Eigenheiten auf, die zu einer Reihe häufiger Fehler führen [...]. Die Verwendung der neueren [formatierten String-Literale](#formatted-string-literals-or-f-strings) [...] hilft, diese Fehler zu vermeiden. Diese Alternativen bieten auch leistungsfähigere, flexiblere und erweiterbarere Ansätze zur Textformatierung.
 
 ## % operator
 
-<base-warning>
-  <base-warning-title>
-    String-Literale bevorzugen
-  </base-warning-title>
-  <base-warning-content>
-    Für neuen Code wird dringend empfohlen, <a href="#strformat">str.format</a> oder <a href="#formatted-string-literals-or-f-strings">formatierte String-Literale</a> (Python 3.6+) anstelle des <code>%</code> Operators zu verwenden.
-  </base-warning-content>
-</base-warning>
+> **String-Literale bevorzugen**
+>
+> Für neuen Code wird dringend empfohlen, [str.format](#strformat) oder [formatierte String-Literale](#formatted-string-literals-or-f-strings) (Python 3.6+) anstelle des `%` Operators zu verwenden.
 
 ```python
 # % operator: Stringformatierung alter Art (nicht empfohlen für neuen Code)
@@ -79,14 +65,9 @@ age = 20
 
 Wenn Sie Python 3.6+ verwenden, sind String `f-Strings` die empfohlene Methode zur Formatierung von Strings.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a href="https://docs.python.org/3/reference/lexical_analysis.html#f-strings">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Ein formatierter String-Literal oder f-String ist ein String-Literal, dem <code>f</code> oder <code>F</code> vorangestellt ist. Diese Strings können Ersetzungsfelder enthalten, die Ausdrücke sind, die durch geschweifte Klammern {} begrenzt sind. Während andere String-Literale immer einen konstanten Wert haben, sind formatierte Strings eigentlich Ausdrücke, die zur Laufzeit ausgewertet werden.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)**
+>
+> Ein formatierter String-Literal oder f-String ist ein String-Literal, dem `f` oder `F` vorangestellt ist. Diese Strings können Ersetzungsfelder enthalten, die Ausdrücke sind, die durch geschweifte Klammern {} begrenzt sind. Während andere String-Literale immer einen konstanten Wert haben, sind formatierte Strings eigentlich Ausdrücke, die zur Laufzeit ausgewertet werden.
 
 ```python
 # f-string: empfohlene Methode zur Formatierung von Strings (Python 3.6+)
@@ -98,17 +79,16 @@ f'Hello {name}!'  # f Präfix erlaubt Ausdrücke in {}
 'Hello Elizabeth!'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-1" correct="B">
-<template #question>
+:::quiz cheatsheet-string-formatting-1
 Welches Präfix wird für f-Strings in Python verwendet?
-</template>
 
-<BaseQuizOption value="A">A. <code>fmt</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>f</code> oder <code>F</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>format</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>str</code></BaseQuizOption>
-<BaseQuizAnswer>F-Strings wird <code>f</code> oder <code>F</code> vor dem öffnenden Anführungszeichen vorangestellt. Sie ermöglichen das Einbetten von Ausdrücken in geschweifte Klammern <code>{}</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `fmt`
+- [x] `f` oder `F`
+- [ ] `format`
+- [ ] `str`
+
+F-Strings wird `f` oder `F` vor dem öffnenden Anführungszeichen vorangestellt. Sie ermöglichen das Einbetten von Ausdrücken in geschweifte Klammern `{}`.
+:::
 
 Es ist sogar möglich, Inline-Arithmetik damit durchzuführen:
 
@@ -204,17 +184,16 @@ f"{a:.2f}"
 '3.14'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-2" correct="C">
-<template #question>
-Was bewirkt <code>f"{a:.2f}"</code>?
-</template>
+:::quiz cheatsheet-string-formatting-2
+Was bewirkt `f"{a:.2f}"`?
 
-<BaseQuizOption value="A">A. Rundet die Zahl auf die nächste ganze Zahl</BaseQuizOption>
-<BaseQuizOption value="B">B. Formatiert als Prozentsatz</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Formatiert die Zahl als Gleitkommazahl mit 2 Dezimalstellen</BaseQuizOption>
-<BaseQuizOption value="D">D. Konvertiert in wissenschaftliche Notation</BaseQuizOption>
-<BaseQuizAnswer>Der Format-Spezifizierer <code>:.2f</code> formatiert eine Zahl als Gleitkommazahl mit genau 2 Dezimalstellen. Die <code>.2</code> gibt die Genauigkeit an und <code>f</code> bedeutet Gleitkommaformat.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Rundet die Zahl auf die nächste ganze Zahl
+- [ ] Formatiert als Prozentsatz
+- [x] Formatiert die Zahl als Gleitkommazahl mit 2 Dezimalstellen
+- [ ] Konvertiert in wissenschaftliche Notation
+
+Der Format-Spezifizierer `:.2f` formatiert eine Zahl als Gleitkommazahl mit genau 2 Dezimalstellen. Die `.2` gibt die Genauigkeit an und `f` bedeutet Gleitkommaformat.
+:::
 
 Als Prozentsatz anzeigen
 
@@ -262,10 +241,10 @@ t.substitute(name=name)
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/manipulating-strings">Strings manipulieren</router-link>
-- <router-link to="/blog/python-data-types">Python Datentypen Blogbeitrag</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
+- [Strings manipulieren](/cheatsheet/manipulating-strings)
+- [Python Datentypen Blogbeitrag](/blog/python-data-types)
+- [format()](/builtin/format)
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [ascii()](/builtin/ascii)

@@ -3,21 +3,14 @@ title: 'Python Itertools 模块 - Python 速查表'
 description: 'itertools 模块是一组工具，旨在高效处理迭代器（如列表或字典）时实现快速和内存优化。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Itertools 模块
-</base-title>
+# Python Itertools 模块
 
-_itertools_ 模块是一组旨在高效处理迭代器（如 <router-link to="/cheatsheet/lists-and-tuples">列表</router-link> 或 <router-link to="/cheatsheet/dictionaries">字典</router-link>）的工具，它们在速度和内存使用方面都非常高效。
+_itertools_ 模块是一组旨在高效处理迭代器（如 [列表](/cheatsheet/lists-and-tuples) 或 [字典](/cheatsheet/dictionaries)）的工具，它们在速度和内存使用方面都非常高效。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a href="https://docs.python.org/3/library/itertools.html">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    该模块标准化了一套核心的快速、内存高效的工具，它们本身或组合使用都很有用。
-    它们共同构成了一个“迭代器代数”，使得能够用纯 Python 简洁高效地构建专业工具。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/itertools.html)**
+>
+> 该模块标准化了一套核心的快速、内存高效的工具，它们本身或组合使用都很有用。
+> 它们共同构成了一个“迭代器代数”，使得能够用纯 Python 简洁高效地构建专业工具。
 
 _itertools_ 模块包含在标准库中，必须导入。一些示例也使用了 `operator` 模块。
 
@@ -571,15 +564,15 @@ for each in itertools.zip_longest(colors, data, fillvalue=None):
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/control-flow">速查表：控制流 (for 循环)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">速查表：列表和元组</router-link>
-- <router-link to="/cheatsheet/comprehensions">速查表：推导式</router-link>
-- <router-link to="/cheatsheet/functions">速查表：函数 (生成器)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">博客：Python 推导式分步指南</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/range">range()</router-link>
+- [速查表：控制流 (for 循环)](/cheatsheet/control-flow)
+- [速查表：列表和元组](/cheatsheet/lists-and-tuples)
+- [速查表：推导式](/cheatsheet/comprehensions)
+- [速查表：函数 (生成器)](/cheatsheet/functions)
+- [博客：Python 推导式分步指南](/blog/python-comprehensions-step-by-step)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)
+- [enumerate()](/builtin/enumerate)
+- [range()](/builtin/range)

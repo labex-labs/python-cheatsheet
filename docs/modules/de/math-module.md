@@ -3,9 +3,7 @@ title: "Python Math Modul - Python Spickzettel"
 description: "Das `math`-Modul stellt mathematische Funktionen wie `sqrt`, `ceil`, `floor`, `pi` und `isclose` bereit."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Math Modul
-</base-title>
+# Python Math Modul
 
 Das `math`-Modul stellt mathematische Funktionen wie `sqrt`, `ceil`, `floor`, `pi` und `isclose` bereit.
 
@@ -13,7 +11,7 @@ Das `math`-Modul stellt mathematische Funktionen wie `sqrt`, `ceil`, `floor`, `p
 import math
 ```
 
-Die Funktionen in `math` arbeiten mit normalen Zahlen und geben `int`- oder `float`-Werte zurück. Für Zahlenlisten siehe das Modul <router-link to="/modules/statistics-module">statistics</router-link>.
+Die Funktionen in `math` arbeiten mit normalen Zahlen und geben `int`- oder `float`-Werte zurück. Für Zahlenlisten siehe das Modul [statistics](/modules/statistics-module).
 
 ## Grundfunktionen
 
@@ -95,6 +93,6 @@ print(math.gcd(12, 18))
 
 ## Relevante Links
 
-- <router-link to="/modules/statistics-module">Modul: statistics</router-link>
-- <router-link to="/cheatsheet/basics">Spickzettel: Grundlagen</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [Modul: statistics](/modules/statistics-module)
+- [Spickzettel: Grundlagen](/cheatsheet/basics)
+- [round()](/builtin/round)

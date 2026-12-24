@@ -3,9 +3,7 @@ title: "Python Hashlib モジュール - Python チートシート"
 description: "`hashlib` モジュールは、SHA-256 や MD5 のような安全なハッシュ関数を提供します。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Hashlib モジュール
-</base-title>
+# Python Hashlib モジュール
 
 `hashlib` モジュールは、SHA-256 や MD5 のような安全なハッシュ関数を提供します。
 
@@ -99,17 +97,12 @@ path.unlink()
 b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9
 ```
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    新しいコードでは、SHA-256 や SHA-512 のような現代的なアルゴリズムを優先してください。MD5 や SHA-1 はチェックサムにはまだ有用ですが、セキュリティが重要な用途には向きません。
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> 新しいコードでは、SHA-256 や SHA-512 のような現代的なアルゴリズムを優先してください。MD5 や SHA-1 はチェックサムにはまだ有用ですが、セキュリティが重要な用途には向きません。
 
 ## 関連リンク
 
-- <router-link to="/modules/pathlib-module">Module: pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">チートシート: ファイルの読み書き</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Module: pathlib](/modules/pathlib-module)
+- [チートシート: ファイルの読み書き](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

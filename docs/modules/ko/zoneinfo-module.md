@@ -3,9 +3,7 @@ title: "Python Zoneinfo 모듈 - Python 치트시트"
 description: "`zoneinfo` 모듈은 `datetime` 객체에 IANA 시간대 지원을 제공합니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Zoneinfo 모듈
-</base-title>
+# Python Zoneinfo 모듈
 
 `zoneinfo` 모듈은 `datetime` 객체에 IANA 시간대 지원을 제공합니다.
 
@@ -72,5 +70,5 @@ Asia/Shanghai
 
 ## 관련 링크
 
-- <router-link to="/modules/datetime-module">모듈: datetime</router-link>
-- <router-link to="/cheatsheet/basics">치트시트: 기초</router-link>
+- [모듈: datetime](/modules/datetime-module)
+- [치트시트: 기초](/cheatsheet/basics)

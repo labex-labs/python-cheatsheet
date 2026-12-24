@@ -3,9 +3,7 @@ title: 'Python Subprocess 模块 - Python 速查表'
 description: 'subprocess 模块允许我们启动和管理系统进程。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Subprocess 模块
-</base-title>
+# Python Subprocess 模块
 
 [Subprocess](https://docs.python.org/3/library/subprocess.html) 是一个内置模块，它允许我们生成新的系统进程、连接到它们的输入/输出/错误流，并获取它们的返回码。
 
@@ -37,14 +35,9 @@ Hello World!
 
 两者都会自动将输出打印到终端。
 
-<base-warning>
-  <base-warning-title>
-    警告
-  </base-warning-title>
-  <base-warning-content>
-    避免对不可信的输入使用 `shell=True`（有 shell 注入的风险）。
-  </base-warning-content>
-</base-warning>
+> **警告**
+>
+> 避免对不可信的输入使用 `shell=True`（有 shell 注入的风险）。
 
 ## 捕获输出
 
@@ -123,8 +116,8 @@ with open('output.txt', 'w') as f:
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/reading-and-writing-files">备忘单：读取和写入文件</router-link>
-- <router-link to="/cheatsheet/file-directory-path">备忘单：文件和目录路径</router-link>
-- <router-link to="/cheatsheet/exception-handling">备忘单：异常处理</router-link>
-- <router-link to="/modules/os-module">模块：os</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [备忘单：读取和写入文件](/cheatsheet/reading-and-writing-files)
+- [备忘单：文件和目录路径](/cheatsheet/file-directory-path)
+- [备忘单：异常处理](/cheatsheet/exception-handling)
+- [模块：os](/modules/os-module)
+- [open()](/builtin/open)

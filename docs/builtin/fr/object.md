@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python object() - Aide-mémoire Python'
 description: "Retourne un nouvel objet sans caractéristiques. object est la base de toutes les classes. Il possède des méthodes communes à toutes les instances des classes Python. Cette fonction n'accepte aucun argument."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python object()
-</base-title>
+# Fonction intégrée Python object()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#object">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retourne un nouvel objet sans caractéristiques. object est une base pour toutes les classes. Il possède des méthodes communes à toutes les instances des classes Python. Cette fonction n'accepte aucun argument.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#object)**
+>
+> Retourne un nouvel objet sans caractéristiques. object est une base pour toutes les classes. Il possède des méthodes communes à toutes les instances des classes Python. Cette fonction n'accepte aucun argument.
 
 ## Introduction
 
@@ -40,11 +33,11 @@ Note: Il n'a aucun attribut que vous pouvez définir. `o.name = "test"` lèverai
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet : Bases de l'OOP</router-link>
-- <router-link to="/blog/python-data-types">Blog : Types de données Python</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/hasattr">hasattr()</router-link>
-- <router-link to="/builtin/getattr">getattr()</router-link>
-- <router-link to="/builtin/delattr">delattr()</router-link>
+- [Cheat Sheet : Bases de l'OOP](/cheatsheet/oop-basics)
+- [Blog : Types de données Python](/blog/python-data-types)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [dir()](/builtin/dir)
+- [hasattr()](/builtin/hasattr)
+- [getattr()](/builtin/getattr)
+- [delattr()](/builtin/delattr)

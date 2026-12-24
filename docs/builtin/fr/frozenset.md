@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python frozenset() - Aide-mémoire Python'
 description: "Retourne un nouvel objet frozenset, éventuellement avec des éléments tirés d'un itérable. frozenset est une classe intégrée. Consultez frozenset et Types d'ensembles — set, frozenset pour la documentation sur cette classe."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-La fonction intégrée Python frozenset()
-</base-title>
+# La fonction intégrée Python frozenset()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    À partir de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#frozenset">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retourne un nouvel objet frozenset, éventuellement avec des éléments tirés d'un itérable. <router-link to="/builtin/frozenset">frozenset</router-link> est une classe intégrée. Consultez <router-link to="/builtin/frozenset">frozenset</router-link> et Set Types — <router-link to="/builtin/set">set</router-link>, <router-link to="/builtin/frozenset">frozenset</router-link> pour la documentation concernant cette classe.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **À partir de la [documentation Python 3](https://docs.python.org/3/library/functions.html#frozenset)**
+>
+> Retourne un nouvel objet frozenset, éventuellement avec des éléments tirés d'un itérable. [frozenset](/builtin/frozenset) est une classe intégrée. Consultez [frozenset](/builtin/frozenset) et Set Types — [set](/builtin/set), [frozenset](/builtin/frozenset) pour la documentation concernant cette classe.
 
 ## Introduction
 
@@ -36,8 +29,8 @@ frozenset({1, 2, 3})
 
 ## Relevant links
 
-- <router-link :to="'/builtin/set'">`set()`</router-link>
-- <router-link :to="'/cheatsheet/sets'">Sets</router-link>
-- <router-link :to="'/blog/python-sets-what-why-how'">Python Sets: What, Why, and How</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
-- <router-link :to="'/builtin/hash'">`hash()`</router-link>
+- [`set()`](/builtin/set)
+- [Sets](/cheatsheet/sets)
+- [Python Sets: What, Why, and How](/blog/python-sets-what-why-how)
+- [`tuple()`](/builtin/tuple)
+- [`hash()`](/builtin/hash)

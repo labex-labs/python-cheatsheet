@@ -4,11 +4,7 @@ description: "Les classes de données (Dataclasses) sont des classes Python opti
 labUrl: 'https://labex.io/fr/labs/python-python-dataclasses-633652?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Dataclasses Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Dataclasses Python
 
 Les `Dataclasses` sont des classes Python, mais adaptées au stockage d'objets de données.
 Ce module fournit un décorateur et des fonctions pour ajouter automatiquement des méthodes spéciales générées telles que `__init__()` et `__repr__()` aux classes définies par l'utilisateur.
@@ -88,17 +84,16 @@ obj.price
 0.0
 ```
 
-<BaseQuiz id="cheatsheet-dataclasses-1" correct="B">
-<template #question>
+:::quiz cheatsheet-dataclasses-1
 Dans une dataclass, où les champs avec des valeurs par défaut doivent-ils être placés ?
-</template>
 
-<BaseQuizOption value="A">A. Avant les champs sans valeurs par défaut</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Après les champs sans valeurs par défaut</BaseQuizOption>
-<BaseQuizOption value="C">C. Cela n'a pas d'importance</BaseQuizOption>
-<BaseQuizOption value="D">D. Dans une section séparée</BaseQuizOption>
-<BaseQuizAnswer>Dans les dataclasses, les champs avec des valeurs par défaut doivent suivre les champs sans valeurs par défaut. Ceci est dû au fait que Python doit connaître l'ordre des paramètres requis par rapport aux paramètres optionnels pour la méthode <code>**init**</code> générée.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Avant les champs sans valeurs par défaut
+- [x] Après les champs sans valeurs par défaut
+- [ ] Cela n'a pas d'importance
+- [ ] Dans une section séparée
+
+Dans les dataclasses, les champs avec des valeurs par défaut doivent suivre les champs sans valeurs par défaut. Ceci est dû au fait que Python doit connaître l'ordre des paramètres requis par rapport aux paramètres optionnels pour la méthode `__init__` générée.
+:::
 
 ## Annotations de type (Type hints)
 
@@ -116,9 +111,9 @@ class WithoutExplicitTypes:
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/oop-basics">Bases de l'OOP</router-link>
-- <router-link to="/cheatsheet/decorators">Décorateurs</router-link>
-- <router-link to="/blog/python-data-types">Article de blog sur les types de données Python</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/type">type()</router-link>
+- [Bases de l'OOP](/cheatsheet/oop-basics)
+- [Décorateurs](/cheatsheet/decorators)
+- [Article de blog sur les types de données Python](/blog/python-data-types)
+- [object()](/builtin/object)
+- [repr()](/builtin/repr)
+- [type()](/builtin/type)

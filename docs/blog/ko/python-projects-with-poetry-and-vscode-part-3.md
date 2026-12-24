@@ -5,23 +5,11 @@ date: 'May 21, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-3.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Poetry 및 VSCode 를 활용한 Python 프로젝트 3 부: Python 치트시트"
-    description: "마침내, 이 세 번째 파트에서는 샘플 라이브러리를 작성하고, Poetry 를 이용해 프로젝트를 빌드한 후, Pypi 에 배포하는 과정을 다룹니다."
-    date: "May 21, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-3.jpg"
-</route>
+# Poetry 및 VSCode를 활용한 Python 프로젝트 3부: Python 치트시트
 
-<blog-title-header :frontmatter="frontmatter" title="Poetry 및 VSCode를 활용한 Python 프로젝트 3부: Python 치트시트" />
-
-<router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">첫 번째 기사</router-link>에서는 새 프로젝트를 시작하고 가상 환경을 만들고 종속성을 관리했습니다. <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">두 번째 부분</router-link>에서는 가상 환경을 [VSCode](https://code.visualstudio.com/)에 추가하고 개발 종속성을 통합했습니다.
+[첫 번째 기사](/blog/python-projects-with-poetry-and-vscode-part-1)에서는 새 프로젝트를 시작하고 가상 환경을 만들고 종속성을 관리했습니다. [두 번째 부분](/blog/python-projects-with-poetry-and-vscode-part-2)에서는 가상 환경을 [VSCode](https://code.visualstudio.com/)에 추가하고 개발 종속성을 통합했습니다.
 
 그리고 마지막으로, 이 세 번째이자 마지막 부분에서는 다음을 수행합니다.
 
@@ -173,7 +161,7 @@ def test_wrap():
 Execution Time: 705 ms.
 ```
 
-[테스트를 실행](https://labex.io/pythoncheatsheet/ko/blog/python-projects-with-poetry-and-vscode-part-2#Pytest)하고 모든 것이 괜찮다면 다음으로 넘어갑니다.
+[테스트를 실행](/blog/python-projects-with-poetry-and-vscode-part-2#pytest)하고 모든 것이 괜찮다면 다음으로 넘어갑니다.
 
 ## 빌드 및 게시
 

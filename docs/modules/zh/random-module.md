@@ -3,9 +3,7 @@ title: 'Python 随机模块 - Python 速查表'
 description: 'random 模块是 Python 内置模块，用于生成随机元素。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Random 模块
-</base-title>
+# Python Random 模块
 
 [random](https://docs.python.org/3/library/random.html) 模块是一个内置模块，允许我们生成随机元素。
 
@@ -342,9 +340,9 @@ random.uniform(1, 5)
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/lists-and-tuples">备忘单：列表和元组</router-link>
-- <router-link to="/blog/python-data-types">博客：Python 数据类型</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [备忘单：列表和元组](/cheatsheet/lists-and-tuples)
+- [博客：Python 数据类型](/blog/python-data-types)
+- [list()](/builtin/list)
+- [set()](/builtin/set)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

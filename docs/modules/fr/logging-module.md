@@ -3,9 +3,7 @@ title: "Module Logging Python - Aide-mémoire Python"
 description: "Le module `logging` vous permet d’enregistrer des messages debug, info, warning, error et exception de manière cohérente."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Logging Python
-</base-title>
+# Module Logging Python
 
 Le module `logging` vous permet d’enregistrer des messages debug, info, warning, error et exception de manière cohérente.
 
@@ -107,6 +105,6 @@ ZeroDivisionError: division by zero
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/debugging">Aide-mémoire : Débogage</router-link>
-- <router-link to="/cheatsheet/exception-handling">Aide-mémoire : Gestion des exceptions</router-link>
-- <router-link to="/modules/sys-module">Module : sys</router-link>
+- [Aide-mémoire : Débogage](/cheatsheet/debugging)
+- [Aide-mémoire : Gestion des exceptions](/cheatsheet/exception-handling)
+- [Module : sys](/modules/sys-module)

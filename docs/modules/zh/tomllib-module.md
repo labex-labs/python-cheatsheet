@@ -3,9 +3,7 @@ title: "Python Tomllib 模块 - Python 速查表"
 description: "`tomllib` 模块可以在 Python 中解析 TOML 配置文件。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Tomllib 模块
-</base-title>
+# Python Tomllib 模块
 
 `tomllib` 模块可以在 Python 中解析 TOML 配置文件。
 
@@ -87,6 +85,6 @@ with open('pyproject.toml', 'rb') as file:
 
 ## 相关链接
 
-- <router-link to="/modules/json-module">模块：json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">速查表：读写文件</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [模块：json](/modules/json-module)
+- [速查表：读写文件](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

@@ -3,22 +3,15 @@ title: 'Python dict() 組み込み関数 - Python チートシート'
 description: '新しい辞書を作成します。dict オブジェクトは辞書クラスです。このクラスに関するドキュメントについては、dict および Mapping Types — dict を参照してください。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python dict() 組み込み関数
-</base-title>
+# Python dict() 組み込み関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/stdtypes.html#dict">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    新しい辞書を作成します。`dict` オブジェクトは辞書クラスです。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/stdtypes.html#dict)より**
+>
+> 新しい辞書を作成します。`dict` オブジェクトは辞書クラスです。
 
 Python の `dict()` コンストラクタは、辞書を作成するための多用途な方法です。
 
-空の辞書を作成したり、キーワード引数から、またはキーと値のペアの<router-link to="/builtin/iter">イテラブル</router-link>から辞書を作成したりできます。
+空の辞書を作成したり、キーワード引数から、またはキーと値のペアの[イテラブル](/builtin/iter)から辞書を作成したりできます。
 
 ## 例
 
@@ -70,9 +63,9 @@ type(a)
 
 ## 関連リンク
 
-- <router-link :to="'/builtin/iter'">`iter()`</router-link>
-- <router-link :to="'/cheatsheet/dictionaries'">辞書 (Dictionaries)</router-link>
-- <router-link :to="'/blog/python-data-types'">Python データ型</router-link>
-- <router-link :to="'/builtin/len'">`len()`</router-link>
-- <router-link :to="'/builtin/list'">`list()`</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
+- [`iter()`](/builtin/iter)
+- [辞書 (Dictionaries)](/cheatsheet/dictionaries)
+- [Python データ型](/blog/python-data-types)
+- [`len()`](/builtin/len)
+- [`list()`](/builtin/list)
+- [`tuple()`](/builtin/tuple)

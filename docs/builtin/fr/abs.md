@@ -3,18 +3,11 @@ title: 'Fonction intégrée abs() de Python - Fiche mémo Python'
 description: "Retourne la valeur absolue d'un nombre. L'argument peut être un entier, un nombre à virgule flottante ou un objet implémentant __abs__(). Si l'argument est un nombre complexe, sa magnitude est retournée."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python abs()
-</base-title>
+# Fonction intégrée Python abs()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#abs">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Retourne la valeur absolue d'un nombre. L'argument peut être un entier, un nombre à virgule flottante, ou un objet implémentant <code>__abs__()</code>. Si l'argument est un nombre complexe, sa magnitude est retournée.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#abs)**
+>
+> Retourne la valeur absolue d'un nombre. L'argument peut être un entier, un nombre à virgule flottante, ou un objet implémentant `__abs__()`. Si l'argument est un nombre complexe, sa magnitude est retournée.
 
 ## Introduction
 
@@ -51,9 +44,9 @@ abs(0o20)  # Octal
 
 ## Liens pertinents
 
-- <router-link to="/blog/python-data-types">Blog : Types de données Python</router-link>
-- <router-link to="/builtin/pow">pow()</router-link>
-- <router-link to="/builtin/round">round()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/complex">complex()</router-link>
+- [Blog : Types de données Python](/blog/python-data-types)
+- [pow()](/builtin/pow)
+- [round()](/builtin/round)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [complex()](/builtin/complex)

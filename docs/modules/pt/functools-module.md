@@ -3,9 +3,7 @@ title: "Módulo Functools do Python - Folha de Referência Python"
 description: "O módulo `functools` contém ferramentas para funções de ordem superior como `partial`, `reduce` e `lru_cache`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Functools do Python
-</base-title>
+# Módulo Functools do Python
 
 O módulo `functools` contém ferramentas para funções de ordem superior como `partial`, `reduce` e `lru_cache`.
 
@@ -110,6 +108,6 @@ True
 
 ## Links relacionados
 
-- <router-link to="/cheatsheet/functions">Folha de Referência: Funções</router-link>
-- <router-link to="/cheatsheet/decorators">Folha de Referência: Decoradores</router-link>
-- <router-link to="/modules/itertools-module">Módulo: itertools</router-link>
+- [Folha de Referência: Funções](/cheatsheet/functions)
+- [Folha de Referência: Decoradores](/cheatsheet/decorators)
+- [Módulo: itertools](/modules/itertools-module)

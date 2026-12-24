@@ -3,18 +3,11 @@ title: 'Função Embutida enumerate() em Python - Guia Rápido Python'
 description: 'Retorna um objeto enumerate. O iterável deve ser uma sequência, um iterador ou outro objeto que suporte iteração. O método __next__() do iterador retornado por enumerate() retorna uma tupla contendo uma contagem (a partir de start, que é 0 por padrão) e os valores obtidos ao iterar sobre o iterável.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in Python enumerate()
-</base-title>
+# Função built-in Python enumerate()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#enumerate">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retorna um objeto enumerate. O iterável deve ser uma sequência, um iterador ou algum outro objeto que suporte iteração. O método __next__() do iterador retornado por enumerate() retorna uma tupla contendo uma contagem (a partir de start, que é 0 por padrão) e os valores obtidos ao iterar sobre o iterável.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#enumerate)**
+>
+> Retorna um objeto enumerate. O iterável deve ser uma sequência, um iterador ou algum outro objeto que suporte iteração. O método __next__() do iterador retornado por enumerate() retorna uma tupla contendo uma contagem (a partir de start, que é 0 por padrão) e os valores obtidos ao iterar sobre o iterável.
 
 ## Introdução
 
@@ -58,9 +51,9 @@ Index: 4, Item: 5
 
 ## Links Relevantes
 
-- <router-link :to="'/cheatsheet/control-flow'">Fluxo de Controle</router-link>
-- <router-link :to="'/builtin/iter'">iter()</router-link>
-- <router-link :to="'/builtin/next'">next()</router-link>
-- <router-link :to="'/cheatsheet/lists-and-tuples'">Listas e Tuplas</router-link>
-- <router-link :to="'/builtin/zip'">zip()</router-link>
-- <router-link :to="'/builtin/range'">range()</router-link>
+- [Fluxo de Controle](/cheatsheet/control-flow)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [Listas e Tuplas](/cheatsheet/lists-and-tuples)
+- [zip()](/builtin/zip)
+- [range()](/builtin/range)

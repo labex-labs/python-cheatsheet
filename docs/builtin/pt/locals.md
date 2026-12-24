@@ -3,18 +3,11 @@ title: 'Função Embutida locals() do Python - Guia Rápido do Python'
 description: 'Atualiza e retorna um dicionário que representa a tabela de símbolos local atual. Variáveis livres são retornadas por locals() quando chamada em blocos de função, mas não em blocos de classe. Note que no nível do módulo, locals() e globals() são o mesmo dicionário.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in locals() do Python
-</base-title>
+# Função built-in locals() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#locals">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Atualiza e retorna um dicionário representando a tabela de símbolos local atual. Variáveis livres são retornadas por locals() quando é chamada em blocos de função, mas não em blocos de classe. Note que no nível do módulo, locals() e <router-link to="/builtin/globals">globals()</router-link> são o mesmo dicionário.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#locals)**
+>
+> Atualiza e retorna um dicionário representando a tabela de símbolos local atual. Variáveis livres são retornadas por locals() quando é chamada em blocos de função, mas não em blocos de classe. Note que no nível do módulo, locals() e [globals()](/builtin/globals) são o mesmo dicionário.
 
 ## Introdução
 
@@ -38,8 +31,8 @@ my_function("hello", "world")
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: Debugging</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Funções</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Dicionários</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
+- [Cheat Sheet: Debugging](/cheatsheet/debugging)
+- [Cheat Sheet: Funções](/cheatsheet/functions)
+- [Cheat Sheet: Dicionários](/cheatsheet/dictionaries)
+- [globals()](/builtin/globals)
+- [dir()](/builtin/dir)

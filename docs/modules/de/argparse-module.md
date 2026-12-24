@@ -3,9 +3,7 @@ title: "Python Argparse Modul - Python Spickzettel"
 description: "Das `argparse`-Modul hilft dir, Kommandozeilenschnittstellen mit Positionsargumenten, Optionen, Flags und Hilfetexten aufzubauen."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Argparse Modul
-</base-title>
+# Python Argparse Modul
 
 Das `argparse`-Modul hilft dir, Kommandozeilenschnittstellen mit Positionsargumenten, Optionen, Flags und Hilfetexten aufzubauen.
 
@@ -154,6 +152,6 @@ Hello Ada!
 
 ## Relevante Links
 
-- <router-link to="/modules/sys-module">Modul: sys</router-link>
-- <router-link to="/cheatsheet/functions">Spickzettel: Funktionen</router-link>
-- <router-link to="/cheatsheet/control-flow">Spickzettel: Kontrollfluss</router-link>
+- [Modul: sys](/modules/sys-module)
+- [Spickzettel: Funktionen](/cheatsheet/functions)
+- [Spickzettel: Kontrollfluss](/cheatsheet/control-flow)

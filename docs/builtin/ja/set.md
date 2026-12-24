@@ -3,18 +3,11 @@ title: 'Python set() 組み込み関数 - Python チートシート'
 description: 'イテラブルから要素を取得した新しいセットオブジェクトを返します。set は組み込みクラスです。このクラスに関するドキュメントについては、set および Set 型 — set, frozenset を参照してください。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python set() ビルトイン関数のチートシート
-</base-title>
+# Python set() ビルトイン関数のチートシート
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#set">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   新しい set オブジェクトを返します。オプションで、イテラブルから要素を取得できます。set はビルトインクラスです。このクラスに関するドキュメントについては、<router-link to="/cheatsheet/sets">set</router-link> および Set Types — set, frozenset を参照してください。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#set)より**
+>
+> 新しい set オブジェクトを返します。オプションで、イテラブルから要素を取得できます。set はビルトインクラスです。このクラスに関するドキュメントについては、[set](/cheatsheet/sets) および Set Types — set, frozenset を参照してください。
 
 ## 導入
 
@@ -47,11 +40,11 @@ print(my_set)
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/sets">チートシート：セット</router-link>
-- <router-link to="/cheatsheet/comprehensions">チートシート：内包表記</router-link>
-- <router-link to="/blog/python-sets-what-why-how">ブログ：Python セット - 何を、なぜ、どのように</router-link>
-- <router-link to="/blog/python-data-types">ブログ：Python データ型</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/frozenset">frozenset()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
+- [チートシート：セット](/cheatsheet/sets)
+- [チートシート：内包表記](/cheatsheet/comprehensions)
+- [ブログ：Python セット - 何を、なぜ、どのように](/blog/python-sets-what-why-how)
+- [ブログ：Python データ型](/blog/python-data-types)
+- [len()](/builtin/len)
+- [frozenset()](/builtin/frozenset)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)

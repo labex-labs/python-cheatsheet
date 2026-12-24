@@ -3,18 +3,11 @@ title: 'Función incorporada list() de Python - Hoja de trucos de Python'
 description: 'En lugar de ser una función, list es en realidad un tipo de secuencia mutable, como se documenta en Listas y Tipos de Secuencia — list, tuple, range.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada list() de Python
-</base-title>
+# Función incorporada list() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#list">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   En lugar de ser una función, list es en realidad un tipo de secuencia mutable, como se documenta en Listas y Tipos de Secuencia — <router-link to="/builtin/list">list</router-link>, <router-link to="/builtin/tuple">tuple</router-link>, <router-link to="/builtin/range">range</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#list)**
+>
+> En lugar de ser una función, list es en realidad un tipo de secuencia mutable, como se documenta en Listas y Tipos de Secuencia — [list](/builtin/list), [tuple](/builtin/tuple), [range](/builtin/range).
 
 ## Introducción
 
@@ -37,11 +30,11 @@ print(l)
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listas y Tuplas</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprensiones</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Blog: Comprensiones de Python Paso a Paso</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Datos de Python</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
+- [Cheat Sheet: Listas y Tuplas](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Comprensiones](/cheatsheet/comprehensions)
+- [Blog: Comprensiones de Python Paso a Paso](/blog/python-comprehensions-step-by-step)
+- [Blog: Tipos de Datos de Python](/blog/python-data-types)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)
+- [len()](/builtin/len)

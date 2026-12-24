@@ -4,44 +4,34 @@ description: '演算子、データ型、変数、関数などを網羅した包
 labUrl: 'https://labex.io/ja/labs/python-python-basics-633647?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python の基本
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python の基本
 
 誰もがどこかから始める必要があります。ここでは、その第一歩を踏み出しましょう。このガイドでは、演算子、データ型、変数、およびコア関数を含む基本的な Python の基礎を網羅します。
 
-<base-disclaimer>
-<base-disclaimer-title>
-Python の基本概要
-</base-disclaimer-title>
-<base-disclaimer-content>
-初心者が知っておくべき Python のコアな基本：
-
-- 変数と基本型
-- 演算子と式
-- 文字列と一般的なメソッド
-- リスト、タプル、辞書
-- 基本的な制御フロー（if、for、while）
-- 簡単な関数
-
-</base-disclaimer-content>
-</base-disclaimer>
+> **Python の基本概要**
+>
+> 初心者が知っておくべき Python のコアな基本：
+>
+> - 変数と基本型
+> - 演算子と式
+> - 文字列と一般的なメソッド
+> - リスト、タプル、辞書
+> - 基本的な制御フロー（if、for、while）
+> - 簡単な関数
 
 ## 数学演算子
 
-**最も高い**ものから**最も低い**優先順位まで：
+べき乗の次に乗算・除算・切り捨て除算・剰余、最後に加算・減算を評価します。括弧で順序を変更できます。
 
 | 演算子 | 操作          | 例              |
 | :----- | :------------ | :-------------- |
-| \*\*   | べき乗        | `2 ** 3 = 8`    |
-| %      | モジュロ/剰余 | `22 % 8 = 6`    |
-| //     | 整数除算      | `22 // 8 = 2`   |
-| /      | 除算          | `22 / 8 = 2.75` |
-| \*     | 乗算          | `3 * 3 = 9`     |
-| -      | 減算          | `5 - 2 = 3`     |
-| +      | 加算          | `2 + 2 = 4`     |
+| \*\*   | べき乗        | `2 ** 3 → 8`    |
+| %      | モジュロ/剰余 | `22 % 8 → 6`    |
+| //     | 整数除算      | `-7 // 2 → -4`   |
+| /      | 除算          | `22 / 8 → 2.75` |
+| \*     | 乗算          | `3 * 3 → 9`     |
+| -      | 減算          | `5 - 2 → 3`     |
+| +      | 加算          | `2 + 2 → 4`     |
 
 式の例：
 
@@ -97,22 +87,20 @@ Python の基本概要
 16.0
 ```
 
-<BaseQuiz id="cheatsheet-basics-1" correct="A">
-<template #question>
+:::quiz cheatsheet-basics-1
 この Python 式の結果は何ですか？
 
 ```python
 4 + 2 * 3
 ```
 
-</template>
+- [x] 10
+- [ ] 18
+- [ ] 12
+- [ ] 20
 
-<BaseQuizOption value="A" correct>A. 10</BaseQuizOption>
-<BaseQuizOption value="B">B. 18</BaseQuizOption>
-<BaseQuizOption value="C">C. 12</BaseQuizOption>
-<BaseQuizOption value="D">D. 20</BaseQuizOption>
-<BaseQuizAnswer>乗算は加算よりも優先順位が高いため、これは次のように評価されます：4 + (2 \* 3) = 4 + 6 = 10</BaseQuizAnswer>
-</BaseQuiz>
+乗算は加算よりも優先順位が高いため、これは次のように評価されます：4 + (2 \* 3) = 4 + 6 = 10
+:::
 
 ## 複合代入演算子
 
@@ -161,23 +149,21 @@ my_list
 ['item', 'item', 'item']
 ```
 
-<BaseQuiz id="cheatsheet-basics-2" correct="B">
-<template #question>
-このコードを実行した後、<code>x</code>の値は何になりますか？
+:::quiz cheatsheet-basics-2
+このコードを実行した後、`x`の値は何になりますか？
 
 ```python
 x = 5
 x += 3
 ```
 
-</template>
+- [ ] 3
+- [x] 8
+- [ ] 5
+- [ ] 15
 
-<BaseQuizOption value="A">A. 3</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 8</BaseQuizOption>
-<BaseQuizOption value="C">C. 5</BaseQuizOption>
-<BaseQuizOption value="D">D. 15</BaseQuizOption>
-<BaseQuizAnswer>複合代入演算子 <code>+=</code> は <code>x = x + 3</code> と同等です。したがって、<code>x</code>は 5 から始まり、5 + 3 = 8 になります。</BaseQuizAnswer>
-</BaseQuiz>
+複合代入演算子 `+=` は `x = x + 3` と同等です。したがって、`x`は 5 から始まり、5 + 3 = 8 になります。
+:::
 
 ## ウォルラス演算子 (Walrus Operator)
 
@@ -214,14 +200,9 @@ Hello
 
 ウォルラス演算子、または**代入式演算子**は、[PEP 572](https://peps.python.org/pep-0572/)によって 2018 年に初めて導入され、2019 年 10 月に**Python 3.8**で正式にリリースされました。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    構文のセマンティクスと例
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  <a href="https://peps.python.org/pep-0572/" target="_blank">PEP 572</a>には、ウォルラス演算子の構文、セマンティクス、および例が記載されています。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **構文のセマンティクスと例**
+>
+> [PEP 572](https://peps.python.org/pep-0572/)には、ウォルラス演算子の構文、セマンティクス、および例が記載されています。
 
 ## データ型
 
@@ -230,20 +211,20 @@ Hello
 | データ型                                                   | 例                                       | 説明                                         |
 | :--------------------------------------------------------- | :--------------------------------------- | :------------------------------------------- |
 | **数値**                                                   |                                          |                                              |
-| <router-link to='/builtin/int'>`int`</router-link>         | `-2, -1, 0, 1, 2, 3, 4, 5`               | 整数                                         |
-| <router-link to='/builtin/float'>`float`</router-link>     | `-1.25, -1.0, -0.5, 0.0, 0.5, 1.0, 1.25` | 小数点を持つ数値                             |
-| <router-link to='/builtin/complex'>`complex`</router-link> | `2+3j, complex(1, 4)`                    | 実部と虚部を持つ数値                         |
+| [`int`](/builtin/int)         | `-2, -1, 0, 1, 2, 3, 4, 5`               | 整数                                         |
+| [`float`](/builtin/float)     | `-1.25, -1.0, -0.5, 0.0, 0.5, 1.0, 1.25` | 小数点を持つ数値                             |
+| [`complex`](/builtin/complex) | `2+3j, complex(1, 4)`                    | 実部と虚部を持つ数値                         |
 | **テキスト**                                               |                                          |                                              |
-| <router-link to='/builtin/str'>`str`</router-link>         | `'a', 'Hello!', "Python"`                | テキストと文字                               |
+| [`str`](/builtin/str)         | `'a', 'Hello!', "Python"`                | テキストと文字                               |
 | **ブール値**                                               |                                          |                                              |
-| <router-link to='/builtin/bool'>`bool`</router-link>       | `True, False`                            | True または False の値                       |
+| [`bool`](/builtin/bool)       | `True, False`                            | True または False の値                       |
 | **None**                                                   |                                          |                                              |
 | `NoneType`                                                 | `None`                                   | 「値なし」または「何もない」を表す           |
 | **コレクション**                                           |                                          |                                              |
-| <router-link to='/builtin/list'>`list`</router-link>       | `[1, 2, 3], ['a', 'b', 'c']`             | 順序付けられた変更可能なコレクション         |
-| <router-link to='/builtin/dict'>`dict`</router-link>       | `{'name': 'Alice', 'age': 30}`           | キーと値のペア                               |
-| <router-link to='/builtin/tuple'>`tuple`</router-link>     | `(1, 2, 3), ('a', 'b')`                  | 順序付けられた変更不可能なコレクション       |
-| <router-link to='/builtin/set'>`set`</router-link>         | `{1, 2, 3}, {'a', 'b', 'c'}`             | 一意な要素の順序付けられていないコレクション |
+| [`list`](/builtin/list)       | `[1, 2, 3], ['a', 'b', 'c']`             | 順序付けられた変更可能なコレクション         |
+| [`dict`](/builtin/dict)       | `{'name': 'Alice', 'age': 30}`           | キーと値のペア                               |
+| [`tuple`](/builtin/tuple)     | `(1, 2, 3), ('a', 'b')`                  | 順序付けられた変更不可能なコレクション       |
+| [`set`](/builtin/set)         | `{1, 2, 3}, {'a', 'b', 'c'}`             | 一意な要素の順序付けられていないコレクション |
 
 ### 簡単な例
 
@@ -269,7 +250,7 @@ coordinates = (10, 20)     # tuple
 unique_ids = {1, 2, 3}     # set
 ```
 
-視覚的な例と、各型を使用すべき場合の詳細な説明については、以下を参照してください：<router-link to="/blog/python-data-types">Python データ型：初心者向けビジュアルガイド</router-link>。
+視覚的な例と、各型を使用すべき場合の詳細な説明については、以下を参照してください：[Python データ型：初心者向けビジュアルガイド](/blog/python-data-types)。
 
 ## 連結と複製
 
@@ -336,17 +317,16 @@ my_var_2 = 'Hello'
 _spam = 'Hello'
 ```
 
-<BaseQuiz id="cheatsheet-basics-3" correct="C">
-<template #question>
+:::quiz cheatsheet-basics-3
 Python の基本において、次のうち有効な変数名はどれですか？
-</template>
 
-<BaseQuizOption value="A">A. <code>3value</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>user-name</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>user_name</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>for</code></BaseQuizOption>
-<BaseQuizAnswer><code>user_name</code>は、英字、数字、アンダースコアのみを使用し、数字で始まらないため、有効な変数名です。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `3value`
+- [ ] `user-name`
+- [x] `user_name`
+- [ ] `for`
+
+`user_name`は、英字、数字、アンダースコアのみを使用し、数字で始まらないため、有効な変数名です。
+:::
 
 ## コメント
 
@@ -473,17 +453,16 @@ What is your name? Martha
 Hi, Martha
 ```
 
-<BaseQuiz id="cheatsheet-basics-4" correct="B">
-<template #question>
+:::quiz cheatsheet-basics-4
 Python の基本において、`input()` は何を返しますか？
-</template>
 
-<BaseQuizOption value="A">A. int</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. str</BaseQuizOption>
-<BaseQuizOption value="C">C. float</BaseQuizOption>
-<BaseQuizOption value="D">D. ユーザー入力による</BaseQuizOption>
-<BaseQuizAnswer><code>input()</code>関数は、ユーザーが入力した内容に関わらず、常に文字列を返します。必要に応じて他の型に変換する必要があります。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] int
+- [x] str
+- [ ] float
+- [ ] ユーザー入力による
+
+`input()`関数は、ユーザーが入力した内容に関わらず、常に文字列を返します。必要に応じて他の型に変換する必要があります。
+:::
 
 ## len() 関数
 
@@ -507,12 +486,9 @@ len(['cat', 3, 'dog'])  # 3 を返します (3 つの要素)
 3
 ```
 
-<base-warning>
-  <base-warning-title>空のテスト</base-warning-title>
-  <base-warning-content>
-    文字列、リスト、辞書などの空のテストには、<code>len</code>を使用するのではなく、直接的なブール評価を優先すべきです。
-  </base-warning-content>
-</base-warning>
+> **空のテスト**
+>
+> 文字列、リスト、辞書などの空のテストには、`len`を使用するのではなく、直接的なブール評価を優先すべきです。
 
 空のテストの例：
 
@@ -579,8 +555,7 @@ float('3.14')  # 3.14 を返します
 3.14
 ```
 
-<BaseQuiz id="cheatsheet-basics-5" correct="C">
-<template #question>
+:::quiz cheatsheet-basics-5
 この Python コードの結果は何ですか？
 
 ```python
@@ -588,22 +563,21 @@ result = int('42')
 type(result)
 ```
 
-</template>
+- [ ] `str`
+- [ ] `float`
+- [x] `int`
+- [ ] `NoneType`
 
-<BaseQuizOption value="A">A. <code>str</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>float</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>int</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>NoneType</code></BaseQuizOption>
-<BaseQuizAnswer><code>int()</code>関数は文字列を整数に変換します。したがって、<code>int('42')</code>は整数<code>42</code>を返し、<code>type(42)</code>は<code>int</code>を返します。</BaseQuizAnswer>
-</BaseQuiz>
+`int()`関数は文字列を整数に変換します。したがって、`int('42')`は整数`42`を返し、`type(42)`は`int`を返します。
+:::
 
 ## 関連リンク
 
-- <router-link to="/blog/python-data-types">Python データ型：初心者向けビジュアルガイド</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python 内包表記 ステップバイステップ</router-link>
-- <router-link to="/cheatsheet/control-flow">制御フロー</router-link>
-- <router-link to="/cheatsheet/functions">関数</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">リストとタプル</router-link>
-- <router-link to="/cheatsheet/dictionaries">辞書</router-link>
-- <router-link to="/cheatsheet/sets">セット</router-link>
-- <router-link to="/cheatsheet/string-formatting">文字列のフォーマット</router-link>
+- [Python データ型：初心者向けビジュアルガイド](/blog/python-data-types)
+- [Python 内包表記 ステップバイステップ](/blog/python-comprehensions-step-by-step)
+- [制御フロー](/cheatsheet/control-flow)
+- [関数](/cheatsheet/functions)
+- [リストとタプル](/cheatsheet/lists-and-tuples)
+- [辞書](/cheatsheet/dictionaries)
+- [セット](/cheatsheet/sets)
+- [文字列のフォーマット](/cheatsheet/string-formatting)

@@ -4,11 +4,7 @@ description: 'データクラスは Python クラスですが、データオブ�
 labUrl: 'https://labex.io/ja/labs/python-python-dataclasses-633652?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Dataclasses
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Python Dataclasses
 
 `Dataclasses` は Python のクラスですが、データオブジェクトを格納するのに適しています。
 このモジュールは、ユーザー定義クラスに `__init__()` や `__repr__()` などの生成された特殊メソッドを自動的に追加するためのデコレータと関数を提供します。
@@ -88,17 +84,16 @@ obj.price
 0.0
 ```
 
-<BaseQuiz id="cheatsheet-dataclasses-1" correct="B">
-<template #question>
+:::quiz cheatsheet-dataclasses-1
 dataclass では、デフォルト値を持つフィールドはどこに配置する必要がありますか？
-</template>
 
-<BaseQuizOption value="A">A. デフォルト値を持たないフィールドの前</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. デフォルト値を持たないフィールドの後</BaseQuizOption>
-<BaseQuizOption value="C">C. どこでもよい</BaseQuizOption>
-<BaseQuizOption value="D">D. 別々のセクション</BaseQuizOption>
-<BaseQuizAnswer>dataclass では、デフォルト値を持つフィールドはデフォルト値を持たないフィールドの後に配置する必要があります。これは、Python が生成される <code>**init**</code> メソッドの必須パラメーターとオプションパラメーターの順序を知る必要があるためです。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] デフォルト値を持たないフィールドの前
+- [x] デフォルト値を持たないフィールドの後
+- [ ] どこでもよい
+- [ ] 別々のセクション
+
+dataclass では、デフォルト値を持つフィールドはデフォルト値を持たないフィールドの後に配置する必要があります。これは、Python が生成される `__init__` メソッドの必須パラメーターとオプションパラメーターの順序を知る必要があるためです。
+:::
 
 ## 型ヒント (Type hints)
 
@@ -116,9 +111,9 @@ class WithoutExplicitTypes:
 
 ## 関連リンク (Relevant links)
 
-- <router-link to="/cheatsheet/oop-basics">OOP Basics</router-link>
-- <router-link to="/cheatsheet/decorators">Decorators</router-link>
-- <router-link to="/blog/python-data-types">Python Data Types Blog Post</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/type">type()</router-link>
+- [OOP Basics](/cheatsheet/oop-basics)
+- [Decorators](/cheatsheet/decorators)
+- [Python Data Types Blog Post](/blog/python-data-types)
+- [object()](/builtin/object)
+- [repr()](/builtin/repr)
+- [type()](/builtin/type)

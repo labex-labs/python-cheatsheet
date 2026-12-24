@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python next() - Aide-mémoire Python'
 description: "Récupère l'élément suivant de l'itérateur en appelant sa méthode __next__(). Si une valeur par défaut est fournie, elle est retournée si l'itérateur est épuisé, sinon StopIteration est levée."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python next()
-</base-title>
+# Fonction intégrée Python next()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Tiré de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#next">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Récupère l'élément suivant de l'itérateur en appelant sa méthode __next__(). Si default est fourni, il est retourné si l'itérateur est épuisé, sinon StopIteration est levée.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Tiré de la [documentation Python 3](https://docs.python.org/3/library/functions.html#next)**
+>
+> Récupère l'élément suivant de l'itérateur en appelant sa méthode __next__(). Si default est fourni, il est retourné si l'itérateur est épuisé, sinon StopIteration est levée.
 
 ## Introduction
 
@@ -75,9 +68,9 @@ print(next(i))
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet : Flux de contrôle (boucles for)</router-link>
-- <router-link to="/modules/itertools-module">Module : itertools</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
+- [Cheat Sheet : Flux de contrôle (boucles for)](/cheatsheet/control-flow)
+- [Module : itertools](/modules/itertools-module)
+- [iter()](/builtin/iter)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)

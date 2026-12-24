@@ -3,18 +3,11 @@ title: 'Python print() 内置函数 - Python 速查表'
 description: '将对象打印到文本流文件，对象间用 sep 分隔，末尾跟 end。如果存在，sep、end、file 和 flush 必须作为关键字参数提供。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python print() 内置函数
-</base-title>
+# Python print() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#print">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   将对象打印到文本流文件，对象间用 sep 分隔，末尾跟 end。sep、end、file 和 flush（如果存在）必须作为关键字参数给出。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#print)**
+>
+> 将对象打印到文本流文件，对象间用 sep 分隔，末尾跟 end。sep、end、file 和 flush（如果存在）必须作为关键字参数给出。
 
 ## 简介
 
@@ -65,10 +58,10 @@ cats,dogs,mice
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/string-formatting">备忘单：字符串格式化</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">备忘单：操作字符串</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
+- [备忘单：字符串格式化](/cheatsheet/string-formatting)
+- [备忘单：操作字符串](/cheatsheet/manipulating-strings)
+- [format()](/builtin/format)
+- [input()](/builtin/input)
+- [open()](/builtin/open)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)

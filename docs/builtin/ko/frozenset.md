@@ -3,18 +3,11 @@ title: 'Python frozenset() 내장 함수 - Python 치트 시트'
 description: '반복 가능한 요소에서 가져온 요소를 포함하는 새 frozenset 객체를 반환합니다. frozenset 은 내장 클래스입니다. 이 클래스에 대한 문서는 frozenset 및 Set Types — set, frozenset 을 참조하십시오.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python frozenset() 내장 함수
-</base-title>
+# Python frozenset() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#frozenset">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   새로운 frozenset 객체를 반환하며, 선택적으로 iterable 에서 요소를 가져옵니다. <router-link to="/builtin/frozenset">frozenset</router-link>은 내장 클래스입니다. 이 클래스에 대한 설명서는 <router-link to="/builtin/frozenset">frozenset</router-link> 및 Set Types — <router-link to="/builtin/set">set</router-link>, <router-link to="/builtin/frozenset">frozenset</router-link>을 참조하십시오.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#frozenset)에서 발췌**
+>
+> 새로운 frozenset 객체를 반환하며, 선택적으로 iterable 에서 요소를 가져옵니다. [frozenset](/builtin/frozenset)은 내장 클래스입니다. 이 클래스에 대한 설명서는 [frozenset](/builtin/frozenset) 및 Set Types — [set](/builtin/set), [frozenset](/builtin/frozenset)을 참조하십시오.
 
 ## 소개
 
@@ -36,8 +29,8 @@ frozenset({1, 2, 3})
 
 ## 관련 링크
 
-- <router-link :to="'/builtin/set'">`set()`</router-link>
-- <router-link :to="'/cheatsheet/sets'">집합 (Sets)</router-link>
-- <router-link :to="'/blog/python-sets-what-why-how'">Python 집합: 무엇을, 왜, 어떻게</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
-- <router-link :to="'/builtin/hash'">`hash()`</router-link>
+- [`set()`](/builtin/set)
+- [집합 (Sets)](/cheatsheet/sets)
+- [Python 집합: 무엇을, 왜, 어떻게](/blog/python-sets-what-why-how)
+- [`tuple()`](/builtin/tuple)
+- [`hash()`](/builtin/hash)

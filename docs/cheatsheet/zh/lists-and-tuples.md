@@ -1,16 +1,19 @@
 ---
 title: 'Python 列表与元组 - Python 速查表'
-description: '在 Python 中，列表是用于存储数据集合的四种数据类型之一。'
+description: "需要增删或替换元素时用列表，元素固定时用元组。两者都支持索引、切片和解包。"
 labUrl: 'https://labex.io/zh/labs/python-python-lists-and-tuples-633660?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 列表
-</base-title>
+# Python 列表与元组
 
-<base-lab-url :url="frontmatter.labUrl" />
+需要增删或替换元素时用列表，元素固定时用元组。两者都支持索引、切片和解包。
 
-列表是 Python 中用于存储数据集合的 4 种数据类型之一。
+| 操作 | 表达式 | 结果 |
+| --- | --- | --- |
+| 取最后一项 | `[1, 2, 3][-1]` | `3` |
+| 取前两项 | `[1, 2, 3][:2]` | `[1, 2]` |
+| 反转元组 | `(1, 2)[::-1]` | `(2, 1)` |
+| 单元素元组 | `(1,)` | `(1,)` |
 
 ```python
 # List: 有序的项目集合，用方括号括起来
@@ -83,17 +86,16 @@ f'The {furniture[-1]} is bigger than the {furniture[-3]}'
 'The shelf is bigger than the chair'
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-1" correct="B">
-<template #question>
-如果 <code>furniture = ['table', 'chair', 'rack', 'shelf']</code>，那么 <code>furniture[-1]</code> 返回什么？
-</template>
+:::quiz cheatsheet-lists-and-tuples-1
+如果 `furniture = ['table', 'chair', 'rack', 'shelf']`，那么 `furniture[-1]` 返回什么？
 
-<BaseQuizOption value="A">A. <code>'table'</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>'shelf'</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>['shelf']</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>IndexError</code></BaseQuizOption>
-<BaseQuizAnswer>负数索引从列表末尾访问元素。<code>-1</code> 指向最后一个元素，<code>-2</code> 指向倒数第二个，依此类推。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `'table'`
+- [x] `'shelf'`
+- [ ] `['shelf']`
+- [ ] `IndexError`
+
+负数索引从列表末尾访问元素。`-1` 指向最后一个元素，`-2` 指向倒数第二个，依此类推。
+:::
 
 ## 使用切片获取子列表
 
@@ -180,17 +182,16 @@ spam2
 ['cat', 'bat', 'rat', 'elephant']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-2" correct="C">
-<template #question>
-当 <code>spam</code> 是一个列表时，<code>spam[:]</code> 创建什么？
-</template>
+:::quiz cheatsheet-lists-and-tuples-2
+当 `spam` 是一个列表时，`spam[:]` 创建什么？
 
-<BaseQuizOption value="A">A. 对同一列表的引用</BaseQuizOption>
-<BaseQuizOption value="B">B. 一个空列表</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 列表的浅拷贝</BaseQuizOption>
-<BaseQuizOption value="D">D. 一个反转的列表</BaseQuizOption>
-<BaseQuizAnswer>使用 <code>[:]</code> 对整个列表进行切片会创建一个浅拷贝。修改副本不会影响原始列表。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 对同一列表的引用
+- [ ] 一个空列表
+- [x] 列表的浅拷贝
+- [ ] 一个反转的列表
+
+使用 `[:]` 对整个列表进行切片会创建一个浅拷贝。修改副本不会影响原始列表。
+:::
 
 ## 使用 len() 获取列表长度
 
@@ -452,17 +453,16 @@ furniture
 ['table', 'chair', 'rack', 'shelf', 'bed']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-3" correct="A">
-<template #question>
-<code>append()</code> 方法对列表做什么？
-</template>
+:::quiz cheatsheet-lists-and-tuples-3
+`append()` 方法对列表做什么？
 
-<BaseQuizOption value="A" correct>A. 将一个元素添加到列表的末尾</BaseQuizOption>
-<BaseQuizOption value="B">B. 将一个元素添加到列表的开头</BaseQuizOption>
-<BaseQuizOption value="C">C. 替换最后一个元素</BaseQuizOption>
-<BaseQuizOption value="D">D. 移除最后一个元素</BaseQuizOption>
-<BaseQuizAnswer><code>append()</code> 方法将单个元素添加到列表的末尾。要将元素添加到特定位置，请使用 <code>insert()</code>。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 将一个元素添加到列表的末尾
+- [ ] 将一个元素添加到列表的开头
+- [ ] 替换最后一个元素
+- [ ] 移除最后一个元素
+
+`append()` 方法将单个元素添加到列表的末尾。要将元素添加到特定位置，请使用 `insert()`。
+:::
 
 ### insert()
 
@@ -517,14 +517,9 @@ furniture
 ['table', 'rack', 'shelf']
 ```
 
-<base-warning>
-  <base-warning-title>
-    移除重复项
-  </base-warning-title>
-  <base-warning-content>
-    如果该值在列表中出现多次，则只移除该值的第一个实例。
-  </base-warning-content>
-</base-warning>
+> **移除重复项**
+>
+> 如果该值在列表中出现多次，则只移除该值的第一个实例。
 
 ### pop()
 
@@ -564,17 +559,16 @@ animals
 ['bat', 'rat']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-4" correct="B">
-<template #question>
-调用列表上的 <code>pop()</code> 会做什么？
-</template>
+:::quiz cheatsheet-lists-and-tuples-4
+调用列表上的 `pop()` 会做什么？
 
-<BaseQuizOption value="A">A. 只移除最后一项</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 移除并返回一项（默认最后一个，或指定的索引）</BaseQuizOption>
-<BaseQuizOption value="C">C. 只返回最后一项而不移除它</BaseQuizOption>
-<BaseQuizOption value="D">D. 移除列表中的所有项</BaseQuizOption>
-<BaseQuizAnswer><code>pop()</code> 方法会移除并返回一项。默认情况下它移除最后一项，但您可以传递一个索引来移除特定项。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 只移除最后一项
+- [x] 移除并返回一项（默认最后一个，或指定的索引）
+- [ ] 只返回最后一项而不移除它
+- [ ] 移除列表中的所有项
+
+`pop()` 方法会移除并返回一项。默认情况下它移除最后一项，但您可以传递一个索引来移除特定项。
+:::
 
 ## 使用 sort() 对值进行排序
 
@@ -634,14 +628,9 @@ sorted(furniture)
 
 ## Tuple 数据类型
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each">元组与列表</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    元组和列表之间的关键区别在于，<code>元组</code>是<i>不可变</i>对象，而<code>列表</code>是<i>可变</i>对象。这意味着元组不能被更改，而列表可以被修改。元组比列表更节省内存。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[元组与列表](https://stackoverflow.com/questions/1708510/list-vs-tuple-when-to-use-each)**
+>
+> 元组和列表之间的关键区别在于，`元组`是*不可变*对象，而`列表`是*可变*对象。这意味着元组不能被更改，而列表可以被修改。元组比列表更节省内存。
 
 ```python
 furniture = ('table', 'chair', 'rack', 'shelf')
@@ -697,24 +686,23 @@ list('hello')
 ['h', 'e', 'l', 'l', 'o']
 ```
 
-<BaseQuiz id="cheatsheet-lists-and-tuples-5" correct="C">
-<template #question>
+:::quiz cheatsheet-lists-and-tuples-5
 Python 中列表和元组的主要区别是什么？
-</template>
 
-<BaseQuizOption value="A">A. 列表只能包含数字，元组可以包含任何内容</BaseQuizOption>
-<BaseQuizOption value="B">B. 元组创建速度更快</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 列表是可变的（可以更改），元组是不可变的（不能更改）</BaseQuizOption>
-<BaseQuizOption value="D">D. 列表使用方括号，元组使用花括号</BaseQuizOption>
-<BaseQuizAnswer>列表是可变的，意味着您可以在创建后修改它们。元组是不可变的，意味着一旦创建就不能更改。两者都可以包含任何类型的数据。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 列表只能包含数字，元组可以包含任何内容
+- [ ] 元组创建速度更快
+- [x] 列表是可变的（可以更改），元组是不可变的（不能更改）
+- [ ] 列表使用方括号，元组使用花括号
+
+列表是可变的，意味着您可以在创建后修改它们。元组是不可变的，意味着一旦创建就不能更改。两者都可以包含任何类型的数据。
+:::
 
 ## 相关链接
 
-- <router-link to="/blog/python-data-types">Python 数据类型：初学者视觉指南</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python 推导式分步指南</router-link>
-- <router-link to="/cheatsheet/comprehensions">Python 推导式</router-link>
-- <router-link to="/modules/itertools-module">itertools 模块</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
+- [Python 数据类型：初学者视觉指南](/blog/python-data-types)
+- [Python 推导式分步指南](/blog/python-comprehensions-step-by-step)
+- [Python 推导式](/cheatsheet/comprehensions)
+- [itertools 模块](/modules/itertools-module)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [len()](/builtin/len)

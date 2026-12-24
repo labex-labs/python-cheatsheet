@@ -5,29 +5,17 @@ date: 'March 08, 2019'
 updated: 'July 1, 2022'
 tags: 'python, intermediate'
 socialImage: '/blog/kwargs.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Python *args und **kwargs einfach erklärt - Python Spickzettel"
-    description: "*args und **kwargs wirken einschüchternd, sind aber leicht zu verstehen und verleihen Ihren Funktionen enorme Flexibilität."
-    date: "March 08, 2019"
-    updated: "July 1, 2022"
-    tags: "python, intermediate"
-    socialImage: "/blog/kwargs.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Python \*args und \*\*kwargs einfach erklärt - Python Spickzettel" />
+# Python \*args und \*\*kwargs einfach erklärt
 
 Ich weiß nicht, wie es Ihnen geht, aber jedes Mal, wenn ich eine Funktion mit `*args` und `**kwargs` als Parameter sah, bekam ich ein wenig Angst. Ich habe sie sogar bei Backend-Arbeiten mit Django „verwendet“, ohne etwas davon zu verstehen. Wenn Sie wie ich ein autodidaktischer Entwickler sind, weiß ich, dass Sie das auch schon erlebt haben.
 
-Vor ein paar Monaten beschloss ich, faul zu sein und mich darüber zu informieren. Zu meiner Überraschung waren sie leicht zu verstehen, wenn man mit dem Interpreter spielte, aber nicht so leicht, wenn man darüber las. Ich habe diesen Beitrag geschrieben, um zu erklären, wie [args und kwargs](https://labex.io/pythoncheatsheet/de/#args-and-kwargs) jemand sie mir hätte erklären sollen.
+Vor ein paar Monaten beschloss ich, faul zu sein und mich darüber zu informieren. Zu meiner Überraschung waren sie leicht zu verstehen, wenn man mit dem Interpreter spielte, aber nicht so leicht, wenn man darüber las. Ich habe diesen Beitrag geschrieben, um zu erklären, wie [args und kwargs](/cheatsheet/args-and-kwargs) jemand sie mir hätte erklären sollen.
 
 ## Grundlagen
 
-Das Erste, was Sie wissen müssen, ist, dass `*args` und `**kwargs` es Ihnen ermöglichen, eine undefinierte Anzahl von `arguments` und `keywords` beim Aufruf einer [Funktion](https://labex.io/pythoncheatsheet/de/#Functions) zu übergeben:
+Das Erste, was Sie wissen müssen, ist, dass `*args` und `**kwargs` es Ihnen ermöglichen, eine undefinierte Anzahl von `arguments` und `keywords` beim Aufruf einer [Funktion](/cheatsheet/functions) zu übergeben:
 
 ```python
 def some_function(*args, **kwargs):
@@ -54,15 +42,10 @@ def some_function(*arguments, **keywords):
     pass
 ```
 
-<base-warning>
-  <base-warning-title>
-    Ein Hinweis zu Konventionen
-  </base-warning-title>
-  <base-warning-content>
-    Auch wenn die obige Funktion funktioniert, tun Sie es nicht. Konventionen dienen dazu, Ihnen zu helfen, lesbaren Code für sich selbst und jeden zu schreiben, der an Ihrem Projekt interessiert sein könnte.
-    Andere Konventionen umfassen die 4-Leerzeichen-Einrückung, Kommentare und Imports. Das Lesen des <a target="_blank" href="https://www.python.org/dev/peps/pep-0008/">PEP 8 – Style Guide for Python Code</a> wird dringend empfohlen.
-  </base-warning-content>
-</base-warning>
+> **Ein Hinweis zu Konventionen**
+>
+> Auch wenn die obige Funktion funktioniert, tun Sie es nicht. Konventionen dienen dazu, Ihnen zu helfen, lesbaren Code für sich selbst und jeden zu schreiben, der an Ihrem Projekt interessiert sein könnte.
+> Andere Konventionen umfassen die 4-Leerzeichen-Einrückung, Kommentare und Imports. Das Lesen des [PEP 8 – Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/) wird dringend empfohlen.
 
 Wie weiß Python also, dass unsere Funktion mehrere Argumente und Schlüsselwörter akzeptieren soll? Ja, die Antworten sind die Operatoren `*` und `**`.
 
@@ -70,7 +53,7 @@ Nachdem wir nun die Grundlagen behandelt haben, arbeiten wir damit 👊.
 
 ## args
 
-Wir wissen jetzt, wie man mehrere Argumente mithilfe von `*args` als Parameter an unsere Funktionen übergibt, aber wie arbeiten wir damit? Es ist einfach: Alle Argumente befinden sich in der `args`-Variable als [Tupel](https://labex.io/pythoncheatsheet/de/#Tuple-Data-Type):
+Wir wissen jetzt, wie man mehrere Argumente mithilfe von `*args` als Parameter an unsere Funktionen übergibt, aber wie arbeiten wir damit? Es ist einfach: Alle Argumente befinden sich in der `args`-Variable als [Tupel](/cheatsheet/lists-and-tuples#der-tupel-datentyp):
 
 ```python
 def some_function(*args):
@@ -116,11 +99,11 @@ some_function('arg1', 'arg2', 'arg3')
 # ('arg1', 'arg2')
 ```
 
-Alles, was Sie mit einem [Tupel](https://labex.io/pythoncheatsheet/de/#Tuple-Data-Type) tun können, können Sie mit `args` tun.
+Alles, was Sie mit einem [Tupel](/cheatsheet/lists-and-tuples#der-tupel-datentyp) tun können, können Sie mit `args` tun.
 
 ## kwargs
 
-Während Argumente in der `args`-Variablen enthalten sind, befinden sich Schlüsselwörter in `kwargs`, diesmal jedoch als [Wörterbuch](https://labex.io/pythoncheatsheet/de/#Dictionaries-and-Structuring-Data), wobei der Schlüssel das Schlüsselwort ist:
+Während Argumente in der `args`-Variablen enthalten sind, befinden sich Schlüsselwörter in `kwargs`, diesmal jedoch als [Wörterbuch](/cheatsheet/dictionaries), wobei der Schlüssel das Schlüsselwort ist:
 
 ```python
 def some_function(**kwargs):
@@ -131,7 +114,7 @@ some_function(key1='arg1', key2='arg2', key3='arg3')
 # keywords: {'key1': 'arg1', 'key2': 'arg2', 'key3': 'arg3'} as <class 'dict'>
 ```
 
-Auch hier können wir mit `kwargs` dasselbe tun, was wir mit jedem [Wörterbuch](https://labex.io/pythoncheatsheet/de/#Dictionaries-and-Structuring-Data) tun würden.
+Auch hier können wir mit `kwargs` dasselbe tun, was wir mit jedem [Wörterbuch](/cheatsheet/dictionaries) tun würden.
 
 Iterieren über:
 
@@ -158,12 +141,12 @@ some_function('key3', key1='arg1', key2='arg2', key3='arg3')
 # arg3
 ```
 
-Und vieles [mehr](https://labex.io/pythoncheatsheet/de/#Dictionaries-and-Structuring-Data) =).
+Und vieles [mehr](/cheatsheet/dictionaries) =).
 
 ## Fazit
 
-`*args` und `**kwargs` mögen beängstigend erscheinen, aber die Wahrheit ist, dass sie nicht so schwer zu verstehen sind und die Macht haben, Ihren Funktionen viel Flexibilität zu verleihen. Wenn Sie sich mit [Tupeln](https://labex.io/pythoncheatsheet/de/#Tuple-Data-Type) und [Wörterbüchern](https://labex.io/pythoncheatsheet/de/#Dictionaries-and-Structuring-Data) auskennen, sind Sie bereit.
+`*args` und `**kwargs` mögen beängstigend erscheinen, aber die Wahrheit ist, dass sie nicht so schwer zu verstehen sind und die Macht haben, Ihren Funktionen viel Flexibilität zu verleihen. Wenn Sie sich mit [Tupeln](/cheatsheet/lists-and-tuples#der-tupel-datentyp) und [Wörterbüchern](/cheatsheet/dictionaries) auskennen, sind Sie bereit.
 
 Möchten Sie mit args und kwargs spielen? [Dies](https://mybinder.org/v2/gh/labex-labs/python-cheatsheet/master?filepath=jupyter_notebooks) ist ein Online-Jupyter-Notebook zum Ausprobieren.
 
-Einige Beispiele verwenden `f-strings`, eine relativ neue Methode zum Formatieren von Strings in Python 3.6+. [Hier](https://labex.io/pythoncheatsheet/de/#Formatted-String-Literals-or-f-strings) können Sie mehr darüber lesen.
+Einige Beispiele verwenden `f-strings`, eine relativ neue Methode zum Formatieren von Strings in Python 3.6+. [Hier](/cheatsheet/string-formatting#formatted-string-literals-or-f-strings) können Sie mehr darüber lesen.

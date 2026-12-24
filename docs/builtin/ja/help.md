@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 help() - Python チートシート'
 description: '組み込みヘルプシステムを呼び出します。 (この関数は対話型での使用を意図しています。) 引数がない場合、インタープリタコンソールで対話型ヘルプシステムが起動します。引数が文字列の場合、その文字列はモジュール、関数、クラス、メソッド、キーワード、またはドキュメントトピックの名前として検索され、ヘルプページがコンソールに出力されます。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 組み込み関数 help()
-</base-title>
+# Python 組み込み関数 help()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#help">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   組み込みのヘルプシステムを呼び出します。（この関数は対話型での使用を意図しています。）引数なしで呼び出された場合、インタープリタコンソールで対話型ヘルプシステムが開始されます。引数が文字列である場合、その文字列はモジュール、関数、クラス、メソッド、キーワード、またはドキュメントトピックの名前として検索され、ヘルプページがコンソールに出力されます。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#help)より**
+>
+> 組み込みのヘルプシステムを呼び出します。（この関数は対話型での使用を意図しています。）引数なしで呼び出された場合、インタープリタコンソールで対話型ヘルプシステムが開始されます。引数が文字列である場合、その文字列はモジュール、関数、クラス、メソッド、キーワード、またはドキュメントトピックの名前として検索され、ヘルプページがコンソールに出力されます。
 
 ## Introduction
 
@@ -97,10 +90,10 @@ class _Helper(builtins.object)
 
 ## Relevant links
 
-- <router-link :to="'/builtin/dir'">dir()</router-link>
-- <router-link :to="'/builtin/globals'">globals()</router-link>
-- <router-link :to="'/builtin/locals'">locals()</router-link>
-- <router-link :to="'/builtin/type'">type()</router-link>
-- <router-link :to="'/builtin/vars'">vars()</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Debugging</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Basics</router-link>
+- [dir()](/builtin/dir)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)
+- [type()](/builtin/type)
+- [vars()](/builtin/vars)
+- [Debugging](/cheatsheet/debugging)
+- [OOP Basics](/cheatsheet/oop-basics)

@@ -3,9 +3,7 @@ title: "Модуль Argparse Python - Шпаргалка Python"
 description: "Модуль `argparse` помогает создавать интерфейсы командной строки с позиционными аргументами, опциями, флагами и справочными сообщениями."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Argparse Python
-</base-title>
+# Модуль Argparse Python
 
 Модуль `argparse` помогает создавать интерфейсы командной строки с позиционными аргументами, опциями, флагами и справочными сообщениями.
 
@@ -154,6 +152,6 @@ Hello Ada!
 
 ## Ссылки по теме
 
-- <router-link to="/modules/sys-module">Модуль: sys</router-link>
-- <router-link to="/cheatsheet/functions">Шпаргалка: функции</router-link>
-- <router-link to="/cheatsheet/control-flow">Шпаргалка: управление потоком</router-link>
+- [Модуль: sys](/modules/sys-module)
+- [Шпаргалка: функции](/cheatsheet/functions)
+- [Шпаргалка: управление потоком](/cheatsheet/control-flow)

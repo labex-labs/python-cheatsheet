@@ -3,18 +3,11 @@ title: 'Função Embutida getattr() do Python - Folha de Dicas Python'
 description: 'Retorna o valor do atributo nomeado do objeto. O nome deve ser uma string. Se a string for o nome de um dos atributos do objeto, o resultado será o valor desse atributo.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in getattr() do Python
-</base-title>
+# Função built-in getattr() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#getattr">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retorna o valor do atributo nomeado do objeto. name deve ser uma string. Se a string for o nome de um dos atributos do objeto, o resultado será o valor desse atributo.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#getattr)**
+>
+> Retorna o valor do atributo nomeado do objeto. name deve ser uma string. Se a string for o nome de um dos atributos do objeto, o resultado será o valor desse atributo.
 
 ## Introdução
 
@@ -61,8 +54,8 @@ Nota: Se o 'attribute' não existir, 'Nothing found' será impresso.
 
 ## Links relevantes
 
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/builtin/delattr'">`delattr()`</router-link>
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Noções Básicas de OOP</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
+- [`hasattr()`](/builtin/hasattr)
+- [`delattr()`](/builtin/delattr)
+- [`setattr()`](/builtin/setattr)
+- [Noções Básicas de OOP](/cheatsheet/oop-basics)
+- [`dir()`](/builtin/dir)

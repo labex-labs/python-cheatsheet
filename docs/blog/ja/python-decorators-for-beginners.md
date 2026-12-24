@@ -5,23 +5,11 @@ date: 'Aug 16, 2025'
 updated: 'Aug 16, 2025'
 tags: 'python, intermediate, decorators'
 socialImage: '/blog/python-decorators.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Python デコレータ：コードをレベルアップするシンプルなパターン - Python チートシート"
-    description: "関数が書ければデコレータも書けます。タイマーやロガーなどの機能を、初心者向けの簡単なパターンでコードに追加する方法を学びましょう。"
-    date: "Aug 16, 2025"
-    updated: "Aug 16, 2025"
-    tags: "python, intermediate, decorators"
-    socialImage: "/blog/python-decorators.jpg"
-</route>
+# Pythonデコレータ：コードをレベルアップするシンプルなパターン
 
-<blog-title-header :frontmatter="frontmatter" title="Pythonデコレータ：コードをレベルアップするシンプルなパターン - Pythonチートシート" />
-
-関数の上に `@something` と書かれているのを見て、どんな魔法が起こっているのか疑問に思ったことはありませんか？私もそうでした。デコレータは、基本的なことを理解すれば、Python の最もエレガントな機能の 1 つですが、最初は難しく見えるかもしれません — 簡潔なリファレンスについては、<router-link to="/cheatsheet/decorators">デコレータ (チートシート)</router-link> を参照してください。
+関数の上に `@something` と書かれているのを見て、どんな魔法が起こっているのか疑問に思ったことはありませんか？私もそうでした。デコレータは、基本的なことを理解すれば、Python の最もエレガントな機能の 1 つですが、最初は難しく見えるかもしれません — 簡潔なリファレンスについては、[デコレータ (チートシート)](/cheatsheet/decorators) を参照してください。
 
 デコレータを関数のギフトラッピングだと考えてください。中の関数は変わりませんが、デコレータが上に素敵なリボンを追加します。つまり、元のコードを変更せずに、追加の機能が提供されます。
 
@@ -77,13 +65,13 @@ result = slow_function()
 print(result)  # Done!
 ```
 
-追加のデコレータのテンプレートと一般的なパターンについては、<router-link to="/cheatsheet/decorators">デコレータ (チートシート)</router-link> を参照してください。
+追加のデコレータのテンプレートと一般的なパターンについては、[デコレータ (チートシート)](/cheatsheet/decorators) を参照してください。
 
-`*args` と `**kwargs` ( <router-link to="/cheatsheet/args-and-kwargs">Args & kwargs</router-link> を参照) を使用していることに注目してください。これにより、デコレータは引数の数に関係なく、あらゆる関数で機能するようになります。
+`*args` と `**kwargs` ( [Args & kwargs](/cheatsheet/args-and-kwargs) を参照) を使用していることに注目してください。これにより、デコレータは引数の数に関係なく、あらゆる関数で機能するようになります。
 
 ## コードのデバッグ：ロガーデコレータ
 
-何がうまくいかないのかを突き止めようとするとき、このデコレータは非常に便利です。補完的なヒントやテクニックについては、<router-link to="/cheatsheet/debugging">デバッグ (チートシート)</router-link> も確認してください。
+何がうまくいかないのかを突き止めようとするとき、このデコレータは非常に便利です。補完的なヒントやテクニックについては、[デバッグ (チートシート)](/cheatsheet/debugging) も確認してください。
 
 ```python
 def debug(func):
@@ -309,7 +297,7 @@ except TypeError as e:
 
 ## デコレータを使用するためのヒント
 
-**必ず `@functools.wraps` を使用する** — これにより、元の関数の名前とドキュメントが保持され、デバッグが容易になります (例については、<router-link to="/cheatsheet/decorators">デコレータチートシート</router-link> を参照してください)。
+**必ず `@functools.wraps` を使用する** — これにより、元の関数の名前とドキュメントが保持され、デバッグが容易になります (例については、[デコレータチートシート](/cheatsheet/decorators) を参照してください)。
 
 **シンプルに保つ** — デコレータが複雑になりすぎている場合は、クラスまたは別の関数にする必要があるかどうかを検討してください。
 
@@ -339,12 +327,12 @@ def my_function():
 
 さらに詳しく読むために、関連する内部ドキュメントリンクを以下に追加します。
 
-- <router-link to="/cheatsheet/decorators">デコレータ (チートシート)</router-link>
-- <router-link to="/cheatsheet/functions">関数 (チートシート)</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args & kwargs (チートシート)</router-link>
-- <router-link to="/cheatsheet/debugging">デバッグ (チートシート)</router-link>
-- <router-link to="/cheatsheet/oop-basics">OOP の基本 (チートシート)</router-link>
-- <router-link to="/builtin/callable">callable() (組み込み)</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod (組み込み)</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python: 簡単な args & kwargs (ブログ)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Python のコンプリヘンション (ブログ)</router-link>
+- [デコレータ (チートシート)](/cheatsheet/decorators)
+- [関数 (チートシート)](/cheatsheet/functions)
+- [Args & kwargs (チートシート)](/cheatsheet/args-and-kwargs)
+- [デバッグ (チートシート)](/cheatsheet/debugging)
+- [OOP の基本 (チートシート)](/cheatsheet/oop-basics)
+- [callable() (組み込み)](/builtin/callable)
+- [staticmethod (組み込み)](/builtin/staticmethod)
+- [Python: 簡単な args & kwargs (ブログ)](/blog/python-easy-args-kwargs)
+- [Python のコンプリヘンション (ブログ)](/blog/python-comprehensions-step-by-step)

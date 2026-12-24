@@ -3,18 +3,11 @@ title: 'Python bool()-Funktion – Python Spickzettel'
 description: 'Gibt einen booleschen Wert zurück, entweder True oder False. x wird mithilfe des Standardverfahrens zur Wahrheitsprüfung konvertiert. Wenn x falsch ist oder weggelassen wird, wird False zurückgegeben; andernfalls wird True zurückgegeben. Die bool-Klasse ist eine Unterklasse von int. Sie kann nicht weiter unterklassifiziert werden. Ihre einzigen Instanzen sind False und True.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python bool() eingebaute Funktion
-</base-title>
+# Python bool() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#bool">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Gibt einen booleschen Wert zurück, True oder False. x wird unter Verwendung des Standard-Wahrheitstestverfahrens konvertiert. Wenn x falsch ist oder weggelassen wird, gibt dies False zurück; andernfalls gibt es True zurück. Die bool-Klasse ist eine Unterklasse von int. Sie kann nicht weiter unterklassifiziert werden. Ihre einzigen Instanzen sind False und True.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#bool)**
+>
+> Gibt einen booleschen Wert zurück, True oder False. x wird unter Verwendung des Standard-Wahrheitstestverfahrens konvertiert. Wenn x falsch ist oder weggelassen wird, gibt dies False zurück; andernfalls gibt es True zurück. Die bool-Klasse ist eine Unterklasse von int. Sie kann nicht weiter unterklassifiziert werden. Ihre einzigen Instanzen sind False und True.
 
 ## Einführung
 
@@ -72,13 +65,13 @@ True
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Kontrollfluss</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Datentypen</router-link>
-- <router-link to="/builtin/all">all()</router-link>
-- <router-link to="/builtin/any">any()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Cheat Sheet: Kontrollfluss](/cheatsheet/control-flow)
+- [Blog: Python Datentypen](/blog/python-data-types)
+- [all()](/builtin/all)
+- [any()](/builtin/any)
+- [int()](/builtin/int)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)
+- [str()](/builtin/str)

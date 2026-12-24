@@ -1,19 +1,16 @@
 {
   "sidebar": {
-    "introduction": "소개",
-    "cheatsheet": "치트 시트",
-    "standardLibrary": "표준 라이브러리",
-    "builtinFunctions": "내장 함수",
-    "gettingStarted": "시작하기"
+    "all": "Python 치트 시트",
+    "categories": {
+      "cheatsheet": "치트 시트",
+      "modules": "표준 라이브러리",
+      "builtin": "내장 함수",
+      "blog": "블로그"
+    }
   },
   "navbar": {
-    "blog": "블로그",
-    "pythonCheatsheetPdf": "Python 치트 시트 PDF",
-    "repositoryLink": "Python 치트 시트 저장소",
+    "cheatsheets": "Python 치트 시트",
     "login": "로그인"
-  },
-  "footer": {
-    "moreCheatsheets": "더 많은 치트 시트"
   },
   "mobile": {
     "openNavigation": "네비게이션 열기",
@@ -22,7 +19,7 @@
   },
   "common": {
     "language": "언어",
-    "practiceInLabexVm": "LabEx VM 에서 연습하기",
+    "downloadPdf": "PDF 다운로드",
     "previousPage": "이전 페이지",
     "nextPage": "다음 페이지",
     "localeNames": {
@@ -35,7 +32,14 @@
       "ru": "Русский",
       "ko": "한국어",
       "pt": "Português"
-    }
+    },
+    "contents": "이 페이지의 목차",
+    "practice": "LabEx VM 에서 연습하기",
+    "share": "공유",
+    "breadcrumb": "탐색 경로",
+    "edit": "GitHub에서 편집",
+    "onePage": "1페이지",
+    "ninePages": "9페이지"
   },
   "error404": {
     "title": "404 찾을 수 없음",
@@ -46,88 +50,31 @@
   },
   "home": {
     "title": "Python 치트 시트",
-    "anyoneCanForget": "누구나 잊을 수 있습니다:",
-    "makeCharacterClasses": "정규식의 문자 클래스를 만드는 방법",
-    "forRegex": "을 (를),",
-    "sliceAList": "리스트를 슬라이스하는 방법",
-    "orDoA": "또는",
-    "forLoop": "for 루프를 실행하는 방법",
-    "description": "이 Python 치트 시트는 초보자와 고급 개발자를 위한 기본 참조를 제공하고, 신규 사용자의 진입 장벽을 낮추며, 베테랑이 오래된 트릭을 새로 고치는 데 도움을 주려고 합니다. 모든",
-    "contributors": "기여자",
-    "onGithub": "를 GitHub 에서 확인하세요.",
-    "cardLinks": {
-      "viewOnGithub": "GitHub 에서 보기",
-      "viewOnGithubDesc": "이 프로젝트가 유용하다고 생각되면 GitHub 에서 별표를 남겨주세요.",
-      "pythonPlayground": "Python Playground",
-      "pythonPlaygroundDesc": "대화형 온라인 환경에서 Python 코드를 시도해보세요.",
-      "pythonCourse": "Python 코스",
-      "pythonCourseDesc": "대화형 실습 랩으로 Python 을 배우고 Python 프로그래밍을 마스터하세요.",
-      "contribute": "기여하기",
-      "contributeDesc": "Python 치트 시트에 기여하는 것이 얼마나 쉬운지 알아보세요.",
-      "blog": "블로그",
-      "blogDesc": "Python 과 그 생태계에 대한 자세한 기사를 읽으세요.",
-      "changelog": "변경 로그",
-      "changelogDesc": "새로운 기능, 수정된 내용 및 향후 계획을 확인하세요."
-    },
-    "disclaimer": {
-      "title": "Python Cheat Sheet 가 이제 LabEx 의 일부가 되었습니다!",
-      "content": "이제 인터랙티브 랩, PDF 다운로드, 내장 함수 모듈, 퀴즈 문제, 다국어 지원 (🇨🇳 🇯🇵 🇪🇸 🇩🇪 🇫🇷 🇵🇹 🇰🇷 🇷🇺) 을 제공하며, 여전히 오픈 소스이며 항상 그렇듯이 무료입니다."
-    }
-  },
-  "blog": {
-    "previous": "이전",
-    "newerPosts": "최신 게시물",
-    "next": "다음",
-    "olderPosts": "이전 게시물",
-    "readArticle": "글 읽기",
-    "title": "블로그 - Python 치트 시트",
-    "description": "이 기사들은 Python 치트 시트의 내용을 더 깊이 살펴봅니다."
-  },
-  "navigation": {
-    "cheatsheet": {
-      "basics": "기초",
-      "built-in-functions": "내장 함수",
-      "control-flow": "제어 흐름",
-      "functions": "함수",
-      "lists-and-tuples": "리스트와 튜플",
-      "dictionaries": "딕셔너리",
-      "sets": "세트",
-      "comprehensions": "컴프리헨션",
-      "manipulating-strings": "문자열 조작",
-      "string-formatting": "문자열 포맷팅",
-      "regular-expressions": "정규 표현식",
-      "file-directory-path": "파일 및 디렉토리 경로",
-      "reading-and-writing-files": "파일 읽기 및 쓰기",
-      "json-yaml": "JSON 및 YAML",
-      "exception-handling": "예외 처리",
-      "debugging": "디버깅",
-      "args-and-kwargs": "Args 및 kwargs",
-      "decorators": "데코레이터",
-      "context-manager": "컨텍스트 매니저",
-      "oop-basics": "OOP",
-      "dataclasses": "데이터 클래스",
-      "setup-py": "setup.py",
-      "main": "메인: 최상위 스크립트",
-      "virtual-environments": "가상 환경"
-    },
-    "modules": {
-      "copy-module": "Copy",
-      "csv-module": "CSV",
-      "datetime-module": "Datetime",
-      "itertools-module": "Itertools",
-      "json-module": "JSON",
-      "os-module": "OS",
-      "pathlib-module": "Pathlib",
-      "random-module": "Random",
-      "shelve-module": "Shelve",
-      "zipfile-module": "Zipfile"
-    }
+    "metaTitle": "Python 치트 시트 – Python 3 문법, 예제 및 PDF | LabEx",
+    "description": "Python 문법을 확인하고 실행 가능한 예제를 복사하거나 한 페이지 PDF를 다운로드하세요.",
+    "viewOnGithub": "GitHub 에서 보기",
+    "directory": "Python 레퍼런스",
+    "cards": [
+      "숫자",
+      "문자열",
+      "리스트",
+      "딕셔너리",
+      "집합",
+      "제어 흐름",
+      "함수",
+      "컴프리헨션",
+      "파일과 경로"
+    ],
+    "playground": "Python Playground",
+    "course": "Python 코스",
+    "contribute": "기여하기",
+    "changelog": "변경 로그",
+    "more": "더 많은 치트 시트",
+    "contributors": "기여자"
   },
   "codeBlock": {
     "copy": "복사",
-    "copied": "복사됨",
-    "expand": "펼치기",
-    "collapse": "접기"
+    "copied": "복사됨"
   },
   "quiz": {
     "label": "퀴즈",
@@ -143,9 +90,88 @@
     "loginRefreshDesc": "로그인 후 이 페이지를 새로고침하여 계속하세요",
     "refresh": "새로고침"
   },
-  "meta": {
-    "title": "Python 치트 시트 – 초보자를 위한 Python 기초",
-    "description": "가장 완전한 온라인 Python 치트 시트. 대화형 랩으로 단계별 학습, 무료 PDF 치트 시트 다운로드, 초보자 친화적 Python 가이드 탐색.",
-    "keywords": "python 치트 시트, python cheat sheet, python 기초, python 문법 가이드, python 참조, python 배우기, python pdf 치트 시트"
+  "footer": {
+    "learn": "학습",
+    "playgrounds": "온라인 환경",
+    "paths": "학습 경로",
+    "resources": "자료 및 지원",
+    "challenges": "챌린지",
+    "pythonLab": "온라인 Python",
+    "gitLab": "온라인 Git",
+    "blog": "블로그",
+    "teams": "팀",
+    "pricing": "요금제",
+    "terminal": "온라인 Linux 터미널",
+    "kali": "온라인 Kali Linux",
+    "dockerLab": "온라인 Docker",
+    "kubernetesLab": "온라인 Kubernetes",
+    "security": "사이버 보안",
+    "allPaths": "모든 학습 경로",
+    "labs": "무료 실습",
+    "tutorials": "튜토리얼",
+    "exercises": "연습 문제",
+    "flashcards": "플래시카드",
+    "forum": "포럼",
+    "support": "도움말 센터",
+    "slogan": "실습 랩으로 Linux, DevOps 및 사이버 보안을 배우세요",
+    "explore": "LabEx 둘러보기"
+  },
+  "tools": {
+    "quick": "빠른 참조",
+    "search": "검색",
+    "find": "Python 주제와 함수 검색",
+    "nothing": "검색 결과가 없습니다. 다른 검색어를 입력하세요.",
+    "error": "검색을 불러오지 못했습니다. 다시 열어 주세요.",
+    "close": "닫기",
+    "theme": "다크 모드",
+    "reader": "읽기 모드",
+    "exit": "읽기 모드 종료",
+    "smaller": "글자 작게",
+    "larger": "글자 크게",
+    "top": "맨 위로",
+    "link": "링크 복사됨",
+    "failed": "복사 실패",
+    "section": "섹션으로 이동",
+    "skip": "본문으로 이동",
+    "task": "작업",
+    "example": "예시",
+    "copyLink": "링크 복사",
+    "print": "인쇄",
+    "output": "출력"
+  },
+  "blog": {
+    "previous": "이전",
+    "newerPosts": "최신 게시물",
+    "next": "다음",
+    "olderPosts": "이전 게시물",
+    "readArticle": "글 읽기",
+    "title": "블로그 - Python 치트 시트",
+    "description": "이 기사들은 Python 치트 시트의 내용을 더 깊이 살펴봅니다."
+  },
+  "navigation": {
+    "basics": "기초",
+    "built-in-functions": "내장 함수",
+    "control-flow": "제어 흐름",
+    "functions": "함수",
+    "lists-and-tuples": "리스트와 튜플",
+    "dictionaries": "딕셔너리",
+    "sets": "세트",
+    "comprehensions": "컴프리헨션",
+    "manipulating-strings": "문자열 조작",
+    "string-formatting": "문자열 포맷팅",
+    "regular-expressions": "정규 표현식",
+    "file-directory-path": "파일 및 디렉토리 경로",
+    "reading-and-writing-files": "파일 읽기 및 쓰기",
+    "json-yaml": "JSON 및 YAML",
+    "exception-handling": "예외 처리",
+    "debugging": "디버깅",
+    "args-and-kwargs": "Args 및 kwargs",
+    "decorators": "데코레이터",
+    "context-manager": "컨텍스트 매니저",
+    "oop-basics": "OOP",
+    "dataclasses": "데이터 클래스",
+    "packaging": "패키징",
+    "main": "메인: 최상위 스크립트",
+    "virtual-environments": "가상 환경"
   }
 }

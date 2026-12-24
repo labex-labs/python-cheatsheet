@@ -4,31 +4,17 @@ description: 'Si usas Python 3.6+, las f-strings son el método recomendado para
 labUrl: 'https://labex.io/es/labs/python-python-string-formatting-633667?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Formato de Cadenas en Python
-</base-title>
+# Formato de Cadenas en Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a href="https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Las operaciones de formato descritas aquí (<b>operador %</b>) exhiben una variedad de peculiaridades que conducen a varios errores comunes [...]. Usar los literales de cadena formateados más nuevos <a href="#formatted-string-literals-or-f-strings">o f-strings</a> [...] ayuda a evitar estos errores. Estas alternativas también proporcionan enfoques más potentes, flexibles y extensibles para formatear texto.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting)**
+>
+> Las operaciones de formato descritas aquí (**operador %**) exhiben una variedad de peculiaridades que conducen a varios errores comunes [...]. Usar los literales de cadena formateados más nuevos [o f-strings](#formatted-string-literals-or-f-strings) [...] ayuda a evitar estos errores. Estas alternativas también proporcionan enfoques más potentes, flexibles y extensibles para formatear texto.
 
 ## % operator
 
-<base-warning>
-  <base-warning-title>
-    Prefiera los Literales de Cadena
-  </base-warning-title>
-  <base-warning-content>
-    Para código nuevo, se recomienda encarecidamente usar <a href="#strformat">str.format</a>, o <a href="#formatted-string-literals-or-f-strings">literales de cadena formateados</a> (Python 3.6+) sobre el operador <code>%</code>.
-  </base-warning-content>
-</base-warning>
+> **Prefiera los Literales de Cadena**
+>
+> Para código nuevo, se recomienda encarecidamente usar [str.format](#strformat), o [literales de cadena formateados](#formatted-string-literals-or-f-strings) (Python 3.6+) sobre el operador `%`.
 
 ```python
 # % operator: formato de cadena de estilo antiguo (no recomendado para código nuevo)
@@ -79,14 +65,9 @@ age = 20
 
 Si está utilizando Python 3.6+, las `f-Strings` de cadenas son la forma recomendada de formatear cadenas.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a href="https://docs.python.org/3/reference/lexical_analysis.html#f-strings">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Un literal de cadena formateado o f-string es un literal de cadena que está prefijado con <code>f</code> o <code>F</code>. Estas cadenas pueden contener campos de reemplazo, que son expresiones delimitadas por llaves {}. Si bien otros literales de cadena siempre tienen un valor constante, las cadenas formateadas son realmente expresiones evaluadas en tiempo de ejecución.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)**
+>
+> Un literal de cadena formateado o f-string es un literal de cadena que está prefijado con `f` o `F`. Estas cadenas pueden contener campos de reemplazo, que son expresiones delimitadas por llaves {}. Si bien otros literales de cadena siempre tienen un valor constante, las cadenas formateadas son realmente expresiones evaluadas en tiempo de ejecución.
 
 ```python
 # f-string: forma recomendada de formatear cadenas (Python 3.6+)
@@ -98,17 +79,16 @@ f'Hello {name}!'  # El prefijo f permite expresiones en {}
 'Hello Elizabeth!'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-1" correct="B">
-<template #question>
+:::quiz cheatsheet-string-formatting-1
 ¿Qué prefijo se utiliza para las f-strings en Python?
-</template>
 
-<BaseQuizOption value="A">A. <code>fmt</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>f</code> o <code>F</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>format</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>str</code></BaseQuizOption>
-<BaseQuizAnswer>Las f-strings van precedidas por <code>f</code> o <code>F</code> antes de la comilla de apertura. Permiten incrustar expresiones dentro de llaves <code>{}</code>.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `fmt`
+- [x] `f` o `F`
+- [ ] `format`
+- [ ] `str`
+
+Las f-strings van precedidas por `f` o `F` antes de la comilla de apertura. Permiten incrustar expresiones dentro de llaves `{}`.
+:::
 
 Incluso es posible hacer aritmética en línea con ellas:
 
@@ -204,17 +184,16 @@ f"{a:.2f}"
 '3.14'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-2" correct="C">
-<template #question>
-¿Qué hace <code>f"{a:.2f}"</code>?
-</template>
+:::quiz cheatsheet-string-formatting-2
+¿Qué hace `f"{a:.2f}"`?
 
-<BaseQuizOption value="A">A. Redondea el número al entero más cercano</BaseQuizOption>
-<BaseQuizOption value="B">B. Formatea como porcentaje</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. Formatea el número como un flotante con 2 decimales</BaseQuizOption>
-<BaseQuizOption value="D">D. Convierte a notación científica</BaseQuizOption>
-<BaseQuizAnswer>El especificador de formato <code>:.2f</code> formatea un número como un flotante con exactamente 2 decimales. El <code>.2</code> especifica la precisión y <code>f</code> significa formato flotante.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Redondea el número al entero más cercano
+- [ ] Formatea como porcentaje
+- [x] Formatea el número como un flotante con 2 decimales
+- [ ] Convierte a notación científica
+
+El especificador de formato `:.2f` formatea un número como un flotante con exactamente 2 decimales. El `.2` especifica la precisión y `f` significa formato flotante.
+:::
 
 Mostrar como Porcentaje
 
@@ -262,10 +241,10 @@ t.substitute(name=name)
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/manipulating-strings">Manipulación de Cadenas</router-link>
-- <router-link to="/blog/python-data-types">Publicación del Blog sobre Tipos de Datos de Python</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
+- [Manipulación de Cadenas](/cheatsheet/manipulating-strings)
+- [Publicación del Blog sobre Tipos de Datos de Python](/blog/python-data-types)
+- [format()](/builtin/format)
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [ascii()](/builtin/ascii)

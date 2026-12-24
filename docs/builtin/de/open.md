@@ -3,18 +3,11 @@ title: 'Python open()-Funktion – Python Spickzettel'
 description: 'Öffnet eine Datei und gibt ein entsprechendes Datei-Objekt zurück. Wenn die Datei nicht geöffnet werden kann, wird ein OSError ausgelöst. Weitere Beispiele zur Verwendung dieser Funktion finden Sie unter Lesen und Schreiben von Dateien.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python open() eingebaute Funktion
-</base-title>
+# Python open() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#open">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Öffnet eine Datei und gibt ein entsprechendes Datei-Objekt zurück. Wenn die Datei nicht geöffnet werden kann, wird ein OSError ausgelöst. Weitere Beispiele zur Verwendung dieser Funktion finden Sie unter <router-link to="/cheatsheet/file-directory-path">Dateien lesen und schreiben</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#open)**
+>
+> Öffnet eine Datei und gibt ein entsprechendes Datei-Objekt zurück. Wenn die Datei nicht geöffnet werden kann, wird ein OSError ausgelöst. Weitere Beispiele zur Verwendung dieser Funktion finden Sie unter [Dateien lesen und schreiben](/cheatsheet/file-directory-path).
 
 ## Einführung
 
@@ -49,9 +42,9 @@ Meine zweite Zeile
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Spickzettel: Dateien lesen und schreiben</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Spickzettel: Datei- & Verzeichnispfad</router-link>
-- <router-link to="/cheatsheet/context-manager">Spickzettel: Kontextmanager (with Anweisung)</router-link>
-- <router-link to="/blog/python-pathlib-essentials">Blog: Pathlib Grundlagen</router-link>
-- <router-link to="/modules/os-module">Modul: os</router-link>
-- <router-link to="/modules/pathlib-module">Modul: pathlib</router-link>
+- [Spickzettel: Dateien lesen und schreiben](/cheatsheet/reading-and-writing-files)
+- [Spickzettel: Datei- & Verzeichnispfad](/cheatsheet/file-directory-path)
+- [Spickzettel: Kontextmanager (with Anweisung)](/cheatsheet/context-manager)
+- [Blog: Pathlib Grundlagen](/blog/python-pathlib-essentials)
+- [Modul: os](/modules/os-module)
+- [Modul: pathlib](/modules/pathlib-module)

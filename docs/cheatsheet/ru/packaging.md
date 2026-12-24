@@ -4,34 +4,25 @@ description: 'Узнайте, как упаковывать проекты Pytho
 labUrl: 'https://labex.io/ru/labs/python-python-setup-py-633666?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Упаковка Python
-</base-title>
+# Упаковка Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-warning>
-  <base-warning-title>
-    «Спорное» мнение
-  </base-warning-title>
-  <base-warning-content>
-    Использование `setup.py` для упаковки и распространения ваших пакетов Python иногда может быть довольно сложным. Современные инструменты, такие как <a target="_blank" href="https://python-poetry.org/">Poetry</a> и <a target="_blank" href="https://docs.astral.sh/uv/">UV</a>, не только делают упаковку <b>намного проще</b>, но и помогают очень удобно управлять зависимостями. UV особенно примечателен тем, что он в 10-100 раз быстрее традиционных инструментов.
-  </base-warning-content>
-</base-warning>
+> **«Спорное» мнение**
+>
+> Использование `setup.py` для упаковки и распространения ваших пакетов Python иногда может быть довольно сложным. Современные инструменты, такие как [Poetry](https://python-poetry.org/) и [UV](https://docs.astral.sh/uv/), не только делают упаковку **намного проще**, но и помогают очень удобно управлять зависимостями. UV особенно примечателен тем, что он в 10-100 раз быстрее традиционных инструментов.
 
 Если вы хотите получить больше информации о Poetry, вы можете прочитать следующие статьи:
 
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Проекты Python с Poetry и VSCode. Часть 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Проекты Python с Poetry и VSCode. Часть 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Проекты Python с Poetry и VSCode. Часть 3</router-link>
+- [Проекты Python с Poetry и VSCode. Часть 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Проекты Python с Poetry и VSCode. Часть 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Проекты Python с Poetry и VSCode. Часть 3](/blog/python-projects-with-poetry-and-vscode-part-3)
 
-Для получения исчерпывающего руководства по UV, молниеносно быстрому менеджеру пакетов Python, прочтите: <router-link to="/blog/python-uv-package-manager">UV: Молниеносно быстрый менеджер пакетов Python</router-link>.
+Для получения исчерпывающего руководства по UV, молниеносно быстрому менеджеру пакетов Python, прочтите: [UV: Молниеносно быстрый менеджер пакетов Python](/blog/python-uv-package-manager).
 
 ## Введение
 
 Упаковка Python — это процесс подготовки вашего проекта Python к распространению и установке. Существует два основных подхода: традиционный метод с использованием `setup.py` и современный подход с `pyproject.toml` (определенный в PEP-517, PEP-518 и PEP-660).
 
-Для получения исчерпывающего руководства по работе с путями к файлам и каталогам, что важно для управления структурой проекта, см. страницу <router-link to="/cheatsheet/file-directory-path">Пути к файлам и каталогам</router-link>.
+Для получения исчерпывающего руководства по работе с путями к файлам и каталогам, что важно для управления структурой проекта, см. страницу [Пути к файлам и каталогам](/cheatsheet/file-directory-path).
 
 ## Традиционный подход: setup.py
 
@@ -61,17 +52,16 @@ setup(
 )
 ```
 
-<BaseQuiz id="cheatsheet-packaging-1" correct="C">
-<template #question>
-Какие три поля являются обязательными в файле <code>setup.py</code>?
-</template>
+:::quiz cheatsheet-packaging-1
+Какие три поля являются обязательными в файле `setup.py`?
 
-<BaseQuizOption value="A">A. name, author, license</BaseQuizOption>
-<BaseQuizOption value="B">B. name, description, packages</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. name, version, packages</BaseQuizOption>
-<BaseQuizOption value="D">D. name, version, license</BaseQuizOption>
-<BaseQuizAnswer>Три обязательных поля в <code>setup.py</code> это <code>name</code> (имя пакета, должно быть уникальным на PyPI), <code>version</code> (отслеживает выпуски) и <code>packages</code> (описывает, где расположен исходный код Python).</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] name, author, license
+- [ ] name, description, packages
+- [x] name, version, packages
+- [ ] name, version, license
+
+Три обязательных поля в `setup.py` это `name` (имя пакета, должно быть уникальным на PyPI), `version` (отслеживает выпуски) и `packages` (описывает, где расположен исходный код Python).
+:::
 
 ## Современный подход: pyproject.toml
 
@@ -129,17 +119,16 @@ pip install .
 pip install -e .
 ```
 
-<BaseQuiz id="cheatsheet-packaging-2" correct="B">
-<template #question>
-Каково основное преимущество <code>pyproject.toml</code> перед <code>setup.py</code>?
-</template>
+:::quiz cheatsheet-packaging-2
+Каково основное преимущество `pyproject.toml` перед `setup.py`?
 
-<BaseQuizOption value="A">A. Он быстрее выполняется</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Он декларативный, безопаснее (без выполнения кода) и соответствует стандартам PEP</BaseQuizOption>
-<BaseQuizOption value="C">C. Он требует меньше конфигурации</BaseQuizOption>
-<BaseQuizOption value="D">D. Он работает только с Python 3.10+</BaseQuizOption>
-<BaseQuizAnswer>Подход <code>pyproject.toml</code> является декларативным (все метаданные в одном месте), более безопасным, поскольку он не выполняет код, как <code>setup.py</code>, и соответствует стандартам PEP (PEP-517, PEP-518, PEP-660) для лучшей поддержки инструментов.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Он быстрее выполняется
+- [x] Он декларативный, безопаснее (без выполнения кода) и соответствует стандартам PEP
+- [ ] Он требует меньше конфигурации
+- [ ] Он работает только с Python 3.10+
+
+Подход `pyproject.toml` является декларативным (все метаданные в одном месте), более безопасным, поскольку он не выполняет код, как `setup.py`, и соответствует стандартам PEP (PEP-517, PEP-518, PEP-660) для лучшей поддержки инструментов.
+:::
 
 ## Выбор правильного подхода
 
@@ -150,10 +139,10 @@ pip install -e .
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/virtual-environments">Виртуальные окружения</router-link>
-- <router-link to="/cheatsheet/file-directory-path">Пути к файлам и каталогам</router-link>
-- <router-link to="/blog/python-uv-package-manager">UV: Молниеносно быстрый менеджер пакетов Python</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Проекты Python с Poetry и VSCode. Часть 1</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">Проекты Python с Poetry и VSCode. Часть 2</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">Проекты Python с Poetry и VSCode. Часть 3</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [Виртуальные окружения](/cheatsheet/virtual-environments)
+- [Пути к файлам и каталогам](/cheatsheet/file-directory-path)
+- [UV: Молниеносно быстрый менеджер пакетов Python](/blog/python-uv-package-manager)
+- [Проекты Python с Poetry и VSCode. Часть 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [Проекты Python с Poetry и VSCode. Часть 2](/blog/python-projects-with-poetry-and-vscode-part-2)
+- [Проекты Python с Poetry и VSCode. Часть 3](/blog/python-projects-with-poetry-and-vscode-part-3)
+- [import()](/builtin/import)

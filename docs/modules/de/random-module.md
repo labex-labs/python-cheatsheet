@@ -3,9 +3,7 @@ title: 'Python Zufallsmodul – Python Spickzettel'
 description: "Das Modul 'random' ist ein integriertes Modul, das die Generierung zufälliger Elemente ermöglicht."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Zufallsmodul
-</base-title>
+# Python Zufallsmodul
 
 Das [random](https://docs.python.org/3/library/random.html) Modul ist ein eingebautes Modul, das es uns ermöglicht, zufällige Elemente zu generieren.
 
@@ -342,9 +340,9 @@ random.uniform(1, 5)
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Spickzettel: Listen und Tupel</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Datentypen</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
+- [Spickzettel: Listen und Tupel](/cheatsheet/lists-and-tuples)
+- [Blog: Python Datentypen](/blog/python-data-types)
+- [list()](/builtin/list)
+- [set()](/builtin/set)
+- [int()](/builtin/int)
+- [float()](/builtin/float)

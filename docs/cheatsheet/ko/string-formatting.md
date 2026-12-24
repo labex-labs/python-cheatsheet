@@ -4,31 +4,17 @@ description: '파이썬 3.6 이상을 사용한다면, 문자열 f-문자열이 
 labUrl: 'https://labex.io/ko/labs/python-python-string-formatting-633667?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 문자열 포매팅
-</base-title>
+# Python 문자열 포매팅
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    여기에 설명된 포매팅 작업 (<b>% 연산자</b>) 은 일반적인 오류를 유발하는 다양한 특이점을 보입니다 [...]. 더 새로운 <a href="#formatted-string-literals-or-f-strings">포맷된 문자열 리터럴</a> [...]을 사용하면 이러한 오류를 피할 수 있습니다. 이러한 대안들은 텍스트 포매팅을 위한 더 강력하고 유연하며 확장 가능한 접근 방식을 제공합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/stdtypes.html?highlight=sprintf#printf-style-string-formatting)에서 발췌**
+>
+> 여기에 설명된 포매팅 작업 (**% 연산자**) 은 일반적인 오류를 유발하는 다양한 특이점을 보입니다 [...]. 더 새로운 [포맷된 문자열 리터럴](#formatted-string-literals-or-f-strings) [...]을 사용하면 이러한 오류를 피할 수 있습니다. 이러한 대안들은 텍스트 포매팅을 위한 더 강력하고 유연하며 확장 가능한 접근 방식을 제공합니다.
 
 ## % operator
 
-<base-warning>
-  <base-warning-title>
-    문자열 리터럴 선호
-  </base-warning-title>
-  <base-warning-content>
-    새로운 코드의 경우, <code>%</code> 연산자 대신 <a href="#strformat">str.format</a> 또는 <a href="#formatted-string-literals-or-f-strings">포맷된 문자열 리터럴</a>(Python 3.6 이상) 을 사용하는 것이 강력히 권장됩니다.
-  </base-warning-content>
-</base-warning>
+> **문자열 리터럴 선호**
+>
+> 새로운 코드의 경우, `%` 연산자 대신 [str.format](#strformat) 또는 [포맷된 문자열 리터럴](#formatted-string-literals-or-f-strings)(Python 3.6 이상) 을 사용하는 것이 강력히 권장됩니다.
 
 ```python
 # % operator: 구식 문자열 포매팅 (새로운 코드에는 권장되지 않음)
@@ -79,14 +65,9 @@ age = 20
 
 Python 3.6 이상을 사용 중이라면, 문자열 `f-Strings`가 문자열을 포매팅하는 권장되는 방법입니다.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://docs.python.org/3/reference/lexical_analysis.html#f-strings">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    포맷된 문자열 리터럴 또는 f-문자열은 <code>f</code> 또는 <code>F</code>로 접두사가 붙은 문자열 리터럴입니다. 이러한 문자열에는 중괄호 {}로 구분된 표현식인 대체 필드가 포함될 수 있습니다. 다른 문자열 리터럴은 항상 상수 값을 갖는 반면, 포맷된 문자열은 실제로 런타임에 평가되는 표현식입니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)에서 발췌**
+>
+> 포맷된 문자열 리터럴 또는 f-문자열은 `f` 또는 `F`로 접두사가 붙은 문자열 리터럴입니다. 이러한 문자열에는 중괄호 {}로 구분된 표현식인 대체 필드가 포함될 수 있습니다. 다른 문자열 리터럴은 항상 상수 값을 갖는 반면, 포맷된 문자열은 실제로 런타임에 평가되는 표현식입니다.
 
 ```python
 # f-string: 문자열 포매팅을 위한 권장 방식 (Python 3.6 이상)
@@ -98,17 +79,16 @@ f'Hello {name}!'  # f 접두사는 {} 내의 표현식을 허용합니다
 'Hello Elizabeth!'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-1" correct="B">
-<template #question>
+:::quiz cheatsheet-string-formatting-1
 Python 에서 f-문자열에 사용되는 접두사는 무엇입니까?
-</template>
 
-<BaseQuizOption value="A">A. <code>fmt</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>f</code> 또는 <code>F</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>format</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>str</code></BaseQuizOption>
-<BaseQuizAnswer>f-문자열은 여는 따옴표 앞에 <code>f</code> 또는 <code>F</code>로 접두사가 붙습니다. 중괄호 <code>{}</code> 안에 표현식을 포함할 수 있습니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `fmt`
+- [x] `f` 또는 `F`
+- [ ] `format`
+- [ ] `str`
+
+f-문자열은 여는 따옴표 앞에 `f` 또는 `F`로 접두사가 붙습니다. 중괄호 `{}` 안에 표현식을 포함할 수 있습니다.
+:::
 
 인라인 산술 연산도 가능합니다:
 
@@ -204,17 +184,16 @@ f"{a:.2f}"
 '3.14'
 ```
 
-<BaseQuiz id="cheatsheet-string-formatting-2" correct="C">
-<template #question>
-<code>f"{a:.2f}"</code>는 무엇을 수행합니까?
-</template>
+:::quiz cheatsheet-string-formatting-2
+`f"{a:.2f}"`는 무엇을 수행합니까?
 
-<BaseQuizOption value="A">A. 숫자를 가장 가까운 정수로 반올림합니다</BaseQuizOption>
-<BaseQuizOption value="B">B. 백분율로 포맷합니다</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 숫자를 소수점 이하 2 자리 부동 소수점으로 포맷합니다</BaseQuizOption>
-<BaseQuizOption value="D">D. 과학적 표기법으로 변환합니다</BaseQuizOption>
-<BaseQuizAnswer>포맷 지정자 <code>:.2f</code>는 숫자를 소수점 이하 2 자리 부동 소수점으로 포맷합니다. <code>.2</code>는 정밀도를, <code>f</code>는 부동 소수점 형식을 나타냅니다.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 숫자를 가장 가까운 정수로 반올림합니다
+- [ ] 백분율로 포맷합니다
+- [x] 숫자를 소수점 이하 2 자리 부동 소수점으로 포맷합니다
+- [ ] 과학적 표기법으로 변환합니다
+
+포맷 지정자 `:.2f`는 숫자를 소수점 이하 2 자리 부동 소수점으로 포맷합니다. `.2`는 정밀도를, `f`는 부동 소수점 형식을 나타냅니다.
+:::
 
 백분율로 표시
 
@@ -262,10 +241,10 @@ t.substitute(name=name)
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/manipulating-strings">문자열 조작</router-link>
-- <router-link to="/blog/python-data-types">Python 데이터 유형 블로그 게시물</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
+- [문자열 조작](/cheatsheet/manipulating-strings)
+- [Python 데이터 유형 블로그 게시물](/blog/python-data-types)
+- [format()](/builtin/format)
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [ascii()](/builtin/ascii)

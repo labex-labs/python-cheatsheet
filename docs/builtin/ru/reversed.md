@@ -3,22 +3,15 @@ title: 'Встроенная функция Python reversed() - Шпаргалк
 description: 'Возвращает обратный итератор. seq должен быть объектом, имеющим метод __reversed__() или поддерживающим протокол последовательности (метод __len__() и метод __getitem__() с целочисленными аргументами, начиная с 0).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python reversed()
-</base-title>
+# Встроенная функция Python reversed()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#reversed">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает обратный итератор. seq должен быть объектом, который имеет метод __reversed__() или поддерживает протокол последовательности (метод __len__() и метод __getitem__() с целочисленными аргументами, начинающимися с 0).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#reversed)**
+>
+> Возвращает обратный итератор. seq должен быть объектом, который имеет метод __reversed__() или поддерживает протокол последовательности (метод __len__() и метод __getitem__() с целочисленными аргументами, начинающимися с 0).
 
 ## Введение
 
-Функция `reversed()` возвращает обратный итератор. Это означает, что ее можно использовать для перебора последовательности (такой как <router-link to="/builtin/list">list</router-link>, <router-link to="/builtin/tuple">tuple</router-link> или <router-link to="/builtin/str">string</router-link>) в обратном порядке. Она не изменяет исходную последовательность, а вместо этого предоставляет новый итератор, который выдает элементы с конца к началу.
+Функция `reversed()` возвращает обратный итератор. Это означает, что ее можно использовать для перебора последовательности (такой как [list](/builtin/list), [tuple](/builtin/tuple) или [string](/builtin/str)) в обратном порядке. Она не изменяет исходную последовательность, а вместо этого предоставляет новый итератор, который выдает элементы с конца к началу.
 
 ### Примеры
 
@@ -66,10 +59,10 @@ print(next(i))
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/control-flow">Шпаргалка: Управление потоком (циклы for)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Шпаргалка: Списки и кортежи</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
+- [Шпаргалка: Управление потоком (циклы for)](/cheatsheet/control-flow)
+- [Шпаргалка: Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [sorted()](/builtin/sorted)
+- [len()](/builtin/len)
+- [next()](/builtin/next)
+- [list()](/builtin/list)
+- [iter()](/builtin/iter)

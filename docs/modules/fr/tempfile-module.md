@@ -3,9 +3,7 @@ title: "Module Tempfile Python - Aide-mémoire Python"
 description: "Le module `tempfile` crée des fichiers et répertoires temporaires de manière sûre."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Tempfile Python
-</base-title>
+# Module Tempfile Python
 
 Le module `tempfile` crée des fichiers et répertoires temporaires de manière sûre.
 
@@ -87,6 +85,6 @@ True
 
 ## Liens pertinents
 
-- <router-link to="/modules/pathlib-module">Module : pathlib</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Aide-mémoire : Lire et écrire des fichiers</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [Module : pathlib](/modules/pathlib-module)
+- [Aide-mémoire : Lire et écrire des fichiers](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

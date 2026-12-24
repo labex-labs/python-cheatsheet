@@ -3,24 +3,17 @@ title: 'Встроенная функция float() Python - Шпаргалка 
 description: 'Возвращает число с плавающей запятой, созданное из числа или строки x.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python float()
-</base-title>
+# Встроенная функция Python float()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#float">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает число с плавающей запятой, сконструированное из числа или строки x.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#float)**
+>
+> Возвращает число с плавающей запятой, сконструированное из числа или строки x.
 
 ## Introduction
 
 Встроенная функция `float()` в Python позволяет преобразовывать число или строку, содержащую число, в число с плавающей запятой. Это особенно полезно, когда вам необходимо выполнять арифметические операции, требующие десятичной точности.
 
-Функция <router-link to="/builtin/float">float()</router-link> возвращает число с плавающей запятой, сконструированное из числа или строки.
+Функция [float()](/builtin/float) возвращает число с плавающей запятой, сконструированное из числа или строки.
 
 ## Examples
 
@@ -36,9 +29,9 @@ float(10)
 
 ## Relevant links
 
-- <router-link :to="'/builtin/int/'">int()</router-link>
-- <router-link :to="'/builtin/complex/'">complex()</router-link>
-- <router-link :to="'/blog/python-data-types/'">Типы данных Python</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/round'">round()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">Форматирование строк</router-link>
+- [int()](/builtin/int/)
+- [complex()](/builtin/complex/)
+- [Типы данных Python](/blog/python-data-types/)
+- [str()](/builtin/str)
+- [round()](/builtin/round)
+- [Форматирование строк](/cheatsheet/string-formatting)

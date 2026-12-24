@@ -3,18 +3,11 @@ title: 'Función incorporada divmod() de Python - Hoja de trucos de Python'
 description: 'Toma dos números (no complejos) como argumentos y devuelve un par de números que consisten en su cociente y resto al usar la división entera. Con tipos de operandos mixtos, se aplican las reglas para los operadores aritméticos binarios.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Función incorporada divmod() de Python
-</base-title>
+# Función incorporada divmod() de Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/library/functions.html#divmod">documentación de Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Toma dos números (no complejos) como argumentos y devuelve un par de números que consisten en su cociente y resto al usar la división entera. Con tipos de operandos mixtos, se aplican las reglas para los operadores aritméticos binarios.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#divmod)**
+>
+> Toma dos números (no complejos) como argumentos y devuelve un par de números que consisten en su cociente y resto al usar la división entera. Con tipos de operandos mixtos, se aplican las reglas para los operadores aritméticos binarios.
 
 ## Introducción
 
@@ -42,8 +35,8 @@ print(divmod(7, 2))
 
 ## Enlaces relevantes
 
-- <router-link :to="'/cheatsheet/lists-and-tuples'">Listas y Tuplas</router-link>
-- <router-link :to="'/blog/python-data-types'">Tipos de Datos de Python</router-link>
-- <router-link :to="'/builtin/int'">`int()`</router-link>
-- <router-link :to="'/builtin/float'">`float()`</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
+- [Listas y Tuplas](/cheatsheet/lists-and-tuples)
+- [Tipos de Datos de Python](/blog/python-data-types)
+- [`int()`](/builtin/int)
+- [`float()`](/builtin/float)
+- [`tuple()`](/builtin/tuple)

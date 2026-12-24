@@ -4,24 +4,15 @@ description: 'Las comprensiones de listas ofrecen una forma concisa de crear lis
 labUrl: 'https://labex.io/es/labs/python-python-comprehensions-633649?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Comprensiones de Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Comprensiones de Python
 
 Las Comprensiones de Listas son un tipo especial de sintaxis que nos permite crear listas a partir de otras listas, y son increíblemente útiles cuando se trabaja con números y con uno o dos niveles de bucles for anidados.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Del tutorial de Python 3 <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions">aquí</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Las comprensiones de listas proporcionan una forma concisa de crear listas. [...] o para crear una subsecuencia de aquellos elementos que satisfacen una cierta condición.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Del tutorial de Python 3 [aquí](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)**
+>
+> Las comprensiones de listas proporcionan una forma concisa de crear listas. [...] o para crear una subsecuencia de aquellos elementos que satisfacen una cierta condición.
 
-Lea <router-link to="/blog/python-comprehensions-step-by-step">Comprensiones de Python: Una introducción paso a paso</router-link> para una introducción más profunda.
+Lea [Comprensiones de Python: Una introducción paso a paso](/blog/python-comprehensions-step-by-step) para una introducción más profunda.
 
 ## Comprensión de listas
 
@@ -57,17 +48,16 @@ new_list
 ['Charles', 'Susan', 'Patrick', 'George']
 ```
 
-<BaseQuiz id="cheatsheet-comprehensions-1" correct="A">
-<template #question>
+:::quiz cheatsheet-comprehensions-1
 ¿Cuál es la sintaxis básica de una comprensión de listas?
-</template>
 
-<BaseQuizOption value="A" correct>A. <code>[expresión for elemento in iterable]</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>(expresión for elemento in iterable)</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>{expresión for elemento in iterable}</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>expresión for elemento in iterable</code></BaseQuizOption>
-<BaseQuizAnswer>Las comprensiones de listas usan corchetes <code>[]</code> con la sintaxis <code>[expresión for elemento in iterable]</code>. Esto crea una nueva lista aplicando la expresión a cada elemento.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] `[expresión for elemento in iterable]`
+- [ ] `(expresión for elemento in iterable)`
+- [ ] `{expresión for elemento in iterable}`
+- [ ] `expresión for elemento in iterable`
+
+Las comprensiones de listas usan corchetes `[]` con la sintaxis `[expresión for elemento in iterable]`. Esto crea una nueva lista aplicando la expresión a cada elemento.
+:::
 
 Podemos hacer lo mismo con números:
 
@@ -115,17 +105,16 @@ print(new_list)
 ['Charles', 'Carol']
 ```
 
-<BaseQuiz id="cheatsheet-comprehensions-2" correct="B">
-<template #question>
-¿Dónde va la condición <code>if</code> en una comprensión de listas?
-</template>
+:::quiz cheatsheet-comprehensions-2
+¿Dónde va la condición `if` en una comprensión de listas?
 
-<BaseQuizOption value="A">A. Antes de la palabra clave <code>for</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Después de la cláusula <code>for</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Dentro de la expresión</BaseQuizOption>
-<BaseQuizOption value="D">D. Antes de los corchetes</BaseQuizOption>
-<BaseQuizAnswer>En una comprensión de listas, la condición <code>if</code> viene después de la cláusula <code>for</code>: <code>[expresión for elemento in iterable if condición]</code>. Esto filtra elementos basándose en la condición.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Antes de la palabra clave `for`
+- [x] Después de la cláusula `for`
+- [ ] Dentro de la expresión
+- [ ] Antes de los corchetes
+
+En una comprensión de listas, la condición `if` viene después de la cláusula `for`: `[expresión for elemento in iterable if condición]`. Esto filtra elementos basándose en la condición.
+:::
 
 Para usar una sentencia `if-else` en una Comprensión de Listas:
 
@@ -141,14 +130,9 @@ print(new_list)
 [1, 4, 3, 8, 5, 12]
 ```
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Comprensiones de conjuntos y diccionarios
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Los conceptos básicos de las comprensiones de `list` también se aplican a los <b>conjuntos</b> y <b>diccionarios</b>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Comprensiones de conjuntos y diccionarios**
+>
+> Los conceptos básicos de las comprensiones de `list` también se aplican a los **conjuntos** y **diccionarios**.
 
 ## Comprensión de conjuntos
 
@@ -176,17 +160,16 @@ c = {'name': 'Pooka', 'age': 5}
 {'Pooka': 'name', 5: 'age'}
 ```
 
-<BaseQuiz id="cheatsheet-comprehensions-3" correct="C">
-<template #question>
+:::quiz cheatsheet-comprehensions-3
 ¿Qué sintaxis se utiliza para las comprensiones de diccionarios?
-</template>
 
-<BaseQuizOption value="A">A. <code>[clave: valor for elemento in iterable]</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>(clave: valor for elemento in iterable)</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>{expresión_clave: expresión_valor for elemento in iterable}</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>{clave, valor for elemento in iterable}</code></BaseQuizOption>
-<BaseQuizAnswer>Las comprensiones de diccionarios usan llaves <code>{}</code> con la sintaxis <code>{expresión_clave: expresión_valor for elemento in iterable}</code>, similar a las comprensiones de listas pero con pares clave-valor.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `[clave: valor for elemento in iterable]`
+- [ ] `(clave: valor for elemento in iterable)`
+- [x] `{expresión_clave: expresión_valor for elemento in iterable}`
+- [ ] `{clave, valor for elemento in iterable}`
+
+Las comprensiones de diccionarios usan llaves `{}` con la sintaxis `{expresión_clave: expresión_valor for elemento in iterable}`, similar a las comprensiones de listas pero con pares clave-valor.
+:::
 
 Se puede generar una comprensión de listas a partir de un diccionario:
 
@@ -202,9 +185,9 @@ c = {'name': 'Pooka', 'age': 5}
 
 ## Enlaces relevantes
 
-- <router-link to="/blog/python-comprehensions-step-by-step">Comprensiones de Python: Una introducción paso a paso</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Listas y Tuplas de Python</router-link>
-- <router-link to="/cheatsheet/sets">Conjuntos de Python</router-link>
-- <router-link to="/cheatsheet/dictionaries">Diccionarios de Python</router-link>
-- <router-link to="/blog/python-sets-what-why-how">Conjuntos de Python: Qué, Por qué y Cómo</router-link>
-- <router-link to="/blog/python-data-types">Publicación del Blog sobre Tipos de Datos de Python</router-link>
+- [Comprensiones de Python: Una introducción paso a paso](/blog/python-comprehensions-step-by-step)
+- [Listas y Tuplas de Python](/cheatsheet/lists-and-tuples)
+- [Conjuntos de Python](/cheatsheet/sets)
+- [Diccionarios de Python](/cheatsheet/dictionaries)
+- [Conjuntos de Python: Qué, Por qué y Cómo](/blog/python-sets-what-why-how)
+- [Publicación del Blog sobre Tipos de Datos de Python](/blog/python-data-types)

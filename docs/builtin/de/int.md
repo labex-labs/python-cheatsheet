@@ -3,18 +3,11 @@ title: 'Python int()-Funktion – Python Spickzettel'
 description: 'Gibt ein Ganzzahl-Objekt zurück, das aus einer Zahl oder Zeichenkette x erstellt wurde, oder 0, wenn keine Argumente angegeben sind.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python int() eingebaute Funktion
-</base-title>
+# Python int() eingebaute Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#int">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt ein ganzzahliges Objekt zurück, das aus einer Zahl oder einem String x erstellt wurde, oder gibt 0 zurück, wenn keine Argumente angegeben werden.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#int)**
+>
+> Gibt ein ganzzahliges Objekt zurück, das aus einer Zahl oder einem String x erstellt wurde, oder gibt 0 zurück, wenn keine Argumente angegeben werden.
 
 ## Einführung
 
@@ -57,11 +50,11 @@ int()
 
 ## Relevante Links
 
-- <router-link :to="'/builtin/float'">float()</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/hex'">hex()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/blog/python-data-types'">Python Datentypen</router-link>
-- <router-link :to="'/builtin/bool'">bool()</router-link>
-- <router-link :to="'/builtin/complex'">complex()</router-link>
+- [float()](/builtin/float)
+- [str()](/builtin/str)
+- [hex()](/builtin/hex)
+- [oct()](/builtin/oct)
+- [bin()](/builtin/bin)
+- [Python Datentypen](/blog/python-data-types)
+- [bool()](/builtin/bool)
+- [complex()](/builtin/complex)

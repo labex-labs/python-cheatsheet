@@ -3,18 +3,11 @@ title: 'Python staticmethod() 内置函数 - Python 速查表'
 description: '将方法转换为静态方法。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python staticmethod() 内置函数
-</base-title>
+# Python staticmethod() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#staticmethod">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    将一个方法转换为静态方法。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#staticmethod)**
+>
+> 将一个方法转换为静态方法。
 
 ## 简介
 
@@ -51,8 +44,8 @@ print(result2)
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/oop-basics">备忘单：OOP 基础</router-link>
-- <router-link to="/cheatsheet/decorators">备忘单：装饰器</router-link>
-- <router-link to="/cheatsheet/functions">备忘单：函数</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
+- [备忘单：OOP 基础](/cheatsheet/oop-basics)
+- [备忘单：装饰器](/cheatsheet/decorators)
+- [备忘单：函数](/cheatsheet/functions)
+- [classmethod()](/builtin/classmethod)
+- [property()](/builtin/property)

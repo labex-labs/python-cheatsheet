@@ -3,18 +3,11 @@ title: 'Python property()-Funktion – Python Spickzettel'
 description: 'Gibt ein Eigenschaftsattribut zurück.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python built-in Funktion property()
-</base-title>
+# Python built-in Funktion property()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#property">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt ein Eigenschaftsattribut zurück.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#property)**
+>
+> Gibt ein Eigenschaftsattribut zurück.
 
 ## Einführung
 
@@ -72,9 +65,9 @@ John
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: OOP Grundlagen</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: Decorators</router-link>
-- <router-link to="/cheatsheet/dataclasses">Cheat Sheet: Dataclasses</router-link>
-- <router-link to="/builtin/getattr">getattr()</router-link>
-- <router-link to="/builtin/setattr">setattr()</router-link>
-- <router-link to="/builtin/delattr">delattr()</router-link>
+- [Cheat Sheet: OOP Grundlagen](/cheatsheet/oop-basics)
+- [Cheat Sheet: Decorators](/cheatsheet/decorators)
+- [Cheat Sheet: Dataclasses](/cheatsheet/dataclasses)
+- [getattr()](/builtin/getattr)
+- [setattr()](/builtin/setattr)
+- [delattr()](/builtin/delattr)

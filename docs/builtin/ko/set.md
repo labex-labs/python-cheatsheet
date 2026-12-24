@@ -3,18 +3,11 @@ title: 'Python set() 내장 함수 - Python 치트 시트'
 description: '반복 가능한 요소에서 가져온 새 세트 객체를 반환합니다. set 은 내장 클래스입니다. 이 클래스에 대한 문서는 set 및 Set Types — set, frozenset 을 참조하십시오.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python set() 내장 함수
-</base-title>
+# Python set() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#set">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   새로운 set 객체를 반환합니다. 선택적으로 iterable 에서 요소를 가져올 수 있습니다. set 은 내장 클래스입니다. 이 클래스에 대한 설명서는 <router-link to="/cheatsheet/sets">set</router-link> 및 Set Types — set, frozenset 을 참조하십시오.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#set)에서 발췌**
+>
+> 새로운 set 객체를 반환합니다. 선택적으로 iterable 에서 요소를 가져올 수 있습니다. set 은 내장 클래스입니다. 이 클래스에 대한 설명서는 [set](/cheatsheet/sets) 및 Set Types — set, frozenset 을 참조하십시오.
 
 ## 소개
 
@@ -47,11 +40,11 @@ print(my_set)
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/sets">치트시트: Sets</router-link>
-- <router-link to="/cheatsheet/comprehensions">치트시트: Comprehensions</router-link>
-- <router-link to="/blog/python-sets-what-why-how">블로그: Python Sets - 무엇, 왜, 어떻게</router-link>
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 타입</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/frozenset">frozenset()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
+- [치트시트: Sets](/cheatsheet/sets)
+- [치트시트: Comprehensions](/cheatsheet/comprehensions)
+- [블로그: Python Sets - 무엇, 왜, 어떻게](/blog/python-sets-what-why-how)
+- [블로그: Python 데이터 타입](/blog/python-data-types)
+- [len()](/builtin/len)
+- [frozenset()](/builtin/frozenset)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)

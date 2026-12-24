@@ -3,9 +3,7 @@ title: "Module Threading Python - Aide-mémoire Python"
 description: "Le module `threading` vous permet d’exécuter plusieurs threads dans le même processus et de les coordonner avec des verrous."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Module Threading Python
-</base-title>
+# Module Threading Python
 
 Le module `threading` vous permet d’exécuter plusieurs threads dans le même processus et de les coordonner avec des verrous.
 
@@ -105,6 +103,6 @@ L’ordre réel de fin peut varier car les threads s’exécutent en parallèle,
 
 ## Liens pertinents
 
-- <router-link to="/modules/subprocess-module">Module : subprocess</router-link>
-- <router-link to="/cheatsheet/functions">Aide-mémoire : Fonctions</router-link>
-- <router-link to="/cheatsheet/context-manager">Aide-mémoire : Gestionnaires de contexte</router-link>
+- [Module : subprocess](/modules/subprocess-module)
+- [Aide-mémoire : Fonctions](/cheatsheet/functions)
+- [Aide-mémoire : Gestionnaires de contexte](/cheatsheet/context-manager)

@@ -3,18 +3,11 @@ title: 'Python issubclass()-Funktion – Python-Spickzettel'
 description: 'Gibt True zurück, wenn Klasse eine Unterklasse (direkt, indirekt oder virtuell) von classinfo ist. Eine Klasse gilt als Unterklasse ihrer selbst. classinfo kann ein Tupel von Klassenobjekten (oder rekursiv andere solche Tupel) oder ein Union Type sein, in welchem Fall True zurückgegeben wird, wenn Klasse eine Unterklasse eines Eintrags in classinfo ist. In jedem anderen Fall wird eine TypeError-Ausnahme ausgelöst.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python eingebaute Funktion issubclass()
-</base-title>
+# Python eingebaute Funktion issubclass()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#issubclass">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt True zurück, wenn Klasse eine Unterklasse (direkt, indirekt oder virtuell) von classinfo ist. Eine Klasse gilt als Unterklasse ihrer selbst. classinfo kann ein Tupel von Klassenobjekten (oder rekursiv, andere solche Tupel) oder ein Union Type sein, in welchem Fall True zurückgegeben wird, wenn Klasse eine Unterklasse eines Eintrags in classinfo ist. In jedem anderen Fall wird eine TypeError Ausnahme ausgelöst.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#issubclass)**
+>
+> Gibt True zurück, wenn Klasse eine Unterklasse (direkt, indirekt oder virtuell) von classinfo ist. Eine Klasse gilt als Unterklasse ihrer selbst. classinfo kann ein Tupel von Klassenobjekten (oder rekursiv, andere solche Tupel) oder ein Union Type sein, in welchem Fall True zurückgegeben wird, wenn Klasse eine Unterklasse eines Eintrags in classinfo ist. In jedem anderen Fall wird eine TypeError Ausnahme ausgelöst.
 
 ## Einführung
 
@@ -40,7 +33,7 @@ False
 
 ## Relevante Links
 
-- <router-link :to="'/builtin/isinstance'">`isinstance()`</router-link>
-- <router-link :to="'/builtin/type'">`type()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">OOP Grundlagen</router-link>
-- <router-link :to="'/builtin/object'">`object()`</router-link>
+- [`isinstance()`](/builtin/isinstance)
+- [`type()`](/builtin/type)
+- [OOP Grundlagen](/cheatsheet/oop-basics)
+- [`object()`](/builtin/object)

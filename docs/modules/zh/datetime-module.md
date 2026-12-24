@@ -3,9 +3,7 @@ title: 'Python Datetime 模块 - Python 速查表'
 description: 'Datetime 模块通过提供 date、time 和 datetime 三种额外的数据类型，使我们能够处理日期和时间。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Datetime 模块
-</base-title>
+# Python Datetime 模块
 
 Datetime 模块允许我们处理日期和时间对象。它提供了三种额外的数据类型：`date`、`time` 和 `datetime`。
 
@@ -438,8 +436,8 @@ datetime.datetime(2022, 7, 13, 21, 59, 41, 100883)
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/string-formatting">速查表：字符串格式化</router-link>
-- <router-link to="/blog/python-data-types">博客：Python 数据类型</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
+- [速查表：字符串格式化](/cheatsheet/string-formatting)
+- [博客：Python 数据类型](/blog/python-data-types)
+- [str()](/builtin/str)
+- [format()](/builtin/format)
+- [print()](/builtin/print)

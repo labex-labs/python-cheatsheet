@@ -3,18 +3,11 @@ title: 'Python setattr() 내장 함수 - Python 치트 시트'
 description: "getattr() 의 대응 함수입니다. 인수는 객체, 문자열, 임의의 값입니다. 문자열은 기존 속성 또는 새 속성의 이름을 지정할 수 있습니다. 객체가 허용하는 경우 해당 값으로 속성을 할당합니다. 예를 들어, setattr(x, 'foobar', 123) 은 x.foobar = 123 과 동일합니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python setattr() 내장 함수
-</base-title>
+# Python setattr() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#setattr">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   이것은 <router-link to="/builtin/getattr">getattr()</router-link>의 대응 함수입니다. 인수는 객체, 문자열, 임의의 값입니다. 문자열은 기존 속성의 이름이거나 새 속성의 이름일 수 있습니다. 객체가 허용하는 경우 함수는 해당 속성에 값을 할당합니다. 예를 들어, setattr(x, 'foobar', 123) 은 x.foobar = 123 과 동일합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#setattr)에서 발췌**
+>
+> 이것은 [getattr()](/builtin/getattr)의 대응 함수입니다. 인수는 객체, 문자열, 임의의 값입니다. 문자열은 기존 속성의 이름이거나 새 속성의 이름일 수 있습니다. 객체가 허용하는 경우 함수는 해당 속성에 값을 할당합니다. 예를 들어, setattr(x, 'foobar', 123) 은 x.foobar = 123 과 동일합니다.
 
 ## 소개
 
@@ -49,9 +42,9 @@ Jane
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/oop-basics">치트 시트: OOP 기본</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/getattr">getattr()</router-link>
-- <router-link to="/builtin/hasattr">hasattr()</router-link>
-- <router-link to="/builtin/delattr">delattr()</router-link>
+- [치트 시트: OOP 기본](/cheatsheet/oop-basics)
+- [object()](/builtin/object)
+- [dir()](/builtin/dir)
+- [getattr()](/builtin/getattr)
+- [hasattr()](/builtin/hasattr)
+- [delattr()](/builtin/delattr)

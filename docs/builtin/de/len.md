@@ -3,18 +3,11 @@ title: 'Python len()-Funktion – Python Spickzettel'
 description: 'Gibt die Länge (Anzahl der Elemente) eines Objekts zurück. Das Argument kann eine Sequenz (wie String, Bytes, Tupel, Liste oder Range) oder eine Sammlung (wie Dictionary, Set oder Frozenset) sein.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python len()-Built-in-Funktion
-</base-title>
+# Python len()-Built-in-Funktion
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#len">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt die Länge (die Anzahl der Elemente) eines Objekts zurück. Das Argument kann eine Sequenz (wie eine Zeichenkette, Bytes, <router-link to="/builtin/tuple">tuple</router-link>, <router-link to="/builtin/list">list</router-link> oder <router-link to="/builtin/range">range</router-link>) oder eine Sammlung (wie ein <router-link to="/builtin/dict">dictionary</router-link>, <router-link to="/builtin/set">set</router-link> oder <router-link to="/builtin/frozenset">frozenset</router-link>) sein.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#len)**
+>
+> Gibt die Länge (die Anzahl der Elemente) eines Objekts zurück. Das Argument kann eine Sequenz (wie eine Zeichenkette, Bytes, [tuple](/builtin/tuple), [list](/builtin/list) oder [range](/builtin/range)) oder eine Sammlung (wie ein [dictionary](/builtin/dict), [set](/builtin/set) oder [frozenset](/builtin/frozenset)) sein.
 
 ## Einführung
 
@@ -36,13 +29,10 @@ len(['cat', 3, 'dog'])
 
 ## Test auf Leerheit
 
-<base-warning>
-  <base-warning-title>Test auf Leerheit</base-warning-title>
-    <base-warning-content>
-      Tests auf Leerheit von Zeichenketten, Listen, Wörterbüchern usw. sollten nicht
-    <code>len</code> verwenden, sondern die direkte boolesche Auswertung bevorzugen.
-  </base-warning-content>
-</base-warning>
+> **Test auf Leerheit**
+>
+> Tests auf Leerheit von Zeichenketten, Listen, Wörterbüchern usw. sollten nicht
+> `len` verwenden, sondern die direkte boolesche Auswertung bevorzugen.
 
 ```python
 a = [1, 2, 3]
@@ -63,11 +53,11 @@ the list is not empty!
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: Listen und Tupel</router-link>
-- <router-link to="/cheatsheet/dictionaries">Cheat Sheet: Wörterbücher</router-link>
-- <router-link to="/cheatsheet/sets">Cheat Sheet: Mengen</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Datentypen</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
+- [Cheat Sheet: Listen und Tupel](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: Wörterbücher](/cheatsheet/dictionaries)
+- [Cheat Sheet: Mengen](/cheatsheet/sets)
+- [Blog: Python Datentypen](/blog/python-data-types)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [dict()](/builtin/dict)
+- [set()](/builtin/set)

@@ -1,23 +1,14 @@
 ---
 title: Python Debugging - Python Cheat Sheet
-description: In computer programming and software development, debugging is the process of finding and resolving bugs (defects or problems that prevent correct operation) within computer programs, software, or systems.
+description: "Debug Python code with exceptions, tracebacks, assertions and logging. Find the source of an error and choose a useful log level."
 labUrl: https://labex.io/labs/python-python-debugging-633653?course=python-cheatsheet
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Debugging
-</base-title>
+# Python Debugging
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://en.wikipedia.org/wiki/Debugging">Finding and resolving bugs</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    In computer programming and software development, debugging is the process of finding and resolving bugs (defects or problems that prevent correct operation) within computer programs, software, or systems.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Finding and resolving bugs](https://en.wikipedia.org/wiki/Debugging)**
+>
+> In computer programming and software development, debugging is the process of finding and resolving bugs (defects or problems that prevent correct operation) within computer programs, software, or systems.
 
 ## Raising Exceptions
 
@@ -39,17 +30,16 @@ Traceback (most recent call last):
 Exception: This is the error message.
 ```
 
-<BaseQuiz id="cheatsheet-debugging-1" correct="B">
-<template #question>
+:::quiz cheatsheet-debugging-1
 What keyword is used to manually raise an exception in Python?
-</template>
 
-<BaseQuizOption value="A">A. <code>throw</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>raise</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>error</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>exception</code></BaseQuizOption>
-<BaseQuizAnswer>The <code>raise</code> keyword is used to manually raise an exception in Python. You can raise built-in exceptions or custom exceptions.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `throw`
+- [x] `raise`
+- [ ] `error`
+- [ ] `exception`
+
+The `raise` keyword is used to manually raise an exception in Python. You can raise built-in exceptions or custom exceptions.
+:::
 
 Typically, it's the code that calls the function, not the function itself, that knows how to handle an exception. So, you will commonly see a raise statement inside a function and the `try` and `except` statements in the code calling the function.
 
@@ -143,17 +133,16 @@ Traceback (most recent call last):
 AssertionError: The pod bay doors need to be "open".
 ```
 
-<BaseQuiz id="cheatsheet-debugging-2" correct="C">
-<template #question>
-What happens when an <code>assert</code> statement fails?
-</template>
+:::quiz cheatsheet-debugging-2
+What happens when an `assert` statement fails?
 
-<BaseQuizOption value="A">A. The program continues running</BaseQuizOption>
-<BaseQuizOption value="B">B. A warning is printed</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. An <code>AssertionError</code> is raised and the program should crash</BaseQuizOption>
-<BaseQuizOption value="D">D. The condition is automatically fixed</BaseQuizOption>
-<BaseQuizAnswer>When an <code>assert</code> statement fails, it raises an <code>AssertionError</code>. Unlike exceptions, assert statements should not be caught with try-except; if an assert fails, your program should crash to help you find bugs quickly.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] The program continues running
+- [ ] A warning is printed
+- [x] An `AssertionError` is raised and the program should crash
+- [ ] The condition is automatically fixed
+
+When an `assert` statement fails, it raises an `AssertionError`. Unlike exceptions, assert statements should not be caught with try-except; if an assert fails, your program should crash to help you find bugs quickly.
+:::
 
 In plain English, an assert statement says, "I assert that this condition holds true, and if not, there is a bug somewhere in the program." Unlike exceptions, your code should not handle assert statements with try and except; if an assert fails, your program should crash. By failing fast like this, you shorten the time between the original cause of the bug and when you first notice the bug. This will reduce the amount of code you will have to check before finding the code that's causing the bug.
 
@@ -170,17 +159,16 @@ import logging
 logging.basicConfig(level=logging.DEBUG, format=' %(asctime)s - %(levelname)s- %(message)s')
 ```
 
-<BaseQuiz id="cheatsheet-debugging-3" correct="A">
-<template #question>
-What is the purpose of the <code>logging</code> module in Python?
-</template>
+:::quiz cheatsheet-debugging-3
+What is the purpose of the `logging` module in Python?
 
-<BaseQuizOption value="A" correct>A. To record information about program execution for debugging and monitoring</BaseQuizOption>
-<BaseQuizOption value="B">B. To prevent errors from occurring</BaseQuizOption>
-<BaseQuizOption value="C">C. To speed up program execution</BaseQuizOption>
-<BaseQuizOption value="D">D. To encrypt log messages</BaseQuizOption>
-<BaseQuizAnswer>The <code>logging</code> module allows you to record information about your program's execution at different levels (DEBUG, INFO, WARNING, ERROR, CRITICAL), which is useful for debugging and monitoring.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] To record information about program execution for debugging and monitoring
+- [ ] To prevent errors from occurring
+- [ ] To speed up program execution
+- [ ] To encrypt log messages
+
+The `logging` module allows you to record information about your program's execution at different levels (DEBUG, INFO, WARNING, ERROR, CRITICAL), which is useful for debugging and monitoring.
+:::
 
 Say you wrote a function to calculate the factorial of a number. In mathematics, factorial 4 is 1 × 2 × 3 × 4, or 24. Factorial 7 is 1 × 2 × 3 × 4 × 5 × 6 × 7, or 5,040. Open a new file editor window and enter the following code. It has a bug in it, but you will also enter several log messages to help yourself figure out what is going wrong. Save the program as factorialLog.py.
 
@@ -228,17 +216,16 @@ Logging levels provide a way to categorize your log messages by importance. Ther
 | `ERROR`    | `logging.error()`    | Used to record an error that caused the program to fail to do something.                                                       |
 | `CRITICAL` | `logging.critical()` | The highest level. Used to indicate a fatal error that has caused or is about to cause the program to stop running entirely.   |
 
-<BaseQuiz id="cheatsheet-debugging-4" correct="D">
-<template #question>
+:::quiz cheatsheet-debugging-4
 What is the lowest logging level in Python?
-</template>
 
-<BaseQuizOption value="A">A. <code>INFO</code></BaseQuizOption>
-<BaseQuizOption value="B">B. <code>WARNING</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>ERROR</code></BaseQuizOption>
-<BaseQuizOption value="D" correct>D. <code>DEBUG</code></BaseQuizOption>
-<BaseQuizAnswer>The logging levels from lowest to highest are: <code>DEBUG</code>, <code>INFO</code>, <code>WARNING</code>, <code>ERROR</code>, <code>CRITICAL</code>. <code>DEBUG</code> is the lowest level, used for detailed diagnostic information.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `INFO`
+- [ ] `WARNING`
+- [ ] `ERROR`
+- [x] `DEBUG`
+
+The logging levels from lowest to highest are: `DEBUG`, `INFO`, `WARNING`, `ERROR`, `CRITICAL`. `DEBUG` is the lowest level, used for detailed diagnostic information.
+:::
 
 ## Disabling Logging
 
@@ -270,19 +257,18 @@ import logging
 logging.basicConfig(filename='myProgramLog.txt', level=logging.DEBUG, format='%(asctime)s - %(levelname)s - %(message)s')
 ```
 
-<BaseQuiz id="cheatsheet-debugging-5" correct="B">
-<template #question>
+:::quiz cheatsheet-debugging-5
 How do you write log messages to a file instead of displaying them on screen?
-</template>
 
-<BaseQuizOption value="A">A. Use <code>logging.file()</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Pass <code>filename</code> parameter to <code>logging.basicConfig()</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Use <code>logging.write()</code></BaseQuizOption>
-<BaseQuizOption value="D">D. Logs are always written to files automatically</BaseQuizOption>
-<BaseQuizAnswer>To write log messages to a file, pass the <code>filename</code> parameter to <code>logging.basicConfig()</code>. This will write all log messages to the specified file instead of displaying them on screen.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Use `logging.file()`
+- [x] Pass `filename` parameter to `logging.basicConfig()`
+- [ ] Use `logging.write()`
+- [ ] Logs are always written to files automatically
+
+To write log messages to a file, pass the `filename` parameter to `logging.basicConfig()`. This will write all log messages to the specified file instead of displaying them on screen.
+:::
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/exception-handling">Exception Handling</router-link>
-- <router-link to="/builtin/breakpoint">breakpoint()</router-link>
+- [Exception Handling](/cheatsheet/exception-handling)
+- [breakpoint()](/builtin/breakpoint)

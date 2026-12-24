@@ -3,9 +3,7 @@ title: "Módulo Argparse de Python - Hoja de trucos de Python"
 description: "El módulo `argparse` te ayuda a construir interfaces de línea de comandos con argumentos posicionales, opciones, banderas y mensajes de ayuda."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Argparse de Python
-</base-title>
+# Módulo Argparse de Python
 
 El módulo `argparse` te ayuda a construir interfaces de línea de comandos con argumentos posicionales, opciones, banderas y mensajes de ayuda.
 
@@ -154,6 +152,6 @@ Hello Ada!
 
 ## Enlaces relacionados
 
-- <router-link to="/modules/sys-module">Módulo: sys</router-link>
-- <router-link to="/cheatsheet/functions">Hoja de trucos: Funciones</router-link>
-- <router-link to="/cheatsheet/control-flow">Hoja de trucos: Flujo de control</router-link>
+- [Módulo: sys](/modules/sys-module)
+- [Hoja de trucos: Funciones](/cheatsheet/functions)
+- [Hoja de trucos: Flujo de control](/cheatsheet/control-flow)

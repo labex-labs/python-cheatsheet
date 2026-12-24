@@ -3,9 +3,7 @@ title: "Python Sys Modul - Python Spickzettel"
 description: "Das `sys`-Modul bietet Zugriff auf Laufzeitdetails von Python wie Kommandozeilenargumente, den Importpfad und die aktuelle Interpreter-Version."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Sys Modul
-</base-title>
+# Python Sys Modul
 
 Das `sys`-Modul bietet Zugriff auf Laufzeitdetails von Python wie Kommandozeilenargumente, den Importpfad und die aktuelle Interpreter-Version.
 
@@ -32,7 +30,7 @@ main.py
 ['--debug', 'app']
 ```
 
-Für echte Kommandozeilenanwendungen solltest du <router-link to="/modules/argparse-module">argparse</router-link> bevorzugen. Es baut auf derselben Idee auf, liefert aber Validierung und Hilfetexte.
+Für echte Kommandozeilenanwendungen solltest du [argparse](/modules/argparse-module) bevorzugen. Es baut auf derselben Idee auf, liefert aber Validierung und Hilfetexte.
 
 ## Python-Version
 
@@ -99,6 +97,6 @@ except SystemExit as exc:
 
 ## Relevante Links
 
-- <router-link to="/modules/argparse-module">Modul: argparse</router-link>
-- <router-link to="/modules/subprocess-module">Modul: subprocess</router-link>
-- <router-link to="/cheatsheet/main">Spickzettel: Main: Top-Level-Skript</router-link>
+- [Modul: argparse](/modules/argparse-module)
+- [Modul: subprocess](/modules/subprocess-module)
+- [Spickzettel: Main: Top-Level-Skript](/cheatsheet/main)

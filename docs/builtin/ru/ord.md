@@ -3,22 +3,15 @@ title: 'Встроенная функция Python ord() - Шпаргалка п
 description: 'Возвращает целое число, представляющее код Unicode для заданного символа Unicode.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python ord()
-</base-title>
+# Встроенная функция Python ord()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#ord">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Принимая строку, представляющую один символ Unicode, возвращает целое число, представляющее кодовую точку этого символа Unicode.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#ord)**
+>
+> Принимая строку, представляющую один символ Unicode, возвращает целое число, представляющее кодовую точку этого символа Unicode.
 
 ## Introduction
 
-Функция `ord()` является обратной к <router-link to="/builtin/chr">chr()</router-link>. Она принимает строку из одного символа и возвращает его кодовую точку Unicode, которая является целым числом.
+Функция `ord()` является обратной к [chr()](/builtin/chr). Она принимает строку из одного символа и возвращает его кодовую точку Unicode, которая является целым числом.
 
 ### Examples
 
@@ -39,7 +32,7 @@ print(ord('a'))
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/manipulating-strings">Cheat Sheet: Manipulating Strings</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python Data Types</router-link>
-- <router-link to="/builtin/chr">chr()</router-link>
-- <router-link to="/builtin/ascii">ascii()</router-link>
+- [Cheat Sheet: Manipulating Strings](/cheatsheet/manipulating-strings)
+- [Blog: Python Data Types](/blog/python-data-types)
+- [chr()](/builtin/chr)
+- [ascii()](/builtin/ascii)

@@ -5,32 +5,15 @@ date: 'April 12, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-1.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "使用 Poetry 和 VSCode 的 Python 项目（第一部分）- Python 速查表"
-    description: "我们将使用 Poetry 启动一个简单项目，管理依赖项并将其发布到 PyPI。我们还将直接从虚拟环境中将 Pytest、Black 和 Flake8 集成到 VSCode 中。"
-    date: "April 12, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-1.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="使用 Poetry 和 VSCode 的 Python 项目（第一部分）- Python 速查表" />
+# 使用 Poetry 和 VSCode 的 Python 项目（第一部分）- Python 速查表
 
 虚拟环境是一个隔离的 Python 安装，旨在避免用我们可能只为一个项目使用的库填满基础环境。它还允许我们在不同的项目中管理同一包的多个版本。例如，一个项目可能需要 Django 4.1，而另一个需要 1.9。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python Poetry
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Poetry 是一个用于处理依赖项安装以及 Python 包的构建和打包的工具。它只需要一个文件即可完成所有这些工作：新的、<a target="_blank" href="https://www.python.org/dev/peps/pep-0518/">标准化</a>的 <code>pyproject.toml</code>`。换句话说，poetry 使用 <code>pyproject.toml</code> 来替代 <code>setup.py</code>、<code>requirements.txt</code>、<code>setup.cfg</code>、<code>MANIFEST.in</code> 和新添加的 <code>Pipfile</code>。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python Poetry**
+>
+> Poetry 是一个用于处理依赖项安装以及 Python 包的构建和打包的工具。它只需要一个文件即可完成所有这些工作：新的、[标准化](https://www.python.org/dev/peps/pep-0518/)的 `pyproject.toml``。换句话说，poetry 使用 `pyproject.toml` 来替代 `setup.py`、`requirements.txt`、`setup.cfg`、`MANIFEST.in` 和新添加的 `Pipfile`。
 
 在这一系列文章中，我们将使用 [Poetry](https://poetry.eustace.io/) 来管理我们的依赖项、构建一个简单的项目，并使用一个命令将其发布到 [PyPI](https://pypi.org/)。
 
@@ -40,7 +23,7 @@ meta:
 - 创建一个虚拟环境。
 - 管理依赖项。
 
-在 <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">第二篇文章</router-link> 中，我们将：
+在 [第二篇文章](/blog/python-projects-with-poetry-and-vscode-part-2) 中，我们将：
 
 - 将我们的虚拟环境添加到 [VSCode](https://code.visualstudio.com/)。
 - 集成我们的开发依赖项：
@@ -48,7 +31,7 @@ meta:
   - _Black_
   - _Pytest_
 
-最后，在 <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">第三篇文章</router-link> 中，我们将：
+最后，在 [第三篇文章](/blog/python-projects-with-poetry-and-vscode-part-3) 中，我们将：
 
 - 编写一个示例库。
 - 使用 _Poetry_ 构建我们的项目。
@@ -93,7 +76,7 @@ how-long
     └── test_how_long.py
 ```
 
-有关处理文件和目录路径的全面指南，这对管理项目结构至关重要，请参阅 <router-link to="/cheatsheet/file-directory-path">文件和目录路径</router-link> 页面。
+有关处理文件和目录路径的全面指南，这对管理项目结构至关重要，请参阅 [文件和目录路径](/cheatsheet/file-directory-path) 页面。
 
 > 注意：要能够发布您的项目，您需要一个可用的名称。请使用 [PyPI](https://pypi.org/) 搜索此信息。
 
@@ -225,6 +208,6 @@ poetry remove -D mypy
 | `poetry remove -D [package-name]` | 从虚拟环境中移除一个开发包。           |
 | `poetry self:update`              | 将 poetry 更新到最新的稳定版本。       |
 
-在 <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">第二篇文章</router-link> 中，我们将了解更多 _Poetry_ 命令，将我们的虚拟环境添加到 _VSCode_，并在编辑器中使用我们安装的开发包进行代码检查 (Flake8)、格式化 (Black) 和测试 (Pytest)。最后，在第三篇中，我们将编写并发布一个示例库到 _PyPI_。
+在 [第二篇文章](/blog/python-projects-with-poetry-and-vscode-part-2) 中，我们将了解更多 _Poetry_ 命令，将我们的虚拟环境添加到 _VSCode_，并在编辑器中使用我们安装的开发包进行代码检查 (Flake8)、格式化 (Black) 和测试 (Pytest)。最后，在第三篇中，我们将编写并发布一个示例库到 _PyPI_。
 
 有任何疑问或建议吗？请发表评论。

@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 vars() - Python チートシート'
 description: 'モジュール、クラス、インスタンス、または__dict__属性を持つ任意のオブジェクトの__dict__属性を返します。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python vars() ビルトイン関数
-</base-title>
+# Python vars() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#vars">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    モジュール、クラス、インスタンス、または __dict__ 属性を持つその他のオブジェクトの __dict__ 属性を返します。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#vars)より**
+>
+> モジュール、クラス、インスタンス、または __dict__ 属性を持つその他のオブジェクトの __dict__ 属性を返します。
 
 ## 導入
 
@@ -56,10 +49,10 @@ my_function()
 
 ## 関連リンク
 
-- <router-link to="/cheatsheet/oop-basics">チートシート：OOP の基本</router-link>
-- <router-link to="/cheatsheet/debugging">チートシート：デバッグ</router-link>
-- <router-link to="/cheatsheet/dictionaries">チートシート：辞書</router-link>
-- <router-link to="/builtin/dir">dir()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/globals">globals()</router-link>
-- <router-link to="/builtin/locals">locals()</router-link>
+- [チートシート：OOP の基本](/cheatsheet/oop-basics)
+- [チートシート：デバッグ](/cheatsheet/debugging)
+- [チートシート：辞書](/cheatsheet/dictionaries)
+- [dir()](/builtin/dir)
+- [object()](/builtin/object)
+- [globals()](/builtin/globals)
+- [locals()](/builtin/locals)

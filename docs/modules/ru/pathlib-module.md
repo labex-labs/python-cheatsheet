@@ -3,24 +3,18 @@ title: 'Модуль Python Pathlib - Шпаргалка по Python'
 description: 'Модуль pathlib, добавленный в Python 3.4, предлагает объектно-ориентированный способ работы с путями файловой системы.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Python Pathlib
-</base-title>
+# Модуль Python Pathlib
 
-Для глубокого погружения в практические операции с файловой системой ознакомьтесь с нашей статьей в блоге: <router-link to="/blog/python-pathlib-essentials">10 основных операций с файловой системой, которые должен знать каждый разработчик</router-link>.
+Для глубокого погружения в практические операции с файловой системой ознакомьтесь с нашей статьей в блоге: [10 основных операций с файловой системой, которые должен знать каждый разработчик](/blog/python-pathlib-essentials).
 
 Модуль `pathlib` был добавлен в Python 3.4 и предлагает объектно-ориентированный способ работы с путями файловой системы.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib против модуля OS
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    <code>pathlib</code> предоставляет гораздо больше функциональных возможностей, чем те, что есть в <code>os</code> и перечислены здесь, например, получение имени файла, получение расширения файла, чтение/запись файла без его ручного открытия и т. д. См. <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">официальную документацию</a>, если хотите узнать больше.
-    <br>
-    Для более подробного рассмотрения обоих см. страницу <router-link to="/cheatsheet/file-directory-path">Пути к файлам и каталогам</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib против модуля OS**
+>
+> `pathlib` предоставляет гораздо больше функциональных возможностей, чем те, что есть в `os` и перечислены здесь, например, получение имени файла, получение расширения файла, чтение/запись файла без его ручного открытия и т. д. См. [официальную документацию](https://docs.python.org/3/library/pathlib.html), если хотите узнать больше.
+>
+>
+> Для более подробного рассмотрения обоих см. страницу [Пути к файлам и каталогам](/cheatsheet/file-directory-path).
 
 ## Пути Linux и Windows
 
@@ -340,14 +334,9 @@ for f in Path('/usr/bin').iterdir():
 
 ## Размеры файлов каталогов
 
-<base-warning>
-  <base-warning-title>
-    ПРЕДУПРЕЖДЕНИЕ
-  </base-warning-title>
-  <base-warning-content>
-    Сами по себе каталоги также имеют размер! Поэтому вам может понадобиться проверить, является ли путь файлом или каталогом, используя методы, обсуждавшиеся в предыдущем разделе.
-  </base-warning-content>
-</base-warning>
+> **ПРЕДУПРЕЖДЕНИЕ**
+>
+> Сами по себе каталоги также имеют размер! Поэтому вам может понадобиться проверить, является ли путь файлом или каталогом, используя методы, обсуждавшиеся в предыдущем разделе.
 
 ```python
 from pathlib import Path
@@ -371,7 +360,7 @@ print(total_size)
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/reading-and-writing-files">Шпаргалка: Чтение и запись файлов</router-link>
-- <router-link to="/modules/os-module">Модуль: os</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Шпаргалка: Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [Модуль: os](/modules/os-module)
+- [open()](/builtin/open)
+- [str()](/builtin/str)

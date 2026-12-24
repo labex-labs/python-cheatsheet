@@ -4,14 +4,10 @@ description: "Un décorateur Python est une syntaxe offrant une manière concise
 labUrl: 'https://labex.io/fr/labs/python-python-decorators-633654?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Décorateurs Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Décorateurs Python
 
 Un décorateur Python offre une manière concise et réutilisable d'étendre
-une fonction ou une classe. Lisez l'article compagnon <router-link to="/blog/python-decorators-for-beginners">Python Decorators: Simple Patterns to Level Up Your Code</router-link> pour des exemples pratiques et des modèles.
+une fonction ou une classe. Lisez l'article compagnon [Python Decorators: Simple Patterns to Level Up Your Code](/blog/python-decorators-for-beginners) pour des exemples pratiques et des modèles.
 
 ## Décorateur de base
 
@@ -44,17 +40,16 @@ Hello World!
 After func!
 ```
 
-<BaseQuiz id="cheatsheet-decorators-1" correct="A">
-<template #question>
+:::quiz cheatsheet-decorators-1
 Qu'est-ce qu'un décorateur en Python ?
-</template>
 
-<BaseQuizOption value="A" correct>A. Une fonction qui prend une autre fonction et retourne une fonction enveloppeuse</BaseQuizOption>
-<BaseQuizOption value="B">B. Un type de classe spécial</BaseQuizOption>
-<BaseQuizOption value="C">C. Un mot-clé intégré de Python</BaseQuizOption>
-<BaseQuizOption value="D">D. Une manière de supprimer des fonctions</BaseQuizOption>
-<BaseQuizAnswer>Un décorateur est une fonction qui prend une autre fonction comme argument et retourne une fonction enveloppeuse. La syntaxe <code>@</code> est du sucre syntaxique qui applique le décorateur à une fonction.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Une fonction qui prend une autre fonction et retourne une fonction enveloppeuse
+- [ ] Un type de classe spécial
+- [ ] Un mot-clé intégré de Python
+- [ ] Une manière de supprimer des fonctions
+
+Un décorateur est une fonction qui prend une autre fonction comme argument et retourne une fonction enveloppeuse. La syntaxe `@` est du sucre syntaxique qui applique le décorateur à une fonction.
+:::
 
 ## Décorateur pour une fonction avec paramètres
 
@@ -101,17 +96,16 @@ def your_decorator(func):
   return wrapper
 ```
 
-<BaseQuiz id="cheatsheet-decorators-2" correct="B">
-<template #question>
-Que fait <code>@functools.wraps(func)</code> dans un décorateur ?
-</template>
+:::quiz cheatsheet-decorators-2
+Que fait `@functools.wraps(func)` dans un décorateur ?
 
-<BaseQuizOption value="A">A. Rend le décorateur plus rapide à exécuter</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Préserve les métadonnées de la fonction originale (nom, docstring, etc.)</BaseQuizOption>
-<BaseQuizOption value="C">C. Empêche l'appel de la fonction</BaseQuizOption>
-<BaseQuizOption value="D">D. Convertit la fonction en classe</BaseQuizOption>
-<BaseQuizAnswer>Le décorateur <code>@functools.wraps(func)</code> préserve les métadonnées de la fonction originale (comme son nom et sa docstring) dans la fonction enveloppeuse. Ceci est considéré comme une meilleure pratique lors de l'écriture de décorateurs.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Rend le décorateur plus rapide à exécuter
+- [x] Préserve les métadonnées de la fonction originale (nom, docstring, etc.)
+- [ ] Empêche l'appel de la fonction
+- [ ] Convertit la fonction en classe
+
+Le décorateur `@functools.wraps(func)` préserve les métadonnées de la fonction originale (comme son nom et sa docstring) dans la fonction enveloppeuse. Ceci est considéré comme une meilleure pratique lors de l'écriture de décorateurs.
+:::
 
 ## Décorateur avec paramètres
 
@@ -224,22 +218,17 @@ This is execution number 2
 Hi! My name is James
 ```
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Exemple de Compteur
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  Cet exemple de compteur est inspiré du <a href="https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV" target="_blank">tutoriel YouTube</a> de Patrick Loeber.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Exemple de Compteur**
+>
+> Cet exemple de compteur est inspiré du [tutoriel YouTube](https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV) de Patrick Loeber.
 
 ## Liens pertinents
 
-- <router-link to="/blog/python-decorators-for-beginners">Python Decorators: Simple Patterns to Level Up Your Code</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args and \*\*kwargs Made Easy</router-link>
-- <router-link to="/cheatsheet/functions">Functions</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args and Kwargs</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/callable">callable()</router-link>
+- [Python Decorators: Simple Patterns to Level Up Your Code](/blog/python-decorators-for-beginners)
+- [Python \*args and \*\*kwargs Made Easy](/blog/python-easy-args-kwargs)
+- [Functions](/cheatsheet/functions)
+- [Args and Kwargs](/cheatsheet/args-and-kwargs)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [callable()](/builtin/callable)

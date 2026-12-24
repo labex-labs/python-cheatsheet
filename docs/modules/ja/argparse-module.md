@@ -3,9 +3,7 @@ title: "Python Argparse モジュール - Python チートシート"
 description: "`argparse` モジュールを使うと、位置引数、オプション、フラグ、ヘルプメッセージを持つコマンドラインインターフェースを作成できます。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Argparse モジュール
-</base-title>
+# Python Argparse モジュール
 
 `argparse` モジュールを使うと、位置引数、オプション、フラグ、ヘルプメッセージを持つコマンドラインインターフェースを作成できます。
 
@@ -154,6 +152,6 @@ Hello Ada!
 
 ## 関連リンク
 
-- <router-link to="/modules/sys-module">モジュール: sys</router-link>
-- <router-link to="/cheatsheet/functions">チートシート: 関数</router-link>
-- <router-link to="/cheatsheet/control-flow">チートシート: 制御フロー</router-link>
+- [モジュール: sys](/modules/sys-module)
+- [チートシート: 関数](/cheatsheet/functions)
+- [チートシート: 制御フロー](/cheatsheet/control-flow)

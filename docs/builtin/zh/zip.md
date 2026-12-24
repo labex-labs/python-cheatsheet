@@ -3,18 +3,11 @@ title: 'Python zip() 内置函数 - Python 速查表'
 description: '并行迭代多个可迭代对象，生成包含每个对象中一个元素的元组。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python zip() 内置函数
-</base-title>
+# Python zip() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#zip">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    并行迭代多个可迭代对象，生成包含来自每个可迭代对象的项的元组。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#zip)**
+>
+> 并行迭代多个可迭代对象，生成包含来自每个可迭代对象的项的元组。
 
 ## 简介
 
@@ -123,12 +116,12 @@ print(summed)
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/lists-and-tuples/">列表和元组</router-link>
-- <router-link to="/cheatsheet/comprehensions/">推导式</router-link>
-- <router-link to="/builtin/slice/">slice()</router-link>
-- <router-link to="/builtin/sorted/">sorted()</router-link>
-- <router-link to="/builtin/sum/">sum()</router-link>
-- <router-link to="/builtin/map/">map()</router-link>
-- <router-link to="/builtin/filter/">filter()</router-link>
-- <router-link to="/builtin/enumerate/">enumerate()</router-link>
-- <router-link to="/modules/itertools-module/">Itertools 模块</router-link>
+- [列表和元组](/cheatsheet/lists-and-tuples/)
+- [推导式](/cheatsheet/comprehensions/)
+- [slice()](/builtin/slice/)
+- [sorted()](/builtin/sorted/)
+- [sum()](/builtin/sum/)
+- [map()](/builtin/map/)
+- [filter()](/builtin/filter/)
+- [enumerate()](/builtin/enumerate/)
+- [Itertools 模块](/modules/itertools-module/)

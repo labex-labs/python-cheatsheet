@@ -4,37 +4,23 @@ description: 'Python incluye varios tipos de datos integrados para ayudarnos a o
 labUrl: 'https://labex.io/es/labs/python-python-sets-633665?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Conjuntos de Python
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Conjuntos de Python
 
 Python viene equipado con varios tipos de datos incorporados para ayudarnos a organizar nuestros datos. Estas estructuras incluyen listas, diccionarios, tuplas y **conjuntos** (sets).
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    De la <a target="_blank" href="https://docs.python.org/3/tutorial/datastructures.html#sets">documentación</a> de Python 3
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Un conjunto es una colección desordenada sin elementos duplicados. Los usos básicos incluyen la prueba de pertenencia y la eliminación de entradas duplicadas.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **De la [documentación](https://docs.python.org/3/tutorial/datastructures.html#sets) de Python 3**
+>
+> Un conjunto es una colección desordenada sin elementos duplicados. Los usos básicos incluyen la prueba de pertenencia y la eliminación de entradas duplicadas.
 
-Lea <router-link to="/blog/python-sets-what-why-how">Python Sets: What, Why and How</router-link> para una referencia más profunda.
+Lea [Python Sets: What, Why and How](/blog/python-sets-what-why-how) para una referencia más profunda.
 
 ## Inicialización de un conjunto
 
 Hay dos formas de crear conjuntos: usando llaves `{}` y la función incorporada `set()`
 
-<base-warning>
-  <base-warning-title>
-    Conjuntos Vacíos
-  </base-warning-title>
-  <base-warning-content>
-    Al crear un conjunto, asegúrese de no usar llaves vacías <code>{}</code> o, en su lugar, obtendrá un diccionario vacío.
-  </base-warning-content>
-</base-warning>
+> **Conjuntos Vacíos**
+>
+> Al crear un conjunto, asegúrese de no usar llaves vacías `{}` o, en su lugar, obtendrá un diccionario vacío.
 
 ```python
 # Crear conjunto usando llaves o la función set()
@@ -64,17 +50,16 @@ s  # Devuelve {1, 2, 3, 4}
 {1, 2, 3, 4}
 ```
 
-<BaseQuiz id="cheatsheet-sets-1" correct="A">
-<template #question>
+:::quiz cheatsheet-sets-1
 ¿Qué sucede cuando crea un conjunto con valores duplicados?
-</template>
 
-<BaseQuizOption value="A" correct>A. Los duplicados se eliminan automáticamente</BaseQuizOption>
-<BaseQuizOption value="B">B. Se genera un error</BaseQuizOption>
-<BaseQuizOption value="C">C. El conjunto conserva todos los duplicados</BaseQuizOption>
-<BaseQuizOption value="D">D. Solo se conserva la primera ocurrencia</BaseQuizOption>
-<BaseQuizAnswer>Los conjuntos eliminan automáticamente los valores duplicados. Un conjunto es una colección desordenada sin elementos duplicados.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Los duplicados se eliminan automáticamente
+- [ ] Se genera un error
+- [ ] El conjunto conserva todos los duplicados
+- [ ] Solo se conserva la primera ocurrencia
+
+Los conjuntos eliminan automáticamente los valores duplicados. Un conjunto es una colección desordenada sin elementos duplicados.
+:::
 
 Y como tipo de dato desordenado, no se puede indexar.
 
@@ -159,17 +144,16 @@ s
 s.discard(3)
 ```
 
-<BaseQuiz id="cheatsheet-sets-2" correct="C">
-<template #question>
-¿Cuál es la diferencia entre los métodos <code>remove()</code> y <code>discard()</code> para conjuntos?
-</template>
+:::quiz cheatsheet-sets-2
+¿Cuál es la diferencia entre los métodos `remove()` y `discard()` para conjuntos?
 
-<BaseQuizOption value="A">A. <code>remove()</code> elimina un elemento, <code>discard()</code> elimina todos</BaseQuizOption>
-<BaseQuizOption value="B">B. No hay diferencia</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. <code>remove()</code> genera un error si el elemento no existe, <code>discard()</code> no lo hace</BaseQuizOption>
-<BaseQuizOption value="D">D. <code>remove()</code> es más rápido</BaseQuizOption>
-<BaseQuizAnswer>Ambos métodos eliminan un elemento de un conjunto, pero <code>remove()</code> genera un <code>KeyError</code> si el elemento no existe, mientras que <code>discard()</code> no hace nada si el elemento falta.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `remove()` elimina un elemento, `discard()` elimina todos
+- [ ] No hay diferencia
+- [x] `remove()` genera un error si el elemento no existe, `discard()` no lo hace
+- [ ] `remove()` es más rápido
+
+Ambos métodos eliminan un elemento de un conjunto, pero `remove()` genera un `KeyError` si el elemento no existe, mientras que `discard()` no hace nada si el elemento falta.
+:::
 
 ## set union
 
@@ -202,17 +186,16 @@ s1.intersection(s2, s3)  # o 's1 & s2 & s3' - devuelve {3}
 {3}
 ```
 
-<BaseQuiz id="cheatsheet-sets-3" correct="B">
-<template #question>
-¿Qué devuelve <code>intersection()</code> para los conjuntos?
-</template>
+:::quiz cheatsheet-sets-3
+¿Qué devuelve `intersection()` para los conjuntos?
 
-<BaseQuizOption value="A">A. Todos los elementos de todos los conjuntos</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Solo los elementos que son comunes a todos los conjuntos</BaseQuizOption>
-<BaseQuizOption value="C">C. Elementos en el primer conjunto pero no en los otros</BaseQuizOption>
-<BaseQuizOption value="D">D. Elementos en cualquiera de los conjuntos pero no en ambos</BaseQuizOption>
-<BaseQuizAnswer>El método <code>intersection()</code> devuelve un conjunto que contiene solo los elementos que están presentes en todos los conjuntos que se comparan.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Todos los elementos de todos los conjuntos
+- [x] Solo los elementos que son comunes a todos los conjuntos
+- [ ] Elementos en el primer conjunto pero no en los otros
+- [ ] Elementos en cualquiera de los conjuntos pero no en ambos
+
+El método `intersection()` devuelve un conjunto que contiene solo los elementos que están presentes en todos los conjuntos que se comparan.
+:::
 
 ## set difference
 
@@ -253,21 +236,20 @@ s1.symmetric_difference(s2)  # o 's1 ^ s2' - devuelve {1, 4}
 {1, 4}
 ```
 
-<BaseQuiz id="cheatsheet-sets-4" correct="D">
-<template #question>
-¿Qué devuelve <code>symmetric_difference()</code> para dos conjuntos?
-</template>
+:::quiz cheatsheet-sets-4
+¿Qué devuelve `symmetric_difference()` para dos conjuntos?
 
-<BaseQuizOption value="A">A. Todos los elementos de ambos conjuntos</BaseQuizOption>
-<BaseQuizOption value="B">B. Solo los elementos comunes a ambos conjuntos</BaseQuizOption>
-<BaseQuizOption value="C">C. Elementos en el primer conjunto pero no en el segundo</BaseQuizOption>
-<BaseQuizOption value="D" correct>D. Elementos en cualquiera de los conjuntos, pero no en ambos</BaseQuizOption>
-<BaseQuizAnswer>El método <code>symmetric_difference()</code> devuelve un conjunto que contiene elementos que están en cualquiera de los conjuntos, pero no en ambos conjuntos.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Todos los elementos de ambos conjuntos
+- [ ] Solo los elementos comunes a ambos conjuntos
+- [ ] Elementos en el primer conjunto pero no en el segundo
+- [x] Elementos en cualquiera de los conjuntos, pero no en ambos
+
+El método `symmetric_difference()` devuelve un conjunto que contiene elementos que están en cualquiera de los conjuntos, pero no en ambos conjuntos.
+:::
 
 ## Enlaces relevantes
 
-- <router-link to="/blog/python-data-types">Publicación del Blog Tipos de Datos de Python</router-link>
-- <router-link to="/blog/python-sets-what-why-how">Python Sets: What, Why and How</router-link>
-- <router-link to="/cheatsheet/dictionaries">Diccionarios de Python</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Listas y Tuplas de Python</router-link>
+- [Publicación del Blog Tipos de Datos de Python](/blog/python-data-types)
+- [Python Sets: What, Why and How](/blog/python-sets-what-why-how)
+- [Diccionarios de Python](/cheatsheet/dictionaries)
+- [Listas y Tuplas de Python](/cheatsheet/lists-and-tuples)

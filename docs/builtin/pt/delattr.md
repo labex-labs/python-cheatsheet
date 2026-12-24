@@ -3,22 +3,15 @@ title: 'Função Embutida Python delattr() - Folha de Dicas Python'
 description: "Este é um parente de setattr(). Os argumentos são um objeto e uma string. A string deve ser o nome de um dos atributos do objeto. A função exclui o atributo nomeado, desde que o objeto o permita. Por exemplo, delattr(x, 'foobar') é equivalente a del x.foobar."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in Python delattr()
-</base-title>
+# Função built-in Python delattr()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#delattr">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Este é um parente de `setattr()`. Os argumentos são um objeto e uma string. A string deve ser o nome de um dos atributos do objeto. A função exclui o atributo nomeado, desde que o objeto o permita. Por exemplo, `delattr(x, 'foobar')` é equivalente a `del x.foobar`.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#delattr)**
+>
+> Este é um parente de `setattr()`. Os argumentos são um objeto e uma string. A string deve ser o nome de um dos atributos do objeto. A função exclui o atributo nomeado, desde que o objeto o permita. Por exemplo, `delattr(x, 'foobar')` é equivalente a `del x.foobar`.
 
 ## Introdução
 
-A função `delattr()` em Python é usada para excluir um atributo de um objeto. É o oposto de `setattr()` e <router-link to="/builtin/getattr">`getattr()`</router-link>.
+A função `delattr()` em Python é usada para excluir um atributo de um objeto. É o oposto de `setattr()` e [`getattr()`](/builtin/getattr).
 
 ## Sintaxe
 
@@ -68,7 +61,7 @@ Error: age
 
 ## Links relevantes
 
-- <router-link :to="'/builtin/setattr'">`setattr()`</router-link>
-- <router-link :to="'/builtin/getattr'">`getattr()`</router-link>
-- <router-link :to="'/builtin/hasattr'">`hasattr()`</router-link>
-- <router-link :to="'/cheatsheet/oop-basics'">Noções Básicas de OOP</router-link>
+- [`setattr()`](/builtin/setattr)
+- [`getattr()`](/builtin/getattr)
+- [`hasattr()`](/builtin/hasattr)
+- [Noções Básicas de OOP](/cheatsheet/oop-basics)

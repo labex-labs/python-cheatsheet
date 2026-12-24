@@ -3,18 +3,11 @@ title: 'Fonction intégrée Python all() - Aide-mémoire Python'
 description: "Retourne True si tous les éléments de l'itérable sont vrais (ou si l'itérable est vide)."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python all()
-</base-title>
+# Fonction intégrée Python all()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Provenant de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#all">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Retourne True si tous les éléments de l'itérable sont vrais (ou si l'itérable est vide).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Provenant de la [documentation Python 3](https://docs.python.org/3/library/functions.html#all)**
+>
+> Retourne True si tous les éléments de l'itérable sont vrais (ou si l'itérable est vide).
 
 ## Introduction
 
@@ -45,12 +38,12 @@ True
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet : Flux de contrôle</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet : Compréhensions</router-link>
-- <router-link to="/blog/python-data-types">Blog : Types de données Python</router-link>
-- <router-link to="/builtin/any">any()</router-link>
-- <router-link to="/builtin/bool">bool()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Cheat Sheet : Flux de contrôle](/cheatsheet/control-flow)
+- [Cheat Sheet : Compréhensions](/cheatsheet/comprehensions)
+- [Blog : Types de données Python](/blog/python-data-types)
+- [any()](/builtin/any)
+- [bool()](/builtin/bool)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)

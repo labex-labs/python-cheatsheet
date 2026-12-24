@@ -3,22 +3,15 @@ title: 'Função Embutida map() em Python - Guia Rápido Python'
 description: 'Retorna um iterador que aplica a função a cada item do iterável, produzindo os resultados. Se argumentos iteráveis adicionais forem passados, a função deve aceitar esse número de argumentos e é aplicada aos itens de todos os iteráveis em paralelo. Com múltiplos iteráveis, o iterador para quando o iterável mais curto se esgota. Para casos em que as entradas da função já estão organizadas em tuplas de argumentos.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in map() do Python
-</base-title>
+# Função built-in map() do Python
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#map">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retorna um iterador que aplica a função a cada item do iterável, produzindo os resultados. Se argumentos iteráveis adicionais forem passados, a função deve aceitar esse número de argumentos e é aplicada aos itens de todos os iteráveis em paralelo. Com múltiplos iteráveis, o iterador para quando o iterável mais curto se esgota. Para casos em que as entradas da função já estão organizadas em <router-link to="/builtin/tuple">tuplas</router-link> de argumentos.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#map)**
+>
+> Retorna um iterador que aplica a função a cada item do iterável, produzindo os resultados. Se argumentos iteráveis adicionais forem passados, a função deve aceitar esse número de argumentos e é aplicada aos itens de todos os iteráveis em paralelo. Com múltiplos iteráveis, o iterador para quando o iterável mais curto se esgota. Para casos em que as entradas da função já estão organizadas em [tuplas](/builtin/tuple) de argumentos.
 
 ## Introdução
 
-A função map, _map(função, iterável)_ recebe um ou mais iteráveis, uma 'função de retorno de chamada' (frequentemente uma lambda), e retorna um "Objeto Map". O objeto map contém o resultado da função map aplicando o callback a cada elemento nos argumentos iteráveis. Map itera sobre os objetos iteráveis fornecidos simultaneamente. Ou seja, a cada passo, "i" na função map, o elemento no índice "i" de cada iterável estará disponível para a função map naquele momento. Você frequentemente desejará converter o objeto map resultante para uma <router-link to="/builtin/list">lista</router-link>, <router-link to="/builtin/tuple">tupla</router-link>, ou outra forma de objeto que seja mais conveniente de trabalhar depois de terminar o mapeamento.
+A função map, _map(função, iterável)_ recebe um ou mais iteráveis, uma 'função de retorno de chamada' (frequentemente uma lambda), e retorna um "Objeto Map". O objeto map contém o resultado da função map aplicando o callback a cada elemento nos argumentos iteráveis. Map itera sobre os objetos iteráveis fornecidos simultaneamente. Ou seja, a cada passo, "i" na função map, o elemento no índice "i" de cada iterável estará disponível para a função map naquele momento. Você frequentemente desejará converter o objeto map resultante para uma [lista](/builtin/list), [tupla](/builtin/tuple), ou outra forma de objeto que seja mais conveniente de trabalhar depois de terminar o mapeamento.
 
 \*\*\*Uma nota importante: A partir do lançamento do Python 3, se os iteráveis fornecidos ao map forem de comprimentos diferentes, o map irá parar e retornar quando atingir o número de passos correspondente ao comprimento do iterável mais curto.
 
@@ -26,7 +19,7 @@ A função map, _map(função, iterável)_ recebe um ou mais iteráveis, uma 'fu
 
 Função: recebe o item (ou itens) no índice correspondente ao passo atual do Map e dá o resultado retornado como um item para armazenar no Objeto Map. O tipo de elemento armazenado no objeto map será idêntico ao tipo retornado pela função.
 
-Iterável(eis): `<router-link to="/builtin/tuple">tupla</router-link>`, `<router-link to="/builtin/list">lista</router-link>`, `<router-link to="/builtin/range">range</router-link>`, `<router-link to="/builtin/dict">dicionário</router-link>`, `<router-link to="/builtin/set">conjunto</router-link>`, `<router-link to="/builtin/str">string</router-link>`.
+Iterável(eis): `[tupla](/builtin/tuple)`, `[lista](/builtin/list)`, `[range](/builtin/range)`, `[dicionário](/builtin/dict)`, `[conjunto](/builtin/set)`, `[string](/builtin/str)`.
 
 ## Um exemplo muito simples
 
@@ -91,10 +84,10 @@ Note como o comprimento da lista resultante é igual ao comprimento de list1?
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Funções (incluindo Lambdas)</router-link>
-- <router-link to="/cheatsheet/comprehensions">Cheat Sheet: Comprehensions</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Blog: Python Comprehensions Passo a Passo</router-link>
-- <router-link to="/modules/itertools-module">Módulo: itertools</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
+- [Cheat Sheet: Funções (incluindo Lambdas)](/cheatsheet/functions)
+- [Cheat Sheet: Comprehensions](/cheatsheet/comprehensions)
+- [Blog: Python Comprehensions Passo a Passo](/blog/python-comprehensions-step-by-step)
+- [Módulo: itertools](/modules/itertools-module)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)
+- [iter()](/builtin/iter)

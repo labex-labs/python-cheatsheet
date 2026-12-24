@@ -3,9 +3,7 @@ title: '파이썬 Datetime 모듈 - 파이썬 치트 시트'
 description: 'Datetime 모듈은 date, time, datetime 세 가지 데이터 타입을 제공하여 날짜 및 시간 작업을 가능하게 합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Datetime 모듈
-</base-title>
+# Python Datetime 모듈
 
 Datetime 모듈을 사용하면 날짜 및 시간 객체를 다룰 수 있습니다. 이 모듈은 `date`, `time`, `datetime`이라는 세 가지 추가 데이터 유형을 제공합니다.
 
@@ -438,8 +436,8 @@ datetime.datetime(2022, 7, 13, 21, 59, 41, 100883)
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/string-formatting">치트시트: 문자열 포맷팅</router-link>
-- <router-link to="/blog/python-data-types">블로그: Python 데이터 유형</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
+- [치트시트: 문자열 포맷팅](/cheatsheet/string-formatting)
+- [블로그: Python 데이터 유형](/blog/python-data-types)
+- [str()](/builtin/str)
+- [format()](/builtin/format)
+- [print()](/builtin/print)

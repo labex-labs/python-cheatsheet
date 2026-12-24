@@ -3,18 +3,11 @@ title: 'Fonction intégrée round() de Python - Aide-mémoire Python'
 description: "Retourne le nombre arrondi à la précision ndigits après la virgule. Si ndigits est omis ou est None, elle retourne l'entier le plus proche de sa valeur."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Fonction intégrée Python round()
-</base-title>
+# Fonction intégrée Python round()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Extrait de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#round">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Retourne le nombre arrondi à la précision ndigits après la virgule. Si ndigits est omis ou est None, il retourne l'entier le plus proche de son entrée.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Extrait de la [documentation Python 3](https://docs.python.org/3/library/functions.html#round)**
+>
+> Retourne le nombre arrondi à la précision ndigits après la virgule. Si ndigits est omis ou est None, il retourne l'entier le plus proche de son entrée.
 
 ## Introduction
 
@@ -47,9 +40,9 @@ print(round(3.5))
 
 ## Liens pertinents
 
-- <router-link to="/blog/python-data-types">Blog : Types de données Python</router-link>
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet : Formatage de chaînes</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/abs">abs()</router-link>
-- <router-link to="/builtin/float">float()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [Blog : Types de données Python](/blog/python-data-types)
+- [Cheat Sheet : Formatage de chaînes](/cheatsheet/string-formatting)
+- [format()](/builtin/format)
+- [abs()](/builtin/abs)
+- [float()](/builtin/float)
+- [int()](/builtin/int)

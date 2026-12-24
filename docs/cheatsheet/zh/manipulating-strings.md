@@ -4,11 +4,7 @@ description: "转义字符通过输入反斜杠 \ 后跟要插入的字符来创
 labUrl: 'https://labex.io/zh/labs/python-python-string-manipulation-633668?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-操作字符串
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# 操作字符串
 
 ## 转义字符
 
@@ -50,19 +46,18 @@ print(r"Hello there!\nHow are you?\nI\'m doing fine.")  # \n 按字面意思打�
 Hello there!\nHow are you?\nI\'m doing fine.
 ```
 
-原始字符串主要用于 <router-link to="/cheatsheet/regular-expressions">正则表达式</router-link> 定义。
+原始字符串主要用于 [正则表达式](/cheatsheet/regular-expressions) 定义。
 
-<BaseQuiz id="cheatsheet-manipulating-strings-1" correct="B">
-<template #question>
-Python 中以 <code>r</code> 为前缀的原始字符串的作用是什么？
-</template>
+:::quiz cheatsheet-manipulating-strings-1
+Python 中以 `r` 为前缀的原始字符串的作用是什么？
 
-<BaseQuizOption value="A">A. 将所有字符转换为大写</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 将反斜杠视为字面字符，忽略转义序列</BaseQuizOption>
-<BaseQuizOption value="C">C. 移除所有空格</BaseQuizOption>
-<BaseQuizOption value="D">D. 反转字符串</BaseQuizOption>
-<BaseQuizAnswer>以 <code>r</code> 为前缀的原始字符串将反斜杠视为字面字符，因此 <code>\n</code> 等转义序列不会被解释。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 将所有字符转换为大写
+- [x] 将反斜杠视为字面字符，忽略转义序列
+- [ ] 移除所有空格
+- [ ] 反转字符串
+
+以 `r` 为前缀的原始字符串将反斜杠视为字面字符，因此 `\n` 等转义序列不会被解释。
+:::
 
 ## 多行字符串
 
@@ -175,17 +170,16 @@ spam[::-1]
 '!dlrow olleH'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-2" correct="C">
-<template #question>
-<code>spam[::-1]</code> 对字符串做什么？
-</template>
+:::quiz cheatsheet-manipulating-strings-2
+`spam[::-1]` 对字符串做什么？
 
-<BaseQuizOption value="A">A. 返回第一个字符</BaseQuizOption>
-<BaseQuizOption value="B">B. 返回最后一个字符</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 反转字符串</BaseQuizOption>
-<BaseQuizOption value="D">D. 移除所有字符</BaseQuizOption>
-<BaseQuizAnswer>切片 <code>[::-1]</code> 通过向后遍历所有字符来反转字符串。<code>-1</code> 的步长值表示“向后移动”。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 返回第一个字符
+- [ ] 返回最后一个字符
+- [x] 反转字符串
+- [ ] 移除所有字符
+
+切片 `[::-1]` 通过向后遍历所有字符来反转字符串。`-1` 的步长值表示“向后移动”。
+:::
 
 ```python
 fizz = spam[0:5]
@@ -380,23 +374,22 @@ True
 True
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-3" correct="A">
-<template #question>
-<code>startswith()</code> 返回什么？
-</template>
+:::quiz cheatsheet-manipulating-strings-3
+`startswith()` 返回什么？
 
-<BaseQuizOption value="A" correct>A. 如果字符串以指定的子字符串开头，则返回 <code>True</code>，否则返回 <code>False</code></BaseQuizOption>
-<BaseQuizOption value="B">B. 匹配开头的子字符串</BaseQuizOption>
-<BaseQuizOption value="C">C. 子字符串开始的索引</BaseQuizOption>
-<BaseQuizOption value="D">D. 一个不带前缀的新字符串</BaseQuizOption>
-<BaseQuizAnswer><code>startswith()</code> 方法返回一个布尔值：如果字符串以指定的子字符串开头，则返回 <code>True</code>，否则返回 <code>False</code>。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 如果字符串以指定的子字符串开头，则返回 `True`，否则返回 `False`
+- [ ] 匹配开头的子字符串
+- [ ] 子字符串开始的索引
+- [ ] 一个不带前缀的新字符串
+
+`startswith()` 方法返回一个布尔值：如果字符串以指定的子字符串开头，则返回 `True`，否则返回 `False`。
+:::
 
 ## join() 和 split()
 
 ### join()
 
-`join()` 方法接受可迭代对象（如 <router-link to="/cheatsheet/lists-and-tuples">列表</router-link>、<router-link to="/cheatsheet/dictionaries">字典</router-link>、<router-link to="/cheatsheet/lists-and-tuples#the-tuple-data-type">元组</router-link> 或 <router-link to="/cheatsheet/sets">集合</router-link>）中的所有项，并将它们连接成一个字符串。您也可以指定一个分隔符。
+`join()` 方法接受可迭代对象（如 [列表](/cheatsheet/lists-and-tuples)、[字典](/cheatsheet/dictionaries)、[元组](/cheatsheet/lists-and-tuples#tuple) 或 [集合](/cheatsheet/sets)）中的所有项，并将它们连接成一个字符串。您也可以指定一个分隔符。
 
 ```python
 ''.join(['My', 'name', 'is', 'Simon'])
@@ -474,17 +467,16 @@ True
 ['', 'My', '', 'name', 'is', '', 'Simon']
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-4" correct="B">
-<template #question>
-对字符串调用 <code>split()</code> 会返回什么？
-</template>
+:::quiz cheatsheet-manipulating-strings-4
+对字符串调用 `split()` 会返回什么？
 
-<BaseQuizOption value="A">A. 一个字符串</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 一个字符串列表</BaseQuizOption>
-<BaseQuizOption value="C">C. 一个字符串元组</BaseQuizOption>
-<BaseQuizOption value="D">D. 一个字典</BaseQuizOption>
-<BaseQuizAnswer><code>split()</code> 方法将一个字符串分割成一个子字符串列表。默认情况下，它按空格分割，但您可以指定不同的分隔符。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 一个字符串
+- [x] 一个字符串列表
+- [ ] 一个字符串元组
+- [ ] 一个字典
+
+`split()` 方法将一个字符串分割成一个子字符串列表。默认情况下，它按空格分割，但您可以指定不同的分隔符。
+:::
 
 ## 使用 rjust(), ljust() 和 center() 进行文本对齐
 
@@ -659,24 +651,23 @@ sentence.replace("apples", "oranges")
 'I like oranges, Apples are my favorite fruit'
 ```
 
-<BaseQuiz id="cheatsheet-manipulating-strings-5" correct="C">
-<template #question>
-<code>replace()</code> 方法返回什么？
-</template>
+:::quiz cheatsheet-manipulating-strings-5
+`replace()` 方法返回什么？
 
-<BaseQuizOption value="A">A. 修改原始字符串</BaseQuizOption>
-<BaseQuizOption value="B">B. 返回 <code>None</code></BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 返回一个已进行替换的新字符串</BaseQuizOption>
-<BaseQuizOption value="D">D. 返回一个被替换字符串的列表</BaseQuizOption>
-<BaseQuizAnswer><code>replace()</code> 方法返回一个新字符串，其中旧子字符串的所有出现都替换为新子字符串。原始字符串不会被修改。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 修改原始字符串
+- [ ] 返回 `None`
+- [x] 返回一个已进行替换的新字符串
+- [ ] 返回一个被替换字符串的列表
+
+`replace()` 方法返回一个新字符串，其中旧子字符串的所有出现都替换为新子字符串。原始字符串不会被修改。
+:::
 
 ## 相关链接
 
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/repr">repr()</router-link>
-- <router-link to="/builtin/input">input()</router-link>
-- <router-link to="/cheatsheet/string-formatting">字符串格式化</router-link>
-- <router-link to="/cheatsheet/regular-expressions">正则表达式</router-link>
+- [format()](/builtin/format)
+- [len()](/builtin/len)
+- [str()](/builtin/str)
+- [repr()](/builtin/repr)
+- [input()](/builtin/input)
+- [字符串格式化](/cheatsheet/string-formatting)
+- [正则表达式](/cheatsheet/regular-expressions)

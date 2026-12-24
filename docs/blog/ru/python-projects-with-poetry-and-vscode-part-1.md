@@ -5,32 +5,15 @@ date: 'April 12, 2019'
 updated: 'July 3, 2022'
 tags: 'python, intermediate, vscode, packaging'
 socialImage: '/blog/poetry-1.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Проекты на Python с Poetry и VSCode. Часть 1: Шпаргалка по Python."
-    description: "Использование Poetry для создания проекта, управления зависимостями и публикации на PyPI. Интеграция Pytest, Black и Flake8 в VSCode непосредственно из виртуального окружения."
-    date: "April 12, 2019"
-    updated: "July 3, 2022"
-    tags: "python, intermediate, vscode, packaging"
-    socialImage: "/blog/poetry-1.jpg"
-</route>
-
-<blog-title-header :frontmatter="frontmatter" title="Проекты на Python с Poetry и VSCode. Часть 1: Шпаргалка по Python." />
+# Проекты на Python с Poetry и VSCode. Часть 1: Шпаргалка по Python.
 
 Виртуальное окружение — это изолированная установка Python, предназначенная для того, чтобы избежать заполнения нашей базовой установки библиотеками, которые мы можем использовать только для одного проекта. Оно также позволяет нам управлять несколькими версиями одного и того же пакета в разных проектах. Например, нам может понадобиться Django 4.1 для одного проекта и 1.9 для другого.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python Poetry
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Poetry — это инструмент для обработки установки зависимостей, а также для сборки и упаковки пакетов Python. Для всего этого ему нужен только один файл: новый, <a target="_blank" href="https://www.python.org/dev/peps/pep-0518/">стандартизированный</a> <code>pyproject.toml</code>. Другими словами, poetry использует <code>pyproject.toml</code> для замены <code>setup.py</code>, <code>requirements.txt</code>, <code>setup.cfg</code>, <code>MANIFEST.in</code> и недавно добавленного <code>Pipfile</code>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python Poetry**
+>
+> Poetry — это инструмент для обработки установки зависимостей, а также для сборки и упаковки пакетов Python. Для всего этого ему нужен только один файл: новый, [стандартизированный](https://www.python.org/dev/peps/pep-0518/) `pyproject.toml`. Другими словами, poetry использует `pyproject.toml` для замены `setup.py`, `requirements.txt`, `setup.cfg`, `MANIFEST.in` и недавно добавленного `Pipfile`.
 
 В этой серии статей мы будем использовать [Poetry](https://poetry.eustace.io/) для управления нашими зависимостями, создания простого проекта и, с помощью одной команды, публикации его на [PyPI](https://pypi.org/).
 
@@ -40,7 +23,7 @@ meta:
 - Создадим Виртуальное окружение.
 - Управлять зависимостями.
 
-Во <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">второй статье</router-link> мы:
+Во [второй статье](/blog/python-projects-with-poetry-and-vscode-part-2) мы:
 
 - Добавим наше виртуальное окружение в [VSCode](https://code.visualstudio.com/).
 - Интегрируем наши dev-зависимости:
@@ -48,7 +31,7 @@ meta:
   - _Black_
   - _Pytest_
 
-И, наконец, в <router-link to="/blog/python-projects-with-poetry-and-vscode-part-3">третьей статье</router-link> мы:
+И, наконец, в [третьей статье](/blog/python-projects-with-poetry-and-vscode-part-3) мы:
 
 - Напишем пример библиотеки.
 - Соберем наш проект с помощью _Poetry_.
@@ -93,7 +76,7 @@ how-long
     └── test_how_long.py
 ```
 
-Для получения исчерпывающего руководства по работе с путями к файлам и каталогам, что важно для управления структурами проектов, см. страницу <router-link to="/cheatsheet/file-directory-path">Пути к файлам и каталогам</router-link>.
+Для получения исчерпывающего руководства по работе с путями к файлам и каталогам, что важно для управления структурами проектов, см. страницу [Пути к файлам и каталогам](/cheatsheet/file-directory-path).
 
 > Примечание: Чтобы иметь возможность опубликовать свой проект, вам нужно доступное имя. Используйте для этого поиск [PyPI](https://pypi.org/).
 
@@ -225,6 +208,6 @@ poetry remove -D mypy
 | `poetry remove -D [package-name]` | Удалить dev-пакет из Виртуального окружения.     |
 | `poetry self:update`              | Обновить poetry до последней стабильной версии.  |
 
-Во <router-link to="/blog/python-projects-with-poetry-and-vscode-part-2">второй статье</router-link> мы рассмотрим больше команд _Poetry_, добавим наше Виртуальное окружение в _VSCode_ и используем установленные нами dev-пакеты для линтинга (Flake8), форматирования (Black) и тестирования (Pytest) нашего кода внутри редактора. Наконец, в третьей статье мы напишем и опубликуем пример библиотеки на _PyPI_.
+Во [второй статье](/blog/python-projects-with-poetry-and-vscode-part-2) мы рассмотрим больше команд _Poetry_, добавим наше Виртуальное окружение в _VSCode_ и используем установленные нами dev-пакеты для линтинга (Flake8), форматирования (Black) и тестирования (Pytest) нашего кода внутри редактора. Наконец, в третьей статье мы напишем и опубликуем пример библиотеки на _PyPI_.
 
 Есть сомнения или предложения? Пожалуйста, оставьте комментарий.

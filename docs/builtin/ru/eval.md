@@ -3,18 +3,11 @@ title: 'Встроенная функция Python eval() - Шпаргалка �
 description: 'Аргументы: строка, а также необязательные словари globals и locals. Если предоставлен, globals должен быть словарем. Если предоставлен, locals может быть любым отображаемым объектом.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python eval()
-</base-title>
+# Встроенная функция Python eval()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#eval">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Аргументами являются строка и необязательные globals и locals. Если предоставлены, globals должны быть словарем. Если предоставлены, locals может быть любым отображающим объектом.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#eval)**
+>
+> Аргументами являются строка и необязательные globals и locals. Если предоставлены, globals должны быть словарем. Если предоставлены, locals может быть любым отображающим объектом.
 
 ## Introduction
 
@@ -47,12 +40,12 @@ eval('x == 10')
 True
 ```
 
-Функция `eval()` также может использоваться с функцией <router-link to="/builtin/print">print()</router-link> для вывода результата в консоль.
+Функция `eval()` также может использоваться с функцией [print()](/builtin/print) для вывода результата в консоль.
 
 ## Relevant links
 
-- <router-link :to="'/builtin/compile'">`compile()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Debugging</router-link>
+- [`compile()`](/builtin/compile)
+- [`exec()`](/builtin/exec)
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [Debugging](/cheatsheet/debugging)

@@ -3,18 +3,11 @@ title: 'Fonction intégrée divmod() en Python - Aide-mémoire Python'
 description: "Prend deux nombres (non complexes) en arguments et retourne une paire de nombres comprenant leur quotient et leur reste lors de la division entière. Avec des types d'opérandes mixtes, les règles des opérateurs arithmétiques binaires s'appliquent."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-La fonction intégrée Python divmod()
-</base-title>
+# La fonction intégrée Python divmod()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Extrait de la <a target="_blank" href="https://docs.python.org/3/library/functions.html#divmod">documentation Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Prend deux nombres (non complexes) comme arguments et retourne une paire de nombres constituée de leur quotient et de leur reste lors de la division entière. Avec des types d'opérandes mixtes, les règles des opérateurs arithmétiques binaires s'appliquent.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Extrait de la [documentation Python 3](https://docs.python.org/3/library/functions.html#divmod)**
+>
+> Prend deux nombres (non complexes) comme arguments et retourne une paire de nombres constituée de leur quotient et de leur reste lors de la division entière. Avec des types d'opérandes mixtes, les règles des opérateurs arithmétiques binaires s'appliquent.
 
 ## Introduction
 
@@ -42,8 +35,8 @@ print(divmod(7, 2))
 
 ## Liens pertinents
 
-- <router-link :to="'/cheatsheet/lists-and-tuples'">Listes et Tuples</router-link>
-- <router-link :to="'/blog/python-data-types'">Types de données Python</router-link>
-- <router-link :to="'/builtin/int'">`int()`</router-link>
-- <router-link :to="'/builtin/float'">`float()`</router-link>
-- <router-link :to="'/builtin/tuple'">`tuple()`</router-link>
+- [Listes et Tuples](/cheatsheet/lists-and-tuples)
+- [Types de données Python](/blog/python-data-types)
+- [`int()`](/builtin/int)
+- [`float()`](/builtin/float)
+- [`tuple()`](/builtin/tuple)

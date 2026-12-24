@@ -3,9 +3,7 @@ title: "Python Logging 模块 - Python 速查表"
 description: "`logging` 模块可以让你以统一的方式记录 debug、info、warning、error 和 exception 消息。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Logging 模块
-</base-title>
+# Python Logging 模块
 
 `logging` 模块可以让你以一致的方式记录 debug、info、warning、error 和 exception 消息。
 
@@ -107,6 +105,6 @@ ZeroDivisionError: division by zero
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/debugging">速查表：调试</router-link>
-- <router-link to="/cheatsheet/exception-handling">速查表：异常处理</router-link>
-- <router-link to="/modules/sys-module">模块：sys</router-link>
+- [速查表：调试](/cheatsheet/debugging)
+- [速查表：异常处理](/cheatsheet/exception-handling)
+- [模块：sys](/modules/sys-module)

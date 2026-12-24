@@ -3,18 +3,11 @@ title: 'Встроенная функция Python next() - Шпаргалка �
 description: 'Извлекает следующий элемент итератора, вызывая его метод __next__(). Если указано значение по умолчанию, оно возвращается при исчерпании итератора, в противном случае вызывается исключение StopIteration.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python next()
-</base-title>
+# Встроенная функция Python next()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#next">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Извлекает следующий элемент из итератора, вызывая его метод __next__(). Если указано значение по умолчанию (default), оно возвращается, если итератор исчерпан, в противном случае вызывается StopIteration.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#next)**
+>
+> Извлекает следующий элемент из итератора, вызывая его метод __next__(). Если указано значение по умолчанию (default), оно возвращается, если итератор исчерпан, в противном случае вызывается StopIteration.
 
 ## Введение
 
@@ -75,9 +68,9 @@ print(next(i))
 
 ## Связанные ссылки
 
-- <router-link to="/cheatsheet/control-flow">Шпаргалка: Управление потоком (циклы for)</router-link>
-- <router-link to="/modules/itertools-module">Модуль: itertools</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
+- [Шпаргалка: Управление потоком (циклы for)](/cheatsheet/control-flow)
+- [Модуль: itertools](/modules/itertools-module)
+- [iter()](/builtin/iter)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)

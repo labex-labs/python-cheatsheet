@@ -4,11 +4,7 @@ description: 'Es el nombre del ámbito en el que se ejecuta el código de nivel 
 labUrl: 'https://labex.io/es/labs/python-python-main-function-633661?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Entorno de script de nivel superior principal
-</base-title>
-
-<base-lab-url :url="frontmatter.labUrl" />
+# Entorno de script de nivel superior principal
 
 ## Qué es
 
@@ -37,17 +33,16 @@ if __name__ == "__main__":  # Solo se ejecuta cuando se ejecuta el archivo, no c
     add(3, 5)
 ```
 
-<BaseQuiz id="cheatsheet-main-1" correct="B">
-<template #question>
-¿Cuál es el valor de <code>__name__</code> cuando un archivo Python se ejecuta directamente como un script?
-</template>
+:::quiz cheatsheet-main-1
+¿Cuál es el valor de `__name__` cuando un archivo Python se ejecuta directamente como un script?
 
-<BaseQuizOption value="A">A. El nombre del archivo</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>"**main**"</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. <code>True</code></BaseQuizOption>
-<BaseQuizAnswer>Cuando un archivo Python se ejecuta directamente como un script, <code>**name**</code> se establece en <code>"**main**"</code>. Cuando el archivo se importa como un módulo, <code>**name**</code> se establece en el nombre del módulo.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] El nombre del archivo
+- [x] `"__main__"`
+- [ ] `None`
+- [ ] `True`
+
+Cuando un archivo Python se ejecuta directamente como un script, `__name__` se establece en `"__main__"`. Cuando el archivo se importa como un módulo, `__name__` se establece en el nombre del módulo.
+:::
 
 ## Ventajas
 
@@ -56,21 +51,20 @@ if __name__ == "__main__":  # Solo se ejecuta cuando se ejecuta el archivo, no c
 3. Los archivos de Python pueden actuar como módulos reutilizables o como programas independientes.
 4. `if __name__ == "__main__":` se utiliza para ejecutar algo de código solo si el archivo se ejecuta directamente y no se está importando.
 
-<BaseQuiz id="cheatsheet-main-2" correct="A">
-<template #question>
-¿Cuál es el propósito principal de usar <code>if __name__ == "__main__":</code>?
-</template>
+:::quiz cheatsheet-main-2
+¿Cuál es el propósito principal de usar `if __name__ == "__main__":`?
 
-<BaseQuizOption value="A" correct>A. Ejecutar código solo cuando el archivo se ejecuta directamente, no cuando se importa</BaseQuizOption>
-<BaseQuizOption value="B">B. Evitar que el archivo sea importado</BaseQuizOption>
-<BaseQuizOption value="C">C. Hacer que el archivo se ejecute más rápido</BaseQuizOption>
-<BaseQuizOption value="D">D. Ocultar código a otros módulos</BaseQuizOption>
-<BaseQuizAnswer>El modismo <code>if **name** == "**main**":</code> permite que un archivo de Python actúe tanto como un módulo reutilizable como un programa independiente. El código dentro de este bloque solo se ejecuta cuando el archivo se ejecuta directamente, no cuando se importa.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Ejecutar código solo cuando el archivo se ejecuta directamente, no cuando se importa
+- [ ] Evitar que el archivo sea importado
+- [ ] Hacer que el archivo se ejecute más rápido
+- [ ] Ocultar código a otros módulos
+
+El modismo `if __name__ == "__main__":` permite que un archivo de Python actúe tanto como un módulo reutilizable como un programa independiente. El código dentro de este bloque solo se ejecuta cuando el archivo se ejecuta directamente, no cuando se importa.
+:::
 
 ## Enlaces relevantes
 
-- <router-link to="/cheatsheet/functions">Funciones</router-link>
-- <router-link to="/cheatsheet/packaging">Empaquetado</router-link>
-- <router-link to="/blog/python-projects-with-poetry-and-vscode-part-1">Proyectos de Python con Poetry y VSCode. Parte 1</router-link>
-- <router-link to="/builtin/import">import()</router-link>
+- [Funciones](/cheatsheet/functions)
+- [Empaquetado](/cheatsheet/packaging)
+- [Proyectos de Python con Poetry y VSCode. Parte 1](/blog/python-projects-with-poetry-and-vscode-part-1)
+- [import()](/builtin/import)

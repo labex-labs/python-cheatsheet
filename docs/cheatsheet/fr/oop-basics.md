@@ -4,20 +4,11 @@ description: 'La Programmation Orientée Objet (POO) est un paradigme centré su
 labUrl: 'https://labex.io/fr/labs/python-python-oop-basics-633662?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Bases de la POO en Python
-</base-title>
+# Bases de la POO en Python
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a href="https://en.wikipedia.org/wiki/Object-oriented_programming">Programmation Orientée Objet</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    La programmation orientée objet (POO) est un paradigme de programmation basé sur le concept d'« objets », qui peuvent contenir des données et du code. Les données se présentent sous forme de champs (souvent appelés attributs ou propriétés), et le code sous forme de procédures (souvent appelées méthodes).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Programmation Orientée Objet](https://en.wikipedia.org/wiki/Object-oriented_programming)**
+>
+> La programmation orientée objet (POO) est un paradigme de programmation basé sur le concept d'« objets », qui peuvent contenir des données et du code. Les données se présentent sous forme de champs (souvent appelés attributs ou propriétés), et le code sous forme de procédures (souvent appelées méthodes).
 
 ## Encapsulation
 
@@ -61,17 +52,16 @@ print(obj.__private_var)    # AttributeError: 'MyClass' object has no attribute 
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-1" correct="B">
-<template #question>
+:::quiz cheatsheet-oop-basics-1
 Comment indiquez-vous une variable protégée en Python ?
-</template>
 
-<BaseQuizOption value="A">A. Préfixe de deux traits de soulignement : <code>**variable</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. Préfixe de trait de soulignement unique : <code>_variable</code></BaseQuizOption>
-<BaseQuizOption value="C">C. Aucun trait de soulignement nécessaire</BaseQuizOption>
-<BaseQuizOption value="D">D. Préfixe de trois traits de soulignement : <code>_**variable</code></BaseQuizOption>
-<BaseQuizAnswer>En Python, un préfixe de trait de soulignement unique (<code>\_variable</code>) indique une variable protégée, ce qui est une convention signifiant qu'elle doit être utilisée à l'intérieur de la classe ou de ses sous-classes. Deux traits de soulignement (<code>\_\_variable</code>) indiquent une variable privée.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Préfixe de deux traits de soulignement : `**variable`
+- [x] Préfixe de trait de soulignement unique : `_variable`
+- [ ] Aucun trait de soulignement nécessaire
+- [ ] Préfixe de trois traits de soulignement : `_**variable`
+
+En Python, un préfixe de trait de soulignement unique (`_variable`) indique une variable protégée, ce qui est une convention signifiant qu'elle doit être utilisée à l'intérieur de la classe ou de ses sous-classes. Deux traits de soulignement (`__variable`) indiquent une variable privée.
+:::
 
 ## Héritage
 
@@ -128,17 +118,16 @@ cat.speak()   # sortie : Meow!
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-2" correct="A">
-<template #question>
+:::quiz cheatsheet-oop-basics-2
 Qu'est-ce que l'héritage en POO Python ?
-</template>
 
-<BaseQuizOption value="A" correct>A. Un mécanisme par lequel une classe peut hériter des attributs et des méthodes d'une autre classe</BaseQuizOption>
-<BaseQuizOption value="B">B. Une façon de copier des objets</BaseQuizOption>
-<BaseQuizOption value="C">C. Une méthode pour supprimer des classes</BaseQuizOption>
-<BaseQuizOption value="D">D. Une fonction intégrée</BaseQuizOption>
-<BaseQuizAnswer>L'héritage permet à une classe (enfant/sous-classe) d'hériter des attributs et des méthodes d'une autre classe (parent/classe de base). Cela favorise la réutilisation du code et permet de créer une hiérarchie de classes.</BaseQuizAnswer>
-</BaseQuiz>
+- [x] Un mécanisme par lequel une classe peut hériter des attributs et des méthodes d'une autre classe
+- [ ] Une façon de copier des objets
+- [ ] Une méthode pour supprimer des classes
+- [ ] Une fonction intégrée
+
+L'héritage permet à une classe (enfant/sous-classe) d'hériter des attributs et des méthodes d'une autre classe (parent/classe de base). Cela favorise la réutilisation du code et permet de créer une hiérarchie de classes.
+:::
 
 ## Polymorphisme
 
@@ -189,17 +178,16 @@ for shape in shapes:
 
 ```
 
-<BaseQuiz id="cheatsheet-oop-basics-3" correct="C">
-<template #question>
+:::quiz cheatsheet-oop-basics-3
 Qu'est-ce que le polymorphisme en POO Python ?
-</template>
 
-<BaseQuizOption value="A">A. Créer plusieurs classes portant le même nom</BaseQuizOption>
-<BaseQuizOption value="B">B. Cacher les détails d'implémentation</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. La capacité d'utiliser des objets de différentes classes d'une manière uniforme via une interface commune</BaseQuizOption>
-<BaseQuizOption value="D">D. Copier des objets</BaseQuizOption>
-<BaseQuizAnswer>Le polymorphisme vous permet d'écrire du code qui peut fonctionner avec des objets de différentes classes d'une manière uniforme. Différentes classes peuvent implémenter le même nom de méthode, et Python appellera l'implémentation appropriée en fonction du type de l'objet.</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] Créer plusieurs classes portant le même nom
+- [ ] Cacher les détails d'implémentation
+- [x] La capacité d'utiliser des objets de différentes classes d'une manière uniforme via une interface commune
+- [ ] Copier des objets
+
+Le polymorphisme vous permet d'écrire du code qui peut fonctionner avec des objets de différentes classes d'une manière uniforme. Différentes classes peuvent implémenter le même nom de méthode, et Python appellera l'implémentation appropriée en fonction du type de l'objet.
+:::
 
 ## Abstraction
 
@@ -255,14 +243,14 @@ Ce sont quelques-uns des principes de base de la POO en Python. Cette page est a
 
 ## Liens pertinents
 
-- <router-link to="/cheatsheet/functions">Fonctions</router-link>
-- <router-link to="/cheatsheet/decorators">Décorateurs</router-link>
-- <router-link to="/cheatsheet/exception-handling">Gestion des Exceptions</router-link>
-- <router-link to="/cheatsheet/dataclasses">Dataclasses</router-link>
-- <router-link to="/builtin/object">object()</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/isinstance">isinstance()</router-link>
-- <router-link to="/builtin/issubclass">issubclass()</router-link>
-- <router-link to="/builtin/super">super()</router-link>
+- [Fonctions](/cheatsheet/functions)
+- [Décorateurs](/cheatsheet/decorators)
+- [Gestion des Exceptions](/cheatsheet/exception-handling)
+- [Dataclasses](/cheatsheet/dataclasses)
+- [object()](/builtin/object)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [isinstance()](/builtin/isinstance)
+- [issubclass()](/builtin/issubclass)
+- [super()](/builtin/super)

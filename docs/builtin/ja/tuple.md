@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 tuple() - Python チートシート'
 description: 'tuple は関数ではなく、タプルとシーケンス型（list、tuple、range）で文書化されている不変のシーケンス型です。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python tuple() ビルトイン関数
-</base-title>
+# Python tuple() ビルトイン関数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#tuple">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    tuple は関数というより、実際にはイミュータブルなシーケンス型であり、Tuples and Sequence Types — list, tuple, range で文書化されています。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#tuple)より**
+>
+> tuple は関数というより、実際にはイミュータブルなシーケンス型であり、Tuples and Sequence Types — list, tuple, range で文書化されています。
 
 ## Introduction
 
@@ -49,15 +42,15 @@ print(my_tuple)
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/lists-and-tuples">Cheat Sheet: リストとタプル</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Cheat Sheet: \*args と \*\*kwargs</router-link>
-- <router-link to="/blog/python-data-types">Blog: Python データ型</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Blog: \*args と \*\*kwargs の解説</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/set">set()</router-link>
-- <router-link to="/builtin/dict">dict()</router-link>
+- [Cheat Sheet: リストとタプル](/cheatsheet/lists-and-tuples)
+- [Cheat Sheet: \*args と \*\*kwargs](/cheatsheet/args-and-kwargs)
+- [Blog: Python データ型](/blog/python-data-types)
+- [Blog: \*args と \*\*kwargs の解説](/blog/python-easy-args-kwargs)
+- [len()](/builtin/len)
+- [sorted()](/builtin/sorted)
+- [reversed()](/builtin/reversed)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [list()](/builtin/list)
+- [set()](/builtin/set)
+- [dict()](/builtin/dict)

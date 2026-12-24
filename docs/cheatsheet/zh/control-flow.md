@@ -4,20 +4,11 @@ description: '控制流是单个语句、指令或函数调用执行或评估的
 labUrl: 'https://labex.io/zh/labs/python-python-control-flow-633651?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 控制流
-</base-title>
+# Python 控制流
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-<base-disclaimer>
-  <base-disclaimer-title>
-    Python 控制流
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  控制流是单个语句、指令或函数调用被执行或求值的顺序。Python 程序的控制流由条件语句、循环和函数调用来调节。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Python 控制流**
+>
+> 控制流是单个语句、指令或函数调用被执行或求值的顺序。Python 程序的控制流由条件语句、循环和函数调用来调节。
 
 ## 比较运算符
 
@@ -90,17 +81,16 @@ True
 False
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-1" correct="B">
-<template #question>
-<code>'hello' == 'Hello'</code> 的评估结果是什么？
-</template>
+:::quiz cheatsheet-control-flow-1
+`'hello' == 'Hello'` 的评估结果是什么？
 
-<BaseQuizOption value="A">A. <code>True</code></BaseQuizOption>
-<BaseQuizOption value="B" correct>B. <code>False</code></BaseQuizOption>
-<BaseQuizOption value="C">C. <code>None</code></BaseQuizOption>
-<BaseQuizOption value="D">D. 抛出错误</BaseQuizOption>
-<BaseQuizAnswer>Python 中的字符串比较是区分大小写的。<code>'hello'</code> 和 <code>'Hello'</code> 是不同的字符串，因此比较结果为 <code>False</code>。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] `True`
+- [x] `False`
+- [ ] `None`
+- [ ] 抛出错误
+
+Python 中的字符串比较是区分大小写的。`'hello'` 和 `'Hello'` 是不同的字符串，因此比较结果为 `False`。
+:::
 
 ## 布尔运算符
 
@@ -230,17 +220,16 @@ else:  # 如果 if 条件为 False，则执行
 You are not George
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-2" correct="B">
-<template #question>
-在 if-else 语句中，<code>else</code> 块何时执行？
-</template>
+:::quiz cheatsheet-control-flow-2
+在 if-else 语句中，`else` 块何时执行？
 
-<BaseQuizOption value="A">A. 总是</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 仅当 <code>if</code> 条件（以及所有 <code>elif</code> 条件（如果存在））为 <code>False</code> 时</BaseQuizOption>
-<BaseQuizOption value="C">C. 仅当 <code>if</code> 条件为 <code>True</code> 时</BaseQuizOption>
-<BaseQuizOption value="D">D. 从不</BaseQuizOption>
-<BaseQuizAnswer>只有当 <code>if</code> 条件和所有 <code>elif</code> 条件（如果存在）都评估为 <code>False</code> 时，<code>else</code> 块才会执行。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 总是
+- [x] 仅当 `if` 条件（以及所有 `elif` 条件（如果存在））为 `False` 时
+- [ ] 仅当 `if` 条件为 `True` 时
+- [ ] 从不
+
+只有当 `if` 条件和所有 `elif` 条件（如果存在）都评估为 `False` 时，`else` 块才会执行。
+:::
 
 只有在 `if` 语句的表达式为 `False` 之后，才会评估并执行 `elif` 语句：
 
@@ -339,25 +328,15 @@ teen
 
 ## Switch-Case 语句
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Switch-Case 语句
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  在计算机编程语言中，switch 语句是一种选择控制机制，用于通过搜索和映射来允许变量或表达式的值改变程序的控制流执行。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Switch-Case 语句**
+>
+> 在计算机编程语言中，switch 语句是一种选择控制机制，用于通过搜索和映射来允许变量或表达式的值改变程序的控制流执行。
 
 _Switch-Case 语句_，或**结构化模式匹配**，首次通过 [PEP 622](https://peps.python.org/pep-0622/) 引入于 2020 年，并于 2022 年 9 月随 **Python 3.10** 正式发布。
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    官方教程
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  <a href="https://peps.python.org/pep-0636/" target="_blank">PEP 636</a> 为 Python 模式匹配或 Switch-Case 语句提供了官方教程。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **官方教程**
+>
+> [PEP 636](https://peps.python.org/pep-0636/) 为 Python 模式匹配或 Switch-Case 语句提供了官方教程。
 
 ### 匹配单个值
 
@@ -497,17 +476,16 @@ Hello, world.
 Hello, world.
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-3" correct="A">
-<template #question>
-<code>while</code> 循环做什么？
-</template>
+:::quiz cheatsheet-control-flow-3
+`while` 循环做什么？
 
-<BaseQuizOption value="A" correct>A. 只要条件为 <code>True</code> 就重复执行代码</BaseQuizOption>
-<BaseQuizOption value="B">B. 只执行代码一次</BaseQuizOption>
-<BaseQuizOption value="C">C. 执行固定次数的代码</BaseQuizOption>
-<BaseQuizOption value="D">D. 跳过代码执行</BaseQuizOption>
-<BaseQuizAnswer><code>while</code> 循环只要条件评估为 <code>True</code> 就重复执行一段代码。当条件变为 <code>False</code> 时，循环停止。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 只要条件为 `True` 就重复执行代码
+- [ ] 只执行代码一次
+- [ ] 执行固定次数的代码
+- [ ] 跳过代码执行
+
+`while` 循环只要条件评估为 `True` 就重复执行一段代码。当条件变为 `False` 时，循环停止。
+:::
 
 ## break 语句
 
@@ -570,17 +548,16 @@ Milo
 Loki
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-4" correct="C">
-<template #question>
-<code>for</code> 循环迭代什么？
-</template>
+:::quiz cheatsheet-control-flow-4
+`for` 循环迭代什么？
 
-<BaseQuizOption value="A">A. 仅数字</BaseQuizOption>
-<BaseQuizOption value="B">B. 仅字符串</BaseQuizOption>
-<BaseQuizOption value="C" correct>C. 任何可迭代序列（列表、元组、字典、集合、字符串等）</BaseQuizOption>
-<BaseQuizOption value="D">D. 仅列表</BaseQuizOption>
-<BaseQuizAnswer><code>for</code> 循环可以迭代任何可迭代序列，包括列表、元组、字典、集合、字符串和其他可迭代对象。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 仅数字
+- [ ] 仅字符串
+- [x] 任何可迭代序列（列表、元组、字典、集合、字符串等）
+- [ ] 仅列表
+
+`for` 循环可以迭代任何可迭代序列，包括列表、元组、字典、集合、字符串和其他可迭代对象。
+:::
 
 ## range() 函数
 
@@ -599,17 +576,16 @@ Will stop at 5! or 4? (3)
 Will stop at 5! or 4? (4)
 ```
 
-<BaseQuiz id="cheatsheet-control-flow-5" correct="B">
-<template #question>
-<code>range(5)</code> 生成什么？
-</template>
+:::quiz cheatsheet-control-flow-5
+`range(5)` 生成什么？
 
-<BaseQuizOption value="A">A. 从 1 到 5 的数字</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 从 0 到 4 的数字</BaseQuizOption>
-<BaseQuizOption value="C">C. 从 0 到 5 的数字</BaseQuizOption>
-<BaseQuizOption value="D">D. 五个随机数</BaseQuizOption>
-<BaseQuizAnswer><code>range(5)</code> 函数生成从 0 到 4 的数字（共 5 个数字）。停止值是排他的，因此它在到达 5 之前停止。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] 从 1 到 5 的数字
+- [x] 从 0 到 4 的数字
+- [ ] 从 0 到 5 的数字
+- [ ] 五个随机数
+
+`range(5)` 函数生成从 0 到 4 的数字（共 5 个数字）。停止值是排他的，因此它在到达 5 之前停止。
+:::
 
 `range()` 函数也可以修改其 3 个默认参数。前两个是 `start` 和 `stop` 值，第三个是 `step` 参数。`step` 是每次迭代后变量增加的量。
 
@@ -678,10 +654,10 @@ You typed exit.
 
 ## 相关链接
 
-- <router-link to="/cheatsheet/basics">基础知识</router-link>
-- <router-link to="/cheatsheet/functions">函数</router-link>
-- <router-link to="/cheatsheet/exception-handling">异常处理</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">列表和元组</router-link>
-- <router-link to="/cheatsheet/sets">集合</router-link>
-- <router-link to="/cheatsheet/dictionaries">字典</router-link>
-- <router-link to="/cheatsheet/comprehensions">推导式</router-link>
+- [基础知识](/cheatsheet/basics)
+- [函数](/cheatsheet/functions)
+- [异常处理](/cheatsheet/exception-handling)
+- [列表和元组](/cheatsheet/lists-and-tuples)
+- [集合](/cheatsheet/sets)
+- [字典](/cheatsheet/dictionaries)
+- [推导式](/cheatsheet/comprehensions)

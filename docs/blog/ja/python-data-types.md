@@ -5,23 +5,11 @@ date: 'Jul 20, 2025'
 updated: 'Jul 20, 2025'
 tags: 'python, beginner, data types'
 socialImage: '/blog/python-data-types.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Python データ型解説：初心者向けビジュアルガイド"
-    description: "Python の組み込みデータ型、その特性、および使用例を包括的に解説するガイドです。"
-    date: "Jul 20, 2025"
-    updated: "Jul 20, 2025"
-    tags: "python, beginner, data types"
-    socialImage: "/blog/python-data-types.jpg"
-</route>
+# Pythonデータ型解説：初心者向けビジュアルガイド
 
-<blog-title-header :frontmatter="frontmatter" title="Pythonデータ型解説：初心者向けビジュアルガイド" />
-
-Python には、必要なもののほぼすべてをカバーする 9 つのコアデータ型が付属しています。適切な型を選択すると、コードがより明確になり、高速になり、安全になります。このガイドでは、各型がどのように機能するか、いつ使用するか、注意すべき点を示します。簡単な概要については、<router-link to="/cheatsheet/basics#data-types">基本ガイド</router-link>も確認してください。
+Python には、必要なもののほぼすべてをカバーする 9 つのコアデータ型が付属しています。適切な型を選択すると、コードがより明確になり、高速になり、安全になります。このガイドでは、各型がどのように機能するか、いつ使用するか、注意すべき点を示します。簡単な概要については、[基本ガイド](/cheatsheet/basics#データ型)も確認してください。
 
 Python の組み込みデータ型のカテゴリと変更可能性の図。
 
@@ -48,9 +36,9 @@ z = 2 + 3j  # j は Python における虚数単位を表す
 
 | 型                                                         | 一般的なリテラル       | 主な特徴                                                                                         | 使用するタイミング                     | 便利なメソッド/演算子                      |
 | :--------------------------------------------------------- | :--------------------- | :----------------------------------------------------------------------------------------------- | :------------------------------------- | :----------------------------------------- |
-| <router-link to='/builtin/int'>`int`</router-link>         | `42`, `0xFF`           | メモリが許す限り大きくなる整数。バイナリ `0b`、八進数 `0o`、十六進数 `0x` リテラルをサポートする | カウント、インデックス指定、数量の保存 | `bit_length()`, `to_bytes()`               |
-| <router-link to='/builtin/float'>`float`</router-link>     | `3.14`, `1.2e3`        | 小数点を持つ数値。計算でわずかな丸め誤差が発生する可能性がある                                   | 測定、平均、科学計算                   | `.is_integer()`, `.hex()`, math モジュール |
-| <router-link to='/builtin/complex'>`complex`</router-link> | `2+3j`, `complex(a,b)` | 実部と虚部を持つ数値（高度な数学で使用）。`.real`, `.imag`, `.conjugate()`                       | 高度な数学、工学、信号処理             | すべての算術演算、`abs()`で大きさを取得    |
+| [`int`](/builtin/int)         | `42`, `0xFF`           | メモリが許す限り大きくなる整数。バイナリ `0b`、八進数 `0o`、十六進数 `0x` リテラルをサポートする | カウント、インデックス指定、数量の保存 | `bit_length()`, `to_bytes()`               |
+| [`float`](/builtin/float)     | `3.14`, `1.2e3`        | 小数点を持つ数値。計算でわずかな丸め誤差が発生する可能性がある                                   | 測定、平均、科学計算                   | `.is_integer()`, `.hex()`, math モジュール |
+| [`complex`](/builtin/complex) | `2+3j`, `complex(a,b)` | 実部と虚部を持つ数値（高度な数学で使用）。`.real`, `.imag`, `.conjugate()`                       | 高度な数学、工学、信号処理             | すべての算術演算、`abs()`で大きさを取得    |
 
 ### その他の例
 
@@ -73,7 +61,7 @@ magnitude = abs(z)    # 3.605...
 
 ## 2. 文字列 – `str`
 
-文字列はテキストを保持し、使用する最も重要な型の一つです。より詳細な文字列操作については、<router-link to="/cheatsheet/manipulating-strings">文字列操作ガイド</router-link>を参照してください。
+文字列はテキストを保持し、使用する最も重要な型の一つです。より詳細な文字列操作については、[文字列操作ガイド](/cheatsheet/manipulating-strings)を参照してください。
 
 ### 基本的な例
 
@@ -120,7 +108,7 @@ formatted = f"I am {age} years old"  # "I am 25 years old"
 
 ## 3. ブール値 – `bool`
 
-ブール値は True または False の値を表し、コード内で決定を下すために不可欠です。<router-link to="/builtin/bool">bool() 関数</router-link>について詳しく学びましょう。
+ブール値は True または False の値を表し、コード内で決定を下すために不可欠です。[bool() 関数](/builtin/bool)について詳しく学びましょう。
 
 ### 基本的な例
 
@@ -206,7 +194,7 @@ if value == None:
 
 ## 5. リスト – `list`
 
-リストは複数のアイテムを順序付けて格納し、作成後に変更できます。包括的なリスト操作については、<router-link to="/cheatsheet/lists-and-tuples">リストとタプルガイド</router-link>を参照してください。
+リストは複数のアイテムを順序付けて格納し、作成後に変更できます。包括的なリスト操作については、[リストとタプルガイド](/cheatsheet/lists-and-tuples)を参照してください。
 
 ### 基本的な例
 
@@ -263,7 +251,7 @@ for item in todo_items:
 
 ## 6. 辞書 – `dict`
 
-辞書はキーと値のペアとしてデータを格納します。実際の辞書のように、単語（キー）を検索して定義（値）を見つけるようなものです。包括的な辞書操作については、<router-link to="/cheatsheet/dictionaries">辞書ガイド</router-link>を参照してください。
+辞書はキーと値のペアとしてデータを格納します。実際の辞書のように、単語（キー）を検索して定義（値）を見つけるようなものです。包括的な辞書操作については、[辞書ガイド](/cheatsheet/dictionaries)を参照してください。
 
 ### 基本的な例
 
@@ -328,7 +316,7 @@ for char in text:
 
 ## 7. タプル – `tuple`
 
-タプルはリストに似ていますが、作成後に変更できません。作成後に「ロックされた」リストだと考えてください。<router-link to="/cheatsheet/lists-and-tuples">リストとタプルガイド</router-link>でタプルについて詳しく学びましょう。
+タプルはリストに似ていますが、作成後に変更できません。作成後に「ロックされた」リストだと考えてください。[リストとタプルガイド](/cheatsheet/lists-and-tuples)でタプルについて詳しく学びましょう。
 
 ### 基本的な例
 
@@ -389,7 +377,7 @@ locations = {
 
 ## 8. セット – `set`
 
-セットは重複がなく、特定の順序もない一意のアイテムを格納します。メンバーシップのテストや重複の削除に最適です。包括的なセット操作については、<router-link to="/cheatsheet/sets">セットガイド</router-link>を参照してください。
+セットは重複がなく、特定の順序もない一意のアイテムを格納します。メンバーシップのテストや重複の削除に最適です。包括的なセット操作については、[セットガイド](/cheatsheet/sets)を参照してください。
 
 ### 基本的な例
 
@@ -453,27 +441,27 @@ unique_items = list(set(items))  # ['apple', 'banana', 'orange']
 
 | シナリオ                                       | 最適な型                                                         | 理由                                  |
 | :--------------------------------------------- | :--------------------------------------------------------------- | :------------------------------------ |
-| ユーザーの年齢を保存する                       | <router-link to='/builtin/int'>`int`</router-link>               | 整数、小数部は不要                    |
-| 製品価格                                       | <router-link to='/builtin/float'>`float`</router-link>           | 小数点が必要                          |
-| ユーザーのログイン状態                         | <router-link to='/builtin/bool'>`bool`</router-link>             | 単純な真偽値                          |
-| ユーザーのミドルネーム（存在しない可能性あり） | <router-link to='/builtin/str'>`str`</router-link> または `None` | 欠落している可能性がある              |
-| ショッピングカートのアイテム                   | <router-link to='/builtin/list'>`list`</router-link>             | 順序があり、アイテムの追加/削除が可能 |
-| ユーザープロファイルデータ                     | <router-link to='/builtin/dict'>`dict`</router-link>             | キーと値のペア（名前、メールなど）    |
-| GPS 座標                                       | <router-link to='/builtin/tuple'>`tuple`</router-link>           | 変更されない固定ペア                  |
-| ユニークな製品カテゴリ                         | <router-link to='/builtin/set'>`set`</router-link>               | 重複なし、高速ルックアップ            |
+| ユーザーの年齢を保存する                       | [`int`](/builtin/int)               | 整数、小数部は不要                    |
+| 製品価格                                       | [`float`](/builtin/float)           | 小数点が必要                          |
+| ユーザーのログイン状態                         | [`bool`](/builtin/bool)             | 単純な真偽値                          |
+| ユーザーのミドルネーム（存在しない可能性あり） | [`str`](/builtin/str) または `None` | 欠落している可能性がある              |
+| ショッピングカートのアイテム                   | [`list`](/builtin/list)             | 順序があり、アイテムの追加/削除が可能 |
+| ユーザープロファイルデータ                     | [`dict`](/builtin/dict)             | キーと値のペア（名前、メールなど）    |
+| GPS 座標                                       | [`tuple`](/builtin/tuple)           | 変更されない固定ペア                  |
+| ユニークな製品カテゴリ                         | [`set`](/builtin/set)               | 重複なし、高速ルックアップ            |
 
 ## 変更可能性とハッシュ可能性のチートシート
 
 | 型                                                                                                                                                                     | 変更可能？ | ハッシュ可能？ | 辞書のキーにできる？ |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------- | :------------- | :------------------- |
-| <router-link to='/builtin/int'>`int`</router-link>, <router-link to='/builtin/float'>`float`</router-link>, <router-link to='/builtin/complex'>`complex`</router-link> | いいえ     | はい           | ✔                   |
-| <router-link to='/builtin/str'>`str`</router-link>                                                                                                                     | いいえ     | はい           | ✔                   |
-| <router-link to='/builtin/bool'>`bool`</router-link>                                                                                                                   | いいえ     | はい           | ✔                   |
+| [`int`](/builtin/int), [`float`](/builtin/float), [`complex`](/builtin/complex) | いいえ     | はい           | ✔                   |
+| [`str`](/builtin/str)                                                                                                                     | いいえ     | はい           | ✔                   |
+| [`bool`](/builtin/bool)                                                                                                                   | いいえ     | はい           | ✔                   |
 | `None`                                                                                                                                                                 | いいえ     | はい           | ✔                   |
-| <router-link to='/builtin/tuple'>`tuple`</router-link> (不変アイテムを含む場合)                                                                                        | いいえ     | はい           | ✔                   |
-| <router-link to='/builtin/list'>`list`</router-link>                                                                                                                   | はい       | いいえ         | ✘                    |
-| <router-link to='/builtin/dict'>`dict`</router-link>                                                                                                                   | はい       | いいえ         | ✘                    |
-| <router-link to='/builtin/set'>`set`</router-link>                                                                                                                     | はい       | いいえ         | ✘                    |
+| [`tuple`](/builtin/tuple) (不変アイテムを含む場合)                                                                                        | いいえ     | はい           | ✔                   |
+| [`list`](/builtin/list)                                                                                                                   | はい       | いいえ         | ✘                    |
+| [`dict`](/builtin/dict)                                                                                                                   | はい       | いいえ         | ✘                    |
+| [`set`](/builtin/set)                                                                                                                     | はい       | いいえ         | ✘                    |
 
 ## 初心者向けの重要なポイント
 

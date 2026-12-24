@@ -3,9 +3,7 @@ title: Python Argparse Module - Python Cheat Sheet
 description: The argparse module helps you build command-line interfaces with positional arguments, options, flags, and help messages.
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Argparse Module
-</base-title>
+# Python Argparse Module
 
 The `argparse` module helps you build command-line interfaces with positional arguments, options, flags, and help messages.
 
@@ -154,6 +152,6 @@ Hello Ada!
 
 ## Relevant links
 
-- <router-link to="/modules/sys-module">Module: sys</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Functions</router-link>
-- <router-link to="/cheatsheet/control-flow">Cheat Sheet: Control Flow</router-link>
+- [Module: sys](/modules/sys-module)
+- [Cheat Sheet: Functions](/cheatsheet/functions)
+- [Cheat Sheet: Control Flow](/cheatsheet/control-flow)

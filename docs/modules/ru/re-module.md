@@ -3,9 +3,7 @@ title: "Модуль re Python - Шпаргалка Python"
 description: "Модуль `re` позволяет искать, сопоставлять, разделять и заменять текст с помощью регулярных выражений."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль re Python
-</base-title>
+# Модуль re Python
 
 Модуль `re` позволяет искать, сопоставлять, разделять и заменять текст с помощью регулярных выражений.
 
@@ -112,6 +110,6 @@ No match
 
 ## Ссылки по теме
 
-- <router-link to="/cheatsheet/regular-expressions">Шпаргалка: регулярные выражения</router-link>
-- <router-link to="/cheatsheet/manipulating-strings">Шпаргалка: работа со строками</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Шпаргалка: регулярные выражения](/cheatsheet/regular-expressions)
+- [Шпаргалка: работа со строками](/cheatsheet/manipulating-strings)
+- [str()](/builtin/str)

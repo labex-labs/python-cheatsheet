@@ -3,18 +3,11 @@ title: 'Встроенная функция Python globals() - Шпаргалк�
 description: 'Возвращает словарь, реализующий текущее пространство имен модуля. Для кода внутри функций это устанавливается при определении функции и остается неизменным независимо от того, где функция вызывается.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python globals()
-</base-title>
+# Встроенная функция Python globals()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#globals">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Возвращает словарь, реализующий текущее пространство имен модуля. Для кода внутри функций оно устанавливается при определении функции и остается неизменным независимо от того, где вызывается функция.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#globals)**
+>
+> Возвращает словарь, реализующий текущее пространство имен модуля. Для кода внутри функций оно устанавливается при определении функции и остается неизменным независимо от того, где вызывается функция.
 
 ## Введение
 
@@ -61,8 +54,8 @@ This was created dynamically
 
 ## Связанные ссылки
 
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/builtin/dir'">`dir()`</router-link>
-- <router-link :to="'/builtin/exec'">`exec()`</router-link>
-- <router-link :to="'/builtin/eval'">`eval()`</router-link>
-- <router-link :to="'/cheatsheet/functions'">Functions</router-link>
+- [`locals()`](/builtin/locals)
+- [`dir()`](/builtin/dir)
+- [`exec()`](/builtin/exec)
+- [`eval()`](/builtin/eval)
+- [Functions](/cheatsheet/functions)

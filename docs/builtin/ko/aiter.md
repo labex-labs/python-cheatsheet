@@ -3,18 +3,11 @@ title: 'Python 내장 함수 aiter() - Python 치트 시트'
 description: '비동기 이터러블 (asynchronous iterable) 에 대한 비동기 이터레이터 (asynchronous iterator) 를 반환합니다. x.__aiter__() 호출과 동일합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python aiter() 내장 함수
-</base-title>
+# Python aiter() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#aiter">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    비동기 반복 가능한 객체에 대한 비동기 반복자 (asynchronous iterator) 를 반환합니다. 이는 x.__aiter__() 를 호출하는 것과 동일합니다. aiter() 는 iter() 의 비동기 버전입니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#aiter)에서 발췌**
+>
+> 비동기 반복 가능한 객체에 대한 비동기 반복자 (asynchronous iterator) 를 반환합니다. 이는 x.__aiter__() 를 호출하는 것과 동일합니다. aiter() 는 iter() 의 비동기 버전입니다.
 
 ## 소개
 
@@ -62,8 +55,8 @@ async def main():
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/control-flow">치트시트: 제어 흐름 (async for)</router-link>
-- <router-link to="/cheatsheet/functions">치트시트: 함수 (async def)</router-link>
-- <router-link to="/modules/itertools-module">모듈: itertools</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
+- [치트시트: 제어 흐름 (async for)](/cheatsheet/control-flow)
+- [치트시트: 함수 (async def)](/cheatsheet/functions)
+- [모듈: itertools](/modules/itertools-module)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)

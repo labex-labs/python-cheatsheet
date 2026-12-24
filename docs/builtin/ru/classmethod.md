@@ -3,18 +3,11 @@ title: 'Функция classmethod() в Python - Шпаргалка по Python'
 description: 'Преобразует метод в классовый метод. Классовый метод получает класс в качестве неявного первого аргумента, подобно тому, как метод экземпляра получает экземпляр.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python classmethod()
-</base-title>
+# Встроенная функция Python classmethod()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#classmethod">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Преобразует метод в классовый метод. Классовый метод получает класс в качестве неявного первого аргумента, точно так же, как метод экземпляра получает экземпляр.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#classmethod)**
+>
+> Преобразует метод в классовый метод. Классовый метод получает класс в качестве неявного первого аргумента, точно так же, как метод экземпляра получает экземпляр.
 
 ## Introduction
 
@@ -55,9 +48,9 @@ Name: John, Age: 30
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/oop-basics">Cheat Sheet: Основы ООП</router-link>
-- <router-link to="/cheatsheet/decorators">Cheat Sheet: Декораторы</router-link>
-- <router-link to="/cheatsheet/functions">Cheat Sheet: Функции</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/object">object()</router-link>
+- [Cheat Sheet: Основы ООП](/cheatsheet/oop-basics)
+- [Cheat Sheet: Декораторы](/cheatsheet/decorators)
+- [Cheat Sheet: Функции](/cheatsheet/functions)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [object()](/builtin/object)

@@ -4,13 +4,9 @@ description: 'Python デコレータは、関数やクラスを拡張するた�
 labUrl: 'https://labex.io/ja/labs/python-python-decorators-633654?course=python-cheatsheet'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python デコレータ
-</base-title>
+# Python デコレータ
 
-<base-lab-url :url="frontmatter.labUrl" />
-
-Python のデコレータは、関数やクラスを拡張するための簡潔で再利用可能な方法を提供します。実践的な例とパターンについては、関連記事の<router-link to="/blog/python-decorators-for-beginners">Python デコレータ：コードをレベルアップするためのシンプルなパターン</router-link>をお読みください。
+Python のデコレータは、関数やクラスを拡張するための簡潔で再利用可能な方法を提供します。実践的な例とパターンについては、関連記事の[Python デコレータ：コードをレベルアップするためのシンプルなパターン](/blog/python-decorators-for-beginners)をお読みください。
 
 ## 基本的なデコレータ
 
@@ -41,17 +37,16 @@ Hello World!
 After func!
 ```
 
-<BaseQuiz id="cheatsheet-decorators-1" correct="A">
-<template #question>
+:::quiz cheatsheet-decorators-1
 Python におけるデコレータとは何ですか？
-</template>
 
-<BaseQuizOption value="A" correct>A. 別の関数を受け取り、ラッパー関数を返す関数</BaseQuizOption>
-<BaseQuizOption value="B">B. 特別な種類のクラス</BaseQuizOption>
-<BaseQuizOption value="C">C. Python の組み込みキーワード</BaseQuizOption>
-<BaseQuizOption value="D">D. 関数を削除する方法</BaseQuizOption>
-<BaseQuizAnswer>デコレータは、別の関数を引数として受け取り、ラッパー関数を返す関数です。<code>@</code>構文は、デコレータを関数に適用するための糖衣構文です。</BaseQuizAnswer>
-</BaseQuiz>
+- [x] 別の関数を受け取り、ラッパー関数を返す関数
+- [ ] 特別な種類のクラス
+- [ ] Python の組み込みキーワード
+- [ ] 関数を削除する方法
+
+デコレータは、別の関数を引数として受け取り、ラッパー関数を返す関数です。`@`構文は、デコレータを関数に適用するための糖衣構文です。
+:::
 
 ## パラメータを持つ関数のデコレータ
 
@@ -97,17 +92,16 @@ def your_decorator(func):
   return wrapper
 ```
 
-<BaseQuiz id="cheatsheet-decorators-2" correct="B">
-<template #question>
-デコレータ内の<code>@functools.wraps(func)</code>は何をしますか？
-</template>
+:::quiz cheatsheet-decorators-2
+デコレータ内の`@functools.wraps(func)`は何をしますか？
 
-<BaseQuizOption value="A">A. デコレータの実行を高速化する</BaseQuizOption>
-<BaseQuizOption value="B" correct>B. 元の関数のメタデータ（名前、docstring など）を保持する</BaseQuizOption>
-<BaseQuizOption value="C">C. 関数の呼び出しを防ぐ</BaseQuizOption>
-<BaseQuizOption value="D">D. 関数をクラスに変換する</BaseQuizOption>
-<BaseQuizAnswer><code>@functools.wraps(func)</code>デコレータは、元の関数のメタデータ（名前や docstring など）をラッパー関数に保持します。これはデコレータを作成する際のベストプラクティスと見なされます。</BaseQuizAnswer>
-</BaseQuiz>
+- [ ] デコレータの実行を高速化する
+- [x] 元の関数のメタデータ（名前、docstring など）を保持する
+- [ ] 関数の呼び出しを防ぐ
+- [ ] 関数をクラスに変換する
+
+`@functools.wraps(func)`デコレータは、元の関数のメタデータ（名前や docstring など）をラッパー関数に保持します。これはデコレータを作成する際のベストプラクティスと見なされます。
+:::
 
 ## パラメータ付きデコレータ
 
@@ -220,22 +214,17 @@ This is execution number 2
 Hi! My name is James
 ```
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    カウントの例
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-  このカウントの例は、Patrick Loeber の<a href="https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV" target="_blank">YouTube チュートリアル</a>に触発されています。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **カウントの例**
+>
+> このカウントの例は、Patrick Loeber の[YouTube チュートリアル](https://youtu.be/HGOBQPFzWKo?si=IUvFzeQbzTmeEgKV)に触発されています。
 
 ## 関連リンク
 
-- <router-link to="/blog/python-decorators-for-beginners">Python デコレータ：コードをレベルアップするためのシンプルなパターン</router-link>
-- <router-link to="/blog/python-easy-args-kwargs">Python \*args と \*\*kwargs の簡単な使い方</router-link>
-- <router-link to="/cheatsheet/functions">関数</router-link>
-- <router-link to="/cheatsheet/args-and-kwargs">Args と Kwargs</router-link>
-- <router-link to="/builtin/classmethod">classmethod()</router-link>
-- <router-link to="/builtin/staticmethod">staticmethod()</router-link>
-- <router-link to="/builtin/property">property()</router-link>
-- <router-link to="/builtin/callable">callable()</router-link>
+- [Python デコレータ：コードをレベルアップするためのシンプルなパターン](/blog/python-decorators-for-beginners)
+- [Python \*args と \*\*kwargs の簡単な使い方](/blog/python-easy-args-kwargs)
+- [関数](/cheatsheet/functions)
+- [Args と Kwargs](/cheatsheet/args-and-kwargs)
+- [classmethod()](/builtin/classmethod)
+- [staticmethod()](/builtin/staticmethod)
+- [property()](/builtin/property)
+- [callable()](/builtin/callable)

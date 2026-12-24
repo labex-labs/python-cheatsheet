@@ -1,19 +1,16 @@
 {
   "sidebar": {
-    "introduction": "Introduction",
-    "cheatsheet": "Cheat Sheet",
-    "standardLibrary": "Standard Library",
-    "builtinFunctions": "Built-in Functions",
-    "gettingStarted": "Getting Started"
+    "all": "Python Cheat Sheet",
+    "categories": {
+      "cheatsheet": "Cheat Sheet",
+      "modules": "Standard Library",
+      "builtin": "Built-in Functions",
+      "blog": "Blog"
+    }
   },
   "navbar": {
-    "blog": "Blog",
-    "pythonCheatsheetPdf": "Python Cheat Sheet PDF",
-    "repositoryLink": "python cheat sheet repository",
+    "cheatsheets": "Python Cheat Sheet",
     "login": "Login"
-  },
-  "footer": {
-    "moreCheatsheets": "More Cheat Sheets"
   },
   "mobile": {
     "openNavigation": "Open navigation",
@@ -22,7 +19,7 @@
   },
   "common": {
     "language": "Language",
-    "practiceInLabexVm": "Practice in LabEx VM",
+    "downloadPdf": "Download PDF",
     "previousPage": "Previous page",
     "nextPage": "Next page",
     "localeNames": {
@@ -35,7 +32,14 @@
       "ru": "Русский",
       "ko": "한국어",
       "pt": "Português"
-    }
+    },
+    "contents": "On this page",
+    "practice": "Practice in LabEx VM",
+    "share": "Share",
+    "breadcrumb": "Breadcrumb",
+    "edit": "Edit on GitHub",
+    "onePage": "1 page",
+    "ninePages": "9 pages"
   },
   "error404": {
     "title": "404 Not Found",
@@ -46,88 +50,31 @@
   },
   "home": {
     "title": "Python Cheat Sheet",
-    "anyoneCanForget": "Anyone can forget how to",
-    "makeCharacterClasses": "make character classes",
-    "forRegex": "for a regex,",
-    "sliceAList": "slice a list",
-    "orDoA": "or do a",
-    "forLoop": "for loop",
-    "description": "This Python cheat sheet tries to provide basic reference for beginner and advanced developers, lower the entry barrier for newcomers and help veterans refresh the old tricks. View all",
-    "contributors": "contributors",
-    "onGithub": "on GitHub.",
-    "cardLinks": {
-      "viewOnGithub": "View on GitHub",
-      "viewOnGithubDesc": "Drop a star on GitHub if you find this project useful.",
-      "pythonPlayground": "Python Playground",
-      "pythonPlaygroundDesc": "Try Python code in an interactive online environment.",
-      "pythonCourse": "Python Course",
-      "pythonCourseDesc": "Learn Python with interactive hands-on labs and master Python programming.",
-      "contribute": "Contribute",
-      "contributeDesc": "Get to know how easy it is to contribute to the Python Cheat Sheet.",
-      "blog": "Blog",
-      "blogDesc": "Read detailed articles about Python and it's ecosystem.",
-      "changelog": "Changelog",
-      "changelogDesc": "See what is new, what got fixed, and what is coming."
-    },
-    "disclaimer": {
-      "title": "Python Cheat Sheet is now part of LabEx!",
-      "content": "Now featuring interactive labs, PDF downloads, built-in functions module, quiz questions, and multi-language support (🇨🇳 🇯🇵 🇪🇸 🇩🇪 🇫🇷 🇵🇹 🇰🇷 🇷🇺), while remaining open-source and free as always."
-    }
-  },
-  "blog": {
-    "previous": "Previous",
-    "newerPosts": "Newer posts",
-    "next": "Next",
-    "olderPosts": "Older posts",
-    "readArticle": "Read article",
-    "title": "Blog - Python Cheat Sheet",
-    "description": "These articles provide a deeper look to the the contents of the Python Cheat Sheet."
-  },
-  "navigation": {
-    "cheatsheet": {
-      "basics": "Basics",
-      "built-in-functions": "Built-in Functions",
-      "control-flow": "Control Flow",
-      "functions": "Functions",
-      "lists-and-tuples": "Lists and Tuples",
-      "dictionaries": "Dictionaries",
-      "sets": "Sets",
-      "comprehensions": "Comprehensions",
-      "manipulating-strings": "Manipulating Strings",
-      "string-formatting": "String Formatting",
-      "regular-expressions": "Regular Expressions",
-      "file-directory-path": "Files and Directory Paths",
-      "reading-and-writing-files": "Reading and Writing Files",
-      "json-yaml": "JSON and YAML",
-      "exception-handling": "Exception Handling",
-      "debugging": "Debugging",
-      "args-and-kwargs": "Args and kwargs",
-      "decorators": "Decorators",
-      "context-manager": "Context Manager",
-      "oop-basics": "OOP",
-      "dataclasses": "Dataclasses",
-      "setup-py": "setup.py",
-      "main": "Main: Top-Level Script",
-      "virtual-environments": "Virtual Environments"
-    },
-    "modules": {
-      "copy-module": "Copy",
-      "csv-module": "CSV",
-      "datetime-module": "Datetime",
-      "itertools-module": "Itertools",
-      "json-module": "JSON",
-      "os-module": "OS",
-      "pathlib-module": "Pathlib",
-      "random-module": "Random",
-      "shelve-module": "Shelve",
-      "zipfile-module": "Zipfile"
-    }
+    "metaTitle": "Python Cheat Sheet – Python 3 syntax, examples and PDF | LabEx",
+    "description": "Look up Python 3 syntax for lists, strings, loops and functions. Copy an example, check its output or download the PDF.",
+    "viewOnGithub": "View on GitHub",
+    "directory": "Python reference",
+    "cards": [
+      "Numbers",
+      "Strings",
+      "Lists",
+      "Dictionaries",
+      "Sets",
+      "Control flow",
+      "Functions",
+      "Comprehensions",
+      "Files and paths"
+    ],
+    "playground": "Python Playground",
+    "course": "Python Course",
+    "contribute": "Contribute",
+    "changelog": "Changelog",
+    "more": "More Cheat Sheets",
+    "contributors": "Contributors"
   },
   "codeBlock": {
     "copy": "Copy",
-    "copied": "Copied",
-    "expand": "Expand",
-    "collapse": "Collapse"
+    "copied": "Copied"
   },
   "quiz": {
     "label": "Quiz",
@@ -143,9 +90,88 @@
     "loginRefreshDesc": "Please refresh this page after signing in to continue",
     "refresh": "Refresh"
   },
-  "meta": {
-    "title": "Python Cheat Sheet – Python Basics for Beginners",
-    "description": "The most complete Python cheat sheet online. Learn step-by-step with interactive labs, download free PDF cheat sheets, and explore beginner-friendly Python guides.",
-    "keywords": "python cheat sheet, python basics, python syntax guide, python reference, learn python, python pdf cheat sheet"
+  "footer": {
+    "learn": "Learn",
+    "playgrounds": "Playgrounds",
+    "paths": "Learning Paths",
+    "resources": "Resources",
+    "challenges": "Challenges",
+    "pythonLab": "Online Python",
+    "gitLab": "Online Git",
+    "blog": "Blog",
+    "teams": "Teams",
+    "pricing": "Pricing",
+    "terminal": "Online Linux Terminal",
+    "kali": "Online Kali Linux",
+    "dockerLab": "Online Docker",
+    "kubernetesLab": "Online Kubernetes",
+    "security": "Cybersecurity",
+    "allPaths": "All learning paths",
+    "labs": "Free Labs",
+    "tutorials": "Tutorials",
+    "exercises": "Exercises",
+    "flashcards": "Flashcards",
+    "forum": "Forum",
+    "support": "Help Center",
+    "slogan": "Learn Linux, DevOps & Cybersecurity with Hands-on Labs",
+    "explore": "Explore LabEx"
+  },
+  "tools": {
+    "quick": "Quick reference",
+    "search": "Search",
+    "find": "Search Python topics and functions",
+    "nothing": "No matches. Try another term.",
+    "error": "Could not load search. Reopen to retry.",
+    "close": "Close",
+    "theme": "Dark mode",
+    "reader": "Reader mode",
+    "exit": "Exit reader mode",
+    "smaller": "Smaller text",
+    "larger": "Larger text",
+    "top": "Back to top",
+    "link": "Link copied",
+    "failed": "Copy failed",
+    "section": "Jump to section",
+    "skip": "Skip to content",
+    "task": "Task",
+    "example": "Example",
+    "copyLink": "Copy link",
+    "print": "Print",
+    "output": "Output"
+  },
+  "blog": {
+    "previous": "Previous",
+    "newerPosts": "Newer posts",
+    "next": "Next",
+    "olderPosts": "Older posts",
+    "readArticle": "Read article",
+    "title": "Blog - Python Cheat Sheet",
+    "description": "Explore Python features, libraries and development tools with worked examples."
+  },
+  "navigation": {
+    "basics": "Basics",
+    "built-in-functions": "Built-in Functions",
+    "control-flow": "Control Flow",
+    "functions": "Functions",
+    "lists-and-tuples": "Lists and Tuples",
+    "dictionaries": "Dictionaries",
+    "sets": "Sets",
+    "comprehensions": "Comprehensions",
+    "manipulating-strings": "Manipulating Strings",
+    "string-formatting": "String Formatting",
+    "regular-expressions": "Regular Expressions",
+    "file-directory-path": "Files and Directory Paths",
+    "reading-and-writing-files": "Reading and Writing Files",
+    "json-yaml": "JSON and YAML",
+    "exception-handling": "Exception Handling",
+    "debugging": "Debugging",
+    "args-and-kwargs": "Args and kwargs",
+    "decorators": "Decorators",
+    "context-manager": "Context Manager",
+    "oop-basics": "OOP",
+    "dataclasses": "Dataclasses",
+    "packaging": "Packaging",
+    "main": "Main: Top-Level Script",
+    "virtual-environments": "Virtual Environments"
   }
 }

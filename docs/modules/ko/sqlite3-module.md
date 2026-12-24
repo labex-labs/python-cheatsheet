@@ -3,9 +3,7 @@ title: "Python SQLite3 모듈 - Python 치트시트"
 description: "`sqlite3` 모듈은 별도의 데이터베이스 서버 없이 Python에서 바로 SQLite 데이터베이스를 사용할 수 있게 해줍니다."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python SQLite3 모듈
-</base-title>
+# Python SQLite3 모듈
 
 `sqlite3` 모듈은 별도의 데이터베이스 서버 없이 Python에서 바로 SQLite 데이터베이스를 사용할 수 있게 해줍니다.
 
@@ -46,14 +44,9 @@ connection.commit()
 
 SQL 문자열을 직접 포맷하는 대신 플레이스홀더를 사용하세요.
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    사용자 입력을 이어 붙여 SQL 쿼리를 만들지 마세요. SQL 인젝션을 피하려면 <code>?</code> 같은 플레이스홀더를 사용합니다.
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> 사용자 입력을 이어 붙여 SQL 쿼리를 만들지 마세요. SQL 인젝션을 피하려면 `?` 같은 플레이스홀더를 사용합니다.
 
 ## 행 조회하기
 
@@ -105,6 +98,6 @@ print(rows)
 
 ## 관련 링크
 
-- <router-link to="/modules/json-module">모듈: json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">치트시트: 파일 읽기와 쓰기</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [모듈: json](/modules/json-module)
+- [치트시트: 파일 읽기와 쓰기](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

@@ -3,9 +3,7 @@ title: "Модуль Statistics Python - Шпаргалка Python"
 description: "Модуль `statistics` предоставляет простые инструменты для вычисления средних, медиан и другой описательной статистики."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Statistics Python
-</base-title>
+# Модуль Statistics Python
 
 Модуль `statistics` предоставляет простые инструменты для вычисления средних, медиан и другой описательной статистики.
 
@@ -114,6 +112,6 @@ StatisticsError
 
 ## Ссылки по теме
 
-- <router-link to="/modules/math-module">Модуль: math</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Шпаргалка: списки и кортежи</router-link>
-- <router-link to="/builtin/round">round()</router-link>
+- [Модуль: math](/modules/math-module)
+- [Шпаргалка: списки и кортежи](/cheatsheet/lists-and-tuples)
+- [round()](/builtin/round)

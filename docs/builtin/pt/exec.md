@@ -3,18 +3,11 @@ title: 'Função Embutida exec() do Python - Folha de Dicas Python'
 description: 'Esta função suporta a execução dinâmica de código Python. O objeto deve ser uma string ou um objeto de código. Se for uma string, a string é analisada como um conjunto de instruções Python que são então executadas (a menos que ocorra um erro de sintaxe) [...].'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Função built-in Python exec()
-</base-title>
+# Função built-in Python exec()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Da <a target="_blank" href="https://docs.python.org/3/library/functions.html#exec">documentação do Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Esta função suporta a execução dinâmica de código Python. object deve ser uma string ou um objeto de código. Se for uma string, a string é analisada como uma suíte de instruções Python que é então executada (a menos que ocorra um erro de sintaxe) [...].
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Da [documentação do Python 3](https://docs.python.org/3/library/functions.html#exec)**
+>
+> Esta função suporta a execução dinâmica de código Python. object deve ser uma string ou um objeto de código. Se for uma string, a string é analisada como uma suíte de instruções Python que é então executada (a menos que ocorra um erro de sintaxe) [...].
 
 ## Introdução
 
@@ -41,7 +34,7 @@ exec(code_to_execute)
 Olá, exec()!
 ```
 
-A função `exec()` também pode ser usada com a função <router-link to="/builtin/print">print()</router-link> para exibir a saída no console.
+A função `exec()` também pode ser usada com a função [print()](/builtin/print) para exibir a saída no console.
 
 ## Executando Múltiplas Instruções
 
@@ -61,7 +54,7 @@ exec(code)
 4
 ```
 
-Neste exemplo, a função `exec()` é usada para executar um loop for que itera sobre um <router-link to="/builtin/range">range</router-link> de números e <router-link to="/builtin/print">imprime</router-link> cada número no console.
+Neste exemplo, a função `exec()` é usada para executar um loop for que itera sobre um [range](/builtin/range) de números e [imprime](/builtin/print) cada número no console.
 
 ## Modificando Variáveis
 
@@ -111,7 +104,7 @@ print(result)
 10
 ```
 
-Neste exemplo, a função `exec()` é usada para criar uma função dinâmica que recebe uma lista de argumentos e retorna sua <router-link to="/builtin/sum">soma</router-link>.
+Neste exemplo, a função `exec()` é usada para criar uma função dinâmica que recebe uma lista de argumentos e retorna sua [soma](/builtin/sum).
 
 ## Tratamento de Erros
 
@@ -138,9 +131,9 @@ exec(user_input)  # Caution: This can be a security risk if not properly sanitiz
 
 ## Links Relevantes
 
-- <router-link :to="'/builtin/compile'">`compile()`</router-link>
-- <router-link :to="'/builtin/eval'">`eval()`</router-link>
-- <router-link :to="'/builtin/globals'">`globals()`</router-link>
-- <router-link :to="'/builtin/locals'">`locals()`</router-link>
-- <router-link :to="'/cheatsheet/exception-handling'">Tratamento de Exceções</router-link>
-- <router-link :to="'/cheatsheet/debugging'">Depuração</router-link>
+- [`compile()`](/builtin/compile)
+- [`eval()`](/builtin/eval)
+- [`globals()`](/builtin/globals)
+- [`locals()`](/builtin/locals)
+- [Tratamento de Exceções](/cheatsheet/exception-handling)
+- [Depuração](/cheatsheet/debugging)

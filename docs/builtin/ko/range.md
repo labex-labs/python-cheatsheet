@@ -3,28 +3,21 @@ title: 'Python range() 내장 함수 - Python 치트 시트'
 description: 'range 는 함수가 아닌 불변 시퀀스 타입이며, 범위 및 시퀀스 유형 (list, tuple, range) 문서에 설명되어 있습니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python range() 내장 함수
-</base-title>
+# Python range() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#range">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   range 는 함수라기보다는 Ranges and Sequence Types — list, tuple, range 에 설명된 대로 실제로 불변 시퀀스 타입입니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#range)에서 발췌**
+>
+> range 는 함수라기보다는 Ranges and Sequence Types — list, tuple, range 에 설명된 대로 실제로 불변 시퀀스 타입입니다.
 
 ## 소개
 
-`range` 타입은 특정 횟수만큼 반복하기 위해 `for` 루프에서 흔히 사용됩니다. `range`는 `start`, `stop`, `step`의 세 가지 매개변수를 받습니다. 각 매개변수는 정수여야 합니다 (내장 <router-link to="/builtin/int">int</router-link> 또는 **index**() 특수 메서드를 구현하는 모든 객체).
+`range` 타입은 특정 횟수만큼 반복하기 위해 `for` 루프에서 흔히 사용됩니다. `range`는 `start`, `stop`, `step`의 세 가지 매개변수를 받습니다. 각 매개변수는 정수여야 합니다 (내장 [int](/builtin/int) 또는 **index**() 특수 메서드를 구현하는 모든 객체).
 
 매개변수가 하나만 있는 경우, 이는 `stop` 매개변수를 나타냅니다. `step` 매개변수가 전혀 생략되면 기본값은 `1`이 됩니다. `start` 매개변수가 생략되면 기본값은 `0`이 됩니다.
 
 범위는 음수 인덱스를 지원하지만, 이는 양수 인덱스로 결정된 시퀀스의 끝에서부터 인덱싱되는 것으로 해석됩니다.
 
-**_범위 타입이 일반 <router-link to="/builtin/list">list</router-link>나 <router-link to="/builtin/tuple">tuple</router-link>보다 갖는 장점은 범위 크기에 관계없이 범위 객체가 항상 동일한 (작은) 양의 메모리를 차지한다는 것입니다_**
+**_범위 타입이 일반 [list](/builtin/list)나 [tuple](/builtin/tuple)보다 갖는 장점은 범위 크기에 관계없이 범위 객체가 항상 동일한 (작은) 양의 메모리를 차지한다는 것입니다_**
 
 ## 입력 매개변수
 
@@ -149,13 +142,13 @@ for i in range(1, 0):
 
 ## 관련 링크
 
-- <router-link to="/cheatsheet/control-flow">치트 시트: 제어 흐름 (for 루프)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">치트 시트: 리스트 및 튜플</router-link>
-- <router-link to="/modules/itertools-module">모듈: itertools</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/reversed">reversed()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/tuple">tuple()</router-link>
-- <router-link to="/builtin/int">int()</router-link>
+- [치트 시트: 제어 흐름 (for 루프)](/cheatsheet/control-flow)
+- [치트 시트: 리스트 및 튜플](/cheatsheet/lists-and-tuples)
+- [모듈: itertools](/modules/itertools-module)
+- [len()](/builtin/len)
+- [reversed()](/builtin/reversed)
+- [enumerate()](/builtin/enumerate)
+- [zip()](/builtin/zip)
+- [list()](/builtin/list)
+- [tuple()](/builtin/tuple)
+- [int()](/builtin/int)

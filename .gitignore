@@ -1,29 +1,23 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+# Dependencies and generated files
+node_modules/
+dist/
+coverage/
+.astro/
+.vite/
+.cloudflare/
+.wrangler/
 
-node_modules
-dist
-dist-ssr
+# Local configuration
+.env
+.env.*
+!.env.example
+.dev.vars*
 *.local
 
-# Editor directories and files
-.idea
+# Logs and editor state
+logs/
+*.log
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
+.idea/
+.vscode/
 *.sw?
-.vite-ssg-temp
-coverage
-.env
-.env.local
-.github/prompts/custom.prompt.md
-.vite
-.wrangler

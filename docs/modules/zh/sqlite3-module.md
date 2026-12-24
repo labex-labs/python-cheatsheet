@@ -3,9 +3,7 @@ title: "Python SQLite3 模块 - Python 速查表"
 description: "`sqlite3` 模块可以让你直接在 Python 中使用 SQLite 数据库，而不需要单独的数据库服务器。"
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python SQLite3 模块
-</base-title>
+# Python SQLite3 模块
 
 `sqlite3` 模块可以让你直接在 Python 中使用 SQLite 数据库，而不需要单独的数据库服务器。
 
@@ -46,14 +44,9 @@ connection.commit()
 
 请使用占位符，而不要手动拼接 SQL 字符串。
 
-<base-warning>
-  <base-warning-title>
-    WARNING
-  </base-warning-title>
-  <base-warning-content>
-    不要通过拼接用户输入来构造 SQL 查询。请使用 <code>?</code> 之类的占位符，避免 SQL 注入漏洞。
-  </base-warning-content>
-</base-warning>
+> **WARNING**
+>
+> 不要通过拼接用户输入来构造 SQL 查询。请使用 `?` 之类的占位符，避免 SQL 注入漏洞。
 
 ## 查询行
 
@@ -105,6 +98,6 @@ print(rows)
 
 ## 相关链接
 
-- <router-link to="/modules/json-module">模块：json</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">速查表：读写文件</router-link>
-- <router-link to="/builtin/open">open()</router-link>
+- [模块：json](/modules/json-module)
+- [速查表：读写文件](/cheatsheet/reading-and-writing-files)
+- [open()](/builtin/open)

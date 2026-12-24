@@ -3,21 +3,14 @@ title: 'Модуль Python Itertools - Шпаргалка по Python'
 description: 'Модуль itertools — это набор инструментов, предназначенных для быстрой и эффективной работы с итераторами (такими как списки или словари) с точки зрения использования памяти.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Python Itertools
-</base-title>
+# Модуль Python Itertools
 
-Модуль _itertools_ представляет собой набор инструментов, предназначенных для быстрой и эффективной по использованию памяти работы с итераторами (такими как <router-link to="/cheatsheet/lists-and-tuples">списки</router-link> или <router-link to="/cheatsheet/dictionaries">словари</router-link>).
+Модуль _itertools_ представляет собой набор инструментов, предназначенных для быстрой и эффективной по использованию памяти работы с итераторами (такими как [списки](/cheatsheet/lists-and-tuples) или [словари](/cheatsheet/dictionaries)).
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a href="https://docs.python.org/3/library/itertools.html">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Модуль стандартизирует основной набор быстрых, эффективных по памяти инструментов, которые полезны сами по себе или в комбинации.
-    Вместе они образуют «алгебру итераторов», позволяющую лаконично и эффективно конструировать специализированные инструменты на чистом Python.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/itertools.html)**
+>
+> Модуль стандартизирует основной набор быстрых, эффективных по памяти инструментов, которые полезны сами по себе или в комбинации.
+> Вместе они образуют «алгебру итераторов», позволяющую лаконично и эффективно конструировать специализированные инструменты на чистом Python.
 
 Модуль _itertools_ входит в стандартную библиотеку и должен быть импортирован. В некоторых примерах также используется модуль `operator`.
 
@@ -571,15 +564,15 @@ for each in itertools.zip_longest(colors, data, fillvalue=None):
 
 ## Соответствующие ссылки
 
-- <router-link to="/cheatsheet/control-flow">Шпаргалка: Управление потоком (for loops)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Шпаргалка: Списки и кортежи</router-link>
-- <router-link to="/cheatsheet/comprehensions">Шпаргалка: Генераторы (Comprehensions)</router-link>
-- <router-link to="/cheatsheet/functions">Шпаргалка: Функции (Генераторы)</router-link>
-- <router-link to="/blog/python-comprehensions-step-by-step">Блог: Генераторы Python по шагам</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
-- <router-link to="/builtin/map">map()</router-link>
-- <router-link to="/builtin/filter">filter()</router-link>
-- <router-link to="/builtin/zip">zip()</router-link>
-- <router-link to="/builtin/enumerate">enumerate()</router-link>
-- <router-link to="/builtin/range">range()</router-link>
+- [Шпаргалка: Управление потоком (for loops)](/cheatsheet/control-flow)
+- [Шпаргалка: Списки и кортежи](/cheatsheet/lists-and-tuples)
+- [Шпаргалка: Генераторы (Comprehensions)](/cheatsheet/comprehensions)
+- [Шпаргалка: Функции (Генераторы)](/cheatsheet/functions)
+- [Блог: Генераторы Python по шагам](/blog/python-comprehensions-step-by-step)
+- [iter()](/builtin/iter)
+- [next()](/builtin/next)
+- [map()](/builtin/map)
+- [filter()](/builtin/filter)
+- [zip()](/builtin/zip)
+- [enumerate()](/builtin/enumerate)
+- [range()](/builtin/range)

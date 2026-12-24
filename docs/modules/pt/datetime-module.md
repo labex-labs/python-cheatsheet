@@ -3,9 +3,7 @@ title: 'Módulo Datetime Python - Folha de Dicas Python'
 description: 'O módulo Datetime permite trabalhar com data e hora, fornecendo 3 tipos de dados adicionais: date, time e datetime.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Python Datetime
-</base-title>
+# Módulo Python Datetime
 
 O módulo Datetime permite-nos trabalhar com objetos de data e hora. Ele fornece três tipos de dados adicionais: `date`, `time` e `datetime`.
 
@@ -438,8 +436,8 @@ datetime.datetime(2022, 7, 13, 21, 59, 41, 100883)
 
 ## Links Relevantes
 
-- <router-link to="/cheatsheet/string-formatting">Cheat Sheet: Formatação de Strings</router-link>
-- <router-link to="/blog/python-data-types">Blog: Tipos de Dados Python</router-link>
-- <router-link to="/builtin/str">str()</router-link>
-- <router-link to="/builtin/format">format()</router-link>
-- <router-link to="/builtin/print">print()</router-link>
+- [Cheat Sheet: Formatação de Strings](/cheatsheet/string-formatting)
+- [Blog: Tipos de Dados Python](/blog/python-data-types)
+- [str()](/builtin/str)
+- [format()](/builtin/format)
+- [print()](/builtin/print)

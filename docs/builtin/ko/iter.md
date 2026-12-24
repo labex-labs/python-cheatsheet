@@ -3,18 +3,11 @@ title: 'Python 내장 함수 iter() - Python 치트 시트'
 description: '반복자 객체를 반환합니다. 첫 번째 인수는 두 번째 인수의 유무에 따라 매우 다르게 해석됩니다. 두 번째 인수가 없으면, object 는 반복 가능 프로토콜을 지원하는 컬렉션 객체이거나 시퀀스 프로토콜을 지원해야 합니다. 둘 중 어느 것도 지원하지 않으면 TypeError 가 발생합니다.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python iter() 내장 함수
-</base-title>
+# Python iter() 내장 함수
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#iter">Python 3 설명서</a>에서 발췌
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   반복자 (iterator) 객체를 반환합니다. 첫 번째 인수는 두 번째 인수의 존재 여부에 따라 매우 다르게 해석됩니다. 두 번째 인수가 없으면, object 는 반복 가능한 프로토콜을 지원하는 컬렉션 객체이거나 시퀀스 프로토콜을 지원해야 합니다. 둘 중 하나의 프로토콜도 지원하지 않으면 TypeError 가 발생합니다.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 설명서](https://docs.python.org/3/library/functions.html#iter)에서 발췌**
+>
+> 반복자 (iterator) 객체를 반환합니다. 첫 번째 인수는 두 번째 인수의 존재 여부에 따라 매우 다르게 해석됩니다. 두 번째 인수가 없으면, object 는 반복 가능한 프로토콜을 지원하는 컬렉션 객체이거나 시퀀스 프로토콜을 지원해야 합니다. 둘 중 하나의 프로토콜도 지원하지 않으면 TypeError 가 발생합니다.
 
 ## 소개
 
@@ -58,10 +51,10 @@ print(i.__next__())
 
 ## 관련 링크
 
-- <router-link :to="'/builtin/next'">`next()`</router-link>
-- <router-link :to="'/cheatsheet/control-flow'">제어 흐름</router-link>
-- <router-link :to="'/cheatsheet/lists-and-tuples'">리스트와 튜플</router-link>
-- <router-link :to="'/builtin/enumerate'">`enumerate()`</router-link>
-- <router-link :to="'/builtin/zip'">`zip()`</router-link>
-- <router-link :to="'/builtin/map'">`map()`</router-link>
-- <router-link :to="'/builtin/filter'">`filter()`</router-link>
+- [`next()`](/builtin/next)
+- [제어 흐름](/cheatsheet/control-flow)
+- [리스트와 튜플](/cheatsheet/lists-and-tuples)
+- [`enumerate()`](/builtin/enumerate)
+- [`zip()`](/builtin/zip)
+- [`map()`](/builtin/map)
+- [`filter()`](/builtin/filter)

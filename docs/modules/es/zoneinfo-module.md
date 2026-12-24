@@ -3,9 +3,7 @@ title: "Módulo Zoneinfo de Python - Hoja de trucos de Python"
 description: "El módulo `zoneinfo` proporciona soporte para zonas horarias IANA en objetos `datetime`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo Zoneinfo de Python
-</base-title>
+# Módulo Zoneinfo de Python
 
 El módulo `zoneinfo` proporciona soporte para zonas horarias IANA en objetos `datetime`.
 
@@ -72,5 +70,5 @@ Asia/Shanghai
 
 ## Enlaces relacionados
 
-- <router-link to="/modules/datetime-module">Módulo: datetime</router-link>
-- <router-link to="/cheatsheet/basics">Hoja de trucos: Conceptos básicos</router-link>
+- [Módulo: datetime](/modules/datetime-module)
+- [Hoja de trucos: Conceptos básicos](/cheatsheet/basics)

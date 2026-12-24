@@ -3,9 +3,7 @@ title: "Python Threading Modul - Python Spickzettel"
 description: "Das `threading`-Modul erlaubt dir, mehrere Threads im selben Prozess auszuführen und sie mit Sperren zu koordinieren."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python Threading Modul
-</base-title>
+# Python Threading Modul
 
 Das `threading`-Modul erlaubt dir, mehrere Threads im selben Prozess auszuführen und sie mit Sperren zu koordinieren.
 
@@ -105,6 +103,6 @@ Die tatsächliche Abschlussreihenfolge kann variieren, weil Threads parallel lau
 
 ## Relevante Links
 
-- <router-link to="/modules/subprocess-module">Modul: subprocess</router-link>
-- <router-link to="/cheatsheet/functions">Spickzettel: Funktionen</router-link>
-- <router-link to="/cheatsheet/context-manager">Spickzettel: Kontextmanager</router-link>
+- [Modul: subprocess](/modules/subprocess-module)
+- [Spickzettel: Funktionen](/cheatsheet/functions)
+- [Spickzettel: Kontextmanager](/cheatsheet/context-manager)

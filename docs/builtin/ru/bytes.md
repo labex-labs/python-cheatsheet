@@ -3,18 +3,11 @@ title: 'Встроенная функция Python bytes() - Шпаргалка 
 description: 'Возвращает новый объект «bytes», который представляет собой неизменяемую последовательность целых чисел в диапазоне [...]. bytes — это неизменяемая версия bytearray – она имеет те же неизменяющие методы, а также то же поведение при индексации и нарезке.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Встроенная функция Python bytes()
-</base-title>
+# Встроенная функция Python bytes()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Из <a target="_blank" href="https://docs.python.org/3/library/functions.html#bytes">документации Python 3</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    Возвращает новый объект «bytes», который представляет собой неизменяемую последовательность целых чисел в диапазоне [...]. bytes — это неизменяемая версия bytearray – она имеет те же не изменяющие методы, а также то же поведение при индексации и нарезке.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Из [документации Python 3](https://docs.python.org/3/library/functions.html#bytes)**
+>
+> Возвращает новый объект «bytes», который представляет собой неизменяемую последовательность целых чисел в диапазоне [...]. bytes — это неизменяемая версия bytearray – она имеет те же не изменяющие методы, а также то же поведение при индексации и нарезке.
 
 ## Введение
 
@@ -45,7 +38,7 @@ b'Hello, World!'
 
 ## Связанные ссылки
 
-- <router-link :to="'/builtin/bytearray'">bytearray()</router-link>
-- <router-link :to="'/builtin/memoryview'">memoryview()</router-link>
-- <router-link :to="'/cheatsheet/reading-and-writing-files'">Чтение и запись файлов</router-link>
-- <router-link :to="'/blog/python-data-types'">Типы данных Python</router-link>
+- [bytearray()](/builtin/bytearray)
+- [memoryview()](/builtin/memoryview)
+- [Чтение и запись файлов](/cheatsheet/reading-and-writing-files)
+- [Типы данных Python](/blog/python-data-types)

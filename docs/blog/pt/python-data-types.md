@@ -5,23 +5,11 @@ date: 'Jul 20, 2025'
 updated: 'Jul 20, 2025'
 tags: 'python, beginner, data types'
 socialImage: '/blog/python-data-types.jpg'
-layout: 'article'
 ---
 
-<route lang="yaml">
-meta:
-    layout: "article"
-    title: "Tipos de Dados Python Explicados - Um Guia Visual para Iniciantes"
-    description: "Este guia oferece uma visão geral abrangente dos tipos de dados nativos do Python, suas características e casos de uso."
-    date: "Jul 20, 2025"
-    updated: "Jul 20, 2025"
-    tags: "python, beginner, data types"
-    socialImage: "/blog/python-data-types.jpg"
-</route>
+# Tipos de Dados Python Explicados - Um Guia Visual para Iniciantes
 
-<blog-title-header :frontmatter="frontmatter" title="Tipos de Dados Python Explicados - Um Guia Visual para Iniciantes" />
-
-Python vem com nove tipos de dados principais que cobrem quase tudo o que você precisará. Escolher o tipo certo torna seu código mais claro, mais rápido e mais seguro. Este guia mostra como cada tipo funciona, quando usá-lo e o que observar. Para uma visão geral rápida, confira também nosso <router-link to="/cheatsheet/basics#data-types">guia de noções básicas</router-link>.
+Python vem com nove tipos de dados principais que cobrem quase tudo o que você precisará. Escolher o tipo certo torna seu código mais claro, mais rápido e mais seguro. Este guia mostra como cada tipo funciona, quando usá-lo e o que observar. Para uma visão geral rápida, confira também nosso [guia de noções básicas](/cheatsheet/basics#tipos-de-dados).
 
 Diagrama das categorias de tipos de dados internos do Python e da mutabilidade.
 
@@ -48,9 +36,9 @@ z = 2 + 3j  # j representa a unidade imaginária em Python
 
 | Tipo                                                       | Literal típico         | Principais características                                                                                                             | Quando usar                                                | Métodos/ops úteis                                           |
 | :--------------------------------------------------------- | :--------------------- | :------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------- | :---------------------------------------------------------- |
-| <router-link to='/builtin/int'>`int`</router-link>         | `42`, `0xFF`           | Números inteiros que podem ser tão grandes quanto sua memória permitir; suporta literais binários `0b`, octais `0o`, hexadecimais `0x` | Contagem, indexação, armazenamento de quantidades inteiras | `bit_length()`, `to_bytes()`                                |
-| <router-link to='/builtin/float'>`float`</router-link>     | `3.14`, `1.2e3`        | Números com ponto decimal; podem ter pequenos erros de arredondamento em cálculos                                                      | Medições, médias, cálculos científicos                     | `.is_integer()`, `.hex()`, módulo math                      |
-| <router-link to='/builtin/complex'>`complex`</router-link> | `2+3j`, `complex(a,b)` | Números com partes real e imaginária (usados em matemática avançada); `.real`, `.imag`, `.conjugate()`                                 | Matemática avançada, engenharia, processamento de sinais   | Todas as operações aritméticas, `abs()` retorna a magnitude |
+| [`int`](/builtin/int)         | `42`, `0xFF`           | Números inteiros que podem ser tão grandes quanto sua memória permitir; suporta literais binários `0b`, octais `0o`, hexadecimais `0x` | Contagem, indexação, armazenamento de quantidades inteiras | `bit_length()`, `to_bytes()`                                |
+| [`float`](/builtin/float)     | `3.14`, `1.2e3`        | Números com ponto decimal; podem ter pequenos erros de arredondamento em cálculos                                                      | Medições, médias, cálculos científicos                     | `.is_integer()`, `.hex()`, módulo math                      |
+| [`complex`](/builtin/complex) | `2+3j`, `complex(a,b)` | Números com partes real e imaginária (usados em matemática avançada); `.real`, `.imag`, `.conjugate()`                                 | Matemática avançada, engenharia, processamento de sinais   | Todas as operações aritméticas, `abs()` retorna a magnitude |
 
 ### Mais exemplos
 
@@ -73,7 +61,7 @@ magnitude = abs(z)    # 3.605...
 
 ## 2. Strings – `str`
 
-Strings armazenam texto e são um dos tipos mais importantes que você usará. Para operações de string mais detalhadas, consulte nosso <router-link to="/cheatsheet/manipulating-strings">guia de manipulação de strings</router-link>.
+Strings armazenam texto e são um dos tipos mais importantes que você usará. Para operações de string mais detalhadas, consulte nosso [guia de manipulação de strings](/cheatsheet/manipulating-strings).
 
 ### Exemplos básicos
 
@@ -120,7 +108,7 @@ formatted = f"I am {age} years old"  # "I am 25 years old"
 
 ## 3. Booleanos – `bool`
 
-Booleanos representam valores Verdadeiro ou Falso - essenciais para tomar decisões em seu código. Saiba mais sobre a função <router-link to="/builtin/bool">bool()</router-link>.
+Booleanos representam valores Verdadeiro ou Falso - essenciais para tomar decisões em seu código. Saiba mais sobre a função [bool()](/builtin/bool).
 
 ### Exemplos básicos
 
@@ -206,7 +194,7 @@ if value == None:
 
 ## 5. Listas – `list`
 
-Listas armazenam vários itens em ordem e permitem que você os altere após a criação. Para operações de lista abrangentes, consulte nosso <router-link to="/cheatsheet/lists-and-tuples">guia de listas e tuplas</router-link>.
+Listas armazenam vários itens em ordem e permitem que você os altere após a criação. Para operações de lista abrangentes, consulte nosso [guia de listas e tuplas](/cheatsheet/lists-and-tuples).
 
 ### Exemplos básicos
 
@@ -263,7 +251,7 @@ for item in todo_items:
 
 ## 6. Dicionários – `dict`
 
-Dicionários armazenam dados como pares de chave-valor, como um dicionário real onde você procura palavras (chaves) para encontrar definições (valores). Para operações de dicionário abrangentes, consulte nosso <router-link to="/cheatsheet/dictionaries">guia de dicionários</router-link>.
+Dicionários armazenam dados como pares de chave-valor, como um dicionário real onde você procura palavras (chaves) para encontrar definições (valores). Para operações de dicionário abrangentes, consulte nosso [guia de dicionários](/cheatsheet/dictionaries).
 
 ### Exemplos básicos
 
@@ -328,7 +316,7 @@ for char in text:
 
 ## 7. Tuplas – `tuple`
 
-Tuplas são como listas, mas não podem ser alteradas após a criação. Pense nelas como listas "travadas". Saiba mais sobre tuplas em nosso <router-link to="/cheatsheet/lists-and-tuples">guia de listas e tuplas</router-link>.
+Tuplas são como listas, mas não podem ser alteradas após a criação. Pense nelas como listas "travadas". Saiba mais sobre tuplas em nosso [guia de listas e tuplas](/cheatsheet/lists-and-tuples).
 
 ### Exemplos básicos
 
@@ -389,7 +377,7 @@ locations = {
 
 ## 8. Conjuntos – `set`
 
-Conjuntos armazenam itens exclusivos sem duplicatas e sem ordem específica. Ótimo para teste de pertinência e remoção de duplicatas. Para operações de conjunto abrangentes, consulte nosso <router-link to="/cheatsheet/sets">guia de conjuntos</router-link>.
+Conjuntos armazenam itens exclusivos sem duplicatas e sem ordem específica. Ótimo para teste de pertinência e remoção de duplicatas. Para operações de conjunto abrangentes, consulte nosso [guia de conjuntos](/cheatsheet/sets).
 
 ### Exemplos básicos
 
@@ -453,27 +441,27 @@ unique_items = list(set(items))  # ['apple', 'banana', 'orange']
 
 | Cenário                                    | Melhor tipo                                                  | Racionalidade                                 |
 | :----------------------------------------- | :----------------------------------------------------------- | :-------------------------------------------- |
-| Armazenar a idade do usuário               | <router-link to='/builtin/int'>`int`</router-link>           | Números inteiros, sem necessidade de decimais |
-| Preço do produto                           | <router-link to='/builtin/float'>`float`</router-link>       | Precisa de casas decimais                     |
-| Status de login do usuário                 | <router-link to='/builtin/bool'>`bool`</router-link>         | Valor simples de verdadeiro/falso             |
-| Nome do meio do usuário (pode não existir) | <router-link to='/builtin/str'>`str`</router-link> or `None` | Pode estar ausente                            |
-| Itens do carrinho de compras               | <router-link to='/builtin/list'>`list`</router-link>         | Ordenado, pode adicionar/remover itens        |
-| Dados do perfil do usuário                 | <router-link to='/builtin/dict'>`dict`</router-link>         | Pares chave-valor (nome, e-mail, etc.)        |
-| Coordenadas GPS                            | <router-link to='/builtin/tuple'>`tuple`</router-link>       | Par fixo que não mudará                       |
-| Categorias exclusivas de produtos          | <router-link to='/builtin/set'>`set`</router-link>           | Sem duplicatas, pesquisa rápida               |
+| Armazenar a idade do usuário               | [`int`](/builtin/int)           | Números inteiros, sem necessidade de decimais |
+| Preço do produto                           | [`float`](/builtin/float)       | Precisa de casas decimais                     |
+| Status de login do usuário                 | [`bool`](/builtin/bool)         | Valor simples de verdadeiro/falso             |
+| Nome do meio do usuário (pode não existir) | [`str`](/builtin/str) or `None` | Pode estar ausente                            |
+| Itens do carrinho de compras               | [`list`](/builtin/list)         | Ordenado, pode adicionar/remover itens        |
+| Dados do perfil do usuário                 | [`dict`](/builtin/dict)         | Pares chave-valor (nome, e-mail, etc.)        |
+| Coordenadas GPS                            | [`tuple`](/builtin/tuple)       | Par fixo que não mudará                       |
+| Categorias exclusivas de produtos          | [`set`](/builtin/set)           | Sem duplicatas, pesquisa rápida               |
 
 ## Folha de dicas para mutabilidade e hashability
 
 | Tipo                                                                                                                                                                   | Mutável? | Hashable? | Pode ser chave de dict? |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------- | :-------- | :---------------------- |
-| <router-link to='/builtin/int'>`int`</router-link>, <router-link to='/builtin/float'>`float`</router-link>, <router-link to='/builtin/complex'>`complex`</router-link> | Não      | Sim       | ✔                      |
-| <router-link to='/builtin/str'>`str`</router-link>                                                                                                                     | Não      | Sim       | ✔                      |
-| <router-link to='/builtin/bool'>`bool`</router-link>                                                                                                                   | Não      | Sim       | ✔                      |
+| [`int`](/builtin/int), [`float`](/builtin/float), [`complex`](/builtin/complex) | Não      | Sim       | ✔                      |
+| [`str`](/builtin/str)                                                                                                                     | Não      | Sim       | ✔                      |
+| [`bool`](/builtin/bool)                                                                                                                   | Não      | Sim       | ✔                      |
 | `None`                                                                                                                                                                 | Não      | Sim       | ✔                      |
-| <router-link to='/builtin/tuple'>`tuple`</router-link> (com itens imutáveis)                                                                                           | Não      | Sim       | ✔                      |
-| <router-link to='/builtin/list'>`list`</router-link>                                                                                                                   | Sim      | Não       | ✘                       |
-| <router-link to='/builtin/dict'>`dict`</router-link>                                                                                                                   | Sim      | Não       | ✘                       |
-| <router-link to='/builtin/set'>`set`</router-link>                                                                                                                     | Sim      | Não       | ✘                       |
+| [`tuple`](/builtin/tuple) (com itens imutáveis)                                                                                           | Não      | Sim       | ✔                      |
+| [`list`](/builtin/list)                                                                                                                   | Sim      | Não       | ✘                       |
+| [`dict`](/builtin/dict)                                                                                                                   | Sim      | Não       | ✘                       |
+| [`set`](/builtin/set)                                                                                                                     | Sim      | Não       | ✘                       |
 
 ## Principais conclusões para iniciantes
 

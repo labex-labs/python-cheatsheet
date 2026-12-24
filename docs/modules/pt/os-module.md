@@ -3,22 +3,16 @@ title: 'Módulo OS Python - Folha de Dicas Python'
 description: 'Este módulo oferece uma forma portátil de usar funcionalidades dependentes do sistema operacional.'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Módulo OS Python
-</base-title>
+# Módulo OS Python
 
 Este módulo fornece uma maneira portátil de usar funcionalidades dependentes do sistema operacional.
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Pathlib vs Módulo OS
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-    O módulo <router-link to="/modules/pathlib-module">pathlib</router-link> fornece muito mais funcionalidades do que as listadas aqui, como obter o nome do arquivo, obter a extensão do arquivo, ler/escrever um arquivo sem abri-lo manualmente, etc. Consulte a <a target="_blank" href="https://docs.python.org/3/library/pathlib.html">documentação oficial</a> se você pretende saber mais.
-    <br>
-    Para uma análise mais aprofundada de ambos, consulte a página <router-link to="/cheatsheet/file-directory-path">Caminhos de Arquivos e Diretórios</router-link>.
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Pathlib vs Módulo OS**
+>
+> O módulo [pathlib](/modules/pathlib-module) fornece muito mais funcionalidades do que as listadas aqui, como obter o nome do arquivo, obter a extensão do arquivo, ler/escrever um arquivo sem abri-lo manualmente, etc. Consulte a [documentação oficial](https://docs.python.org/3/library/pathlib.html) se você pretende saber mais.
+>
+>
+> Para uma análise mais aprofundada de ambos, consulte a página [Caminhos de Arquivos e Diretórios](/cheatsheet/file-directory-path).
 
 ## Caminhos no Linux e Windows
 
@@ -280,14 +274,9 @@ os.listdir('/usr/bin')
 
 ## Tamanhos de arquivos de diretório
 
-<base-warning>
-  <base-warning-title>
-    AVISO
-  </base-warning-title>
-  <base-warning-content>
-    Diretórios também têm um tamanho! Portanto, você pode querer verificar se um caminho é um arquivo ou diretório usando os métodos discutidos na seção anterior.
-  </base-warning-content>
-</base-warning>
+> **AVISO**
+>
+> Diretórios também têm um tamanho! Portanto, você pode querer verificar se um caminho é um arquivo ou diretório usando os métodos discutidos na seção anterior.
 
 ```python
 import os
@@ -346,9 +335,9 @@ ARQUIVO DENTRO DE /tmp/delicious/walnut/waffles: butter.txt
 
 ## Links relevantes
 
-- <router-link to="/cheatsheet/file-directory-path">Folha de Cola: Caminho de Arquivo e Diretório</router-link>
-- <router-link to="/cheatsheet/reading-and-writing-files">Folha de Cola: Leitura e Escrita de Arquivos</router-link>
-- <router-link to="/blog/python-pathlib-essentials">Blog: Essenciais do Pathlib</router-link>
-- <router-link to="/modules/pathlib-module">Módulo: pathlib</router-link>
-- <router-link to="/builtin/open">open()</router-link>
-- <router-link to="/builtin/str">str()</router-link>
+- [Folha de Cola: Caminho de Arquivo e Diretório](/cheatsheet/file-directory-path)
+- [Folha de Cola: Leitura e Escrita de Arquivos](/cheatsheet/reading-and-writing-files)
+- [Blog: Essenciais do Pathlib](/blog/python-pathlib-essentials)
+- [Módulo: pathlib](/modules/pathlib-module)
+- [open()](/builtin/open)
+- [str()](/builtin/str)

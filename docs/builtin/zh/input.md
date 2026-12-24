@@ -3,18 +3,11 @@ title: 'Python input() 内置函数 - Python 速查表'
 description: '如果存在 prompt 参数，它会写入标准输出，末尾不加换行符。然后函数从输入中读取一行，将其转换为字符串（去除末尾换行符）并返回。读取到文件结束符 (EOF) 时，会引发 EOFError。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python input() 内置函数
-</base-title>
+# Python input() 内置函数
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    来自 <a target="_blank" href="https://docs.python.org/3/library/functions.html#input">Python 3 文档</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   如果提供了 prompt 参数，它会写入标准输出，末尾不带换行符。然后该函数从输入中读取一行，将其转换为字符串（剥离末尾的换行符），并返回该字符串。当读取到 EOF 时，会引发 EOFError。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#input)**
+>
+> 如果提供了 prompt 参数，它会写入标准输出，末尾不带换行符。然后该函数从输入中读取一行，将其转换为字符串（剥离末尾的换行符），并返回该字符串。当读取到 EOF 时，会引发 EOFError。
 
 ## 简介
 
@@ -52,9 +45,9 @@ Hi, Martha
 
 ## 相关链接
 
-- <router-link :to="'/builtin/print'">print()</router-link>
-- <router-link :to="'/builtin/str'">str()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/float'">float()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">字符串格式化</router-link>
-- <router-link :to="'/cheatsheet/manipulating-strings'">操作字符串</router-link>
+- [print()](/builtin/print)
+- [str()](/builtin/str)
+- [int()](/builtin/int)
+- [float()](/builtin/float)
+- [字符串格式化](/cheatsheet/string-formatting)
+- [操作字符串](/cheatsheet/manipulating-strings)

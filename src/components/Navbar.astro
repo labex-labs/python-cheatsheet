@@ -1,0 +1,74 @@
+---
+import { SITE_PATH, SUPPORTED_LOCALES, type Locale } from '../../shared/site'
+import { href, translations } from '../lib/site'
+import Sidebar from './Sidebar.astro'
+import Theme from './Theme.astro'
+import Icon from './Icon.astro'
+import Search from './Search.astro'
+
+interface Props { lang: Locale; topic: string }
+const { lang, topic } = Astro.props
+const t = translations(lang)
+const { tools } = t
+---
+<header class="site-nav">
+  <div class="site-width header-row">
+    <button id="open-menu" class="icon-button" aria-label={t.mobile.openNavigation} aria-controls="menu">
+      <Icon name="menu" size={21}/>
+    </button>
+    <a href={href(lang)} class="brand-link" aria-label={t.home.title}>
+      <img class="brand" src={SITE_PATH + '/brand/labex-dark.svg'} width="98" height="30" alt="LabEx" />
+      <span>{t.navbar.cheatsheets}</span>
+    </a>
+    <a class="header-link" href={href(lang, 'blog')}>{t.sidebar.categories.blog}</a>
+    <a class="header-link" href="https://labex.io/learn/python">{t.home.course}<Icon name="external" size={14}/></a>
+    <button data-search class="nav-search" aria-label={tools.search} aria-haspopup="dialog" aria-keyshortcuts="/ Control+k Meta+k">
+      <Icon name="search" /><span>{tools.search}</span><kbd>/</kbd>
+    </button>
+    {topic && topic !== 'blog' && <button data-reader class="icon-button reader-toggle" aria-label={tools.reader} title={tools.reader}>
+      <Icon name="reader" />
+    </button>}
+    <Theme label={tools.theme} />
+    <details class="relative" id="languages">
+      <summary aria-label={t.common.language + ' · ' + t.common.localeNames[lang]}>
+        <span class="hidden sm:inline">{t.common.localeNames[lang]}</span>
+        <span class="uppercase sm:hidden">{lang}</span>
+        <Icon name="down" size={15}/>
+      </summary>
+      <div class="locale-menu">
+        {SUPPORTED_LOCALES.map(locale => (
+          <a lang={locale} hreflang={locale} href={href(locale, topic)} aria-current={locale === lang ? 'page' : undefined}>
+            {t.common.localeNames[locale]}
+            {locale === lang && <Icon name="check" size={16}/>}
+          </a>
+        ))}
+      </div>
+    </details>
+    <a data-login target="_blank" rel="noopener" href="https://labex.io/register" class="pill" aria-label={t.navbar.login}>
+      <Icon name="account" /><span>{t.navbar.login}</span>
+    </a>
+    <a hidden id="profile" target="_blank" rel="noopener">
+      <img hidden class="h-9 w-9 rounded-full object-cover" alt="" />
+      <span class="grid h-9 w-9 place-items-center rounded-full bg-soft text-sm font-semibold"></span>
+    </a>
+  </div>
+</header>
+<Search {lang} />
+<dialog id="menu" aria-label={t.mobile.navigation}>
+  <form method="dialog" class="mb-3 flex justify-end">
+    <button aria-label={t.mobile.closeNavigation} class="icon-button"><Icon name="close" /></button>
+  </form>
+  <Sidebar {lang} {topic} />
+</dialog>
+{topic && topic !== 'blog' && (
+  <nav id="reader-bar" hidden aria-label={tools.reader}>
+    <div class="site-width header-row">
+      <button data-reader class="icon-button" aria-label={tools.exit} title={tools.exit}><Icon name="close" /></button>
+      <span class="mr-auto truncate text-sm font-semibold">{tools.reader}</span>
+      <button data-size="-1" class="icon-button" aria-label={tools.smaller}>A−</button>
+      <button data-size="1" class="icon-button" aria-label={tools.larger}>A+</button>
+      <button data-print class="icon-button" aria-label={tools.print} title={tools.print}><Icon name="print" /></button>
+      <Theme label={tools.theme} />
+    </div>
+  </nav>
+)}

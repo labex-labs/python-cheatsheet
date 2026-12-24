@@ -3,9 +3,7 @@ title: "Модуль Functools Python - Шпаргалка Python"
 description: "Модуль `functools` содержит инструменты для функций высшего порядка, такие как `partial`, `reduce` и `lru_cache`."
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Модуль Functools Python
-</base-title>
+# Модуль Functools Python
 
 Модуль `functools` содержит инструменты для функций высшего порядка, такие как `partial`, `reduce` и `lru_cache`.
 
@@ -110,6 +108,6 @@ True
 
 ## Ссылки по теме
 
-- <router-link to="/cheatsheet/functions">Шпаргалка: функции</router-link>
-- <router-link to="/cheatsheet/decorators">Шпаргалка: декораторы</router-link>
-- <router-link to="/modules/itertools-module">Модуль: itertools</router-link>
+- [Шпаргалка: функции](/cheatsheet/functions)
+- [Шпаргалка: декораторы](/cheatsheet/decorators)
+- [Модуль: itertools](/modules/itertools-module)

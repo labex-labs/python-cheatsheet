@@ -3,22 +3,15 @@ title: 'Python reversed()-Funktion – Python Spickzettel'
 description: 'Gibt einen umgekehrten Iterator zurück. seq muss ein Objekt sein, das eine __reversed__()-Methode besitzt oder das Sequenzprotokoll unterstützt (__len__() und __getitem__() mit ganzzahligen Argumenten ab 0).'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python eingebaute Funktion reversed()
-</base-title>
+# Python eingebaute Funktion reversed()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    Aus der <a target="_blank" href="https://docs.python.org/3/library/functions.html#reversed">Python 3 Dokumentation</a>
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   Gibt einen umgekehrten Iterator zurück. seq muss ein Objekt sein, das eine __reversed__() Methode hat oder das Sequenzprotokoll unterstützt (die __len__() Methode und die __getitem__() Methode mit ganzzahligen Argumenten beginnend bei 0).
-  </base-disclaimer-content>
-</base-disclaimer>
+> **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/functions.html#reversed)**
+>
+> Gibt einen umgekehrten Iterator zurück. seq muss ein Objekt sein, das eine __reversed__() Methode hat oder das Sequenzprotokoll unterstützt (die __len__() Methode und die __getitem__() Methode mit ganzzahligen Argumenten beginnend bei 0).
 
 ## Einführung
 
-Die Funktion `reversed()` gibt einen umgekehrten Iterator zurück. Das bedeutet, sie kann verwendet werden, um eine Sequenz (wie eine <router-link to="/builtin/list">Liste</router-link>, ein <router-link to="/builtin/tuple">Tupel</router-link> oder einen <router-link to="/builtin/str">String</router-link>) in umgekehrter Reihenfolge zu durchlaufen. Sie modifiziert die ursprüngliche Sequenz nicht, sondern stellt einen neuen Iterator bereit, der Elemente vom Ende zum Anfang liefert.
+Die Funktion `reversed()` gibt einen umgekehrten Iterator zurück. Das bedeutet, sie kann verwendet werden, um eine Sequenz (wie eine [Liste](/builtin/list), ein [Tupel](/builtin/tuple) oder einen [String](/builtin/str)) in umgekehrter Reihenfolge zu durchlaufen. Sie modifiziert die ursprüngliche Sequenz nicht, sondern stellt einen neuen Iterator bereit, der Elemente vom Ende zum Anfang liefert.
 
 ### Beispiele
 
@@ -66,10 +59,10 @@ print(next(i))
 
 ## Relevante Links
 
-- <router-link to="/cheatsheet/control-flow">Spickzettel: Kontrollfluss (for-Schleifen)</router-link>
-- <router-link to="/cheatsheet/lists-and-tuples">Spickzettel: Listen und Tupel</router-link>
-- <router-link to="/builtin/sorted">sorted()</router-link>
-- <router-link to="/builtin/len">len()</router-link>
-- <router-link to="/builtin/next">next()</router-link>
-- <router-link to="/builtin/list">list()</router-link>
-- <router-link to="/builtin/iter">iter()</router-link>
+- [Spickzettel: Kontrollfluss (for-Schleifen)](/cheatsheet/control-flow)
+- [Spickzettel: Listen und Tupel](/cheatsheet/lists-and-tuples)
+- [sorted()](/builtin/sorted)
+- [len()](/builtin/len)
+- [next()](/builtin/next)
+- [list()](/builtin/list)
+- [iter()](/builtin/iter)

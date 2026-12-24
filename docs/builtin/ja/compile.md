@@ -3,22 +3,15 @@ title: 'Python 組み込み関数 compile() - Python チートシート'
 description: 'ソースコードをコードオブジェクトまたは AST オブジェクトにコンパイルします。コードオブジェクトは exec() または eval() で実行できます。source は通常の文字列、バイト文字列、または AST オブジェクトのいずれかです。AST オブジェクトの操作については、ast モジュールのドキュメントを参照してください。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python 組み込み関数 compile()
-</base-title>
+# Python 組み込み関数 compile()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#compile">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   ソースをコードオブジェクトまたは AST オブジェクトにコンパイルします。コードオブジェクトは<router-link to="/builtin/exec">exec()</router-link>または<router-link to="/builtin/eval">eval()</router-link>によって実行できます。source は、通常の文字列、バイト文字列、または AST オブジェクトのいずれかです。AST オブジェクトの操作については、ast モジュールのドキュメントを参照してください。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#compile)より**
+>
+> ソースをコードオブジェクトまたは AST オブジェクトにコンパイルします。コードオブジェクトは[exec()](/builtin/exec)または[eval()](/builtin/eval)によって実行できます。source は、通常の文字列、バイト文字列、または AST オブジェクトのいずれかです。AST オブジェクトの操作については、ast モジュールのドキュメントを参照してください。
 
 ## Introduction
 
-Python の`compile()`関数は、文字列または抽象構文木（AST）オブジェクトをコードオブジェクトに変換するために使用される組み込み関数です。<router-link to="/builtin/exec">exec()</router-link>や<router-link to="/builtin/eval">eval()</router-link>などの関数によって、このコードオブジェクトを実行できます。
+Python の`compile()`関数は、文字列または抽象構文木（AST）オブジェクトをコードオブジェクトに変換するために使用される組み込み関数です。[exec()](/builtin/exec)や[eval()](/builtin/eval)などの関数によって、このコードオブジェクトを実行できます。
 
 ## Example
 
@@ -48,7 +41,7 @@ Hello, world!
 
 ## Relevant links
 
-- <router-link to="/cheatsheet/debugging">Cheat Sheet: デバッグ</router-link>
-- <router-link to="/builtin/exec">exec()</router-link>
-- <router-link to="/builtin/eval">eval()</router-link>
-- <router-link to="/builtin/breakpoint">breakpoint()</router-link>
+- [Cheat Sheet: デバッグ](/cheatsheet/debugging)
+- [exec()](/builtin/exec)
+- [eval()](/builtin/eval)
+- [breakpoint()](/builtin/breakpoint)

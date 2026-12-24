@@ -3,18 +3,11 @@ title: 'Python 組み込み関数 hex() - Python チートシート'
 description: '整数を「0x」プレフィックス付きの小文字の 16 進数文字列に変換します。x が Python の int オブジェクトでない場合、整数を返す__index__() メソッドを定義する必要があります。'
 ---
 
-<base-title :title="frontmatter.title" :description="frontmatter.description">
-Python の組み込み関数 hex()
-</base-title>
+# Python の組み込み関数 hex()
 
-<base-disclaimer>
-  <base-disclaimer-title>
-    <a target="_blank" href="https://docs.python.org/3/library/functions.html#hex">Python 3 ドキュメント</a>より
-  </base-disclaimer-title>
-  <base-disclaimer-content>
-   整数を小文字の 16 進数文字列に変換し、接頭辞 "0x" を付けます。x が Python の int オブジェクトでない場合、整数を返す__index__() メソッドを定義している必要があります。
-  </base-disclaimer-content>
-</base-disclaimer>
+> **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#hex)より**
+>
+> 整数を小文字の 16 進数文字列に変換し、接頭辞 "0x" を付けます。x が Python の int オブジェクトでない場合、整数を返す__index__() メソッドを定義している必要があります。
 
 ## Introduction
 
@@ -38,9 +31,9 @@ hex(1000)
 
 ## Relevant links
 
-- <router-link :to="'/builtin/bin'">bin()</router-link>
-- <router-link :to="'/builtin/int'">int()</router-link>
-- <router-link :to="'/builtin/oct'">oct()</router-link>
-- <router-link :to="'/cheatsheet/string-formatting'">文字列のフォーマット</router-link>
-- <router-link :to="'/blog/python-data-types'">Python のデータ型</router-link>
-- <router-link :to="'/builtin/format'">format()</router-link>
+- [bin()](/builtin/bin)
+- [int()](/builtin/int)
+- [oct()](/builtin/oct)
+- [文字列のフォーマット](/cheatsheet/string-formatting)
+- [Python のデータ型](/blog/python-data-types)
+- [format()](/builtin/format)
