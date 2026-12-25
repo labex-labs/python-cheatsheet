@@ -77,6 +77,10 @@ Visit [the local Workers site](http://localhost:8788/pythoncheatsheet/). Local p
 
 Search works locally without credentials. To use DocSearch, supply `VITE_DOCSEARCH_APP_ID`, `VITE_DOCSEARCH_INDEX_NAME` and a public, search-only `VITE_DOCSEARCH_API_KEY`. Analytics is optional via `VITE_GTAG`.
 
+## Redirects
+
+The Worker handles both `pythoncheatsheet.org` and `www.pythoncheatsheet.org`. It resolves [moved pages](worker/redirects.ts) and sends HTTP and HTTPS requests directly to the final HTTPS URL on LabEx. Keep both hosts bound to the Worker and avoid separate HTTP-to-HTTPS or www-to-apex redirects on the old domain.
+
 ## Contributing
 
 See the [contributing guide](docs/pages/en/contributing.md), [content and translation guide](docs/I18N.md) and [code of conduct](CODE_OF_CONDUCT.md).

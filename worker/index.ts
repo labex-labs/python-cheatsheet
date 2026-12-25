@@ -1,5 +1,5 @@
-import { API_PATH, SITE_PATH } from '../shared/site'
-import { blogDestination } from './redirects'
+import { API_PATH } from '../shared/site'
+import { redirectDestination } from './redirects'
 import { currentUser } from './auth'
 import { hasCompleted, parseQuiz, quizCount, recordQuiz } from './quiz'
 
@@ -61,20 +61,8 @@ async function api(request: Request, url: URL, kv: KVNamespace) {
 export default {
   async fetch(request: Request, env: Env) {
     const url = new URL(request.url)
-    const legacy = ['pythoncheatsheet.org', 'www.pythoncheatsheet.org'].includes(url.hostname)
-    const path = legacy ? SITE_PATH + url.pathname : url.pathname
-    if (path === SITE_PATH) return Response.redirect(url.origin + SITE_PATH + '/' + url.search, 301)
-    const destination = blogDestination(path)
-    if (destination) {
-      const redirect = new URL(destination, legacy ? 'https://labex.io' : url.origin)
-      redirect.search = url.search
-      return Response.redirect(redirect.href, 301)
-    }
-    const target = path.replace(/\/cheatsheet\/setup-py\/?$/, '/cheatsheet/packaging')
-    if (legacy || target !== path) {
-      const origin = legacy ? 'https://labex.io' : url.origin
-      return Response.redirect(origin + target + url.search, 301)
-    }
+    const destination = redirectDestination(url)
+    if (destination) return Response.redirect(destination, 301)
     if (url.pathname !== API_PATH && !url.pathname.startsWith(`${API_PATH}/`)) {
       return env.ASSETS.fetch(request)
     }

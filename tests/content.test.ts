@@ -2,7 +2,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { parseHTML } from 'linkedom'
 import { expect, it } from 'vitest'
 import { SITE_PATH, SUPPORTED_LOCALES } from '../shared/site'
-import { blogDestination } from '../worker/redirects'
+import { redirectDestination } from '../worker/redirects'
 import { searchIndex } from '../src/client/search'
 import { examples } from '../src/lib/examples'
 import { canonical, href, pages, route } from '../src/lib/site'
@@ -91,7 +91,20 @@ it('ranks Python aliases and function names without listing unrelated sections',
   expect(find('slicing').some(result => result.url.endsWith('#negative-indexes'))).toBe(false)
 })
 
+it('sends old bookmarks straight to canonical pages without redirecting those pages again', () => {
+  for (const { lang, topic } of pages) {
+    const target = canonical(lang, topic)
+    expect(redirectDestination(new URL(target)), target).toBeUndefined()
+    const old = new URL('/' + route(lang, topic), 'http://www.pythoncheatsheet.org')
+    expect(redirectDestination(old), old.href).toBe(target)
+  }
+})
+
 it('keeps all former blog destinations in the localized reference and search index', () => {
+  function blogDestination(path: string) {
+    const target = new URL(redirectDestination(new URL(path, 'https://labex.io'))!)
+    return target.pathname + decodeURIComponent(target.hash)
+  }
   const targets = [
     ['python-comprehensions-step-by-step', 'cheatsheet/comprehensions'],
     ['python-data-types', 'cheatsheet/basics'],
@@ -111,7 +124,7 @@ it('keeps all former blog destinations in the localized reference and search ind
     expect(index.some(item => item.url.includes('/blog'))).toBe(false)
     expect(blogDestination(href(lang, 'blog'))).toBe(href(lang))
     for (const [slug, target] of targets) {
-      const destination = blogDestination(href(lang, 'blog/' + slug))!
+      const destination = blogDestination(href(lang, 'blog/' + slug))
       const [path, id] = destination.split('#')
       expect(slug === 'python-data-types' ? path : destination).toBe(href(lang, target))
       const page = index.find(item => item.url === path)

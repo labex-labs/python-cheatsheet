@@ -70,12 +70,38 @@ it('preserves queries and maps retired setup.py links to the packaging chapter',
   }
 })
 
-it('keeps old domain links and query parameters in a single permanent redirect', async () => {
-  for (const host of ['pythoncheatsheet.org', 'www.pythoncheatsheet.org']) {
-    const request = new Request('https://' + host + '/fr/cheatsheet/setup-py?ref=guide')
-    const response = await worker.fetch(request, {} as Env)
-    expect(response.status).toBe(301)
-    expect(response.headers.get('Location')).toBe('https://labex.io/pythoncheatsheet/fr/cheatsheet/packaging?ref=guide')
+it('redirects every old host and scheme directly to the final HTTPS URL', async () => {
+  const paths = [
+    ['/', '/'],
+    ['/en/index.html', '/'],
+    ['/zh/', '/zh'],
+    ['/fr/cheatsheet/setup-py/', '/fr/cheatsheet/packaging'],
+    ['/ja/cheatsheet/basics.html', '/ja/cheatsheet/basics'],
+    ['/pt/blog/python-uv-package-manager/index.html', '/pt/cheatsheet/virtual-environments#uv'],
+    ['/pythoncheatsheet/', '/'],
+    ['/pythoncheatsheet/de/builtin/len', '/de/builtin/len'],
+    ['/standard-library/os-module', '/modules/os-module'],
+    ['/cheatsheet/directory-paths', '/cheatsheet/file-directory-path'],
+    ['/cheatsheet/copy', '/modules/copy-module'],
+    ['/cheatsheet/itertools', '/modules/itertools-module'],
+    ['/python_cheat_sheet.pdf', '/labex-python-cheatsheet.pdf'],
+    ['/labex-python-cheatsheet.pdf', '/labex-python-cheatsheet.pdf'],
+    ['/robots.txt', '/robots.txt'],
+    ['/sitemap.xml', '/sitemap.xml'],
+    ['//example.com', '/example.com'],
+  ]
+  const query = '?ref=a%20b&x=1&x=2'
+  for (const scheme of ['http', 'https']) {
+    for (const host of ['pythoncheatsheet.org', 'www.pythoncheatsheet.org']) {
+      for (const [path, target] of paths) {
+        const request = new Request(scheme + '://' + host + path + query)
+        const response = await worker.fetch(request, {} as Env)
+        const expected = new URL('https://labex.io/pythoncheatsheet' + target)
+        expected.search = query
+        expect(response.status, request.url).toBe(301)
+        expect(response.headers.get('Location'), request.url).toBe(expected.href)
+      }
+    }
   }
 })
 

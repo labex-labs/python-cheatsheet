@@ -1,4 +1,4 @@
-import { API_PATH, SITE_PATH, SUPPORTED_LOCALES } from '../shared/site.ts'
+import { SITE_PATH } from '../shared/site.ts'
 import { bindings, defineConfig, triggers } from 'cf/config'
 
 export default defineConfig({
@@ -9,14 +9,8 @@ export default defineConfig({
     assets: {
       basePath: SITE_PATH,
       notFoundHandling: '404-page',
-      runWorkerFirst: [
-        SITE_PATH, API_PATH, `${API_PATH}/*`,
-        ...SUPPORTED_LOCALES.flatMap(lang => {
-          const base = lang === 'en' ? SITE_PATH : `${SITE_PATH}/${lang}`
-          return [`${base}/cheatsheet/setup-py*`, `${base}/blog*`]
-        }),
-        `${SITE_PATH}/en/blog*`,
-      ],
+      // Both old hosts must redirect even when the path matches a LabEx asset.
+      runWorkerFirst: true,
     },
     triggers: [
       triggers.fetch({ pattern: `labex.io${SITE_PATH}/*`, zone: 'labex.io' }),
