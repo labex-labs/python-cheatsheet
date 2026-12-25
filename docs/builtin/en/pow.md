@@ -7,10 +7,7 @@ description: The pow() function returns the power of a number.
 
 > **From the [Python 3 documentation](https://docs.python.org/3/library/functions.html#pow)**
 >
-> The pow() function returns the power of a number.It takes two or three arguments:
-> pow(base, exp): Returns base raised to the power of exp (base ** exp).
-> pow(base, exp, mod): Returns (base ** exp) % mod (for modular arithmetic).
-> Result is computed more efficiently than base ** exp % mod, if mod arg is present.
+> The pow() function returns the power of a number.It takes two or three arguments: pow(base, exp): Returns base raised to the power of exp (base ** exp). pow(base, exp, mod): Returns (base ** exp) % mod (for modular arithmetic). Result is computed more efficiently than base ** exp % mod, if mod arg is present.
 
 ## Introduction
 

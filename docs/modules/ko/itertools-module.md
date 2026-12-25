@@ -9,8 +9,7 @@ _itertools_ 모듈은 반복자 (예: [리스트](/cheatsheet/lists-and-tuples) 
 
 > **[Python 3 문서](https://docs.python.org/3/library/itertools.html)에서 발췌**
 >
-> 이 모듈은 그 자체로 또는 조합하여 유용한 빠르고 메모리 효율적인 도구들의 핵심 세트를 표준화합니다.
-> 이 도구들은 함께 "반복자 대수 (iterator algebra)"를 구성하여 순수 Python 에서 특수화된 도구를 간결하고 효율적으로 만들 수 있게 합니다.
+> 이 모듈은 그 자체로 또는 조합하여 유용한 빠르고 메모리 효율적인 도구들의 핵심 세트를 표준화합니다. 이 도구들은 함께 "반복자 대수 (iterator algebra)"를 구성하여 순수 Python 에서 특수화된 도구를 간결하고 효율적으로 만들 수 있게 합니다.
 
 _itertools_ 모듈은 표준 라이브러리에 포함되어 있으므로 가져와야 합니다. 일부 예제에서는 `operator` 모듈도 사용합니다.
 

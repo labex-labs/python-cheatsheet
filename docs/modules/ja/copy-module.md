@@ -15,8 +15,7 @@ Copy モジュールは、リスト、オブジェクト、配列などのさま
 
 浅いコピーは、新しい複合オブジェクトを構築し、次に（可能な限り）元のオブジェクトで見つかったオブジェクトへの参照をその中に挿入します。
 
-copy.copy(x)
-x の浅いコピーを返します。
+copy.copy(x) x の浅いコピーを返します。
 
 ```python
 import copy
@@ -51,8 +50,7 @@ NameError: name 'copy' is not defined
 
 深いコピーは、新しい複合オブジェクトを構築し、次に、元のオブジェクトで見つかったオブジェクトのコピーを再帰的に挿入します。
 
-copy.deepcopy(x[, memo])
-x の深いコピーを返します。
+copy.deepcopy(x[, memo]) x の深いコピーを返します。
 
 ```python
 import copy

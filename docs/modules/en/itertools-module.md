@@ -9,8 +9,7 @@ The _itertools_ module is a collection of tools intended to be fast and use memo
 
 > **From the [Python 3 documentation](https://docs.python.org/3/library/itertools.html)**
 >
-> The module standardizes a core set of fast, memory efficient tools that are useful by themselves or in combination.
-> Together, they form an “iterator algebra” making it possible to construct specialized tools succinctly and efficiently in pure Python.
+> The module standardizes a core set of fast, memory efficient tools that are useful by themselves or in combination. Together, they form an “iterator algebra” making it possible to construct specialized tools succinctly and efficiently in pure Python.
 
 The _itertools_ module comes in the standard library and must be imported. Some examples also use the `operator` module.
 

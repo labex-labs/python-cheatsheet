@@ -15,8 +15,7 @@ Das Copy Modul ist eine Sammlung von Funktionen, die sich auf das Kopieren versc
 
 Eine flache Kopie konstruiert ein neues zusammengesetztes Objekt und fügt dann (soweit möglich) Referenzen auf die im Original gefundenen Objekte ein.
 
-copy.copy(x)
-Gibt eine flache Kopie von x zurück.
+copy.copy(x) Gibt eine flache Kopie von x zurück.
 
 ```python
 import copy
@@ -51,8 +50,7 @@ NameError: name 'copy' is not defined
 
 Eine tiefe Kopie konstruiert ein neues zusammengesetztes Objekt und fügt dann rekursiv Kopien der im Original gefundenen Objekte ein.
 
-copy.deepcopy(x[, memo])
-Gibt eine tiefe Kopie von x zurück.
+copy.deepcopy(x[, memo]) Gibt eine tiefe Kopie von x zurück.
 
 ```python
 import copy

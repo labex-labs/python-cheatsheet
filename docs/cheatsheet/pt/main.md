@@ -8,8 +8,7 @@ labUrl: 'https://labex.io/pt/labs/python-python-main-function-633661?course=pyth
 
 ## O que é
 
-`__main__` é o nome do escopo em que o código de nível superior é executado.
-O **nome** de um módulo é definido como igual a `__main__` quando lido da entrada padrão, de um script ou de um prompt interativo.
+`__main__` é o nome do escopo em que o código de nível superior é executado. O **nome** de um módulo é definido como igual a `__main__` quando lido da entrada padrão, de um script ou de um prompt interativo.
 
 Um módulo pode descobrir se está sendo executado no escopo principal verificando seu próprio `__name__`, o que permite um idioma comum para executar código condicionalmente em um módulo. Quando é executado como um script ou com `python -m`, mas não quando é importado:
 

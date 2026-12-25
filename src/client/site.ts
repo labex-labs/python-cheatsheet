@@ -10,7 +10,7 @@ menu.addEventListener('click', event => {
   if (event.clientX > menu.getBoundingClientRect().right) menu.close()
 })
 
-const panels = document.querySelectorAll<HTMLDetailsElement>('#languages, #pdf, #mobile-toc')
+const panels = document.querySelectorAll<HTMLDetailsElement>('#sites, #languages, #pdf, #mobile-toc')
 const contents = document.querySelector<HTMLDetailsElement>('#mobile-toc')
 document.addEventListener('click', event => {
   const target = event.target as Element

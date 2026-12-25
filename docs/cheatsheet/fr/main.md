@@ -8,8 +8,7 @@ labUrl: 'https://labex.io/fr/labs/python-python-main-function-633661?course=pyth
 
 ## Qu'est-ce que c'est
 
-`__main__` est le nom de la portée dans laquelle le code de haut niveau s'exécute.
-Le **nom** d'un module est défini égal à `__main__` lorsqu'il est lu depuis l'entrée standard, un script ou une invite interactive.
+`__main__` est le nom de la portée dans laquelle le code de haut niveau s'exécute. Le **nom** d'un module est défini égal à `__main__` lorsqu'il est lu depuis l'entrée standard, un script ou une invite interactive.
 
 Un module peut découvrir s'il s'exécute dans la portée principale en vérifiant son propre `__name__`, ce qui permet une idiome courante pour exécuter conditionnellement du code dans un module. Lorsqu'il est exécuté comme un script ou avec `python -m` mais pas lorsqu'il est importé :
 

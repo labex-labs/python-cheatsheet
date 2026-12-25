@@ -6,8 +6,7 @@ labUrl: 'https://labex.io/fr/labs/python-python-dataclasses-633652?course=python
 
 # Dataclasses Python
 
-Les `Dataclasses` sont des classes Python, mais adaptées au stockage d'objets de données.
-Ce module fournit un décorateur et des fonctions pour ajouter automatiquement des méthodes spéciales générées telles que `__init__()` et `__repr__()` aux classes définies par l'utilisateur.
+Les `Dataclasses` sont des classes Python, mais adaptées au stockage d'objets de données. Ce module fournit un décorateur et des fonctions pour ajouter automatiquement des méthodes spéciales générées telles que `__init__()` et `__repr__()` aux classes définies par l'utilisateur.
 
 ## Fonctionnalités
 

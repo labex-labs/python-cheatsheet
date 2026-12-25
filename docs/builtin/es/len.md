@@ -31,8 +31,7 @@ len(['cat', 3, 'dog'])
 
 > **Prueba de vaciedad**
 >
-> La prueba de vaciedad de cadenas, listas, diccionarios, etc., no debe usar
-> `len`, sino preferir la evaluación booleana directa.
+> La prueba de vaciedad de cadenas, listas, diccionarios, etc., no debe usar `len`, sino preferir la evaluación booleana directa.
 
 ```python
 a = [1, 2, 3]

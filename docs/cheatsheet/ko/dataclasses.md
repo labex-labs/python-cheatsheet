@@ -6,8 +6,7 @@ labUrl: 'https://labex.io/ko/labs/python-python-dataclasses-633652?course=python
 
 # Python Dataclasses
 
-`Dataclasses`는 파이썬 클래스이지만 데이터 객체를 저장하는 데 적합합니다.
-이 모듈은 사용자 정의 클래스에 `__init__()` 및 `__repr__()`와 같은 자동으로 생성되는 특수 메서드를 추가하기 위한 데코레이터와 함수를 제공합니다.
+`Dataclasses`는 파이썬 클래스이지만 데이터 객체를 저장하는 데 적합합니다. 이 모듈은 사용자 정의 클래스에 `__init__()` 및 `__repr__()`와 같은 자동으로 생성되는 특수 메서드를 추가하기 위한 데코레이터와 함수를 제공합니다.
 
 ## 특징 (Features)
 

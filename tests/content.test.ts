@@ -5,7 +5,7 @@ import { SITE_PATH, SUPPORTED_LOCALES } from '../shared/site'
 import { redirectDestination } from '../worker/redirects'
 import { searchIndex } from '../src/client/search'
 import { examples } from '../src/lib/examples'
-import { canonical, href, pages, route } from '../src/lib/site'
+import { canonical, href, pages, route, translations } from '../src/lib/site'
 import { groups, topics } from '../src/lib/topics'
 
 function read(file: string) {
@@ -16,6 +16,12 @@ it('keeps the full reference and both PDFs available in the initial HTML', () =>
   for (const lang of SUPPORTED_LOCALES) {
     const { document } = parseHTML(read((route(lang) || 'index') + '.html'))
     expect(document.documentElement.lang).toBe(lang)
+    const course = document.querySelector('.opening a.feature-card')
+    expect(course?.getAttribute('href')).toBe('https://labex.io/' + route(lang, 'courses/python-cheatsheet'))
+    expect(course?.querySelector('strong')?.textContent).toBe(translations(lang).home.feature.title)
+    const cover = course?.querySelector('img')?.getAttribute('src') ?? ''
+    expect(cover.startsWith(SITE_PATH + '/')).toBe(true)
+    expect(existsSync('dist' + cover.slice(SITE_PATH.length)), cover).toBe(true)
     expect(document.querySelectorAll('.mini [data-copy]')).toHaveLength(examples.flatMap(group => group.rows).length)
     const links = Array.from(document.querySelectorAll('#directory a'), a => a.getAttribute('href'))
     for (const group of groups) {
@@ -26,6 +32,14 @@ it('keeps the full reference and both PDFs available in the initial HTML', () =>
     ])
     const collection = '/cheatsheets/' + (lang === 'en' ? '' : lang)
     expect(document.querySelector('.related h2 a')?.getAttribute('href')).toBe(collection)
+    expect(document.querySelector('header .brand')?.closest('a')?.getAttribute('href')).toBe('https://labex.io/learn')
+    expect(document.querySelector('header .site-name')?.getAttribute('href')).toBe(href(lang))
+    const sites = document.querySelectorAll('#sites nav a')
+    expect(Array.from(sites, link => link.getAttribute('href'))).toEqual([
+      collection, 'https://linux-commands.labex.io/' + (lang === 'en' ? '' : lang), href(lang),
+    ])
+    expect(sites[2].getAttribute('aria-current')).toBe('location')
+    expect(document.querySelector('#sites a[target]')).toBeNull()
     expect(document.querySelector('.related nav a')?.getAttribute('href')).toBe(collection + (lang === 'en' ? '' : '/') + 'pandas')
   }
 })

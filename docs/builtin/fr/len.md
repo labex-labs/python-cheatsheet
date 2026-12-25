@@ -31,8 +31,7 @@ len(['cat', 3, 'dog'])
 
 > **Test d'inégalité**
 >
-> Le test d'inégalité des chaînes de caractères, des listes, des dictionnaires, etc. (pour vérifier si elles sont vides) ne devrait pas utiliser
-> `len`, mais préférer l'évaluation booléenne directe.
+> Le test d'inégalité des chaînes de caractères, des listes, des dictionnaires, etc. (pour vérifier si elles sont vides) ne devrait pas utiliser `len`, mais préférer l'évaluation booléenne directe.
 
 ```python
 a = [1, 2, 3]

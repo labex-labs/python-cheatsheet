@@ -94,8 +94,7 @@ La comparación de cadenas en Python distingue entre mayúsculas y minúsculas. 
 
 ## Operadores Booleanos
 
-Hay tres operadores booleanos: `and`, `or` y `not`.
-En orden de precedencia, de mayor a menor son `not`, `and` y `or`.
+Hay tres operadores booleanos: `and`, `or` y `not`. En orden de precedencia, de mayor a menor son `not`, `and` y `or`.
 
 Tabla de Verdad del Operador `and`:
 

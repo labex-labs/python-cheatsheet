@@ -7,10 +7,7 @@ description: 'pow() 関数は数値の累乗を返します。'
 
 > **[Python 3 ドキュメント](https://docs.python.org/3/library/functions.html#pow)より**
 >
-> pow() 関数は数値のべき乗を返します。2 つまたは 3 つの引数を取ります：
-> pow(base, exp): base の exp 乗を返します (base ** exp)。
-> pow(base, exp, mod): (base ** exp) % mod を返します (モジュラ演算の場合)。
-> mod 引数が指定されている場合、Result は base ** exp % mod よりも効率的に計算されます。
+> pow() 関数は数値のべき乗を返します。2 つまたは 3 つの引数を取ります：pow(base, exp): base の exp 乗を返します (base ** exp)。pow(base, exp, mod): (base ** exp) % mod を返します (モジュラ演算の場合)。mod 引数が指定されている場合、Result は base ** exp % mod よりも効率的に計算されます。
 
 ## Introduction
 

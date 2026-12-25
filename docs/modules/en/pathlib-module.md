@@ -48,10 +48,7 @@ with TemporaryDirectory(dir=target.parent) as folder:
 
 ## Linux and Windows Paths
 
-On Windows, paths are written using backslashes (`\`) as the separator between
-folder names. On Unix based operating system such as macOS, Linux, and BSDs,
-the forward slash (`/`) is used as the path separator. Joining paths can be
-a headache if your code needs to work on different platforms.
+On Windows, paths are written using backslashes (`\`) as the separator between folder names. On Unix based operating system such as macOS, Linux, and BSDs, the forward slash (`/`) is used as the path separator. Joining paths can be a headache if your code needs to work on different platforms.
 
 Fortunately, Python provides us with `pathlib.Path.joinpath` to easily handle this.
 
@@ -79,8 +76,7 @@ print(Path('usr') / 'bin' / 'spam')
 usr/bin/spam
 ```
 
-Joining paths is helpful if you need to create different file paths under
-the same directory.
+Joining paths is helpful if you need to create different file paths under the same directory.
 
 ```python
 my_files = ['accounts.txt', 'details.csv', 'invite.docx']
@@ -141,9 +137,7 @@ Traceback (most recent call last):
 FileNotFoundError: [Errno 2] No such file or directory: '/home/labex/project/delicious/walnut/waffles'
 ```
 
-The reason of this error is that the 'delicious' directory does
-not exist, so we cannot make the 'walnut' and the 'waffles' directories under
-it. To fix this, do:
+The reason of this error is that the 'delicious' directory does not exist, so we cannot make the 'walnut' and the 'waffles' directories under it. To fix this, do:
 
 ```python
 from pathlib import Path

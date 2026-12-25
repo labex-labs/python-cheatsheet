@@ -9,8 +9,7 @@ Das Modul _itertools_ ist eine Sammlung von Werkzeugen, die darauf abzielen, sch
 
 > **Aus der [Python 3 Dokumentation](https://docs.python.org/3/library/itertools.html)**
 >
-> Das Modul standardisiert einen Kernsatz schneller, speichereffizienter Werkzeuge, die für sich allein oder in Kombination nützlich sind.
-> Zusammen bilden sie eine „Iterator-Algebra“, die es ermöglicht, spezialisierte Werkzeuge prägnant und effizient in reinem Python zu konstruieren.
+> Das Modul standardisiert einen Kernsatz schneller, speichereffizienter Werkzeuge, die für sich allein oder in Kombination nützlich sind. Zusammen bilden sie eine „Iterator-Algebra“, die es ermöglicht, spezialisierte Werkzeuge prägnant und effizient in reinem Python zu konstruieren.
 
 Das Modul _itertools_ ist Teil der Standardbibliothek und muss importiert werden. Einige Beispiele verwenden auch das `operator`-Modul.
 

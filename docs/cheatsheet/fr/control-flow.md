@@ -94,8 +94,7 @@ La comparaison de chaînes de caractères en Python est sensible à la casse. `'
 
 ## Opérateurs Booléens
 
-Il existe trois opérateurs booléens : `and`, `or`, et `not`.
-Dans l'ordre de précédence, du plus élevé au plus bas, ils sont `not`, `and` et `or`.
+Il existe trois opérateurs booléens : `and`, `or`, et `not`. Dans l'ordre de précédence, du plus élevé au plus bas, ils sont `not`, `and` et `or`.
 
 Table de vérité de l'opérateur `and` :
 

@@ -15,8 +15,7 @@ Le module Copy est un ensemble de fonctions liées à la copie de différents é
 
 Une copie superficielle construit un nouvel objet composé, puis y insère (dans la mesure du possible) des références aux objets trouvés dans l'original.
 
-copy.copy(x)
-Retourne une copie superficielle de x.
+copy.copy(x) Retourne une copie superficielle de x.
 
 ```python
 import copy
@@ -51,8 +50,7 @@ NameError: name 'copy' is not defined
 
 Une copie profonde construit un nouvel objet composé, puis y insère récursivement des copies des objets trouvés dans l'original.
 
-copy.deepcopy(x[, memo])
-Retourne une copie profonde de x.
+copy.deepcopy(x[, memo]) Retourne une copie profonde de x.
 
 ```python
 import copy

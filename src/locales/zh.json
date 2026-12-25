@@ -8,6 +8,9 @@
     }
   },
   "navbar": {
+    "switchSheets": "切换速查表",
+    "all": "全部速查表",
+    "linux": "Linux 命令",
     "cheatsheets": "Python 速查表",
     "login": "登录"
   },
@@ -48,6 +51,11 @@
     "goBackHome": "返回首页"
   },
   "home": {
+    "feature": {
+      "badge": "免费实操课程",
+      "title": "Python 速查表实战",
+      "details": "入门 • 25 个实验 • 含证书"
+    },
     "title": "Python 速查表",
     "metaTitle": "Python 速查表 – Python 3 语法、示例与 PDF | LabEx",
     "description": "速查 Python 3 列表、字符串、循环和函数的常用语法，复制示例、查看输出，或下载 PDF。",

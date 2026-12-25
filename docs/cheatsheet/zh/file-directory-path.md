@@ -6,8 +6,7 @@ labUrl: 'https://labex.io/zh/labs/python-python-file-and-directory-path-manipula
 
 # 处理文件和目录路径
 
-Python 中有两个主要模块处理路径操作。
-一个是 [os.path](/modules/os-module) 模块，另一个是 [pathlib](/modules/pathlib-module) 模块。
+Python 中有两个主要模块处理路径操作。一个是 [os.path](/modules/os-module) 模块，另一个是 [pathlib](/modules/pathlib-module) 模块。
 
 > **Pathlib 与 OS 模块**
 >

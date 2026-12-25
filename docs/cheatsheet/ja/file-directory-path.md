@@ -6,8 +6,7 @@ labUrl: 'https://labex.io/ja/labs/python-python-file-and-directory-path-manipula
 
 # ファイルとディレクトリのパスの処理
 
-Python でパス操作を扱う主要なモジュールは 2 つあります。
-1 つは [os.path](/modules/os-module) モジュール、もう 1 つは [pathlib](/modules/pathlib-module) モジュールです。
+Python でパス操作を扱う主要なモジュールは 2 つあります。1 つは [os.path](/modules/os-module) モジュール、もう 1 つは [pathlib](/modules/pathlib-module) モジュールです。
 
 > **Pathlib と OS モジュール**
 >

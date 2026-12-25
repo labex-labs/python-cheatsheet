@@ -6,8 +6,7 @@ labUrl: 'https://labex.io/ru/labs/python-python-file-and-directory-path-manipula
 
 # Обработка путей к файлам и каталогам
 
-В Python есть два основных модуля для работы с путями.
-Один — это модуль [os.path](/modules/os-module), а другой — модуль [pathlib](/modules/pathlib-module).
+В Python есть два основных модуля для работы с путями. Один — это модуль [os.path](/modules/os-module), а другой — модуль [pathlib](/modules/pathlib-module).
 
 > **Pathlib против модуля OS**
 >

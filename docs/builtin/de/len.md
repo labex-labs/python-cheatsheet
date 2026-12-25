@@ -31,8 +31,7 @@ len(['cat', 3, 'dog'])
 
 > **Test auf Leerheit**
 >
-> Tests auf Leerheit von Zeichenketten, Listen, Wörterbüchern usw. sollten nicht
-> `len` verwenden, sondern die direkte boolesche Auswertung bevorzugen.
+> Tests auf Leerheit von Zeichenketten, Listen, Wörterbüchern usw. sollten nicht `len` verwenden, sondern die direkte boolesche Auswertung bevorzugen.
 
 ```python
 a = [1, 2, 3]

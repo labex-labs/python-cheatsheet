@@ -8,6 +8,9 @@
     }
   },
   "navbar": {
+    "switchSheets": "치트 시트 전환",
+    "all": "전체 치트 시트",
+    "linux": "Linux 명령어",
     "cheatsheets": "Python 치트 시트",
     "login": "로그인"
   },
@@ -48,6 +51,11 @@
     "goBackHome": "홈으로 돌아가기"
   },
   "home": {
+    "feature": {
+      "badge": "무료 실습 강좌",
+      "title": "Python 치트시트 실습",
+      "details": "입문 • 실습 25개 • 수료증 제공"
+    },
     "title": "Python 치트 시트",
     "metaTitle": "Python 치트 시트 – Python 3 문법, 예제 및 PDF | LabEx",
     "description": "Python 문법을 확인하고 실행 가능한 예제를 복사하거나 한 페이지 PDF를 다운로드하세요.",

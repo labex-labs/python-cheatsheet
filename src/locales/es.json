@@ -8,6 +8,9 @@
     }
   },
   "navbar": {
+    "switchSheets": "Cambiar de guía",
+    "all": "Todas las guías",
+    "linux": "Comandos de Linux",
     "cheatsheets": "Hoja de referencia Python",
     "login": "Iniciar sesión"
   },
@@ -48,6 +51,11 @@
     "goBackHome": "Volver al inicio"
   },
   "home": {
+    "feature": {
+      "badge": "Curso práctico gratis",
+      "title": "Guía práctica de Python",
+      "details": "Principiante • 25 laboratorios • Certificado"
+    },
     "title": "Hoja de referencia Python",
     "metaTitle": "Hoja de referencia Python – Sintaxis de Python 3, ejemplos y PDF | LabEx",
     "description": "Consulta la sintaxis de Python, copia ejemplos listos para ejecutar o descarga el PDF de una página.",

@@ -497,8 +497,7 @@ len(['cat', 3, 'dog'])  # Gibt 3 zurück (drei Elemente)
 
 > **Test auf Leere**
 >
-> Der Test auf die Leere von Strings, Listen, Dictionaries usw. sollte nicht
-> `len` verwenden, sondern die direkte boolesche Auswertung bevorzugen.
+> Der Test auf die Leere von Strings, Listen, Dictionaries usw. sollte nicht `len` verwenden, sondern die direkte boolesche Auswertung bevorzugen.
 
 Testbeispiel für Leere:
 

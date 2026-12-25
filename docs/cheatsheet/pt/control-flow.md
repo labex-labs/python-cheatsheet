@@ -94,8 +94,7 @@ A comparação de strings em Python diferencia maiúsculas de minúsculas. `'hel
 
 ## Operadores Booleanos
 
-Existem três operadores booleanos: `and`, `or` e `not`.
-Na ordem de precedência, do mais alto para o mais baixo, eles são `not`, `and` e `or`.
+Existem três operadores booleanos: `and`, `or` e `not`. Na ordem de precedência, do mais alto para o mais baixo, eles são `not`, `and` e `or`.
 
 Tabela de Verdade do Operador `and`:
 

@@ -109,7 +109,6 @@ article :is(h2,h3)[id] { scroll-margin-top: calc(var(--header) + 24px); }
   #mobile-toc { display: block; }
   article :is(h2,h3)[id] { scroll-margin-top: calc(var(--header) + 64px); }
   .article-tools { margin-bottom: 18px; }
-  .opening { margin-bottom: 10px; }
 }
 @media (max-width: 999px) {
   .sheet-layout { display: block; }
@@ -117,7 +116,7 @@ article :is(h2,h3)[id] { scroll-margin-top: calc(var(--header) + 24px); }
   #open-menu { display: inline-flex; margin-left: -8px; }
   #menu summary, #menu li a { display: flex; align-items: center; min-height: 44px; }
   .nav-search { width: 40px; padding: 0; }
-  .nav-search span, .nav-search kbd, .brand-link span { display: none; }
+  .nav-search span, .nav-search kbd, .site-name { display: none; }
 }
 @media (max-width: 720px) {
   .header-row { gap: 3px; }

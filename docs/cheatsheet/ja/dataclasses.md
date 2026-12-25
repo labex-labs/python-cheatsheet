@@ -6,8 +6,7 @@ labUrl: 'https://labex.io/ja/labs/python-python-dataclasses-633652?course=python
 
 # Python Dataclasses
 
-`Dataclasses` は Python のクラスですが、データオブジェクトを格納するのに適しています。
-このモジュールは、ユーザー定義クラスに `__init__()` や `__repr__()` などの生成された特殊メソッドを自動的に追加するためのデコレータと関数を提供します。
+`Dataclasses` は Python のクラスですが、データオブジェクトを格納するのに適しています。このモジュールは、ユーザー定義クラスに `__init__()` や `__repr__()` などの生成された特殊メソッドを自動的に追加するためのデコレータと関数を提供します。
 
 ## 特徴 (Features)
 

@@ -8,8 +8,7 @@ labUrl: 'https://labex.io/es/labs/python-python-main-function-633661?course=pyth
 
 ## Qué es
 
-`__main__` es el nombre del ámbito en el que se ejecuta el código de nivel superior.
-El **nombre** de un módulo se establece igual a `__main__` cuando se lee desde la entrada estándar, un script o un indicador interactivo.
+`__main__` es el nombre del ámbito en el que se ejecuta el código de nivel superior. El **nombre** de un módulo se establece igual a `__main__` cuando se lee desde la entrada estándar, un script o un indicador interactivo.
 
 Un módulo puede descubrir si se está ejecutando en el ámbito principal comprobando su propio `__name__`, lo que permite una idiomática común para ejecutar código condicionalmente en un módulo. Cuando se ejecuta como un script o con `python -m`, pero no cuando se importa:
 

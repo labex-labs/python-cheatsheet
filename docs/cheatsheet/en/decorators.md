@@ -6,14 +6,11 @@ labUrl: https://labex.io/labs/python-python-decorators-633654?course=python-chea
 
 # Python Decorators
 
-A Python Decorator provides a concise and reusable way for extending
-a function or a class.
+A Python Decorator provides a concise and reusable way for extending a function or a class.
 
 ## Bare bone decorator
 
-A decorator in its simplest form is a function that takes another
-function as an argument and returns a wrapper. The following example
-shows the creation of a decorator and its usage.
+A decorator in its simplest form is a function that takes another function as an argument and returns a wrapper. The following example shows the creation of a decorator and its usage.
 
 ```python
 # Decorator: a function that takes another function and returns a wrapper
@@ -79,8 +76,7 @@ After func!
 
 ## Template for a basic decorator
 
-This template is useful for most decorator use-cases. It is valid for functions
-with or without parameters, and with or without a return value.
+This template is useful for most decorator use-cases. It is valid for functions with or without parameters, and with or without a return value.
 
 ```python
 import functools
@@ -139,11 +135,7 @@ def foo(bar):
 
 ## Class based decorators
 
-To decorate a class method, you must define the decorator within the class. When
-only the implicit argument `self` is passed to the method, without any explicit
-additional arguments, you must make a separate decorator for only those methods
-without any additional arguments. An example of this, shown below, is when you
-want to catch and print exceptions in a certain way.
+To decorate a class method, you must define the decorator within the class. When only the implicit argument `self` is passed to the method, without any explicit additional arguments, you must make a separate decorator for only those methods without any additional arguments. An example of this, shown below, is when you want to catch and print exceptions in a certain way.
 
 ```python
 # Class method decorator: defined within the class
@@ -186,9 +178,7 @@ test_fail.class_action()
 Exception: Epic fail of your own creation.
 ```
 
-A decorator can also be defined as a class instead of a method. This is useful
-for maintaining and updating a state, such as in the following example, where we
-count the number of calls made to a method:
+A decorator can also be defined as a class instead of a method. This is useful for maintaining and updating a state, such as in the following example, where we count the number of calls made to a method:
 
 ```python
 # Class-based decorator: maintains state between calls

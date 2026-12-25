@@ -6,8 +6,7 @@ labUrl: 'https://labex.io/zh/labs/python-python-dataclasses-633652?course=python
 
 # Python 数据类
 
-`Dataclasses` 是 Python 类，但更适合存储数据对象。
-此模块提供了一个装饰器和函数，用于自动向用户定义的类添加生成的特殊方法，例如 `__init__()` 和 `__repr__()`。
+`Dataclasses` 是 Python 类，但更适合存储数据对象。此模块提供了一个装饰器和函数，用于自动向用户定义的类添加生成的特殊方法，例如 `__init__()` 和 `__repr__()`。
 
 ## 特性
 

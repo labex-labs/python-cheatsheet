@@ -15,8 +15,7 @@ Copy 모듈은 리스트, 객체, 배열 등의 다양한 요소를 복사하는
 
 얕은 복사는 새로운 복합 객체를 구성한 다음 (가능한 범위 내에서) 원본에 있는 객체에 대한 참조를 그 안에 삽입합니다.
 
-copy.copy(x)
-x 의 얕은 복사본을 반환합니다.
+copy.copy(x) x 의 얕은 복사본을 반환합니다.
 
 ```python
 import copy
@@ -51,8 +50,7 @@ NameError: name 'copy' is not defined
 
 깊은 복사는 새로운 복합 객체를 구성한 다음, 재귀적으로 원본에서 발견된 객체의 복사본을 그 안에 삽입합니다.
 
-copy.deepcopy(x[, memo])
-x 의 깊은 복사본을 반환합니다.
+copy.deepcopy(x[, memo]) x 의 깊은 복사본을 반환합니다.
 
 ```python
 import copy

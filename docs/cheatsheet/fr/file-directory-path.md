@@ -6,8 +6,7 @@ labUrl: 'https://labex.io/fr/labs/python-python-file-and-directory-path-manipula
 
 # Gestion des chemins de fichiers et de répertoires
 
-Il existe deux modules principaux en Python qui traitent de la manipulation des chemins.
-L'un est le module [os.path](/modules/os-module) et l'autre est le module [pathlib](/modules/pathlib-module).
+Il existe deux modules principaux en Python qui traitent de la manipulation des chemins. L'un est le module [os.path](/modules/os-module) et l'autre est le module [pathlib](/modules/pathlib-module).
 
 > **Pathlib vs Module OS**
 >

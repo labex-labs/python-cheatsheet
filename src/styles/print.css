@@ -4,7 +4,7 @@
     --paper: white; --surface: white; --ink: #111; --body: #222; --accent: #22402a;
     --muted: #444; --soft: #eee; --line: #bbb; --sage: #eee;
   }
-  .site-nav, .side-panel, .article-tools, .crumbs, #mobile-toc, .site-footer, .art, .hero-search,
+  .site-nav, .side-panel, .article-tools, .crumbs, #mobile-toc, .site-footer, .feature-card, .hero-search,
   #reader-bar, .quiz, [data-copy], .sample-bar, .permalink, #content > div, dialog, #feedback { display: none !important; }
   .site-width, .sheet-layout, .sheet-layout main, .reading .sheet-layout main, .opening { display: block; width: 100%; max-width: none; margin: 0; padding: 0; }
   .display-title, .sheet-title { font-size: 22pt; }

@@ -8,8 +8,7 @@ labUrl: 'https://labex.io/de/labs/python-python-main-function-633661?course=pyth
 
 ## Was ist das
 
-`__main__` ist der Name des Gültigkeitsbereichs, in dem Code auf oberster Ebene ausgeführt wird.
-Der **Name** eines Moduls wird gleich `__main__` gesetzt, wenn es von Standardeingabe, einem Skript oder einer interaktiven Eingabeaufforderung gelesen wird.
+`__main__` ist der Name des Gültigkeitsbereichs, in dem Code auf oberster Ebene ausgeführt wird. Der **Name** eines Moduls wird gleich `__main__` gesetzt, wenn es von Standardeingabe, einem Skript oder einer interaktiven Eingabeaufforderung gelesen wird.
 
 Ein Modul kann feststellen, ob es im Haupt-Gültigkeitsbereich ausgeführt wird, indem es seinen eigenen `__name__` überprüft, was ein gängiges Idiom für die bedingte Ausführung von Code in einem Modul ermöglicht. Wenn es als Skript oder mit `python -m` ausgeführt wird, aber nicht, wenn es importiert wird:
 

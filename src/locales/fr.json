@@ -8,6 +8,9 @@
     }
   },
   "navbar": {
+    "switchSheets": "Changer de fiche",
+    "all": "Toutes les fiches",
+    "linux": "Commandes Linux",
     "cheatsheets": "Aide-mémoire Python",
     "login": "Connexion"
   },
@@ -48,6 +51,11 @@
     "goBackHome": "Retour à l'accueil"
   },
   "home": {
+    "feature": {
+      "badge": "Cours pratique gratuit",
+      "title": "Python en pratique",
+      "details": "Débutant • 25 travaux pratiques • Certificat"
+    },
     "title": "Aide-mémoire Python",
     "metaTitle": "Aide-mémoire Python – Syntaxe Python 3, exemples et PDF | LabEx",
     "description": "Consultez la syntaxe Python, copiez des exemples exécutables ou téléchargez le PDF d’une page.",

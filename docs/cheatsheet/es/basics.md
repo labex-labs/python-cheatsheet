@@ -497,8 +497,7 @@ len(['cat', 3, 'dog'])  # Devuelve 3 (tres elementos)
 
 > **Prueba de Vacío**
 >
-> La prueba de si las cadenas, listas, diccionarios, etc., están vacíos no debe usar
-> `len`, sino preferir la evaluación booleana directa.
+> La prueba de si las cadenas, listas, diccionarios, etc., están vacíos no debe usar `len`, sino preferir la evaluación booleana directa.
 
 Ejemplo de prueba de vacío:
 

@@ -8,6 +8,9 @@
     }
   },
   "navbar": {
+    "switchSheets": "Switch cheat sheets",
+    "all": "All cheat sheets",
+    "linux": "Linux Commands",
     "cheatsheets": "Python Cheat Sheet",
     "login": "Login"
   },
@@ -48,6 +51,11 @@
     "goBackHome": "Go back home"
   },
   "home": {
+    "feature": {
+      "badge": "Free Hands-On Course",
+      "title": "Python Cheatsheet",
+      "details": "Beginner • 25 labs • Certificate"
+    },
     "title": "Python Cheat Sheet",
     "metaTitle": "Python Cheat Sheet – Python 3 syntax, examples and PDF | LabEx",
     "description": "Look up Python 3 syntax for lists, strings, loops and functions. Copy an example, check its output or download the PDF.",

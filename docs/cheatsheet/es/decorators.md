@@ -6,13 +6,11 @@ labUrl: 'https://labex.io/es/labs/python-python-decorators-633654?course=python-
 
 # Decoradores de Python
 
-Un Decorador de Python proporciona una forma concisa y reutilizable de extender
-una función o una clase.
+Un Decorador de Python proporciona una forma concisa y reutilizable de extender una función o una clase.
 
 ## Decorador básico
 
-Un decorador en su forma más simple es una función que toma otra
-función como argumento y devuelve una función envolvente (wrapper). El siguiente ejemplo muestra la creación de un decorador y su uso.
+Un decorador en su forma más simple es una función que toma otra función como argumento y devuelve una función envolvente (wrapper). El siguiente ejemplo muestra la creación de un decorador y su uso.
 
 ```python
 # Decorador: una función que toma otra función y devuelve un envoltorio
@@ -78,8 +76,7 @@ After func!
 
 ## Plantilla para un decorador básico
 
-Esta plantilla es útil para la mayoría de los casos de uso de decoradores. Es válida para funciones
-con o sin parámetros, y con o sin valor de retorno.
+Esta plantilla es útil para la mayoría de los casos de uso de decoradores. Es válida para funciones con o sin parámetros, y con o sin valor de retorno.
 
 ```python
 import functools
@@ -138,8 +135,7 @@ def foo(bar):
 
 ## Decoradores basados en clases
 
-Para decorar un método de clase, debes definir el decorador dentro de la clase. Cuando
-solo se pasa el argumento implícito `self` al método, sin argumentos adicionales explícitos, debes crear un decorador separado solo para esos métodos sin argumentos adicionales. Un ejemplo de esto, que se muestra a continuación, es cuando deseas capturar e imprimir excepciones de cierta manera.
+Para decorar un método de clase, debes definir el decorador dentro de la clase. Cuando solo se pasa el argumento implícito `self` al método, sin argumentos adicionales explícitos, debes crear un decorador separado solo para esos métodos sin argumentos adicionales. Un ejemplo de esto, que se muestra a continuación, es cuando deseas capturar e imprimir excepciones de cierta manera.
 
 ```python
 # Decorador de método de clase: definido dentro de la clase
@@ -182,8 +178,7 @@ test_fail.class_action()
 Exception: Epic fail of your own creation.
 ```
 
-Un decorador también puede definirse como una clase en lugar de un método. Esto es útil
-para mantener y actualizar un estado, como en el siguiente ejemplo, donde contamos el número de veces que se llama a un método:
+Un decorador también puede definirse como una clase en lugar de un método. Esto es útil para mantener y actualizar un estado, como en el siguiente ejemplo, donde contamos el número de veces que se llama a un método:
 
 ```python
 # Decorador basado en clases: mantiene el estado entre llamadas

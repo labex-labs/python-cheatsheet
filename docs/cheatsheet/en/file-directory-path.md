@@ -6,8 +6,7 @@ labUrl: https://labex.io/labs/python-python-file-and-directory-path-manipulation
 
 # Handling file and directory Paths
 
-There are two main modules in Python that deal with path manipulation.
-One is the [os.path](/modules/os-module) module and the other is the [pathlib](/modules/pathlib-module) module.
+There are two main modules in Python that deal with path manipulation. One is the [os.path](/modules/os-module) module and the other is the [pathlib](/modules/pathlib-module) module.
 
 > **Pathlib vs OS Module**
 >
@@ -15,10 +14,7 @@ One is the [os.path](/modules/os-module) module and the other is the [pathlib](/
 
 ## Linux and Windows Paths
 
-On Windows, paths are written using backslashes (`\`) as the separator between
-folder names. On Unix based operating system such as macOS, Linux, and BSDs,
-the forward slash (`/`) is used as the path separator. Joining paths can be
-a headache if your code needs to work on different platforms.
+On Windows, paths are written using backslashes (`\`) as the separator between folder names. On Unix based operating system such as macOS, Linux, and BSDs, the forward slash (`/`) is used as the path separator. Joining paths can be a headache if your code needs to work on different platforms.
 
 Fortunately, Python's `pathlib` module provides an easy way to handle this.
 
@@ -48,9 +44,7 @@ print(Path('usr') / 'bin' / 'spam')  # Use / operator instead of joinpath()
 usr/bin/spam
 ```
 
-Notice the path separator is different between Windows and Unix based operating
-system, that's why you want to use `pathlib` instead of
-adding strings together to join paths together.
+Notice the path separator is different between Windows and Unix based operating system, that's why you want to use `pathlib` instead of adding strings together to join paths together.
 
 :::quiz cheatsheet-file-directory-path-1
 What is the correct way to join paths using pathlib in Python?
@@ -63,8 +57,7 @@ What is the correct way to join paths using pathlib in Python?
 The `/` operator is the recommended way to join paths with pathlib. It works cross-platform and is more readable than string concatenation.
 :::
 
-Joining paths is helpful if you need to create different file paths under
-the same directory.
+Joining paths is helpful if you need to create different file paths under the same directory.
 
 Using `pathlib` on \*nix:
 
@@ -150,9 +143,7 @@ Traceback (most recent call last):
 FileNotFoundError: [Errno 2] No such file or directory: '/home/labex/project/delicious/walnut/waffles'
 ```
 
-Oh no, we got a nasty error! The reason is that the 'delicious' directory does
-not exist, so we cannot make the 'walnut' and the 'waffles' directories under
-it. To fix this, do:
+Oh no, we got a nasty error! The reason is that the 'delicious' directory does not exist, so we cannot make the 'walnut' and the 'waffles' directories under it. To fix this, do:
 
 ```python
 # mkdir(parents=True): create directory and all parent directories if needed

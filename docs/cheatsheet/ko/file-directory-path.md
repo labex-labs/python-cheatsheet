@@ -6,8 +6,7 @@ labUrl: 'https://labex.io/ko/labs/python-python-file-and-directory-path-manipula
 
 # 파일 및 디렉터리 경로 처리
 
-Python 에서 경로 조작을 다루는 두 가지 주요 모듈이 있습니다.
-하나는 [os.path](/modules/os-module) 모듈이고 다른 하나는 [pathlib](/modules/pathlib-module) 모듈입니다.
+Python 에서 경로 조작을 다루는 두 가지 주요 모듈이 있습니다. 하나는 [os.path](/modules/os-module) 모듈이고 다른 하나는 [pathlib](/modules/pathlib-module) 모듈입니다.
 
 > **Pathlib 대 OS 모듈**
 >

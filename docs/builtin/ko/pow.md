@@ -7,10 +7,7 @@ description: 'pow() 함수는 숫자의 거듭제곱을 반환합니다.'
 
 > **[Python 3 설명서](https://docs.python.org/3/library/functions.html#pow)에서 발췌**
 >
-> pow() 함수는 숫자의 거듭제곱을 반환합니다. 두 개 또는 세 개의 인수를 취할 수 있습니다:
-> pow(base, exp): base 를 exp 의 거듭제곱으로 반환합니다 (base ** exp).
-> pow(base, exp, mod): (base ** exp) % mod 를 반환합니다 (모듈러 산술의 경우).
-> mod 인수가 있는 경우 결과는 base ** exp % mod 보다 더 효율적으로 계산됩니다.
+> pow() 함수는 숫자의 거듭제곱을 반환합니다. 두 개 또는 세 개의 인수를 취할 수 있습니다: pow(base, exp): base 를 exp 의 거듭제곱으로 반환합니다 (base ** exp). pow(base, exp, mod): (base ** exp) % mod 를 반환합니다 (모듈러 산술의 경우). mod 인수가 있는 경우 결과는 base ** exp % mod 보다 더 효율적으로 계산됩니다.
 
 ## 소개
 

@@ -6,8 +6,7 @@ labUrl: 'https://labex.io/pt/labs/python-python-file-and-directory-path-manipula
 
 # Manipulação de Caminhos de Arquivos e Diretórios
 
-Existem dois módulos principais em Python que lidam com a manipulação de caminhos.
-Um é o módulo [os.path](/modules/os-module) e o outro é o módulo [pathlib](/modules/pathlib-module).
+Existem dois módulos principais em Python que lidam com a manipulação de caminhos. Um é o módulo [os.path](/modules/os-module) e o outro é o módulo [pathlib](/modules/pathlib-module).
 
 > **Pathlib vs Módulo OS**
 >
@@ -15,10 +14,7 @@ Um é o módulo [os.path](/modules/os-module) e o outro é o módulo [pathlib](/
 
 ## Caminhos Linux e Windows
 
-No Windows, os caminhos são escritos usando barras invertidas (`\`) como separador entre
-nomes de pastas. Em sistemas operacionais baseados em Unix, como macOS, Linux e BSDs,
-a barra normal (`/`) é usada como separador de caminho. Juntar caminhos pode ser
-um aborrecimento se o seu código precisar funcionar em diferentes plataformas.
+No Windows, os caminhos são escritos usando barras invertidas (`\`) como separador entre nomes de pastas. Em sistemas operacionais baseados em Unix, como macOS, Linux e BSDs, a barra normal (`/`) é usada como separador de caminho. Juntar caminhos pode ser um aborrecimento se o seu código precisar funcionar em diferentes plataformas.
 
 Felizmente, o módulo `pathlib` do Python oferece uma maneira fácil de lidar com isso.
 
@@ -48,8 +44,7 @@ print(Path('usr') / 'bin' / 'spam')  # Usa o operador / em vez de joinpath()
 usr/bin/spam
 ```
 
-Note que o separador de caminho é diferente entre Windows e sistemas operacionais baseados em Unix, é por isso que você deseja usar `pathlib` em vez de
-adicionar strings juntas para juntar caminhos.
+Note que o separador de caminho é diferente entre Windows e sistemas operacionais baseados em Unix, é por isso que você deseja usar `pathlib` em vez de adicionar strings juntas para juntar caminhos.
 
 :::quiz cheatsheet-file-directory-path-1
 Qual é a maneira correta de juntar caminhos usando pathlib em Python?

@@ -8,6 +8,9 @@
     }
   },
   "navbar": {
+    "switchSheets": "Spickzettel wechseln",
+    "all": "Alle Spickzettel",
+    "linux": "Linux-Befehle",
     "cheatsheets": "Python Spickzettel",
     "login": "Anmelden"
   },
@@ -48,6 +51,11 @@
     "goBackHome": "Zurück zur Startseite"
   },
   "home": {
+    "feature": {
+      "badge": "Kostenloser Praxiskurs",
+      "title": "Python in der Praxis",
+      "details": "Einsteiger • 25 Übungen • Zertifikat"
+    },
     "title": "Python Spickzettel",
     "metaTitle": "Python Spickzettel – Python 3 – Syntax, Beispiele und PDF | LabEx",
     "description": "Python-Syntax nachschlagen, ausführbare Beispiele kopieren oder das einseitige PDF herunterladen.",

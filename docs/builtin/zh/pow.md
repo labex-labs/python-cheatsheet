@@ -7,10 +7,7 @@ description: 'pow() 函数返回一个数的幂运算结果。'
 
 > **来自 [Python 3 文档](https://docs.python.org/3/library/functions.html#pow)**
 >
-> pow() 函数用于计算一个数的幂。它接受两个或三个参数：
-> pow(base, exp): 返回 base 的 exp 次方 (base ** exp)。
-> pow(base, exp, mod): 返回 (base ** exp) % mod (用于模运算)。
-> 如果提供了 mod 参数，其计算效率高于 base ** exp % mod。
+> pow() 函数用于计算一个数的幂。它接受两个或三个参数：pow(base, exp): 返回 base 的 exp 次方 (base ** exp)。pow(base, exp, mod): 返回 (base ** exp) % mod (用于模运算)。如果提供了 mod 参数，其计算效率高于 base ** exp % mod。
 
 ## 简介
 

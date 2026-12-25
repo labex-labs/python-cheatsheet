@@ -6,8 +6,7 @@ labUrl: 'https://labex.io/de/labs/python-python-file-and-directory-path-manipula
 
 # Umgang mit Datei- und Verzeichnispfaden
 
-In Python gibt es zwei Hauptmodule, die sich mit der Pfadmanipulation befassen.
-Eines ist das Modul [os.path](/modules/os-module) und das andere ist das Modul [pathlib](/modules/pathlib-module).
+In Python gibt es zwei Hauptmodule, die sich mit der Pfadmanipulation befassen. Eines ist das Modul [os.path](/modules/os-module) und das andere ist das Modul [pathlib](/modules/pathlib-module).
 
 > **Pathlib vs OS Module**
 >
@@ -15,8 +14,7 @@ Eines ist das Modul [os.path](/modules/os-module) und das andere ist das Modul [
 
 ## Linux- und Windows-Pfade
 
-Unter Windows werden Pfade mit umgekehrten Schrägstrichen (`\`) als Trennzeichen zwischen
-Ordnernamen geschrieben. Auf Unix-basierten Betriebssystemen wie macOS, Linux und BSDs wird der Schrägstrich (`/`) als Pfadtrennzeichen verwendet. Das Verknüpfen von Pfaden kann ein Problem darstellen, wenn Ihr Code auf verschiedenen Plattformen funktionieren soll.
+Unter Windows werden Pfade mit umgekehrten Schrägstrichen (`\`) als Trennzeichen zwischen Ordnernamen geschrieben. Auf Unix-basierten Betriebssystemen wie macOS, Linux und BSDs wird der Schrägstrich (`/`) als Pfadtrennzeichen verwendet. Das Verknüpfen von Pfaden kann ein Problem darstellen, wenn Ihr Code auf verschiedenen Plattformen funktionieren soll.
 
 Glücklicherweise bietet das `pathlib`-Modul von Python eine einfache Möglichkeit, dies zu handhaben.
 

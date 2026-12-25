@@ -31,8 +31,7 @@ len(['cat', 3, 'dog'])
 
 > **Teste de vazio**
 >
-> O teste de vazio de strings, listas, dicionários, etc., não deve usar
-> `len`, mas sim preferir a avaliação booleana direta.
+> O teste de vazio de strings, listas, dicionários, etc., não deve usar `len`, mas sim preferir a avaliação booleana direta.
 
 ```python
 a = [1, 2, 3]

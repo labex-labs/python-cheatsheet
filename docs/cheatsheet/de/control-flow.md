@@ -94,8 +94,7 @@ Der String-Vergleich in Python ist case-sensitiv. `'hello'` und `'Hello'` sind u
 
 ## Boolesche Operatoren
 
-Es gibt drei Boolesche Operatoren: `and`, `or` und `not`.
-In der Reihenfolge der Präzedenz, von höchster zu niedrigster, sind dies `not`, `and` und `or`.
+Es gibt drei Boolesche Operatoren: `and`, `or` und `not`. In der Reihenfolge der Präzedenz, von höchster zu niedrigster, sind dies `not`, `and` und `or`.
 
 Die _Wahrheitstabelle_ des `and`-Operators:
 

@@ -6,8 +6,7 @@ labUrl: 'https://labex.io/es/labs/python-python-file-and-directory-path-manipula
 
 # Manejo de Rutas de Archivos y Directorios
 
-Hay dos módulos principales en Python que se ocupan de la manipulación de rutas.
-Uno es el módulo [os.path](/modules/os-module) y el otro es el módulo [pathlib](/modules/pathlib-module).
+Hay dos módulos principales en Python que se ocupan de la manipulación de rutas. Uno es el módulo [os.path](/modules/os-module) y el otro es el módulo [pathlib](/modules/pathlib-module).
 
 > **Pathlib vs Módulo OS**
 >
@@ -15,10 +14,7 @@ Uno es el módulo [os.path](/modules/os-module) y el otro es el módulo [pathlib
 
 ## Rutas de Linux y Windows
 
-En Windows, las rutas se escriben usando barras invertidas (`\`) como separador entre
-nombres de carpetas. En sistemas operativos basados en Unix como macOS, Linux y BSDs,
-se utiliza la barra inclinada hacia adelante (`/`) como separador de ruta. Unir rutas puede ser
-un dolor de cabeza si su código necesita funcionar en diferentes plataformas.
+En Windows, las rutas se escriben usando barras invertidas (`\`) como separador entre nombres de carpetas. En sistemas operativos basados en Unix como macOS, Linux y BSDs, se utiliza la barra inclinada hacia adelante (`/`) como separador de ruta. Unir rutas puede ser un dolor de cabeza si su código necesita funcionar en diferentes plataformas.
 
 Afortunadamente, el módulo `pathlib` de Python proporciona una forma sencilla de manejar esto.
 
@@ -48,8 +44,7 @@ print(Path('usr') / 'bin' / 'spam')  # Usar el operador / en lugar de joinpath()
 usr/bin/spam
 ```
 
-Observe que el separador de ruta es diferente entre Windows y los sistemas operativos basados en Unix, por eso querrá usar `pathlib` en lugar de
-agregar cadenas para unir rutas.
+Observe que el separador de ruta es diferente entre Windows y los sistemas operativos basados en Unix, por eso querrá usar `pathlib` en lugar de agregar cadenas para unir rutas.
 
 :::quiz cheatsheet-file-directory-path-1
 ¿Cuál es la forma correcta de unir rutas usando pathlib en Python?
@@ -62,8 +57,7 @@ agregar cadenas para unir rutas.
 El operador `/` es la forma recomendada para unir rutas con pathlib. Funciona en múltiples plataformas y es más legible que la concatenación de cadenas.
 :::
 
-Unir rutas es útil si necesita crear diferentes rutas de archivo bajo el
-mismo directorio.
+Unir rutas es útil si necesita crear diferentes rutas de archivo bajo el mismo directorio.
 
 Usando `pathlib` en \*nix:
 
@@ -149,8 +143,7 @@ Traceback (most recent call last):
 FileNotFoundError: [Errno 2] No such file or directory: '/home/labex/project/delicious/walnut/waffles'
 ```
 
-¡Oh no, obtuvimos un error molesto! La razón es que el directorio 'delicious' no
-existe, por lo que no podemos crear los directorios 'walnut' y 'waffles' debajo de él. Para solucionar esto, haga lo siguiente:
+¡Oh no, obtuvimos un error molesto! La razón es que el directorio 'delicious' no existe, por lo que no podemos crear los directorios 'walnut' y 'waffles' debajo de él. Para solucionar esto, haga lo siguiente:
 
 ```python
 # mkdir(parents=True): crear directorio y todos los directorios padre si es necesario

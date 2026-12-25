@@ -15,8 +15,7 @@ O Módulo Copy é um conjunto de funções relacionadas à cópia de diferentes 
 
 A cópia rasa constrói um novo objeto composto e então (na medida do possível) insere referências nele aos objetos encontrados no original.
 
-copy.copy(x)
-Retorna uma cópia rasa de x.
+copy.copy(x) Retorna uma cópia rasa de x.
 
 ```python
 import copy
@@ -51,8 +50,7 @@ NameError: name 'copy' is not defined
 
 Uma cópia profunda constrói um novo objeto composto e então, recursivamente, insere cópias nele dos objetos encontrados no original.
 
-copy.deepcopy(x[, memo])
-Retorna uma cópia profunda de x.
+copy.deepcopy(x[, memo]) Retorna uma cópia profunda de x.
 
 ```python
 import copy

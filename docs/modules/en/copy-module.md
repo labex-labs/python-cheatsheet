@@ -15,8 +15,7 @@ Copy Module is a set of functions that are related to copying different elements
 
 Shallow copy constructs a new compound object and then (to the extent possible) inserts references into it to the objects found in the original.
 
-copy.copy(x)
-Return a shallow copy of x.
+copy.copy(x) Return a shallow copy of x.
 
 ```python
 import copy
@@ -51,8 +50,7 @@ NameError: name 'copy' is not defined
 
 A deep copy constructs a new compound object and then, recursively, inserts copies into it of the objects found in the original.
 
-copy.deepcopy(x[, memo])
-Return a deep copy of x.
+copy.deepcopy(x[, memo]) Return a deep copy of x.
 
 ```python
 import copy

@@ -7,10 +7,7 @@ description: 'La función pow() devuelve la potencia de un número.'
 
 > **De la [documentación de Python 3](https://docs.python.org/3/library/functions.html#pow)**
 >
-> La función pow() devuelve la potencia de un número. Acepta dos o tres argumentos:
-> pow(base, exp): Devuelve base elevado a la potencia de exp (base ** exp).
-> pow(base, exp, mod): Devuelve (base ** exp) % mod (para aritmética modular).
-> El resultado se calcula de manera más eficiente que base ** exp % mod, si está presente el argumento mod.
+> La función pow() devuelve la potencia de un número. Acepta dos o tres argumentos: pow(base, exp): Devuelve base elevado a la potencia de exp (base ** exp). pow(base, exp, mod): Devuelve (base ** exp) % mod (para aritmética modular). El resultado se calcula de manera más eficiente que base ** exp % mod, si está presente el argumento mod.
 
 ## Introducción
 

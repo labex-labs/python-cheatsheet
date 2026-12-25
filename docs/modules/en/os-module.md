@@ -16,10 +16,7 @@ This module provides a portable way of using operating system dependent function
 
 ## Linux and Windows Paths
 
-On Windows, paths are written using backslashes (`\`) as the separator between
-folder names. On Unix based operating system such as macOS, Linux, and BSDs,
-the forward slash (`/`) is used as the path separator. Joining paths can be
-a headache if your code needs to work on different platforms.
+On Windows, paths are written using backslashes (`\`) as the separator between folder names. On Unix based operating system such as macOS, Linux, and BSDs, the forward slash (`/`) is used as the path separator. Joining paths can be a headache if your code needs to work on different platforms.
 
 Fortunately, Python provides us with `os.path.join` to handle this.
 
@@ -34,8 +31,7 @@ os.path.join('usr', 'bin', 'spam')
 usr\bin\spam
 ```
 
-Joining paths is helpful if you need to create different file paths under
-the same directory.
+Joining paths is helpful if you need to create different file paths under the same directory.
 
 ```python
 my_files = ['accounts.txt', 'details.csv', 'invite.docx']

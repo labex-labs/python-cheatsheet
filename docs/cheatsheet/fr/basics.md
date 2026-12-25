@@ -497,8 +497,7 @@ len(['cat', 3, 'dog'])  # Retourne 3 (trois éléments)
 
 > **Test de vacuité**
 >
-> Le test de vacuité des chaînes, listes, dictionnaires, etc., ne devrait pas utiliser
-> `len`, mais préférer l'évaluation booléenne directe.
+> Le test de vacuité des chaînes, listes, dictionnaires, etc., ne devrait pas utiliser `len`, mais préférer l'évaluation booléenne directe.
 
 Exemple de test de vacuité :
 

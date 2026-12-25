@@ -497,8 +497,7 @@ len(['cat', 3, 'dog'])  # Retorna 3 (três itens)
 
 > **Teste de Vazio**
 >
-> O teste de vazio de strings, listas, dicionários, etc., não deve usar
-> `len`, mas sim preferir a avaliação booleana direta.
+> O teste de vazio de strings, listas, dicionários, etc., não deve usar `len`, mas sim preferir a avaliação booleana direta.
 
 Exemplo de teste de vazio:
 

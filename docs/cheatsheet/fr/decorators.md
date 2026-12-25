@@ -6,14 +6,11 @@ labUrl: 'https://labex.io/fr/labs/python-python-decorators-633654?course=python-
 
 # Décorateurs Python
 
-Un décorateur Python offre une manière concise et réutilisable d'étendre
-une fonction ou une classe.
+Un décorateur Python offre une manière concise et réutilisable d'étendre une fonction ou une classe.
 
 ## Décorateur de base
 
-Un décorateur dans sa forme la plus simple est une fonction qui prend une autre
-fonction comme argument et retourne un enveloppeur (wrapper). L'exemple suivant
-montre la création d'un décorateur et son utilisation.
+Un décorateur dans sa forme la plus simple est une fonction qui prend une autre fonction comme argument et retourne un enveloppeur (wrapper). L'exemple suivant montre la création d'un décorateur et son utilisation.
 
 ```python
 # Décorateur : une fonction qui prend une autre fonction et retourne un enveloppeur
@@ -79,8 +76,7 @@ After func!
 
 ## Modèle pour un décorateur de base
 
-Ce modèle est utile pour la plupart des cas d'utilisation de décorateurs. Il est valide pour les fonctions
-avec ou sans paramètres, et avec ou sans valeur de retour.
+Ce modèle est utile pour la plupart des cas d'utilisation de décorateurs. Il est valide pour les fonctions avec ou sans paramètres, et avec ou sans valeur de retour.
 
 ```python
 import functools

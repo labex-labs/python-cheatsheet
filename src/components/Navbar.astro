@@ -1,6 +1,6 @@
 ---
 import { SITE_PATH, SUPPORTED_LOCALES, type Locale } from '../../shared/site'
-import { href, translations } from '../lib/site'
+import { collectionHref, href, route, translations } from '../lib/site'
 import Sidebar from './Sidebar.astro'
 import Theme from './Theme.astro'
 import Icon from './Icon.astro'
@@ -16,11 +16,21 @@ const { tools } = t
     <button id="open-menu" class="icon-button" aria-label={t.mobile.openNavigation} aria-controls="menu">
       <Icon name="menu" size={21}/>
     </button>
-    <a href={href(lang)} class="brand-link" aria-label={t.home.title}>
-      <img class="brand" src={SITE_PATH + '/brand/labex-dark.svg'} width="98" height="30" alt="LabEx" />
-      <span>{t.navbar.cheatsheets}</span>
-    </a>
-    <a class="header-link" href="https://labex.io/learn/python">{t.home.course}<Icon name="external" size={14}/></a>
+    <div class="brand-group">
+      <a href="https://labex.io/learn" target="_blank" rel="noopener">
+        <img class="brand" src={SITE_PATH + '/brand/labex-dark.svg'} width="98" height="30" alt="LabEx" />
+      </a>
+      <a class="site-name" href={href(lang)} aria-label={t.home.title}>{t.navbar.cheatsheets}</a>
+    </div>
+    <details id="sites">
+      <summary aria-label={t.navbar.switchSheets} title={t.navbar.switchSheets}><Icon name="down" size={17}/></summary>
+      <nav class="locale-menu" aria-label={t.navbar.switchSheets}>
+        <a href={collectionHref(lang)}>{t.navbar.all}</a>
+        <a href={'https://linux-commands.labex.io/' + route(lang)}>{t.navbar.linux}</a>
+        <a href={href(lang)} aria-current="location">{t.navbar.cheatsheets}<Icon name="check" size={16}/></a>
+      </nav>
+    </details>
+    {topic && <a class="header-link" href="https://labex.io/learn/python">{t.home.course}<Icon name="external" size={14}/></a>}
     <button data-search class="nav-search" aria-label={tools.search} aria-haspopup="dialog" aria-keyshortcuts="/ Control+k Meta+k">
       <Icon name="search" /><span>{tools.search}</span><kbd>/</kbd>
     </button>

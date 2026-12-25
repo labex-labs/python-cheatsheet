@@ -486,8 +486,7 @@ len(['cat', 3, 'dog'])  # Returns 3 (three items)
 
 > **Test of emptiness**
 >
-> Test of emptiness of strings, lists, dictionaries, etc., should not use
-> `len`, but prefer direct boolean evaluation.
+> Test of emptiness of strings, lists, dictionaries, etc., should not use `len`, but prefer direct boolean evaluation.
 
 Test of emptiness example:
 

@@ -15,8 +15,7 @@ Copy 模块是一组与复制列表、对象、数组等不同元素相关的函
 
 浅拷贝构造一个新的复合对象，然后（在可能的情况下）将指向原始对象中对象的引用插入其中。
 
-copy.copy(x)
-返回 x 的浅拷贝。
+copy.copy(x) 返回 x 的浅拷贝。
 
 ```python
 import copy
@@ -51,8 +50,7 @@ NameError: name 'copy' is not defined
 
 深拷贝构造一个新的复合对象，然后递归地将原始对象中对象的拷贝插入其中。
 
-copy.deepcopy(x[, memo])
-返回 x 的深拷贝。
+copy.deepcopy(x[, memo]) 返回 x 的深拷贝。
 
 ```python
 import copy

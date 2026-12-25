@@ -1,9 +1,10 @@
 ---
 import { type Locale } from '../../shared/site'
-import { collectionHref, href, translations, topicName } from '../lib/site'
+import { collectionHref, href, route, translations, topicName } from '../lib/site'
 import { groups } from '../lib/topics'
 import { examples } from '../lib/examples'
-import Python from './icons/Python.astro'
+import { Image } from 'astro:assets'
+import cover from '../assets/python-cheatsheet.png'
 import Pdf from './Pdf.astro'
 import Icon from './Icon.astro'
 interface Props { lang: Locale }
@@ -49,7 +50,14 @@ const { home, common, tools, sidebar, codeBlock } = translations(lang)
         <Pdf {lang} />
       </div>
     </div>
-    <div class="art"><Python /></div>
+    <a class="feature-card" href={'https://labex.io/' + route(lang, 'courses/python-cheatsheet')} target="_blank" rel="noopener">
+      <Image src={cover} width={700} alt="" loading="eager" />
+      <div>
+        <small><span>{home.feature.badge}</span><Icon name="external" size={15} /></small>
+        <strong>{home.feature.title}</strong>
+        <p>{home.feature.details}</p>
+      </div>
+    </a>
   </div>
   <div class="index-heading" id="getting-started">
     <h2 id="quick-reference">{tools.quick}</h2>

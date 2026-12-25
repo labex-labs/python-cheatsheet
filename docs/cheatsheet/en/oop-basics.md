@@ -239,8 +239,7 @@ for shape in shapes:
 
 ```
 
-These are some of the basic OOP principles in Python. This page is currently in progress and more
-detailed examples and explanations will be coming soon.
+These are some of the basic OOP principles in Python. This page is currently in progress and more detailed examples and explanations will be coming soon.
 
 ## Relevant links
 

@@ -94,8 +94,7 @@ String comparison in Python is case-sensitive. `'hello'` and `'Hello'` are diffe
 
 ## Boolean Operators
 
-There are three Boolean operators: `and`, `or`, and `not`.
-In the order of precedence, highest to lowest they are `not`, `and` and `or`.
+There are three Boolean operators: `and`, `or`, and `not`. In the order of precedence, highest to lowest they are `not`, `and` and `or`.
 
 The `and` Operator’s _Truth_ Table:
 
@@ -621,8 +620,7 @@ for i in range(5, -1, -1):
 
 ## For else statement
 
-This allows to specify a statement to execute in case of the full loop has been executed. Only
-useful when a `break` condition can occur in the loop:
+This allows to specify a statement to execute in case of the full loop has been executed. Only useful when a `break` condition can occur in the loop:
 
 ```python
 for i in [1, 2, 3, 4, 5]:
