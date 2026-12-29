@@ -23,7 +23,7 @@ const index = entries.findIndex(item => item.slug === topic)
 const label = topicName(lang, entries[index])
 const neighbors = [entries[index - 1], entries[index + 1]]
 const toc = sheet?.toc ?? []
-const meta = sheet?.meta ?? { ...t.home, title: t.home.metaTitle }
+const meta = sheet?.meta ?? t.home
 ---
 <Frame {lang} {topic}>
   <Head slot="head" {lang} {topic} {label} heading={sheet?.heading} {meta} />

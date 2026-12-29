@@ -50,14 +50,301 @@
     "description": "Desculpe, não conseguimos encontrar a página que você está procurando.",
     "goBackHome": "Voltar para o início"
   },
+  "seo": {
+    "imageAlt": "Folha de consulta de Python sobre {topic}",
+    "homeImageAlt": "Folha de consulta de Python",
+    "builtinTitle": "Python {name} – Sintaxe e exemplos | Folha de consulta",
+    "builtins": {
+      "abs": "Calcule o valor absoluto de um número.",
+      "aiter": "Obtenha um iterador assíncrono.",
+      "all": "Verifique se todos os elementos são verdadeiros.",
+      "any": "Verifique se algum elemento é verdadeiro.",
+      "ascii": "Aplique escapes a caracteres fora do ASCII.",
+      "bin": "Converta um inteiro em uma string binária.",
+      "bool": "Converta valores em True ou False.",
+      "breakpoint": "Pause a execução e examine variáveis locais.",
+      "bytearray": "Crie uma sequência mutável de bytes.",
+      "bytes": "Codifique texto como uma sequência imutável de bytes.",
+      "callable": "Verifique se um objeto pode ser chamado.",
+      "chr": "Converta um ponto de código Unicode em caractere.",
+      "classmethod": "Defina um método de classe com cls.",
+      "compile": "Compile uma expressão em um objeto de código.",
+      "complex": "Crie um número complexo com partes real e imaginária.",
+      "delattr": "Exclua um atributo pelo nome.",
+      "dict": "Crie um dicionário com pares de chave e valor.",
+      "dir": "Liste os atributos e métodos de um objeto.",
+      "divmod": "Obtenha o quociente e o resto da divisão.",
+      "enumerate": "Percorra índices e valores e defina o índice inicial.",
+      "eval": "Avalie uma expressão confiável.",
+      "exec": "Execute instruções confiáveis.",
+      "filter": "Filtre elementos e converta o resultado em lista.",
+      "float": "Converta texto ou inteiros em números de ponto flutuante.",
+      "format": "Defina as casas decimais com um formato.",
+      "frozenset": "Crie um conjunto imutável sem duplicatas.",
+      "getattr": "Leia um atributo pelo nome com um valor padrão.",
+      "globals": "Consulte as variáveis globais do módulo.",
+      "hasattr": "Verifique se um atributo existe.",
+      "hash": "Obtenha o valor hash de um objeto.",
+      "help": "Consulte a ajuda de tipos e funções.",
+      "hex": "Converta um inteiro em uma string hexadecimal.",
+      "id": "Consulte a identidade de um objeto.",
+      "import": "Importe um módulo pelo nome.",
+      "input": "Exiba uma mensagem e leia uma linha de texto.",
+      "int": "Converta texto em inteiro na base indicada.",
+      "isinstance": "Verifique se um objeto é instância de um tipo.",
+      "issubclass": "Verifique a herança entre duas classes.",
+      "iter": "Crie um iterador e leia valores com next().",
+      "len": "Conte caracteres de uma string ou itens de uma lista.",
+      "list": "Converta um iterável em lista.",
+      "locals": "Consulte as variáveis locais.",
+      "map": "Aplique uma função a cada item.",
+      "max": "Encontre o maior valor de uma lista.",
+      "memoryview": "Acesse um buffer sem copiar os dados.",
+      "min": "Encontre o menor valor de uma lista.",
+      "next": "Obtenha o próximo item de um iterador.",
+      "object": "Crie uma instância da classe base.",
+      "oct": "Converta um inteiro em uma string octal.",
+      "open": "Abra arquivos para ler, escrever ou acrescentar texto.",
+      "ord": "Obtenha o ponto de código Unicode de um caractere.",
+      "pow": "Calcule potências com módulo opcional.",
+      "print": "Defina o separador e o fim de linha com sep e end.",
+      "property": "Acesse um método como atributo.",
+      "range": "Crie uma sequência com início, limite e passo.",
+      "repr": "Obtenha a representação de um objeto para depuração.",
+      "reversed": "Percorra uma sequência em ordem inversa.",
+      "round": "Arredonde um número para as casas decimais indicadas.",
+      "set": "Crie um conjunto e remova duplicatas.",
+      "setattr": "Defina um atributo pelo nome.",
+      "slice": "Crie uma fatia com início, limite e passo.",
+      "sorted": "Crie uma lista ordenada sem alterar a original.",
+      "staticmethod": "Defina um método estático sem self ou cls.",
+      "str": "Converta números e objetos em strings.",
+      "sum": "Some valores com um valor inicial opcional.",
+      "super": "Chame um método herdado em uma subclasse.",
+      "tuple": "Converta um iterável em uma tupla.",
+      "type": "Verifique o tipo de um objeto em tempo de execução.",
+      "vars": "Consulte os atributos armazenados em __dict__.",
+      "zip": "Agrupe itens de vários iteráveis em tuplas."
+    },
+    "chapters": {
+      "args-and-kwargs": {
+        "title": "Folha de consulta Python – *args & **kwargs · Exemplos",
+        "description": "Passe argumentos variáveis e desempacote listas e dicionários. Exemplos em Python – *args, **kwargs."
+      },
+      "basics": {
+        "title": "Folha de consulta Python – Básicos · Exemplos",
+        "description": "Confira operadores, variáveis e conversões de tipos. Exemplos em Python – int(), str(), bool(), +=, :=."
+      },
+      "built-in-functions": {
+        "title": "Folha de consulta Python – Funções integradas · Exemplos",
+        "description": "Consulte funções integradas e seus valores de retorno. Exemplos em Python – len(), range(), sorted(), zip()."
+      },
+      "comprehensions": {
+        "title": "Folha de consulta Python – Compreensões · Exemplos",
+        "description": "Crie listas, conjuntos e dicionários com condições. Exemplos em Python – [x for x in items if x > 0]."
+      },
+      "context-manager": {
+        "title": "Folha de consulta Python – Gerenciador de contexto · Exemplos",
+        "description": "Gerencie recursos com with e crie um gerenciador de contexto. Exemplos em Python – with, __enter__(), __exit__()."
+      },
+      "control-flow": {
+        "title": "Folha de consulta Python – Fluxo de controle · Exemplos",
+        "description": "Combine condições e controle laços. Exemplos em Python – if, elif, else, for, while, break, continue."
+      },
+      "dataclasses": {
+        "title": "Folha de consulta Python – Classes de dados · Exemplos",
+        "description": "Defina classes de dados com tipos e valores padrão. Exemplos em Python – @dataclass, __init__(), __repr__()."
+      },
+      "debugging": {
+        "title": "Folha de consulta Python – Depuração · Exemplos",
+        "description": "Localize erros com rastreamentos, asserções e logs. Exemplos em Python – assert, raise, traceback, logging."
+      },
+      "decorators": {
+        "title": "Folha de consulta Python – Decoradores · Exemplos",
+        "description": "Crie decoradores e repasse argumentos para a função. Exemplos em Python – @decorator, wrapper, *args, **kwargs."
+      },
+      "dictionaries": {
+        "title": "Folha de consulta Python – Dicionários · Exemplos",
+        "description": "Consulte e altere valores e percorra pares de chave e valor. Exemplos em Python – dict, get(), keys(), values(), items()."
+      },
+      "exception-handling": {
+        "title": "Folha de consulta Python – Tratamento de exceções · Exemplos",
+        "description": "Capture exceções e libere recursos. Exemplos em Python – try, except, finally, raise."
+      },
+      "file-directory-path": {
+        "title": "Folha de consulta Python – Arquivos e caminhos de diretório",
+        "description": "Confira caminhos absolutos e relativos e crie pastas. Exemplos em Python – Path.cwd(), os.path, pathlib."
+      },
+      "functions": {
+        "title": "Folha de consulta Python – Funções · Exemplos",
+        "description": "Confira parâmetros, retornos e escopo de variáveis. Exemplos em Python – def, return, lambda, global."
+      },
+      "json-yaml": {
+        "title": "Folha de consulta Python – JSON e YAML · Exemplos",
+        "description": "Compare JSON e YAML e leia arquivos de configuração. Exemplos em Python – json.load(), json.dump(), ruamel.yaml."
+      },
+      "lists-and-tuples": {
+        "title": "Folha de consulta Python – Listas e tuplas · Exemplos",
+        "description": "Ordene listas, extraia fatias e desempacote tuplas. Exemplos em Python – list, tuple, enumerate(), zip(), sort()."
+      },
+      "main": {
+        "title": "Folha de consulta Python – __main__ · Exemplos",
+        "description": "Compare a execução direta e a importação de um módulo. Exemplos em Python – if __name__ == '__main__'."
+      },
+      "manipulating-strings": {
+        "title": "Folha de consulta Python – Manipulação de strings · Exemplos",
+        "description": "Pesquise, divida e junte strings. Exemplos em Python – split(), join(), strip(), startswith()."
+      },
+      "oop-basics": {
+        "title": "Folha de consulta Python – OOP · Exemplos",
+        "description": "Confira classes, objetos, encapsulamento e herança. Exemplos em Python – class, self, __init__()."
+      },
+      "packaging": {
+        "title": "Folha de consulta Python – Empacotamento · Exemplos",
+        "description": "Compare as configurações de empacotamento do Python. Exemplos em Python – setup.py, pyproject.toml, PEP 517, PEP 518."
+      },
+      "reading-and-writing-files": {
+        "title": "Folha de consulta Python – Leitura e escrita de arquivos",
+        "description": "Leia, grave e acrescente conteúdo a arquivos de texto. Exemplos em Python – open(), read(), write(), with."
+      },
+      "regular-expressions": {
+        "title": "Folha de consulta Python – Expressões regulares · Exemplos",
+        "description": "Consulte símbolos, grupos e substituições de expressões regulares. Exemplos em Python – re.compile(), group(), findall(), sub()."
+      },
+      "sets": {
+        "title": "Folha de consulta Python – Conjuntos · Exemplos",
+        "description": "Remova duplicatas e calcule uniões e interseções. Exemplos em Python – set(), add(), union(), intersection()."
+      },
+      "string-formatting": {
+        "title": "Folha de consulta Python – Formatação de strings · Exemplos",
+        "description": "Compare formatos de texto e números com seus resultados. Exemplos em Python – f'{value}', str.format(), %."
+      },
+      "virtual-environments": {
+        "title": "Folha de consulta Python – Ambientes virtuais · Exemplos",
+        "description": "Crie ambientes virtuais e gerencie dependências. Exemplos em Python – venv, virtualenv, Poetry, Pipenv, uv."
+      }
+    },
+    "modules": {
+      "argparse-module": {
+        "title": "Folha de consulta Python – argparse · ArgumentParser",
+        "description": "O módulo argparse ajuda você a construir interfaces de linha de comando com argumentos posicionais, opções, flags e mensagens de ajuda."
+      },
+      "collections-module": {
+        "title": "Folha de consulta Python – collections · Counter",
+        "description": "O módulo collections fornece tipos de contêiner especializados como Counter, defaultdict e deque."
+      },
+      "copy-module": {
+        "title": "Folha de consulta Python – copy · copy()",
+        "description": "Compare cópias rasas e profundas. Exemplos em Python (copy) – copy(), deepcopy()."
+      },
+      "csv-module": {
+        "title": "Folha de consulta Python – CSV · reader()",
+        "description": "Leia e grave CSV com listas ou dicionários. Exemplos em Python (csv) – reader(), writer(), DictReader, DictWriter."
+      },
+      "datetime-module": {
+        "title": "Folha de consulta Python – datetime · date",
+        "description": "Obtenha e formate datas e horários. Exemplos em Python (datetime) – date, time, datetime, strftime()."
+      },
+      "functools-module": {
+        "title": "Folha de consulta Python – functools · partial()",
+        "description": "O módulo functools contém ferramentas para funções de ordem superior como partial, reduce e lru_cache."
+      },
+      "hashlib-module": {
+        "title": "Folha de consulta Python – hashlib · sha256()",
+        "description": "Calcule o hash SHA-256 de bytes e arquivos. Exemplos em Python (hashlib) – sha256(), update(), hexdigest()."
+      },
+      "itertools-module": {
+        "title": "Folha de consulta Python – itertools · accumulate()",
+        "description": "Calcule totais acumulados e combinações. Exemplos em Python (itertools) – accumulate(), combinations(), combinations_with_replacement()."
+      },
+      "json-module": {
+        "title": "Folha de consulta Python – JSON – loads() & dumps()",
+        "description": "Leia JSON e converta dicionários em texto JSON. Exemplos em Python (json) – json.loads(), json.dumps()."
+      },
+      "logging-module": {
+        "title": "Folha de consulta Python – logging · basicConfig()",
+        "description": "O módulo logging permite registrar mensagens de debug, info, warning, error e exception de forma consistente."
+      },
+      "math-module": {
+        "title": "Folha de consulta Python – math · sqrt()",
+        "description": "O módulo math fornece funções matemáticas como sqrt, ceil, floor, pi e isclose."
+      },
+      "os-module": {
+        "title": "Folha de consulta Python – os · getcwd()",
+        "description": "Altere diretórios, crie pastas e combine caminhos. Exemplos em Python (os) – getcwd(), chdir(), makedirs(), os.path.join()."
+      },
+      "pathlib-module": {
+        "title": "Folha de consulta Python – pathlib · Path",
+        "description": "Busque arquivos e obtenha caminhos relativos. Exemplos em Python (pathlib) – Path, rglob(), relative_to(), replace()."
+      },
+      "random-module": {
+        "title": "Folha de consulta Python – random · randint()",
+        "description": "Gere números aleatórios e embaralhe listas. Exemplos em Python (random) – randint(), choice(), shuffle(), sample()."
+      },
+      "re-module": {
+        "title": "Folha de consulta Python – re · re.search()",
+        "description": "O módulo re permite pesquisar, comparar, dividir e substituir texto usando expressões regulares."
+      },
+      "shelve-module": {
+        "title": "Folha de consulta Python – shelve · shelve.open()",
+        "description": "Salve e recupere objetos por chave. Exemplos em Python (shelve) – shelve.open(), keys(), values()."
+      },
+      "sqlite3-module": {
+        "title": "Folha de consulta Python – sqlite3 · connect()",
+        "description": "O módulo sqlite3 permite usar bancos de dados SQLite diretamente do Python, sem um servidor de banco de dados separado."
+      },
+      "statistics-module": {
+        "title": "Folha de consulta Python – statistics · mean()",
+        "description": "O módulo statistics fornece ferramentas simples para calcular médias, medianas e outras estatísticas descritivas."
+      },
+      "subprocess-module": {
+        "title": "Folha de consulta Python – subprocess · subprocess.run()",
+        "description": "O módulo subprocess permite iniciar e gerenciar processos do sistema. Exemplos em Python (subprocess) – subprocess.run(), capture_output, returncode."
+      },
+      "sys-module": {
+        "title": "Folha de consulta Python – sys · sys.argv",
+        "description": "Exemplos em Python (sys) – sys.argv, sys.path, sys.stdout, sys.exit()."
+      },
+      "tempfile-module": {
+        "title": "Folha de consulta Python – tempfile · TemporaryFile()",
+        "description": "O módulo tempfile cria arquivos e diretórios temporários com segurança."
+      },
+      "threading-module": {
+        "title": "Folha de consulta Python – threading · Thread",
+        "description": "O módulo threading permite executar várias threads no mesmo processo e coordená-las com locks."
+      },
+      "tomllib-module": {
+        "title": "Folha de consulta Python – tomllib · tomllib.load()",
+        "description": "O módulo tomllib analisa arquivos de configuração TOML em Python. Exemplos em Python (tomllib) – tomllib.load(), tomllib.loads()."
+      },
+      "typing-module": {
+        "title": "Folha de consulta Python – typing · TypedDict",
+        "description": "O módulo typing fornece dicas de tipo para argumentos de função, valores de retorno e estruturas de dados."
+      },
+      "urllib-request-module": {
+        "title": "Folha de consulta Python – urllib.request · urlopen()",
+        "description": "O módulo urllib.request permite buscar dados de URLs usando a biblioteca padrão do Python."
+      },
+      "zipfile-module": {
+        "title": "Folha de consulta Python – zipfile · ZipFile",
+        "description": "Liste o conteúdo de um ZIP e extraia arquivos. Exemplos em Python (zipfile) – ZipFile, namelist(), getinfo(), extractall()."
+      },
+      "zoneinfo-module": {
+        "title": "Folha de consulta Python – zoneinfo · ZoneInfo",
+        "description": "O módulo zoneinfo fornece suporte a fuso horário IANA para objetos datetime. Exemplos em Python (zoneinfo) – ZoneInfo, astimezone(), utcoffset()."
+      }
+    },
+    "example": "Exemplo em Python – {code}"
+  },
   "home": {
+    "metaDescription": "Consulte a sintaxe do Python 3 com exemplos de listas, strings, laços e funções. Baixe grátis o resumo de uma página ou o guia de nove em PDF em inglês.",
     "feature": {
       "badge": "Curso prático grátis",
       "title": "Guia prático de Python",
       "details": "Iniciante • 25 laboratórios • Certificado"
     },
     "title": "Folha de referência Python",
-    "metaTitle": "Folha de referência Python – Sintaxe do Python 3, exemplos e PDF | LabEx",
+    "metaTitle": "Folha de consulta Python 2027 – PDF grátis e exemplos | LabEx",
     "description": "Consulte a sintaxe do Python, copie exemplos prontos para executar ou baixe o PDF de uma página.",
     "viewOnGithub": "Ver no GitHub",
     "directory": "Referência de Python",

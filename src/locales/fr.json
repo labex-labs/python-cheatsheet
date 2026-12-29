@@ -50,14 +50,301 @@
     "description": "Désolé, nous n'avons pas pu trouver la page que vous recherchez.",
     "goBackHome": "Retour à l'accueil"
   },
+  "seo": {
+    "imageAlt": "Aide-mémoire Python sur {topic}",
+    "homeImageAlt": "Aide-mémoire Python",
+    "builtinTitle": "Python {name} – Syntaxe et exemples | Aide-mémoire Python",
+    "builtins": {
+      "abs": "Calculez la valeur absolue d’un nombre.",
+      "aiter": "Obtenez un itérateur asynchrone.",
+      "all": "Vérifiez si tous les éléments sont vrais.",
+      "any": "Vérifiez si au moins un élément est vrai.",
+      "ascii": "Échappez les caractères non ASCII.",
+      "bin": "Convertissez un entier en chaîne binaire.",
+      "bool": "Convertissez une valeur en True ou False.",
+      "breakpoint": "Suspendez le programme et examinez les variables locales.",
+      "bytearray": "Créez une séquence modifiable d’octets.",
+      "bytes": "Encodez une chaîne en séquence immuable d’octets.",
+      "callable": "Vérifiez si un objet peut être appelé.",
+      "chr": "Convertissez un point de code Unicode en caractère.",
+      "classmethod": "Définissez une méthode de classe avec cls.",
+      "compile": "Compilez une expression en objet code.",
+      "complex": "Créez un nombre complexe à partir de ses parties réelle et imaginaire.",
+      "delattr": "Supprimez un attribut par son nom.",
+      "dict": "Créez un dictionnaire à partir de paires clé-valeur.",
+      "dir": "Listez les attributs et méthodes d’un objet.",
+      "divmod": "Obtenez le quotient et le reste d’une division.",
+      "enumerate": "Parcourez les indices et les valeurs à partir du rang choisi.",
+      "eval": "Évaluez une expression de confiance.",
+      "exec": "Exécutez des instructions de confiance.",
+      "filter": "Filtrez les éléments et convertissez le résultat en liste.",
+      "float": "Convertissez une chaîne ou un entier en nombre flottant.",
+      "format": "Réglez le nombre de décimales avec un format.",
+      "frozenset": "Créez un ensemble immuable sans doublons.",
+      "getattr": "Lisez un attribut par son nom avec une valeur par défaut.",
+      "globals": "Examinez les variables globales du module.",
+      "hasattr": "Vérifiez la présence d’un attribut.",
+      "hash": "Obtenez le hachage d’un objet.",
+      "help": "Consultez l’aide des types et fonctions.",
+      "hex": "Convertissez un entier en chaîne hexadécimale.",
+      "id": "Vérifiez l’identité d’un objet.",
+      "import": "Importez un module par son nom.",
+      "input": "Affichez une invite et lisez une ligne de texte.",
+      "int": "Convertissez une chaîne en entier dans la base choisie.",
+      "isinstance": "Vérifiez si un objet est une instance d’un type.",
+      "issubclass": "Vérifiez la relation d’héritage entre deux classes.",
+      "iter": "Créez un itérateur et lisez ses valeurs avec next().",
+      "len": "Comptez les caractères d’une chaîne ou les éléments d’une liste.",
+      "list": "Convertissez un itérable en liste.",
+      "locals": "Examinez les variables locales.",
+      "map": "Appliquez une fonction à chaque élément.",
+      "max": "Trouvez la valeur maximale d’une liste.",
+      "memoryview": "Accédez à un tampon sans copier les données.",
+      "min": "Trouvez la valeur minimale d’une liste.",
+      "next": "Lisez l’élément suivant d’un itérateur.",
+      "object": "Créez une instance de la classe de base.",
+      "oct": "Convertissez un entier en chaîne octale.",
+      "open": "Ouvrez un fichier en lecture, écriture ou ajout.",
+      "ord": "Trouvez le point de code Unicode d’un caractère.",
+      "pow": "Calculez une puissance avec un modulo facultatif.",
+      "print": "Réglez le séparateur et la fin de ligne avec sep et end.",
+      "property": "Utilisez une méthode comme attribut.",
+      "range": "Créez une suite avec un début, une limite et un pas.",
+      "repr": "Obtenez la représentation d’un objet pour le débogage.",
+      "reversed": "Parcourez une séquence en sens inverse.",
+      "round": "Arrondissez un nombre à la précision choisie.",
+      "set": "Créez un ensemble et éliminez les doublons.",
+      "setattr": "Définissez un attribut par son nom.",
+      "slice": "Créez une tranche avec début, limite et pas.",
+      "sorted": "Créez une liste triée sans modifier la séquence initiale.",
+      "staticmethod": "Définissez une méthode statique sans self ni cls.",
+      "str": "Convertissez des nombres et objets en chaînes.",
+      "sum": "Additionnez les valeurs avec une valeur initiale facultative.",
+      "super": "Appelez une méthode héritée depuis une sous-classe.",
+      "tuple": "Convertissez un itérable en tuple.",
+      "type": "Vérifiez le type d’un objet à l’exécution.",
+      "vars": "Examinez les attributs stockés dans __dict__.",
+      "zip": "Regroupez les éléments de plusieurs itérables en tuples."
+    },
+    "chapters": {
+      "args-and-kwargs": {
+        "title": "Aide-mémoire Python – *args & **kwargs · Exemples",
+        "description": "Passez un nombre variable d’arguments et décomposez listes et dictionnaires. Exemples Python – *args, **kwargs."
+      },
+      "basics": {
+        "title": "Aide-mémoire Python – Bases · Exemples",
+        "description": "Retrouvez les opérateurs, variables et conversions de types. Exemples Python – int(), str(), bool(), +=, :=."
+      },
+      "built-in-functions": {
+        "title": "Aide-mémoire Python – Fonctions intégrées · Exemples",
+        "description": "Retrouvez les fonctions intégrées et leurs valeurs de retour. Exemples Python – len(), range(), sorted(), zip()."
+      },
+      "comprehensions": {
+        "title": "Aide-mémoire Python – Compréhensions · Exemples",
+        "description": "Créez des listes, ensembles et dictionnaires avec des conditions. Exemples Python – [x for x in items if x > 0]."
+      },
+      "context-manager": {
+        "title": "Aide-mémoire Python – Gestionnaire de contexte · Exemples",
+        "description": "Gérez les ressources avec with et créez un gestionnaire de contexte. Exemples Python – with, __enter__(), __exit__()."
+      },
+      "control-flow": {
+        "title": "Aide-mémoire Python – Flux de contrôle · Exemples",
+        "description": "Combinez des conditions et contrôlez les boucles. Exemples Python – if, elif, else, for, while, break, continue."
+      },
+      "dataclasses": {
+        "title": "Aide-mémoire Python – Classes de données · Exemples",
+        "description": "Définissez des classes de données avec types et valeurs par défaut. Exemples Python – @dataclass, __init__(), __repr__()."
+      },
+      "debugging": {
+        "title": "Aide-mémoire Python – Débogage · Exemples",
+        "description": "Localisez les erreurs avec les traces, assertions et journaux. Exemples Python – assert, raise, traceback, logging."
+      },
+      "decorators": {
+        "title": "Aide-mémoire Python – Décorateurs · Exemples",
+        "description": "Créez des décorateurs et transmettez les arguments à la fonction. Exemples Python – @decorator, wrapper, *args, **kwargs."
+      },
+      "dictionaries": {
+        "title": "Aide-mémoire Python – Dictionnaires · Exemples",
+        "description": "Consultez et modifiez les valeurs, puis parcourez les paires clé-valeur. Exemples Python – dict, get(), keys(), values(), items()."
+      },
+      "exception-handling": {
+        "title": "Aide-mémoire Python – Gestion des exceptions · Exemples",
+        "description": "Interceptez plusieurs exceptions et libérez les ressources. Exemples Python – try, except, finally, raise."
+      },
+      "file-directory-path": {
+        "title": "Aide-mémoire Python – Fichiers et chemins de répertoire",
+        "description": "Manipulez les chemins absolus et relatifs et créez des dossiers. Exemples Python – Path.cwd(), os.path, pathlib."
+      },
+      "functions": {
+        "title": "Aide-mémoire Python – Fonctions · Exemples",
+        "description": "Retrouvez les paramètres, valeurs de retour et portées des variables. Exemples Python – def, return, lambda, global."
+      },
+      "json-yaml": {
+        "title": "Aide-mémoire Python – JSON et YAML · Exemples",
+        "description": "Comparez JSON et YAML et lisez les fichiers de configuration. Exemples Python – json.load(), json.dump(), ruamel.yaml."
+      },
+      "lists-and-tuples": {
+        "title": "Aide-mémoire Python – Listes et tuples · Exemples",
+        "description": "Triez des listes, extrayez des tranches et décomposez des tuples. Exemples Python – list, tuple, enumerate(), zip(), sort()."
+      },
+      "main": {
+        "title": "Aide-mémoire Python – __main__ · Exemples",
+        "description": "Comparez l’exécution directe et l’importation d’un module. Exemples Python – if __name__ == '__main__'."
+      },
+      "manipulating-strings": {
+        "title": "Aide-mémoire Python – Manipulation de chaînes · Exemples",
+        "description": "Recherchez, découpez et assemblez des chaînes. Exemples Python – split(), join(), strip(), startswith()."
+      },
+      "oop-basics": {
+        "title": "Aide-mémoire Python – POO · Exemples",
+        "description": "Retrouvez les classes, les objets, l’encapsulation et l’héritage. Exemples Python – class, self, __init__()."
+      },
+      "packaging": {
+        "title": "Aide-mémoire Python – Création de paquets · Exemples",
+        "description": "Comparez les configurations de construction des paquets Python. Exemples Python – setup.py, pyproject.toml, PEP 517, PEP 518."
+      },
+      "reading-and-writing-files": {
+        "title": "Aide-mémoire Python – Lecture et écriture de fichiers",
+        "description": "Lisez, écrivez et complétez des fichiers texte. Exemples Python – open(), read(), write(), with."
+      },
+      "regular-expressions": {
+        "title": "Aide-mémoire Python – Expressions régulières · Exemples",
+        "description": "Retrouvez les symboles, groupes et substitutions des expressions régulières. Exemples Python – re.compile(), group(), findall(), sub()."
+      },
+      "sets": {
+        "title": "Aide-mémoire Python – Ensembles · Exemples",
+        "description": "Éliminez les doublons et calculez unions et intersections. Exemples Python – set(), add(), union(), intersection()."
+      },
+      "string-formatting": {
+        "title": "Aide-mémoire Python – Formatage de chaînes · Exemples",
+        "description": "Comparez les formats de texte et de nombres avec leurs résultats. Exemples Python – f'{value}', str.format(), %."
+      },
+      "virtual-environments": {
+        "title": "Aide-mémoire Python – Environnements virtuels · Exemples",
+        "description": "Créez des environnements virtuels et gérez les dépendances. Exemples Python – venv, virtualenv, Poetry, Pipenv, uv."
+      }
+    },
+    "modules": {
+      "argparse-module": {
+        "title": "Aide-mémoire Python – argparse · ArgumentParser",
+        "description": "Exemples Python (argparse) – ArgumentParser, add_argument(), parse_args()."
+      },
+      "collections-module": {
+        "title": "Aide-mémoire Python – collections · Counter",
+        "description": "Le module collections fournit des types de conteneurs spécialisés comme Counter, defaultdict et deque."
+      },
+      "copy-module": {
+        "title": "Aide-mémoire Python – copy · copy()",
+        "description": "Comparez copies superficielles et profondes. Exemples Python (copy) – copy(), deepcopy()."
+      },
+      "csv-module": {
+        "title": "Aide-mémoire Python – CSV · reader()",
+        "description": "Lisez et écrivez des fichiers CSV avec des listes ou des dictionnaires. Exemples Python (csv) – reader(), writer(), DictReader, DictWriter."
+      },
+      "datetime-module": {
+        "title": "Aide-mémoire Python – datetime · date",
+        "description": "Obtenez et formatez les dates et heures. Exemples Python (datetime) – date, time, datetime, strftime()."
+      },
+      "functools-module": {
+        "title": "Aide-mémoire Python – functools · partial()",
+        "description": "Le module functools contient des outils pour les fonctions d’ordre supérieur comme partial, reduce et lru_cache."
+      },
+      "hashlib-module": {
+        "title": "Aide-mémoire Python – hashlib · sha256()",
+        "description": "Calculez l’empreinte SHA-256 de données et de fichiers. Exemples Python (hashlib) – sha256(), update(), hexdigest()."
+      },
+      "itertools-module": {
+        "title": "Aide-mémoire Python – itertools · accumulate()",
+        "description": "Calculez des cumuls et générez des combinaisons. Exemples Python (itertools) – accumulate(), combinations(), combinations_with_replacement()."
+      },
+      "json-module": {
+        "title": "Aide-mémoire Python – JSON – loads() & dumps()",
+        "description": "Lisez du JSON et convertissez les dictionnaires en texte JSON. Exemples Python (json) – json.loads(), json.dumps()."
+      },
+      "logging-module": {
+        "title": "Aide-mémoire Python – logging · basicConfig()",
+        "description": "Le module logging vous permet d’enregistrer des messages debug, info, warning, error et exception de manière cohérente."
+      },
+      "math-module": {
+        "title": "Aide-mémoire Python – math · sqrt()",
+        "description": "Le module math fournit des fonctions mathématiques comme sqrt, ceil, floor, pi et isclose."
+      },
+      "os-module": {
+        "title": "Aide-mémoire Python – os · getcwd()",
+        "description": "Changez de dossier et assemblez des chemins. Exemples Python (os) – getcwd(), chdir(), makedirs(), os.path.join()."
+      },
+      "pathlib-module": {
+        "title": "Aide-mémoire Python – pathlib · Path",
+        "description": "Recherchez des fichiers et calculez les chemins relatifs. Exemples Python (pathlib) – Path, rglob(), relative_to(), replace()."
+      },
+      "random-module": {
+        "title": "Aide-mémoire Python – random · randint()",
+        "description": "Générez des nombres aléatoires et mélangez des listes. Exemples Python (random) – randint(), choice(), shuffle(), sample()."
+      },
+      "re-module": {
+        "title": "Aide-mémoire Python – re · re.search()",
+        "description": "Le module re vous permet de rechercher, faire correspondre, découper et remplacer du texte à l’aide d’expressions régulières."
+      },
+      "shelve-module": {
+        "title": "Aide-mémoire Python – shelve · shelve.open()",
+        "description": "Enregistrez et retrouvez des objets par clé. Exemples Python (shelve) – shelve.open(), keys(), values()."
+      },
+      "sqlite3-module": {
+        "title": "Aide-mémoire Python – sqlite3 · connect()",
+        "description": "Le module sqlite3 vous permet d’utiliser des bases de données SQLite directement depuis Python, sans serveur de base de données séparé."
+      },
+      "statistics-module": {
+        "title": "Aide-mémoire Python – statistics · mean()",
+        "description": "Le module statistics fournit des outils simples pour calculer des moyennes, des médianes et d’autres statistiques descriptives."
+      },
+      "subprocess-module": {
+        "title": "Aide-mémoire Python – subprocess · subprocess.run()",
+        "description": "Le module subprocess permet de démarrer et de gérer des processus système. Exemples Python (subprocess) – subprocess.run(), capture_output, returncode."
+      },
+      "sys-module": {
+        "title": "Aide-mémoire Python – sys · sys.argv",
+        "description": "Exemples Python (sys) – sys.argv, sys.path, sys.stdout, sys.exit()."
+      },
+      "tempfile-module": {
+        "title": "Aide-mémoire Python – tempfile · TemporaryFile()",
+        "description": "Le module tempfile crée des fichiers et répertoires temporaires de manière sûre."
+      },
+      "threading-module": {
+        "title": "Aide-mémoire Python – threading · Thread",
+        "description": "Le module threading vous permet d’exécuter plusieurs threads dans le même processus et de les coordonner avec des verrous."
+      },
+      "tomllib-module": {
+        "title": "Aide-mémoire Python – tomllib · tomllib.load()",
+        "description": "Le module tomllib analyse des fichiers de configuration TOML depuis Python. Exemples Python (tomllib) – tomllib.load(), tomllib.loads()."
+      },
+      "typing-module": {
+        "title": "Aide-mémoire Python – typing · TypedDict",
+        "description": "Le module typing fournit des annotations de type pour les arguments de fonctions, les valeurs de retour et les structures de données."
+      },
+      "urllib-request-module": {
+        "title": "Aide-mémoire Python – urllib.request · urlopen()",
+        "description": "Le module urllib.request vous permet de récupérer des données depuis des URL en utilisant la bibliothèque standard Python."
+      },
+      "zipfile-module": {
+        "title": "Aide-mémoire Python – zipfile · ZipFile",
+        "description": "Listez le contenu d’un ZIP et extrayez les fichiers. Exemples Python (zipfile) – ZipFile, namelist(), getinfo(), extractall()."
+      },
+      "zoneinfo-module": {
+        "title": "Aide-mémoire Python – zoneinfo · ZoneInfo",
+        "description": "Le module zoneinfo fournit la prise en charge des fuseaux horaires IANA pour les objets datetime."
+      }
+    },
+    "example": "Exemple Python – {code}"
+  },
   "home": {
+    "metaDescription": "Retrouvez la syntaxe de Python 3 avec des exemples de listes, boucles et fonctions. Téléchargez gratuitement la fiche ou le guide de neuf pages en PDF anglais.",
     "feature": {
       "badge": "Cours pratique gratuit",
       "title": "Python en pratique",
       "details": "Débutant • 25 travaux pratiques • Certificat"
     },
     "title": "Aide-mémoire Python",
-    "metaTitle": "Aide-mémoire Python – Syntaxe Python 3, exemples et PDF | LabEx",
+    "metaTitle": "Aide-mémoire Python 2027 – PDF gratuit et exemples | LabEx",
     "description": "Consultez la syntaxe Python, copiez des exemples exécutables ou téléchargez le PDF d’une page.",
     "viewOnGithub": "Voir sur GitHub",
     "directory": "Référence Python",

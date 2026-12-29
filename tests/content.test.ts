@@ -12,6 +12,36 @@ function read(file: string) {
   return readFileSync('dist/' + file, 'utf8')
 }
 
+it('keeps the PDF offer on the homepage and identifies each translated Python reference', () => {
+  for (const { lang, topic } of pages) {
+    const html = read((route(lang, topic) || 'index') + '.html')
+    const { document } = parseHTML(html.slice(0, html.indexOf('</head>')) + '</head></html>')
+    const title = document.querySelector('title')?.textContent
+    const description = document.querySelector('meta[name="description"]')?.getAttribute('content')
+    const { home, seo } = translations(lang)
+    expect(document.querySelector('meta[name="keywords"]')).toBeNull()
+    expect(document.querySelector('meta[property="og:title"]')?.getAttribute('content')).toBe(title)
+    expect(document.querySelector('meta[name="twitter:description"]')?.getAttribute('content')).toBe(description)
+    if (!topic) {
+      expect(title).toBe(home.metaTitle)
+      expect(title).toMatch(/2027.*PDF/)
+      expect(description).toBe(home.metaDescription)
+    } else if (topic.includes('/')) {
+      const [section, key] = topic.split('/')
+      expect(title, topic).not.toMatch(/2027|PDF|\{name\}/)
+      if (section === 'builtin') {
+        const name = key === 'import' ? '__import__' : key
+        expect(title).toContain(name + '()')
+        expect(description).toContain(name)
+        expect(description).not.toContain('{code}')
+      } else {
+        const entries: Record<string, { title: string }> = section === 'modules' ? seo.modules : seo.chapters
+        expect(title, topic).toBe(entries[key].title)
+      }
+    }
+  }
+})
+
 it('keeps the full reference and both PDFs available in the initial HTML', () => {
   for (const lang of SUPPORTED_LOCALES) {
     const { document } = parseHTML(read((route(lang) || 'index') + '.html'))

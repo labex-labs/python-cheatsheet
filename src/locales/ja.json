@@ -50,14 +50,301 @@
     "description": "申し訳ございませんが、お探しのページが見つかりませんでした。",
     "goBackHome": "ホームに戻る"
   },
+  "seo": {
+    "imageAlt": "Python の {topic} チートシート",
+    "homeImageAlt": "Python チートシート",
+    "builtinTitle": "Python {name} – 構文と使用例 | Python チートシート",
+    "builtins": {
+      "abs": "数値の絶対値を求める。",
+      "aiter": "非同期イテレータを取得する。",
+      "all": "すべての要素が真か判定する。",
+      "any": "真となる要素があるか判定する。",
+      "ascii": "非 ASCII 文字をエスケープする。",
+      "bin": "整数を 2 進数の文字列に変換する。",
+      "bool": "値を True または False に変換する。",
+      "breakpoint": "実行を一時停止して変数を調べる。",
+      "bytearray": "変更可能なバイト列を作る。",
+      "bytes": "文字列を変更できないバイト列に変換する。",
+      "callable": "オブジェクトが呼び出し可能か調べる。",
+      "chr": "Unicode コードポイントを文字に変換する。",
+      "classmethod": "クラスを第 1 引数に取るメソッドを定義する。",
+      "compile": "式をコードオブジェクトにコンパイルする。",
+      "complex": "実部と虚部から複素数を作る。",
+      "delattr": "名前を指定して属性を削除する。",
+      "dict": "キーワード引数やキーと値の組から辞書を作る。",
+      "dir": "属性やメソッドを一覧表示する。",
+      "divmod": "商と余りをまとめて求める。",
+      "enumerate": "開始番号を指定してインデックスと値を取り出す。",
+      "eval": "信頼できる式を評価して結果を確認する。",
+      "exec": "信頼できる文を実行して名前空間を確認する。",
+      "filter": "条件に合う要素だけをリストにする。",
+      "float": "文字列や整数を浮動小数点数に変換する。",
+      "format": "書式指定で小数点以下の桁数を設定する。",
+      "frozenset": "重複のないイミュータブルな集合を作る。",
+      "getattr": "属性名を指定して既定値を設定する。",
+      "globals": "モジュールのグローバル名前空間を辞書で確認する。",
+      "hasattr": "指定した属性があるか調べる。",
+      "hash": "オブジェクトのハッシュ値を取得する。",
+      "help": "型や関数のヘルプを表示する。",
+      "hex": "整数を 16 進数の文字列に変換する。",
+      "id": "オブジェクトの同一性を調べる。",
+      "import": "名前でモジュールをインポートする。",
+      "input": "プロンプトを表示して文字列を読み取る。",
+      "int": "基数を指定して文字列を整数に変換する。",
+      "isinstance": "オブジェクトが指定した型のインスタンスか判定する。",
+      "issubclass": "クラスの継承関係を確認する。",
+      "iter": "リストからイテレータを作り next() で値を取り出す。",
+      "len": "文字列の長さやリストの要素数を調べる。",
+      "list": "イテラブルをリストに変換する。",
+      "locals": "ローカルスコープの変数を確認する。",
+      "map": "各要素に関数を適用して結果をリストにする。",
+      "max": "複数の値やリストの最大値を求める。",
+      "memoryview": "コピーせずにバッファにアクセスする。",
+      "min": "複数の値やリストの最小値を求める。",
+      "next": "イテレータから次の要素を取り出す。",
+      "object": "すべてのクラスの基底クラスからインスタンスを作る。",
+      "oct": "整数を 8 進数の文字列に変換する。",
+      "open": "読み取り、書き込み、追記モードでファイルを開く。",
+      "ord": "文字の Unicode コードポイントを調べる。",
+      "pow": "べき乗と剰余を計算する。",
+      "print": "sep と end で区切りと行末を指定する。",
+      "property": "メソッドを属性として参照する。",
+      "range": "開始値、終了値、ステップを指定して整数列を作る。",
+      "repr": "デバッグ用にオブジェクトの文字列表現を取得する。",
+      "reversed": "元の要素を変更せず逆順にたどる。",
+      "round": "指定した小数点以下の桁数に丸める。",
+      "set": "集合を作り重複を取り除く。",
+      "setattr": "名前を指定して属性を設定する。",
+      "slice": "開始位置、終了位置、ステップでスライスを作る。",
+      "sorted": "元の並びを変えずに新しいリストをソートする。",
+      "staticmethod": "インスタンスやクラスを引数に取らない静的メソッドを定義する。",
+      "str": "数値やオブジェクトを文字列に変換する。",
+      "sum": "初期値を指定して要素の合計を求める。",
+      "super": "サブクラスから継承したメソッドを呼ぶ。",
+      "tuple": "イテラブルをタプルに変換する。",
+      "type": "実行時にオブジェクトの型を調べる。",
+      "vars": "オブジェクトの __dict__ にある属性を調べる。",
+      "zip": "複数のイテラブルの要素をタプルにまとめる。"
+    },
+    "chapters": {
+      "args-and-kwargs": {
+        "title": "Python *args & **kwargs チートシート – コード例",
+        "description": "可変長引数を受け取り、リストや辞書を展開する。Python のコード例：*args, **kwargs。"
+      },
+      "basics": {
+        "title": "Python 基礎チートシート – コード例",
+        "description": "Python の演算子、変数、型変換を確認する。Python のコード例：int(), str(), bool(), +=, :=。"
+      },
+      "built-in-functions": {
+        "title": "Python 組み込み関数チートシート – コード例",
+        "description": "組み込み関数を名前で探して戻り値を確認する。Python のコード例：len(), range(), sorted(), zip()。"
+      },
+      "comprehensions": {
+        "title": "Python 内包表記チートシート – コード例",
+        "description": "内包表記でリスト、集合、辞書を作り要素を絞り込む。Python のコード例：[x for x in items if x > 0]。"
+      },
+      "context-manager": {
+        "title": "Python コンテキストマネージャチートシート – コード例",
+        "description": "with でリソースを管理し、独自のコンテキストマネージャを作る。Python のコード例：with, __enter__(), __exit__()。"
+      },
+      "control-flow": {
+        "title": "Python 制御フローチートシート – コード例",
+        "description": "条件分岐、繰り返し、ループの終了方法を確認する。Python のコード例：if, elif, else, for, while, break, continue。"
+      },
+      "dataclasses": {
+        "title": "Python データクラスチートシート – コード例",
+        "description": "型ヒントとデフォルト値でデータクラスを定義する。Python のコード例：@dataclass, __init__(), __repr__()。"
+      },
+      "debugging": {
+        "title": "Python デバッグチートシート – コード例",
+        "description": "例外のトレースバック、アサーション、ログで原因を調べる。Python のコード例：assert, raise, traceback, logging。"
+      },
+      "decorators": {
+        "title": "Python デコレータチートシート – コード例",
+        "description": "デコレータを定義して関数に引数を渡す。Python のコード例：@decorator, wrapper, *args, **kwargs。"
+      },
+      "dictionaries": {
+        "title": "Python 辞書チートシート – コード例",
+        "description": "辞書の値を取得・更新し、キーと値を順に取り出す。Python のコード例：dict, get(), keys(), values(), items()。"
+      },
+      "exception-handling": {
+        "title": "Python 例外処理チートシート – コード例",
+        "description": "複数の例外を処理して後始末を行う。Python のコード例：try, except, finally, raise。"
+      },
+      "file-directory-path": {
+        "title": "Python ファイルとディレクトリパスチートシート – コード例",
+        "description": "相対パスと絶対パスを扱い、フォルダを作成する。Python のコード例：Path.cwd(), os.path, pathlib。"
+      },
+      "functions": {
+        "title": "Python 関数チートシート – コード例",
+        "description": "関数の引数、戻り値、変数のスコープを確認する。Python のコード例：def, return, lambda, global。"
+      },
+      "json-yaml": {
+        "title": "Python JSON と YAML チートシート – コード例",
+        "description": "JSON と YAML の書式を比較し設定ファイルを読み書きする。Python のコード例：json.load(), json.dump(), ruamel.yaml。"
+      },
+      "lists-and-tuples": {
+        "title": "Python リストとタプルチートシート – コード例",
+        "description": "リストのスライスや並べ替えとタプルの展開を確認する。Python のコード例：list, tuple, enumerate(), zip(), sort()。"
+      },
+      "main": {
+        "title": "Python __main__ チートシート – コード例",
+        "description": "スクリプトの実行時とインポート時の動作を比較する。Python のコード例：if __name__ == '__main__'。"
+      },
+      "manipulating-strings": {
+        "title": "Python 文字列操作チートシート – コード例",
+        "description": "文字列を検索、分割、結合する。Python のコード例：split(), join(), strip(), startswith()。"
+      },
+      "oop-basics": {
+        "title": "Python OOP チートシート – コード例",
+        "description": "クラスとオブジェクトで継承やカプセル化を確認する。Python のコード例：class, self, __init__()。"
+      },
+      "packaging": {
+        "title": "Python パッケージ化チートシート – コード例",
+        "description": "Python パッケージのビルド設定を比較する。Python のコード例：setup.py, pyproject.toml, PEP 517, PEP 518。"
+      },
+      "reading-and-writing-files": {
+        "title": "Python ファイルの読み書きチートシート – コード例",
+        "description": "テキストファイルを開いて読み書きや追記を行う。Python のコード例：open(), read(), write(), with。"
+      },
+      "regular-expressions": {
+        "title": "Python 正規表現チートシート – コード例",
+        "description": "正規表現の記号、グループ、置換の構文を確認する。Python のコード例：re.compile(), group(), findall(), sub()。"
+      },
+      "sets": {
+        "title": "Python セットチートシート – コード例",
+        "description": "集合で重複を除き、和集合や積集合を求める。Python のコード例：set(), add(), union(), intersection()。"
+      },
+      "string-formatting": {
+        "title": "Python 文字列フォーマットチートシート – コード例",
+        "description": "文字列や数値の書式設定と出力を比較する。Python のコード例：f'{value}', str.format(), %。"
+      },
+      "virtual-environments": {
+        "title": "Python 仮想環境チートシート – コード例",
+        "description": "仮想環境を作りプロジェクトの依存関係を管理する。Python のコード例：venv, virtualenv, Poetry, Pipenv, uv。"
+      }
+    },
+    "modules": {
+      "argparse-module": {
+        "title": "Python argparse チートシート · ArgumentParser",
+        "description": "argparse モジュールを使うと、位置引数、オプション、フラグ、ヘルプメッセージを持つコマンドラインインターフェースを作成できます。Python のコード例 (argparse)：ArgumentParser、add_argument()、parse_args()。"
+      },
+      "collections-module": {
+        "title": "Python collections チートシート · Counter",
+        "description": "collections モジュールは、Counter、defaultdict、deque のような特化したコンテナ型を提供します。"
+      },
+      "copy-module": {
+        "title": "Python copy チートシート · copy()",
+        "description": "浅いコピーと深いコピーの違いを確認する。Python のコード例 (copy)：copy()、deepcopy()。"
+      },
+      "csv-module": {
+        "title": "Python CSV チートシート · reader()",
+        "description": "リストや辞書で CSV を読み書きする。Python のコード例 (csv)：reader()、writer()、DictReader、DictWriter。"
+      },
+      "datetime-module": {
+        "title": "Python datetime チートシート · date",
+        "description": "現在時刻を取得し日付を整形する。Python のコード例 (datetime)：date、time、datetime、strftime()。"
+      },
+      "functools-module": {
+        "title": "Python functools チートシート · partial()",
+        "description": "functools モジュールには、partial、reduce、lru_cache などの高階関数向けのツールがあります。"
+      },
+      "hashlib-module": {
+        "title": "Python hashlib チートシート · sha256()",
+        "description": "バイト列やファイルの SHA-256 を計算する。Python のコード例 (hashlib)：sha256()、update()、hexdigest()。"
+      },
+      "itertools-module": {
+        "title": "Python itertools チートシート · accumulate()",
+        "description": "イテレータで累積値や組み合わせを求める。Python のコード例 (itertools)：accumulate()、combinations()、combinations_with_replacement()。"
+      },
+      "json-module": {
+        "title": "Python JSON チートシート – loads() & dumps()",
+        "description": "JSON 文字列を読み込み、辞書を JSON に変換する。Python のコード例 (json)：json.loads()、json.dumps()。"
+      },
+      "logging-module": {
+        "title": "Python logging チートシート · basicConfig()",
+        "description": "logging モジュールを使うと、debug、info、warning、error、exception のメッセージを一貫した方法で記録できます。"
+      },
+      "math-module": {
+        "title": "Python math チートシート · sqrt()",
+        "description": "math モジュールは、sqrt、ceil、floor、pi、isclose などの数学関数を提供します。"
+      },
+      "os-module": {
+        "title": "Python os チートシート · getcwd()",
+        "description": "作業ディレクトリを変更しパスを結合する。Python のコード例 (os)：getcwd()、chdir()、makedirs()、os.path.join()。"
+      },
+      "pathlib-module": {
+        "title": "Python pathlib チートシート · Path",
+        "description": "ファイルを再帰検索し相対パスを取得する。Python のコード例 (pathlib)：Path、rglob()、relative_to()、replace()。"
+      },
+      "random-module": {
+        "title": "Python random チートシート · randint()",
+        "description": "乱数を生成し、リストをシャッフルする。Python のコード例 (random)：randint()、choice()、shuffle()、sample()。"
+      },
+      "re-module": {
+        "title": "Python re チートシート · re.search()",
+        "description": "re モジュールを使うと、正規表現でテキストの検索、照合、分割、置換ができます。Python のコード例 (re)：re.search()、re.findall()、re.sub()、re.compile()。"
+      },
+      "shelve-module": {
+        "title": "Python shelve チートシート · shelve.open()",
+        "description": "オブジェクトをキーで保存して再利用する。Python のコード例 (shelve)：shelve.open()、keys()、values()。"
+      },
+      "sqlite3-module": {
+        "title": "Python sqlite3 チートシート · connect()",
+        "description": "sqlite3 モジュールを使うと、別のデータベースサーバーなしで Python から直接 SQLite データベースを利用できます。Python のコード例 (sqlite3)：connect()、execute()、commit()、fetchall()。"
+      },
+      "statistics-module": {
+        "title": "Python statistics チートシート · mean()",
+        "description": "statistics モジュールは、平均値、中央値、その他の記述統計を計算するための簡単なツールを提供します。Python のコード例 (statistics)：mean()、median()、mode()、stdev()。"
+      },
+      "subprocess-module": {
+        "title": "Python subprocess チートシート · subprocess.run()",
+        "description": "subprocess モジュールは、システムプロセスを開始および管理できるようにします。Python のコード例 (subprocess)：subprocess.run()、capture_output、returncode。"
+      },
+      "sys-module": {
+        "title": "Python sys チートシート · sys.argv",
+        "description": "sys モジュールは、コマンドライン引数、インポートパス、現在のインタープリターのバージョンなど、Python の実行時情報にアクセスできます。Python のコード例 (sys)：sys.argv、sys.path、sys.stdout、sys.exit()。"
+      },
+      "tempfile-module": {
+        "title": "Python tempfile チートシート · TemporaryFile()",
+        "description": "tempfile モジュールは、テンポラリファイルとテンポラリディレクトリを安全に作成します。Python のコード例 (tempfile)：TemporaryFile()、NamedTemporaryFile()、TemporaryDirectory()。"
+      },
+      "threading-module": {
+        "title": "Python threading チートシート · Thread",
+        "description": "threading モジュールを使うと、同じプロセス内で複数のスレッドを実行し、ロックで調整できます。Python のコード例 (threading)：Thread、start()、join()、Lock。"
+      },
+      "tomllib-module": {
+        "title": "Python tomllib チートシート · tomllib.load()",
+        "description": "tomllib モジュールは、Python で TOML 設定ファイルを解析します。Python のコード例 (tomllib)：tomllib.load()、tomllib.loads()。"
+      },
+      "typing-module": {
+        "title": "Python typing チートシート · TypedDict",
+        "description": "typing モジュールは、関数の引数、戻り値、データ構造に型ヒントを提供します。Python のコード例 (typing)：TypedDict、list[str]、dict、tuple。"
+      },
+      "urllib-request-module": {
+        "title": "Python urllib.request チートシート · urlopen()",
+        "description": "urllib.request モジュールを使うと、Python 標準ライブラリで URL からデータを取得できます。Python のコード例 (urllib.request)：urlopen()、read()、decode()、timeout。"
+      },
+      "zipfile-module": {
+        "title": "Python zipfile チートシート · ZipFile",
+        "description": "ZIP の内容を確認しファイルを展開する。Python のコード例 (zipfile)：ZipFile、namelist()、getinfo()、extractall()。"
+      },
+      "zoneinfo-module": {
+        "title": "Python zoneinfo チートシート · ZoneInfo",
+        "description": "zoneinfo モジュールは、datetime オブジェクトに IANA タイムゾーンのサポートを提供します。Python のコード例 (zoneinfo)：ZoneInfo、astimezone()、utcoffset()。"
+      }
+    },
+    "example": "Python の例：{code}"
+  },
   "home": {
+    "metaDescription": "Python 3 のリスト、文字列、ループ、関数の構文をコード例と出力で確認。英語版の 1 ページの早見表と 9 ページのガイドを PDF で無料ダウンロードできます。",
     "feature": {
       "badge": "無料の実践コース",
       "title": "Python チートシートで実践",
       "details": "初級 • 全 25 ラボ • 修了証付き"
     },
     "title": "Python チートシート",
-    "metaTitle": "Python チートシート – Python 3 の構文、使用例、PDF | LabEx",
+    "metaTitle": "Python チートシート 2027 – 無料 PDF とコード例 | LabEx",
     "description": "Python の構文を調べ、実行できるコード例をコピーしたり、1 ページの PDF をダウンロードしたりできます。",
     "viewOnGithub": "GitHub で見る",
     "directory": "Python リファレンス",

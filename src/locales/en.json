@@ -50,14 +50,278 @@
     "description": "Sorry, we couldn't find the page you're looking for.",
     "goBackHome": "Go back home"
   },
+  "seo": {
+    "imageAlt": "Python cheat sheet for {topic}",
+    "homeImageAlt": "Python Cheat Sheet",
+    "builtinTitle": "Python {name} – Syntax & Examples | Python Cheat Sheet",
+    "builtins": {
+      "abs": "Find the absolute value of a number.",
+      "aiter": "Get an iterator for an asynchronous iterable.",
+      "all": "Check whether every item is truthy and see what happens with an empty iterable.",
+      "any": "Check whether at least one item is truthy.",
+      "ascii": "Escape non-ASCII characters in an object’s printable representation.",
+      "bin": "Convert an integer to a binary string with the 0b prefix.",
+      "bool": "Check how Python converts empty collections, strings and numbers to True or False.",
+      "breakpoint": "Pause a running program and inspect local variables in the debugger.",
+      "bytearray": "Create a mutable byte sequence from text and change individual bytes.",
+      "bytes": "Encode a string as an immutable sequence of bytes.",
+      "callable": "Check whether a function, class or object can be called.",
+      "chr": "Turn a Unicode code point into a single character.",
+      "classmethod": "Define a method that receives the class as its first argument.",
+      "compile": "Compile a Python expression into a code object.",
+      "complex": "Create a complex number from real and imaginary parts.",
+      "delattr": "Delete an object attribute using its name as a string.",
+      "dict": "Build a dictionary from keyword arguments or key-value pairs.",
+      "dir": "List an object’s attributes and methods or inspect names in the current scope.",
+      "divmod": "Get the quotient and remainder of integer division in one call.",
+      "enumerate": "Loop over indexes and values together and choose the starting index.",
+      "eval": "Evaluate a trusted Python expression and inspect its result.",
+      "exec": "Run trusted Python statements and check how the namespace changes.",
+      "filter": "Keep items that pass a test and convert the iterator to a list.",
+      "float": "Convert a string or integer to a floating-point number.",
+      "format": "Format values with a format specification and control decimal places.",
+      "frozenset": "Create an immutable set of unique items from an iterable.",
+      "getattr": "Read an attribute by name and supply a default when it is missing.",
+      "globals": "Inspect the current module’s global names and values as a dictionary.",
+      "hasattr": "Check whether an object has a named attribute.",
+      "hash": "Get the hash value of a hashable object.",
+      "help": "Open built-in documentation for a type, function or module.",
+      "hex": "Convert an integer to a hexadecimal string with the 0x prefix.",
+      "id": "Check an object’s identity and compare references to the same object.",
+      "import": "Import a module by its name and inspect the returned module object.",
+      "input": "Display a prompt and read a line of text as a string.",
+      "int": "Convert text to an integer in a chosen base.",
+      "isinstance": "Test whether an object is an instance of a type or one of its subclasses.",
+      "issubclass": "Check the inheritance relationship between two classes.",
+      "iter": "Create an iterator from a list and retrieve values with next().",
+      "len": "Count characters in a string or items in a list and see how to check for empty collections.",
+      "list": "Create an empty list or turn an iterable into a mutable list.",
+      "locals": "Inspect names and values in the current local scope.",
+      "map": "Apply a function to each item and collect the results in a list.",
+      "max": "Find the largest item in an iterable or compare multiple arguments.",
+      "memoryview": "Access a buffer’s bytes without making a copy.",
+      "min": "Find the smallest item in an iterable or compare multiple arguments.",
+      "next": "Read the next item from an iterator and handle exhaustion.",
+      "object": "Create an instance of Python’s base class for all objects.",
+      "oct": "Convert an integer to an octal string with the 0o prefix.",
+      "open": "Open a file and choose the mode for reading, writing or appending text.",
+      "ord": "Look up the Unicode code point of a single character.",
+      "pow": "Raise a number to a power and check the optional modulus argument.",
+      "print": "Display values and customize the separator and line ending with sep and end.",
+      "property": "Expose a method as an attribute and control how a value is read or set.",
+      "range": "Build an integer sequence with a start, an exclusive stop and a step.",
+      "repr": "Get an object’s printable representation for inspection and debugging.",
+      "reversed": "Iterate over a sequence in reverse order without changing the original.",
+      "round": "Round a number to an integer or a chosen number of decimal places.",
+      "set": "Create a set and remove duplicate values from an iterable.",
+      "setattr": "Create or update an object attribute using its name as a string.",
+      "slice": "Create a reusable slice with start, stop and step values.",
+      "sorted": "Sort items into a new list without changing the original sequence.",
+      "staticmethod": "Define a method that needs neither an instance nor a class argument.",
+      "str": "Convert numbers and other objects to strings.",
+      "sum": "Add values in an iterable and set an optional starting total.",
+      "super": "Call an inherited method from a subclass without naming the parent class.",
+      "tuple": "Convert an iterable to an immutable tuple.",
+      "type": "Inspect an object’s type at runtime.",
+      "vars": "Inspect the attributes stored in an object’s __dict__.",
+      "zip": "Pair items from multiple iterables and unpack the resulting tuples."
+    },
+    "chapters": {
+      "args-and-kwargs": {
+        "title": "Python *args & **kwargs Cheat Sheet – Examples"
+      },
+      "basics": {
+        "title": "Python Basics Cheat Sheet – Examples"
+      },
+      "built-in-functions": {
+        "title": "Python Built-in Functions Cheat Sheet – Examples"
+      },
+      "comprehensions": {
+        "title": "Python Comprehensions Cheat Sheet – Examples"
+      },
+      "context-manager": {
+        "title": "Python Context Managers Cheat Sheet – Examples"
+      },
+      "control-flow": {
+        "title": "Python Control Flow Cheat Sheet – Examples"
+      },
+      "dataclasses": {
+        "title": "Python Dataclasses Cheat Sheet – Examples"
+      },
+      "debugging": {
+        "title": "Python Debugging Cheat Sheet – Examples"
+      },
+      "decorators": {
+        "title": "Python Decorators Cheat Sheet – Examples"
+      },
+      "dictionaries": {
+        "title": "Python Dictionary Cheat Sheet – Methods & Examples"
+      },
+      "exception-handling": {
+        "title": "Python Exception Handling Cheat Sheet – Examples"
+      },
+      "file-directory-path": {
+        "title": "Python File Paths Cheat Sheet – pathlib & os.path"
+      },
+      "functions": {
+        "title": "Python Functions Cheat Sheet – Examples"
+      },
+      "json-yaml": {
+        "title": "Python JSON & YAML Cheat Sheet – Examples"
+      },
+      "lists-and-tuples": {
+        "title": "Python Lists & Tuples Cheat Sheet – Examples"
+      },
+      "main": {
+        "title": "Python __main__ Cheat Sheet – Examples"
+      },
+      "manipulating-strings": {
+        "title": "Python String Methods Cheat Sheet – Examples"
+      },
+      "oop-basics": {
+        "title": "Python OOP Cheat Sheet – Examples"
+      },
+      "packaging": {
+        "title": "Python Packaging Cheat Sheet – Examples",
+        "description": "Compare setup.py and pyproject.toml for Python packaging. Check the roles of PEP 517, PEP 518 and PEP 660."
+      },
+      "reading-and-writing-files": {
+        "title": "Python File I/O Cheat Sheet – Examples"
+      },
+      "regular-expressions": {
+        "title": "Python Regex Cheat Sheet – Patterns & Examples"
+      },
+      "sets": {
+        "title": "Python Sets Cheat Sheet – Examples"
+      },
+      "string-formatting": {
+        "title": "Python String Formatting Cheat Sheet – f-Strings"
+      },
+      "virtual-environments": {
+        "title": "Python Virtual Environments Cheat Sheet – venv & uv"
+      }
+    },
+    "modules": {
+      "argparse-module": {
+        "title": "Python argparse Cheat Sheet – ArgumentParser",
+        "description": "Build a command-line parser, define positional arguments and flags, and generate help text."
+      },
+      "collections-module": {
+        "title": "Python collections Cheat Sheet – Counter & deque",
+        "description": "Count values with Counter, group data with defaultdict and add or remove items at either end of a deque."
+      },
+      "copy-module": {
+        "title": "Python copy Cheat Sheet – copy() & deepcopy()",
+        "description": "Compare shallow and deep copies of nested lists and see which changes affect the original."
+      },
+      "csv-module": {
+        "title": "Python CSV Cheat Sheet – Reader & Writer",
+        "description": "Read and write CSV rows as lists or dictionaries with Python’s csv module."
+      },
+      "datetime-module": {
+        "title": "Python datetime Cheat Sheet – Dates & Times",
+        "description": "Create dates and times, get the current date and format a datetime as text."
+      },
+      "functools-module": {
+        "title": "Python functools Cheat Sheet – partial & reduce",
+        "description": "Bind function arguments, combine values and cache results with functools."
+      },
+      "hashlib-module": {
+        "title": "Python hashlib Cheat Sheet – SHA-256",
+        "description": "Calculate a SHA-256 digest from bytes or file contents, update it in chunks and display the hexadecimal result."
+      },
+      "itertools-module": {
+        "title": "Python itertools Cheat Sheet – Combinations",
+        "description": "Generate combinations and running totals with Python iterators, with and without repeated elements."
+      },
+      "json-module": {
+        "title": "Python JSON Cheat Sheet – loads(), dumps() & Examples",
+        "description": "Parse JSON strings into Python objects with json.loads() and convert dictionaries back to JSON with json.dumps()."
+      },
+      "logging-module": {
+        "title": "Python logging Cheat Sheet – Log Levels",
+        "description": "Configure log levels, create named loggers and record exceptions with their tracebacks."
+      },
+      "math-module": {
+        "title": "Python math Cheat Sheet – sqrt() & ceil()",
+        "description": "Find square roots, round up or down, compare floats and work with trigonometric functions."
+      },
+      "os-module": {
+        "title": "Python os Cheat Sheet – Files & Paths",
+        "description": "Check or change the working directory, create folders and build file paths with os.path."
+      },
+      "pathlib-module": {
+        "title": "Python pathlib Cheat Sheet – Path Examples",
+        "description": "Use Path to find files recursively, display relative paths and move files with replace()."
+      },
+      "random-module": {
+        "title": "Python random Cheat Sheet – choice() & randint()",
+        "description": "Generate random integers, pick an item, shuffle a list or sample several values."
+      },
+      "re-module": {
+        "title": "Python re Cheat Sheet – search() & sub()",
+        "description": "Search text, extract matches, replace substrings and compile reusable regular expressions."
+      },
+      "shelve-module": {
+        "title": "Python shelve Cheat Sheet – Persistent Data",
+        "description": "Store Python objects by key and retrieve them later using a persistent dictionary-like shelf."
+      },
+      "sqlite3-module": {
+        "title": "Python sqlite3 Cheat Sheet – SQL Queries",
+        "description": "Connect to a SQLite database, execute SQL queries, commit changes and fetch rows."
+      },
+      "statistics-module": {
+        "title": "Python statistics Cheat Sheet – Mean & Median",
+        "description": "Calculate the mean, median, mode and standard deviation of a dataset in Python."
+      },
+      "subprocess-module": {
+        "title": "Python subprocess Cheat Sheet – run()",
+        "description": "Start a process with subprocess.run(), capture its output and check the exit status."
+      },
+      "sys-module": {
+        "title": "Python sys Cheat Sheet – argv & exit()",
+        "description": "Inspect command-line arguments, module search paths and standard streams, then exit with a status code."
+      },
+      "tempfile-module": {
+        "title": "Python tempfile Cheat Sheet – Temporary Files",
+        "description": "Compare temporary files, named files and directories and see how cleanup works."
+      },
+      "threading-module": {
+        "title": "Python threading Cheat Sheet – Thread & Lock",
+        "description": "Create a thread, pass arguments to a worker and wait for it to finish with join()."
+      },
+      "tomllib-module": {
+        "title": "Python tomllib Cheat Sheet – load() & loads()",
+        "description": "Parse TOML configuration from strings and binary files into Python dictionaries."
+      },
+      "typing-module": {
+        "title": "Python typing Cheat Sheet – Type Hints",
+        "description": "Annotate function arguments, return values and collections, and describe dictionary fields with TypedDict."
+      },
+      "urllib-request-module": {
+        "title": "Python urllib.request Cheat Sheet – urlopen()",
+        "description": "Open a URL, set a timeout, inspect response headers and decode the response body."
+      },
+      "zipfile-module": {
+        "title": "Python zipfile Cheat Sheet – ZIP Archives",
+        "description": "Inspect ZIP entries, read file metadata, create an archive and extract files."
+      },
+      "zoneinfo-module": {
+        "title": "Python zoneinfo Cheat Sheet – Time Zones",
+        "description": "Create timezone-aware datetimes and convert UTC times to local time with IANA time zone names."
+      }
+    },
+    "example": "Python example – {code}"
+  },
   "home": {
+    "metaDescription": "Check Python 3 syntax for lists, strings, loops and functions with examples and output. Download the free one-page Python cheatsheet or the nine-page PDF guide.",
     "feature": {
       "badge": "Free Hands-On Course",
       "title": "Python Cheatsheet",
       "details": "Beginner • 25 labs • Certificate"
     },
     "title": "Python Cheat Sheet",
-    "metaTitle": "Python Cheat Sheet – Python 3 syntax, examples and PDF | LabEx",
+    "metaTitle": "Python Cheat Sheet 2027 – Free PDF & Examples | LabEx",
     "description": "Look up Python 3 syntax for lists, strings, loops and functions. Copy an example, check its output or download the PDF.",
     "viewOnGithub": "View on GitHub",
     "directory": "Python reference",

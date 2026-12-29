@@ -1,4 +1,3 @@
-import defaultTheme from 'tailwindcss/defaultTheme'
 import typography from '@tailwindcss/typography'
 
 /** @type {import('tailwindcss').Config} */
@@ -23,8 +22,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ['DM Sans', ...defaultTheme.fontFamily.sans],
-        display: ['DM Sans', ...defaultTheme.fontFamily.sans],
+        sans: ['var(--sans)'],
+        display: ['var(--sans)'],
       },
       maxWidth: {
         '8xl': '88rem',

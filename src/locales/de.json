@@ -50,14 +50,300 @@
     "description": "Entschuldigung, wir konnten die von Ihnen gesuchte Seite nicht finden.",
     "goBackHome": "Zurück zur Startseite"
   },
+  "seo": {
+    "imageAlt": "Python-Spickzettel zu {topic}",
+    "homeImageAlt": "Python-Spickzettel",
+    "builtinTitle": "Python {name} – Syntax und Beispiele | Python Spickzettel",
+    "builtins": {
+      "abs": "Den Absolutwert einer Zahl bestimmen.",
+      "aiter": "Einen asynchronen Iterator abrufen.",
+      "all": "Prüfen, ob alle Elemente als wahr gelten.",
+      "any": "Prüfen, ob mindestens ein Element als wahr gilt.",
+      "ascii": "Nicht-ASCII-Zeichen als Escape-Sequenzen darstellen.",
+      "bin": "Eine Ganzzahl in einen Binärstring umwandeln.",
+      "bool": "Werte in True oder False umwandeln.",
+      "breakpoint": "Das Programm anhalten und lokale Variablen prüfen.",
+      "bytearray": "Eine veränderbare Bytefolge erzeugen.",
+      "bytes": "Text als unveränderbare Bytefolge kodieren.",
+      "callable": "Prüfen, ob ein Objekt aufrufbar ist.",
+      "chr": "Einen Unicode-Codepunkt in ein Zeichen umwandeln.",
+      "classmethod": "Eine Klassenmethode mit cls definieren.",
+      "compile": "Einen Ausdruck in ein Codeobjekt übersetzen.",
+      "complex": "Eine komplexe Zahl aus Real- und Imaginärteil bilden.",
+      "delattr": "Ein Attribut anhand seines Namens löschen.",
+      "dict": "Ein Dictionary aus Schlüssel-Wert-Paaren erstellen.",
+      "dir": "Attribute und Methoden eines Objekts auflisten.",
+      "divmod": "Quotient und Rest in einem Schritt berechnen.",
+      "enumerate": "Index und Wert gemeinsam durchlaufen und den Startwert setzen.",
+      "eval": "Einen vertrauenswürdigen Ausdruck auswerten.",
+      "exec": "Vertrauenswürdige Anweisungen ausführen.",
+      "filter": "Passende Elemente filtern und als Liste ausgeben.",
+      "float": "Text oder Ganzzahlen in Gleitkommazahlen umwandeln.",
+      "format": "Nachkommastellen per Formatangabe festlegen.",
+      "frozenset": "Eine unveränderbare Menge ohne Duplikate bilden.",
+      "getattr": "Ein Attribut per Name mit Standardwert lesen.",
+      "globals": "Globale Namen und Werte des Moduls prüfen.",
+      "hasattr": "Prüfen, ob ein bestimmtes Attribut existiert.",
+      "hash": "Den Hashwert eines Objekts ermitteln.",
+      "help": "Die Hilfe zu Typen und Funktionen aufrufen.",
+      "hex": "Eine Ganzzahl in einen Hexadezimalstring umwandeln.",
+      "id": "Die Identität eines Objekts prüfen.",
+      "import": "Ein Modul per Name importieren.",
+      "input": "Eine Eingabeaufforderung anzeigen und Text einlesen.",
+      "int": "Text mit angegebener Basis in eine Ganzzahl umwandeln.",
+      "isinstance": "Prüfen, ob ein Objekt eine Instanz eines Typs ist.",
+      "issubclass": "Die Vererbung zwischen zwei Klassen prüfen.",
+      "iter": "Einen Iterator erzeugen und Werte mit next() abrufen.",
+      "len": "Zeichen in Strings und Elemente in Listen zählen.",
+      "list": "Ein iterierbares Objekt in eine Liste umwandeln.",
+      "locals": "Lokale Namen und Werte prüfen.",
+      "map": "Eine Funktion auf jedes Element anwenden.",
+      "max": "Den größten Wert einer Liste ermitteln.",
+      "memoryview": "Auf einen Puffer ohne Kopie zugreifen.",
+      "min": "Den kleinsten Wert einer Liste ermitteln.",
+      "next": "Das nächste Element eines Iterators abrufen.",
+      "object": "Eine Instanz der Basisklasse erzeugen.",
+      "oct": "Eine Ganzzahl in eine Oktalzahl umwandeln.",
+      "open": "Dateien zum Lesen, Schreiben oder Anhängen öffnen.",
+      "ord": "Den Unicode-Codepunkt eines Zeichens ermitteln.",
+      "pow": "Potenzen mit optionalem Modulus berechnen.",
+      "print": "Trennzeichen und Zeilenende mit sep und end festlegen.",
+      "property": "Methoden als Attribute zugänglich machen.",
+      "range": "Eine Zahlenfolge mit Start, Grenze und Schrittweite bilden.",
+      "repr": "Die Darstellung eines Objekts zum Debuggen abrufen.",
+      "reversed": "Eine Sequenz rückwärts durchlaufen.",
+      "round": "Zahlen auf die gewünschte Stellenzahl runden.",
+      "set": "Eine Menge bilden und Duplikate entfernen.",
+      "setattr": "Ein Attribut anhand seines Namens setzen.",
+      "slice": "Einen wiederverwendbaren Slice mit Schrittweite erstellen.",
+      "sorted": "Eine neue sortierte Liste erzeugen.",
+      "staticmethod": "Eine statische Methode ohne self oder cls definieren.",
+      "str": "Zahlen und Objekte in Strings umwandeln.",
+      "sum": "Werte mit optionalem Startwert summieren.",
+      "super": "Eine geerbte Methode in der Unterklasse aufrufen.",
+      "tuple": "Ein iterierbares Objekt in ein Tupel umwandeln.",
+      "type": "Den Typ eines Objekts zur Laufzeit prüfen.",
+      "vars": "Die Attribute im __dict__ eines Objekts ansehen.",
+      "zip": "Elemente mehrerer Sequenzen paarweise verbinden."
+    },
+    "chapters": {
+      "args-and-kwargs": {
+        "title": "Python-Spickzettel – *args & **kwargs · Beispiele",
+        "description": "Variable Argumente übergeben und Listen und Dictionaries entpacken. Python-Beispiele – *args, **kwargs."
+      },
+      "basics": {
+        "title": "Python-Spickzettel – Grundlagen · Beispiele",
+        "description": "Operatoren, Variablen und Typumwandlungen nachschlagen. Python-Beispiele – int(), str(), bool(), +=, :=."
+      },
+      "built-in-functions": {
+        "title": "Python-Spickzettel – Integrierte Funktionen · Beispiele",
+        "description": "Integrierte Funktionen und Rückgabewerte nachschlagen. Python-Beispiele – len(), range(), sorted(), zip()."
+      },
+      "comprehensions": {
+        "title": "Python-Spickzettel – List-Comprehensions · Beispiele",
+        "description": "Listen, Mengen und Dictionaries mit Bedingungen erzeugen. Python-Beispiele – [x for x in items if x > 0]."
+      },
+      "context-manager": {
+        "title": "Python-Spickzettel – Kontext-Manager · Beispiele",
+        "description": "Ressourcen mit with verwalten und eigene Kontextmanager schreiben. Python-Beispiele – with, __enter__(), __exit__()."
+      },
+      "control-flow": {
+        "title": "Python-Spickzettel – Kontrollfluss · Beispiele",
+        "description": "Bedingungen prüfen und Schleifen steuern. Python-Beispiele – if, elif, else, for, while, break, continue."
+      },
+      "dataclasses": {
+        "title": "Python-Spickzettel – Datenklassen · Beispiele",
+        "description": "Datenklassen mit Typangaben und Standardwerten definieren. Python-Beispiele – @dataclass, __init__(), __repr__()."
+      },
+      "debugging": {
+        "title": "Python-Spickzettel – Debugging · Beispiele",
+        "description": "Fehler mit Tracebacks, Assertions und Protokollen finden. Python-Beispiele – assert, raise, traceback, logging."
+      },
+      "decorators": {
+        "title": "Python-Spickzettel – Dekoratoren · Beispiele",
+        "description": "Dekoratoren schreiben und Funktionsargumente weiterreichen. Python-Beispiele – @decorator, wrapper, *args, **kwargs."
+      },
+      "dictionaries": {
+        "title": "Python-Spickzettel – Wörterbücher · Beispiele",
+        "description": "Werte nachschlagen, ändern und Schlüssel-Wert-Paare durchlaufen. Python-Beispiele – dict, get(), keys(), values(), items()."
+      },
+      "exception-handling": {
+        "title": "Python-Spickzettel – Ausnahmebehandlung · Beispiele",
+        "description": "Mehrere Ausnahmen abfangen und Ressourcen freigeben. Python-Beispiele – try, except, finally, raise."
+      },
+      "file-directory-path": {
+        "title": "Python-Spickzettel – Dateien und Verzeichnispfade · Beispiele",
+        "description": "Absolute und relative Pfade prüfen und Ordner erstellen. Python-Beispiele – Path.cwd(), os.path, pathlib."
+      },
+      "functions": {
+        "title": "Python-Spickzettel – Funktionen · Beispiele",
+        "description": "Parameter, Rückgabewerte und Gültigkeitsbereiche prüfen. Python-Beispiele – def, return, lambda, global."
+      },
+      "json-yaml": {
+        "title": "Python-Spickzettel – JSON und YAML · Beispiele",
+        "description": "JSON und YAML vergleichen und Konfigurationsdateien lesen. Python-Beispiele – json.load(), json.dump(), ruamel.yaml."
+      },
+      "lists-and-tuples": {
+        "title": "Python-Spickzettel – Listen und Tupel · Beispiele",
+        "description": "Listen sortieren, Teilbereiche auswählen und Tupel entpacken. Python-Beispiele – list, tuple, enumerate(), zip(), sort()."
+      },
+      "main": {
+        "title": "Python-Spickzettel – __main__ · Beispiele",
+        "description": "Skriptausführung und Modulimport unterscheiden. Python-Beispiele – if __name__ == '__main__'."
+      },
+      "manipulating-strings": {
+        "title": "Python-Spickzettel – Zeichenketten-Manipulation · Beispiele",
+        "description": "Strings suchen, aufteilen und zusammenfügen. Python-Beispiele – split(), join(), strip(), startswith()."
+      },
+      "oop-basics": {
+        "title": "Python-Spickzettel – OOP · Beispiele",
+        "description": "Klassen, Objekte, Kapselung und Vererbung vergleichen. Python-Beispiele – class, self, __init__()."
+      },
+      "packaging": {
+        "title": "Python-Spickzettel – Paketierung · Beispiele",
+        "description": "Build-Konfigurationen für Python-Pakete vergleichen. Python-Beispiele – setup.py, pyproject.toml, PEP 517, PEP 518."
+      },
+      "reading-and-writing-files": {
+        "title": "Python-Spickzettel – Lesen und Schreiben von Dateien",
+        "description": "Textdateien lesen, schreiben und ergänzen. Python-Beispiele – open(), read(), write(), with."
+      },
+      "regular-expressions": {
+        "title": "Python-Spickzettel – Reguläre Ausdrücke · Beispiele",
+        "description": "Regex-Symbole, Gruppen und Ersetzungen nachschlagen. Python-Beispiele – re.compile(), group(), findall(), sub()."
+      },
+      "sets": {
+        "title": "Python-Spickzettel – Mengen · Beispiele",
+        "description": "Duplikate entfernen, Vereinigungen und Schnittmengen bilden. Python-Beispiele – set(), add(), union(), intersection()."
+      },
+      "string-formatting": {
+        "title": "Python-Spickzettel – Zeichenketten-Formatierung · Beispiele",
+        "description": "Ausgaben für Text- und Zahlenformate vergleichen. Python-Beispiele – f'{value}', str.format(), %."
+      },
+      "virtual-environments": {
+        "title": "Python-Spickzettel – Virtuelle Umgebungen · Beispiele",
+        "description": "Virtuelle Umgebungen erstellen und Abhängigkeiten verwalten. Python-Beispiele – venv, virtualenv, Poetry, Pipenv, uv."
+      }
+    },
+    "modules": {
+      "argparse-module": {
+        "title": "Python-Spickzettel – argparse · ArgumentParser",
+        "description": "Das argparse-Modul hilft dir, Kommandozeilenschnittstellen mit Positionsargumenten, Optionen, Flags und Hilfetexten aufzubauen."
+      },
+      "collections-module": {
+        "title": "Python-Spickzettel – collections · Counter",
+        "description": "Das collections-Modul bietet spezialisierte Container-Datentypen wie Counter, defaultdict und deque."
+      },
+      "copy-module": {
+        "title": "Python-Spickzettel – copy · copy()",
+        "description": "Flache und tiefe Kopien vergleichen. Python-Beispiele (copy) – copy(), deepcopy()."
+      },
+      "csv-module": {
+        "title": "Python-Spickzettel – CSV · reader()",
+        "description": "CSV-Dateien als Listen oder Dictionaries lesen und schreiben. Python-Beispiele (csv) – reader(), writer(), DictReader, DictWriter."
+      },
+      "datetime-module": {
+        "title": "Python-Spickzettel – datetime · date",
+        "description": "Datum und Uhrzeit abrufen und formatieren. Python-Beispiele (datetime) – date, time, datetime, strftime()."
+      },
+      "functools-module": {
+        "title": "Python-Spickzettel – functools · partial()",
+        "description": "Das functools-Modul enthält Werkzeuge für höherstufige Funktionen wie partial, reduce und lru_cache."
+      },
+      "hashlib-module": {
+        "title": "Python-Spickzettel – hashlib · sha256()",
+        "description": "SHA-256 für Bytes und Dateien berechnen. Python-Beispiele (hashlib) – sha256(), update(), hexdigest()."
+      },
+      "itertools-module": {
+        "title": "Python-Spickzettel – itertools · accumulate()",
+        "description": "Laufende Summen und Kombinationen erzeugen. Python-Beispiele (itertools) – accumulate(), combinations(), combinations_with_replacement()."
+      },
+      "json-module": {
+        "title": "Python-Spickzettel – JSON – loads() & dumps()",
+        "description": "JSON lesen und Dictionaries in JSON umwandeln. Python-Beispiele (json) – json.loads(), json.dumps()."
+      },
+      "logging-module": {
+        "title": "Python-Spickzettel – logging · basicConfig()",
+        "description": "Das logging-Modul ermöglicht es dir, debug-, info-, warning-, error- und exception-Meldungen konsistent aufzuzeichnen."
+      },
+      "math-module": {
+        "title": "Python-Spickzettel – math · sqrt()",
+        "description": "Das math-Modul stellt mathematische Funktionen wie sqrt, ceil, floor, pi und isclose bereit."
+      },
+      "os-module": {
+        "title": "Python-Spickzettel – os · getcwd()",
+        "description": "Ordner wechseln, erstellen und Pfade verbinden. Python-Beispiele (os) – getcwd(), chdir(), makedirs(), os.path.join()."
+      },
+      "pathlib-module": {
+        "title": "Python-Spickzettel – pathlib · Path",
+        "description": "Dateien rekursiv suchen und relative Pfade bilden. Python-Beispiele (pathlib) – Path, rglob(), relative_to(), replace()."
+      },
+      "random-module": {
+        "title": "Python-Spickzettel – random · randint()",
+        "description": "Zufallszahlen erzeugen und Listen mischen. Python-Beispiele (random) – randint(), choice(), shuffle(), sample()."
+      },
+      "re-module": {
+        "title": "Python-Spickzettel – re · re.search()",
+        "description": "Das re-Modul erlaubt dir, Text mit regulären Ausdrücken zu suchen, abzugleichen, zu teilen und zu ersetzen."
+      },
+      "shelve-module": {
+        "title": "Python-Spickzettel – shelve · shelve.open()",
+        "description": "Objekte unter einem Schlüssel speichern und abrufen. Python-Beispiele (shelve) – shelve.open(), keys(), values()."
+      },
+      "sqlite3-module": {
+        "title": "Python-Spickzettel – sqlite3 · connect()",
+        "description": "Das sqlite3-Modul erlaubt dir, SQLite-Datenbanken direkt aus Python zu verwenden, ohne einen separaten Datenbankserver."
+      },
+      "statistics-module": {
+        "title": "Python-Spickzettel – statistics · mean()",
+        "description": "Das statistics-Modul bietet einfache Werkzeuge zum Berechnen von Durchschnittswerten, Medianen und anderer beschreibender Statistik."
+      },
+      "subprocess-module": {
+        "title": "Python-Spickzettel – subprocess · subprocess.run()"
+      },
+      "sys-module": {
+        "title": "Python-Spickzettel – sys · sys.argv",
+        "description": "Das sys-Modul bietet Zugriff auf Laufzeitdetails von Python wie Kommandozeilenargumente, den Importpfad und die aktuelle Interpreter-Version."
+      },
+      "tempfile-module": {
+        "title": "Python-Spickzettel – tempfile · TemporaryFile()",
+        "description": "Das tempfile-Modul erstellt temporäre Dateien und Verzeichnisse sicher."
+      },
+      "threading-module": {
+        "title": "Python-Spickzettel – threading · Thread",
+        "description": "Das threading-Modul erlaubt dir, mehrere Threads im selben Prozess auszuführen und sie mit Sperren zu koordinieren."
+      },
+      "tomllib-module": {
+        "title": "Python-Spickzettel – tomllib · tomllib.load()",
+        "description": "Das tomllib-Modul parst TOML-Konfigurationsdateien in Python. Python-Beispiele (tomllib) – tomllib.load(), tomllib.loads()."
+      },
+      "typing-module": {
+        "title": "Python-Spickzettel – typing · TypedDict",
+        "description": "Das typing-Modul bietet Typ-Hinweise für Funktionsargumente, Rückgabewerte und Datenstrukturen."
+      },
+      "urllib-request-module": {
+        "title": "Python-Spickzettel – urllib.request · urlopen()",
+        "description": "Das urllib.request-Modul erlaubt dir, Daten von URLs mit der Python-Standardbibliothek abzurufen."
+      },
+      "zipfile-module": {
+        "title": "Python-Spickzettel – zipfile · ZipFile",
+        "description": "ZIP-Inhalte auflisten und Dateien entpacken. Python-Beispiele (zipfile) – ZipFile, namelist(), getinfo(), extractall()."
+      },
+      "zoneinfo-module": {
+        "title": "Python-Spickzettel – zoneinfo · ZoneInfo",
+        "description": "Das zoneinfo-Modul bietet IANA-Zeitzonenunterstützung für datetime-Objekte. Python-Beispiele (zoneinfo) – ZoneInfo, astimezone(), utcoffset()."
+      }
+    },
+    "example": "Python-Beispiel – {code}"
+  },
   "home": {
+    "metaDescription": "Python 3 mit Beispielen für Listen, Strings, Schleifen und Funktionen. Lade den Einseiter oder den neunseitigen Leitfaden gratis als englisches PDF herunter.",
     "feature": {
       "badge": "Kostenloser Praxiskurs",
       "title": "Python in der Praxis",
       "details": "Einsteiger • 25 Übungen • Zertifikat"
     },
     "title": "Python Spickzettel",
-    "metaTitle": "Python Spickzettel – Python 3 – Syntax, Beispiele und PDF | LabEx",
+    "metaTitle": "Python Spickzettel 2027 – Gratis-PDF und Beispiele | LabEx",
     "description": "Python-Syntax nachschlagen, ausführbare Beispiele kopieren oder das einseitige PDF herunterladen.",
     "viewOnGithub": "Auf GitHub anzeigen",
     "directory": "Python-Referenz",

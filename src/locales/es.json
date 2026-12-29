@@ -50,14 +50,301 @@
     "description": "Lo sentimos, no pudimos encontrar la página que buscas.",
     "goBackHome": "Volver al inicio"
   },
+  "seo": {
+    "imageAlt": "Hoja de referencia de Python sobre {topic}",
+    "homeImageAlt": "Hoja de referencia de Python",
+    "builtinTitle": "Python {name} – Sintaxis y ejemplos | Hoja de referencia",
+    "builtins": {
+      "abs": "Calcula el valor absoluto de un número.",
+      "aiter": "Obtén un iterador asíncrono.",
+      "all": "Comprueba si todos los elementos son verdaderos.",
+      "any": "Comprueba si algún elemento es verdadero.",
+      "ascii": "Escapa caracteres no ASCII.",
+      "bin": "Convierte un entero en una cadena binaria.",
+      "bool": "Convierte valores a True o False.",
+      "breakpoint": "Detén la ejecución e inspecciona variables locales.",
+      "bytearray": "Crea una secuencia mutable de bytes.",
+      "bytes": "Codifica texto como una secuencia inmutable de bytes.",
+      "callable": "Comprueba si un objeto se puede invocar.",
+      "chr": "Convierte un punto de código Unicode en un carácter.",
+      "classmethod": "Define un método de clase con cls.",
+      "compile": "Compila una expresión en un objeto de código.",
+      "complex": "Crea un número complejo a partir de sus partes real e imaginaria.",
+      "delattr": "Elimina un atributo por su nombre.",
+      "dict": "Crea un diccionario con pares de clave y valor.",
+      "dir": "Enumera los atributos y métodos de un objeto.",
+      "divmod": "Obtén el cociente y el resto de una división.",
+      "enumerate": "Recorre índices y valores y elige el índice inicial.",
+      "eval": "Evalúa una expresión de confianza.",
+      "exec": "Ejecuta instrucciones de confianza.",
+      "filter": "Filtra elementos y convierte el resultado en una lista.",
+      "float": "Convierte texto o enteros en números de punto flotante.",
+      "format": "Controla los decimales con un especificador de formato.",
+      "frozenset": "Crea un conjunto inmutable sin duplicados.",
+      "getattr": "Lee un atributo por nombre con un valor predeterminado.",
+      "globals": "Consulta el diccionario de variables globales del módulo.",
+      "hasattr": "Comprueba si existe un atributo.",
+      "hash": "Obtén el valor hash de un objeto.",
+      "help": "Consulta la ayuda de tipos y funciones.",
+      "hex": "Convierte un entero en una cadena hexadecimal.",
+      "id": "Consulta la identidad de un objeto.",
+      "import": "Importa un módulo por su nombre.",
+      "input": "Muestra un mensaje y lee una línea de texto.",
+      "int": "Convierte texto a entero en la base indicada.",
+      "isinstance": "Comprueba si un objeto es instancia de un tipo.",
+      "issubclass": "Comprueba la herencia entre dos clases.",
+      "iter": "Crea un iterador y lee valores con next().",
+      "len": "Cuenta caracteres de una cadena o elementos de una lista.",
+      "list": "Convierte un iterable en una lista.",
+      "locals": "Consulta las variables locales.",
+      "map": "Aplica una función a cada elemento.",
+      "max": "Encuentra el máximo de una lista.",
+      "memoryview": "Accede a un búfer sin copiar datos.",
+      "min": "Encuentra el mínimo de una lista.",
+      "next": "Obtén el siguiente elemento de un iterador.",
+      "object": "Crea una instancia de la clase base.",
+      "oct": "Convierte un entero en una cadena octal.",
+      "open": "Abre archivos para leer, escribir o añadir texto.",
+      "ord": "Obtén el punto de código Unicode de un carácter.",
+      "pow": "Calcula potencias con un módulo opcional.",
+      "print": "Personaliza el separador y el final de línea con sep y end.",
+      "property": "Accede a un método como atributo.",
+      "range": "Crea una secuencia con inicio, límite y paso.",
+      "repr": "Obtén la representación de un objeto para depurar.",
+      "reversed": "Recorre una secuencia en orden inverso.",
+      "round": "Redondea un número a los decimales indicados.",
+      "set": "Crea un conjunto y elimina valores duplicados.",
+      "setattr": "Asigna un atributo por su nombre.",
+      "slice": "Crea un segmento con inicio, límite y paso.",
+      "sorted": "Crea una lista ordenada sin cambiar la original.",
+      "staticmethod": "Define un método estático sin self ni cls.",
+      "str": "Convierte números y objetos en cadenas.",
+      "sum": "Suma valores con un valor inicial opcional.",
+      "super": "Llama a un método heredado desde una subclase.",
+      "tuple": "Convierte un iterable en una tupla.",
+      "type": "Comprueba el tipo de un objeto en ejecución.",
+      "vars": "Consulta los atributos guardados en __dict__.",
+      "zip": "Agrupa elementos de varios iterables en tuplas."
+    },
+    "chapters": {
+      "args-and-kwargs": {
+        "title": "Hoja de referencia de Python – *args & **kwargs · Ejemplos",
+        "description": "Pasa argumentos variables y desempaqueta listas y diccionarios. Ejemplos en Python – *args, **kwargs."
+      },
+      "basics": {
+        "title": "Hoja de referencia de Python – Básicos · Ejemplos",
+        "description": "Consulta operadores, variables y conversiones de tipos. Ejemplos en Python – int(), str(), bool(), +=, :=."
+      },
+      "built-in-functions": {
+        "title": "Hoja de referencia de Python – Funciones integradas",
+        "description": "Busca funciones integradas y comprueba qué devuelven. Ejemplos en Python – len(), range(), sorted(), zip()."
+      },
+      "comprehensions": {
+        "title": "Hoja de referencia de Python – Comprensiones · Ejemplos",
+        "description": "Crea listas, conjuntos y diccionarios con condiciones. Ejemplos en Python – [x for x in items if x > 0]."
+      },
+      "context-manager": {
+        "title": "Hoja de referencia de Python – Administrador de contexto",
+        "description": "Gestiona recursos con with y crea un gestor de contexto. Ejemplos en Python – with, __enter__(), __exit__()."
+      },
+      "control-flow": {
+        "title": "Hoja de referencia de Python – Flujo de control · Ejemplos",
+        "description": "Combina condiciones y controla los bucles. Ejemplos en Python – if, elif, else, for, while, break, continue."
+      },
+      "dataclasses": {
+        "title": "Hoja de referencia de Python – Clases de datos · Ejemplos",
+        "description": "Define clases de datos con tipos y valores predeterminados. Ejemplos en Python – @dataclass, __init__(), __repr__()."
+      },
+      "debugging": {
+        "title": "Hoja de referencia de Python – Depuración · Ejemplos",
+        "description": "Localiza errores con trazas, aserciones y registros. Ejemplos en Python – assert, raise, traceback, logging."
+      },
+      "decorators": {
+        "title": "Hoja de referencia de Python – Decoradores · Ejemplos",
+        "description": "Crea decoradores y pasa argumentos a la función original. Ejemplos en Python – @decorator, wrapper, *args, **kwargs."
+      },
+      "dictionaries": {
+        "title": "Hoja de referencia de Python – Diccionarios · Ejemplos",
+        "description": "Consulta y modifica valores y recorre pares de clave y valor. Ejemplos en Python – dict, get(), keys(), values(), items()."
+      },
+      "exception-handling": {
+        "title": "Hoja de referencia de Python – Manejo de excepciones",
+        "description": "Captura distintas excepciones y libera recursos. Ejemplos en Python – try, except, finally, raise."
+      },
+      "file-directory-path": {
+        "title": "Hoja de referencia de Python – Archivos y rutas de directorio",
+        "description": "Consulta rutas absolutas y relativas y crea carpetas. Ejemplos en Python – Path.cwd(), os.path, pathlib."
+      },
+      "functions": {
+        "title": "Hoja de referencia de Python – Funciones · Ejemplos",
+        "description": "Consulta parámetros, valores de retorno y ámbito de variables. Ejemplos en Python – def, return, lambda, global."
+      },
+      "json-yaml": {
+        "title": "Hoja de referencia de Python – JSON y YAML · Ejemplos",
+        "description": "Compara JSON y YAML y lee archivos de configuración. Ejemplos en Python – json.load(), json.dump(), ruamel.yaml."
+      },
+      "lists-and-tuples": {
+        "title": "Hoja de referencia de Python – Listas y tuplas · Ejemplos",
+        "description": "Ordena listas, extrae segmentos y desempaqueta tuplas. Ejemplos en Python – list, tuple, enumerate(), zip(), sort()."
+      },
+      "main": {
+        "title": "Hoja de referencia de Python – __main__ · Ejemplos",
+        "description": "Distingue la ejecución de un script de la importación de un módulo. Ejemplos en Python – if __name__ == '__main__'."
+      },
+      "manipulating-strings": {
+        "title": "Hoja de referencia de Python – Manipulación de cadenas",
+        "description": "Busca, divide y une cadenas de texto. Ejemplos en Python – split(), join(), strip(), startswith()."
+      },
+      "oop-basics": {
+        "title": "Hoja de referencia de Python – POO · Ejemplos",
+        "description": "Consulta clases, objetos, encapsulación y herencia. Ejemplos en Python – class, self, __init__()."
+      },
+      "packaging": {
+        "title": "Hoja de referencia de Python – Empaquetado · Ejemplos",
+        "description": "Compara configuraciones de empaquetado de Python. Ejemplos en Python – setup.py, pyproject.toml, PEP 517, PEP 518."
+      },
+      "reading-and-writing-files": {
+        "title": "Hoja de referencia de Python – Lectura y escritura de archivos",
+        "description": "Lee, escribe y añade contenido a archivos de texto. Ejemplos en Python – open(), read(), write(), with."
+      },
+      "regular-expressions": {
+        "title": "Hoja de referencia de Python – Expresiones regulares",
+        "description": "Consulta símbolos, grupos y sustituciones de expresiones regulares. Ejemplos en Python – re.compile(), group(), findall(), sub()."
+      },
+      "sets": {
+        "title": "Hoja de referencia de Python – Conjuntos · Ejemplos",
+        "description": "Elimina duplicados y calcula uniones e intersecciones. Ejemplos en Python – set(), add(), union(), intersection()."
+      },
+      "string-formatting": {
+        "title": "Hoja de referencia de Python – Formato de cadenas · Ejemplos",
+        "description": "Compara formatos de texto y números con sus resultados. Ejemplos en Python – f'{value}', str.format(), %."
+      },
+      "virtual-environments": {
+        "title": "Hoja de referencia de Python – Entornos virtuales · Ejemplos",
+        "description": "Crea entornos virtuales y gestiona dependencias. Ejemplos en Python – venv, virtualenv, Poetry, Pipenv, uv."
+      }
+    },
+    "modules": {
+      "argparse-module": {
+        "title": "Hoja de referencia de Python – argparse · ArgumentParser",
+        "description": "El módulo argparse te ayuda a construir interfaces de línea de comandos con argumentos posicionales, opciones, banderas y mensajes de ayuda."
+      },
+      "collections-module": {
+        "title": "Hoja de referencia de Python – collections · Counter",
+        "description": "El módulo collections proporciona tipos de contenedor especializados como Counter, defaultdict y deque."
+      },
+      "copy-module": {
+        "title": "Hoja de referencia de Python – copy · copy()",
+        "description": "Compara copias superficiales y profundas. Ejemplos en Python (copy) – copy(), deepcopy()."
+      },
+      "csv-module": {
+        "title": "Hoja de referencia de Python – CSV · reader()",
+        "description": "Lee y escribe CSV con listas o diccionarios. Ejemplos en Python (csv) – reader(), writer(), DictReader, DictWriter."
+      },
+      "datetime-module": {
+        "title": "Hoja de referencia de Python – datetime · date",
+        "description": "Obtén y formatea fechas y horas. Ejemplos en Python (datetime) – date, time, datetime, strftime()."
+      },
+      "functools-module": {
+        "title": "Hoja de referencia de Python – functools · partial()",
+        "description": "El módulo functools contiene herramientas para funciones de orden superior como partial, reduce y lru_cache."
+      },
+      "hashlib-module": {
+        "title": "Hoja de referencia de Python – hashlib · sha256()",
+        "description": "Calcula el hash SHA-256 de bytes y archivos. Ejemplos en Python (hashlib) – sha256(), update(), hexdigest()."
+      },
+      "itertools-module": {
+        "title": "Hoja de referencia de Python – itertools · accumulate()",
+        "description": "Calcula totales acumulados y combinaciones. Ejemplos en Python (itertools) – accumulate(), combinations(), combinations_with_replacement()."
+      },
+      "json-module": {
+        "title": "Hoja de referencia de Python – JSON – loads() & dumps()",
+        "description": "Lee cadenas JSON y convierte diccionarios en JSON. Ejemplos en Python (json) – json.loads(), json.dumps()."
+      },
+      "logging-module": {
+        "title": "Hoja de referencia de Python – logging · basicConfig()",
+        "description": "El módulo logging te permite registrar mensajes de debug, info, warning, error y exception de forma coherente."
+      },
+      "math-module": {
+        "title": "Hoja de referencia de Python – math · sqrt()",
+        "description": "El módulo math proporciona funciones matemáticas como sqrt, ceil, floor, pi e isclose."
+      },
+      "os-module": {
+        "title": "Hoja de referencia de Python – os · getcwd()",
+        "description": "Cambia de directorio, crea carpetas y une rutas. Ejemplos en Python (os) – getcwd(), chdir(), makedirs(), os.path.join()."
+      },
+      "pathlib-module": {
+        "title": "Hoja de referencia de Python – pathlib · Path",
+        "description": "Busca archivos de forma recursiva y calcula rutas relativas. Ejemplos en Python (pathlib) – Path, rglob(), relative_to(), replace()."
+      },
+      "random-module": {
+        "title": "Hoja de referencia de Python – random · randint()",
+        "description": "Genera números aleatorios y mezcla listas. Ejemplos en Python (random) – randint(), choice(), shuffle(), sample()."
+      },
+      "re-module": {
+        "title": "Hoja de referencia de Python – re · re.search()",
+        "description": "El módulo re te permite buscar, comparar, dividir y reemplazar texto usando expresiones regulares."
+      },
+      "shelve-module": {
+        "title": "Hoja de referencia de Python – shelve · shelve.open()",
+        "description": "Guarda y recupera objetos por clave. Ejemplos en Python (shelve) – shelve.open(), keys(), values()."
+      },
+      "sqlite3-module": {
+        "title": "Hoja de referencia de Python – sqlite3 · connect()",
+        "description": "El módulo sqlite3 te permite usar bases de datos SQLite directamente desde Python, sin un servidor de base de datos aparte."
+      },
+      "statistics-module": {
+        "title": "Hoja de referencia de Python – statistics · mean()",
+        "description": "El módulo statistics proporciona herramientas simples para calcular medias, medianas y otras estadísticas descriptivas."
+      },
+      "subprocess-module": {
+        "title": "Hoja de referencia de Python – subprocess · subprocess.run()",
+        "description": "El módulo subprocess permite iniciar y gestionar procesos del sistema. Ejemplos en Python (subprocess) – subprocess.run(), capture_output, returncode."
+      },
+      "sys-module": {
+        "title": "Hoja de referencia de Python – sys · sys.argv",
+        "description": "Ejemplos en Python (sys) – sys.argv, sys.path, sys.stdout, sys.exit()."
+      },
+      "tempfile-module": {
+        "title": "Hoja de referencia de Python – tempfile · TemporaryFile()",
+        "description": "El módulo tempfile crea archivos y directorios temporales de forma segura."
+      },
+      "threading-module": {
+        "title": "Hoja de referencia de Python – threading · Thread",
+        "description": "El módulo threading te permite ejecutar varios hilos en el mismo proceso y coordinarlos con bloqueos."
+      },
+      "tomllib-module": {
+        "title": "Hoja de referencia de Python – tomllib · tomllib.load()",
+        "description": "El módulo tomllib analiza archivos de configuración TOML desde Python. Ejemplos en Python (tomllib) – tomllib.load(), tomllib.loads()."
+      },
+      "typing-module": {
+        "title": "Hoja de referencia de Python – typing · TypedDict",
+        "description": "El módulo typing proporciona anotaciones de tipo para argumentos de funciones, valores de retorno y estructuras de datos."
+      },
+      "urllib-request-module": {
+        "title": "Hoja de referencia de Python – urllib.request · urlopen()",
+        "description": "El módulo urllib.request te permite obtener datos desde URL usando la biblioteca estándar de Python."
+      },
+      "zipfile-module": {
+        "title": "Hoja de referencia de Python – zipfile · ZipFile",
+        "description": "Lista el contenido de un ZIP y extrae archivos. Ejemplos en Python (zipfile) – ZipFile, namelist(), getinfo(), extractall()."
+      },
+      "zoneinfo-module": {
+        "title": "Hoja de referencia de Python – zoneinfo · ZoneInfo",
+        "description": "El módulo zoneinfo proporciona soporte para zonas horarias IANA en objetos datetime."
+      }
+    },
+    "example": "Ejemplo en Python – {code}"
+  },
   "home": {
+    "metaDescription": "Consulta la sintaxis de Python 3 con ejemplos de listas, cadenas, bucles y funciones. Descarga gratis el resumen de una página o la guía de nueve en PDF en inglés.",
     "feature": {
       "badge": "Curso práctico gratis",
       "title": "Guía práctica de Python",
       "details": "Principiante • 25 laboratorios • Certificado"
     },
     "title": "Hoja de referencia Python",
-    "metaTitle": "Hoja de referencia Python – Sintaxis de Python 3, ejemplos y PDF | LabEx",
+    "metaTitle": "Hoja de referencia de Python 2027 – PDF gratis y ejemplos | LabEx",
     "description": "Consulta la sintaxis de Python, copia ejemplos listos para ejecutar o descarga el PDF de una página.",
     "viewOnGithub": "Ver en GitHub",
     "directory": "Referencia de Python",

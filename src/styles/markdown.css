@@ -52,7 +52,7 @@ html .prose {
 .sample-bar, .sample summary {
   display: flex; justify-content: space-between; align-items: center; min-height: 38px;
   padding: 4px 12px 4px 18px; background: #ffffff08; border-bottom: 1px solid #ffffff12;
-  font: 500 12px/1.5 'DM Sans', sans-serif; color: #d1dbce;
+  font: 500 12px/1.5 var(--sans); color: #d1dbce;
 }
 .sample summary { cursor: pointer; }
 .sample summary::after { content: '+'; font-size: 18px; }

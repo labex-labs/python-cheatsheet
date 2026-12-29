@@ -5,3 +5,20 @@
   font-display: swap;
   src: url('/fonts/dm-sans-latin-wght-normal.woff2') format('woff2');
 }
+
+:root {
+  --sans: 'DM Sans', system-ui, 'Noto Sans', sans-serif;
+  --heading-tracking: -.035em;
+}
+:root:lang(zh) {
+  --sans: 'DM Sans', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', system-ui, sans-serif;
+}
+:root:lang(ja) {
+  --sans: 'DM Sans', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', 'Noto Sans CJK JP', system-ui, sans-serif;
+}
+:root:lang(ko) {
+  --sans: 'DM Sans', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', system-ui, sans-serif;
+}
+:root:is(:lang(zh), :lang(ja), :lang(ko)) {
+  --heading-tracking: 0;
+}

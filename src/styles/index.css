@@ -24,10 +24,9 @@
 .prose > h2 {
   padding-top: .9em;
   border-top: 1px solid var(--line);
-  font: 500 1.78em/1.28 var(--serif);
-  letter-spacing: -.025em;
+  font: 700 1.78em/1.28 var(--sans);
+  letter-spacing: var(--heading-tracking);
 }
-.prose > h2:lang(zh) { font-weight: 600; }
 @media (scripting: none) {
   [data-theme], [data-copy], [data-reader], [data-print], [data-search], #share, #open-menu { display: none !important; }
   .sample-bar { min-height: 28px; }

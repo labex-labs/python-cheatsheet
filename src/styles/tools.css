@@ -12,9 +12,10 @@
 .dark [data-theme] .icon-sun, .copied .icon-check { display: block; }
 .nav-search { padding: 0 12px; color: var(--muted); font-size: 14px; }
 .nav-search kbd, .hero-search kbd {
-  color: var(--muted); background: var(--soft); font: 500 12px/22px "DM Sans", sans-serif;
+  color: var(--muted); background: var(--soft); font: 500 12px/22px var(--sans);
   border-radius: 6px; padding-inline: 7px; white-space: nowrap;
 }
+.nav-search kbd { font-weight: 400; }
 .hero-search {
   display: flex; gap: 14px; padding: 0 17px 0 20px; width: min(100%, 520px); height: 54px; margin-top: 24px;
   font-size: 16px; border: 1px solid var(--line); background: var(--surface); color: var(--muted);

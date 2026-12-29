@@ -50,14 +50,301 @@
     "description": "抱歉，我们找不到您要查找的页面。",
     "goBackHome": "返回首页"
   },
+  "seo": {
+    "imageAlt": "Python {topic} 速查表",
+    "homeImageAlt": "Python 速查表",
+    "builtinTitle": "Python {name} – 语法与示例 | Python 速查表",
+    "builtins": {
+      "abs": "求一个数的绝对值。",
+      "aiter": "获取异步迭代器。",
+      "all": "判断所有元素是否都为真。",
+      "any": "判断是否至少有一个元素为真。",
+      "ascii": "转义对象表示中的非 ASCII 字符。",
+      "bin": "将整数转成带 0b 前缀的二进制字符串。",
+      "bool": "查看空列表、字符串和数字的布尔值。",
+      "breakpoint": "在代码中设置断点并检查局部变量。",
+      "bytearray": "用字符串创建可修改的字节数组。",
+      "bytes": "把字符串编码为不可变字节序列。",
+      "callable": "检查函数、类或对象是否可调用。",
+      "chr": "将 Unicode 码点转换为字符。",
+      "classmethod": "定义以类为第一个参数的类方法。",
+      "compile": "将表达式编译为代码对象。",
+      "complex": "用实部和虚部构造复数。",
+      "delattr": "按名称删除对象属性。",
+      "dict": "用关键字参数或键值对创建字典。",
+      "dir": "列出对象的属性和方法或查看当前作用域中的名称。",
+      "divmod": "同时获取整除的商和余数。",
+      "enumerate": "遍历索引和值并指定起始序号。",
+      "eval": "计算可信表达式并查看返回值。",
+      "exec": "执行可信语句并查看命名空间的变化。",
+      "filter": "筛选符合条件的元素并把迭代器转为列表。",
+      "float": "将字符串或整数转为浮点数。",
+      "format": "用格式说明符控制小数位数。",
+      "frozenset": "创建不可变集合并去重。",
+      "getattr": "按名称读取属性并设置缺失时的默认值。",
+      "globals": "查看当前模块的全局名称和值。",
+      "hasattr": "检查对象是否存在指定属性。",
+      "hash": "获取可哈希对象的哈希值。",
+      "help": "查阅类型、函数或模块的内置文档。",
+      "hex": "将整数转为带 0x 前缀的十六进制字符串。",
+      "id": "查看对象标识并比较对象引用。",
+      "import": "按名称导入模块并查看返回的模块对象。",
+      "input": "显示提示并读取一行文本。",
+      "int": "按指定进制把字符串转为整数。",
+      "isinstance": "判断对象是否为某个类或其子类的实例。",
+      "issubclass": "检查两个类之间的继承关系。",
+      "iter": "从列表创建迭代器并用 next() 取值。",
+      "len": "统计字符串长度或列表元素个数，了解如何判断空值。",
+      "list": "创建空列表或将可迭代对象转为列表。",
+      "locals": "查看当前局部作用域的名称和值。",
+      "map": "对每个元素应用函数并收集结果。",
+      "max": "找出多个值或可迭代对象中的最大值。",
+      "memoryview": "不复制数据直接访问缓冲区字节。",
+      "min": "找出多个值或可迭代对象中的最小值。",
+      "next": "读取迭代器的下一项并处理迭代结束。",
+      "object": "创建 Python 基类的实例。",
+      "oct": "把整数转成带 0o 前缀的八进制字符串。",
+      "open": "打开文件并选择读取、写入或追加模式。",
+      "ord": "获取单个字符的 Unicode 码点。",
+      "pow": "计算幂并查看可选的取模参数。",
+      "print": "输出多个值并用 sep 和 end 控制分隔符与行尾。",
+      "property": "将方法作为属性访问并控制属性读写。",
+      "range": "设置整数序列的起点、终点和步长。",
+      "repr": "获取对象的字符串表示以便调试。",
+      "reversed": "逆序遍历序列并保留原始顺序。",
+      "round": "将数字舍入到整数或指定小数位数。",
+      "set": "创建集合并去除重复元素。",
+      "setattr": "按名称创建或更新对象属性。",
+      "slice": "用起点、终点和步长创建可复用的切片。",
+      "sorted": "排序并返回新列表，保留原序列。",
+      "staticmethod": "定义无需实例或类参数的静态方法。",
+      "str": "将数字和其他对象转成字符串。",
+      "sum": "对可迭代对象求和并指定初始值。",
+      "super": "在子类中调用继承的方法。",
+      "tuple": "将可迭代对象转为不可变元组。",
+      "type": "查看对象的运行时类型。",
+      "vars": "查看对象的 __dict__ 属性字典。",
+      "zip": "将多个可迭代对象的元素配对并解包元组。"
+    },
+    "chapters": {
+      "args-and-kwargs": {
+        "title": "Python *args & **kwargs 速查表 – 代码示例",
+        "description": "传递任意数量的位置参数和关键字参数。Python 代码示例：*args, **kwargs。"
+      },
+      "basics": {
+        "title": "Python 基础速查表 – 代码示例",
+        "description": "查阅 Python 运算符、变量和类型转换。Python 代码示例：int(), str(), bool(), +=, :=。"
+      },
+      "built-in-functions": {
+        "title": "Python 内置函数速查表 – 代码示例",
+        "description": "按名称查找内置函数并查看返回值。Python 代码示例：len(), range(), sorted(), zip()。"
+      },
+      "comprehensions": {
+        "title": "Python 推导式速查表 – 代码示例",
+        "description": "用推导式创建列表、集合和字典并筛选元素。Python 代码示例：[x for x in items if x > 0]。"
+      },
+      "context-manager": {
+        "title": "Python 上下文管理器速查表 – 代码示例",
+        "description": "用 with 管理资源，查看如何实现上下文管理器。Python 代码示例：with, __enter__(), __exit__()。"
+      },
+      "control-flow": {
+        "title": "Python 控制流速查表 – 代码示例",
+        "description": "查阅条件分支、循环和提前退出的写法。Python 代码示例：if, elif, else, for, while, break, continue。"
+      },
+      "dataclasses": {
+        "title": "Python 数据类速查表 – 代码示例",
+        "description": "用类型注解和默认值定义 Python 数据类。Python 代码示例：@dataclass, __init__(), __repr__()。"
+      },
+      "debugging": {
+        "title": "Python 调试速查表 – 代码示例",
+        "description": "查看异常回溯，使用断言与日志定位问题。Python 代码示例：assert, raise, traceback, logging。"
+      },
+      "decorators": {
+        "title": "Python 装饰器速查表 – 代码示例",
+        "description": "定义装饰器并向被包装的函数传递参数。Python 代码示例：@decorator, wrapper, *args, **kwargs。"
+      },
+      "dictionaries": {
+        "title": "Python 字典速查表 – 代码示例",
+        "description": "按键查值、更新字典并遍历键值对。Python 代码示例：dict, get(), keys(), values(), items()。"
+      },
+      "exception-handling": {
+        "title": "Python 异常处理速查表 – 代码示例",
+        "description": "捕获多种异常并执行清理代码。Python 代码示例：try, except, finally, raise。"
+      },
+      "file-directory-path": {
+        "title": "Python 文件和目录路径速查表 – 代码示例",
+        "description": "处理相对路径和绝对路径，获取当前目录并创建文件夹。Python 代码示例：Path.cwd(), os.path, pathlib。"
+      },
+      "functions": {
+        "title": "Python 函数速查表 – 代码示例",
+        "description": "定义函数、传递参数，查看返回值和变量作用域。Python 代码示例：def, return, lambda, global。"
+      },
+      "json-yaml": {
+        "title": "Python JSON 和 YAML 速查表 – 代码示例",
+        "description": "对比 JSON 和 YAML 格式，读写配置文件。Python 代码示例：json.load(), json.dump(), ruamel.yaml。"
+      },
+      "lists-and-tuples": {
+        "title": "Python 列表和元组速查表 – 代码示例",
+        "description": "按索引取值、切片和排序列表，了解元组解包。Python 代码示例：list, tuple, enumerate(), zip(), sort()。"
+      },
+      "main": {
+        "title": "Python __main__ 速查表 – 脚本入口示例",
+        "description": "区分直接运行脚本和导入模块时的执行行为。Python 代码示例：if __name__ == '__main__'。"
+      },
+      "manipulating-strings": {
+        "title": "Python 字符串操作速查表 – 代码示例",
+        "description": "对字符串进行切片、查找、拆分和拼接。Python 代码示例：split(), join(), strip(), startswith()。"
+      },
+      "oop-basics": {
+        "title": "Python 面向对象编程速查表 – 代码示例",
+        "description": "用类和对象理解封装、继承和多态。Python 代码示例：class, self, __init__()。"
+      },
+      "packaging": {
+        "title": "Python 打包速查表 – 代码示例",
+        "description": "对比 Python 项目打包方式与构建配置。Python 代码示例：setup.py, pyproject.toml, PEP 517, PEP 518。"
+      },
+      "reading-and-writing-files": {
+        "title": "Python 读写文件速查表 – 代码示例",
+        "description": "打开文本文件，逐行读取、覆盖或追加内容。Python 代码示例：open(), read(), write(), with。"
+      },
+      "regular-expressions": {
+        "title": "Python 正则表达式速查表 – 代码示例",
+        "description": "速查正则表达式符号、捕获组和文本替换语法。Python 代码示例：re.compile(), group(), findall(), sub()。"
+      },
+      "sets": {
+        "title": "Python 集合速查表 – 代码示例",
+        "description": "用集合去重，计算并集、交集和差集。Python 代码示例：set(), add(), union(), intersection()。"
+      },
+      "string-formatting": {
+        "title": "Python 字符串格式化速查表 – 代码示例",
+        "description": "对比 f 字符串、格式说明符和数字格式化的输出。Python 代码示例：f'{value}', str.format(), %。"
+      },
+      "virtual-environments": {
+        "title": "Python 虚拟环境速查表 – 代码示例",
+        "description": "创建隔离环境并管理项目依赖。Python 代码示例：venv, virtualenv, Poetry, Pipenv, uv。"
+      }
+    },
+    "modules": {
+      "argparse-module": {
+        "title": "Python argparse 速查表 · ArgumentParser",
+        "description": "argparse 模块可以帮助你构建命令行界面，支持位置参数、选项、标志位和帮助信息。Python 代码示例 (argparse)：ArgumentParser、add_argument()、parse_args()。"
+      },
+      "collections-module": {
+        "title": "Python collections 速查表 · Counter",
+        "description": "collections 模块提供了一些专用的容器数据类型，例如 Counter、defaultdict 和 deque。"
+      },
+      "copy-module": {
+        "title": "Python copy 速查表 · copy()",
+        "description": "比较浅拷贝与深拷贝对嵌套对象的影响。Python 代码示例 (copy)：copy()、deepcopy()。"
+      },
+      "csv-module": {
+        "title": "Python CSV 速查表 · reader()",
+        "description": "用列表或字典读写 CSV 文件。Python 代码示例 (csv)：reader()、writer()、DictReader、DictWriter。"
+      },
+      "datetime-module": {
+        "title": "Python datetime 速查表 · date",
+        "description": "创建日期和时间对象，获取当前时间并设置输出格式。Python 代码示例 (datetime)：date、time、datetime、strftime()。"
+      },
+      "functools-module": {
+        "title": "Python functools 速查表 · partial()",
+        "description": "functools 模块包含处理高阶函数的工具，例如 partial、reduce 和 lru_cache。"
+      },
+      "hashlib-module": {
+        "title": "Python hashlib 速查表 · sha256()",
+        "description": "计算字节串或文件的 SHA-256 摘要。Python 代码示例 (hashlib)：sha256()、update()、hexdigest()。"
+      },
+      "itertools-module": {
+        "title": "Python itertools 速查表 · accumulate()",
+        "description": "用迭代器计算累积值并生成元素组合。Python 代码示例 (itertools)：accumulate()、combinations()、combinations_with_replacement()。"
+      },
+      "json-module": {
+        "title": "Python JSON 速查表 – loads() & dumps()",
+        "description": "解析 JSON 字符串，将 Python 字典转回 JSON 文本。Python 代码示例 (json)：json.loads()、json.dumps()。"
+      },
+      "logging-module": {
+        "title": "Python logging 速查表 · basicConfig()",
+        "description": "logging 模块可以让你以统一的方式记录 debug、info、warning、error 和 exception 消息。Python 代码示例 (logging)：basicConfig()、getLogger()、logger.exception()。"
+      },
+      "math-module": {
+        "title": "Python math 速查表 · sqrt()",
+        "description": "math 模块提供数学函数，例如 sqrt、ceil、floor、pi 和 isclose。"
+      },
+      "os-module": {
+        "title": "Python os 速查表 · getcwd()",
+        "description": "切换工作目录、创建文件夹并拼接文件路径。Python 代码示例 (os)：getcwd()、chdir()、makedirs()、os.path.join()。"
+      },
+      "pathlib-module": {
+        "title": "Python pathlib 速查表 · Path",
+        "description": "递归查找文件、获取相对路径并移动文件。Python 代码示例 (pathlib)：Path、rglob()、relative_to()、replace()。"
+      },
+      "random-module": {
+        "title": "Python random 速查表 · randint()",
+        "description": "生成随机整数、打乱列表并随机抽样。Python 代码示例 (random)：randint()、choice()、shuffle()、sample()。"
+      },
+      "re-module": {
+        "title": "Python re 速查表 · re.search()",
+        "description": "re 模块可以使用正则表达式搜索、匹配、拆分和替换文本。Python 代码示例 (re)：re.search()、re.findall()、re.sub()、re.compile()。"
+      },
+      "shelve-module": {
+        "title": "Python shelve 速查表 · shelve.open()",
+        "description": "按键保存 Python 对象并在下次打开时读取。Python 代码示例 (shelve)：shelve.open()、keys()、values()。"
+      },
+      "sqlite3-module": {
+        "title": "Python sqlite3 速查表 · connect()",
+        "description": "sqlite3 模块可以让你直接在 Python 中使用 SQLite 数据库，而不需要单独的数据库服务器。Python 代码示例 (sqlite3)：connect()、execute()、commit()、fetchall()。"
+      },
+      "statistics-module": {
+        "title": "Python statistics 速查表 · mean()",
+        "description": "statistics 模块提供了用于计算平均数、中位数和其他描述性统计量的简单工具。Python 代码示例 (statistics)：mean()、median()、mode()、stdev()。"
+      },
+      "subprocess-module": {
+        "title": "Python subprocess 速查表 · subprocess.run()",
+        "description": "subprocess 模块允许我们启动和管理系统进程。Python 代码示例 (subprocess)：subprocess.run()、capture_output、returncode。"
+      },
+      "sys-module": {
+        "title": "Python sys 速查表 · sys.argv",
+        "description": "sys 模块可以访问 Python 运行时细节，例如命令行参数、导入路径和当前解释器版本。Python 代码示例 (sys)：sys.argv、sys.path、sys.stdout、sys.exit()。"
+      },
+      "tempfile-module": {
+        "title": "Python tempfile 速查表 · TemporaryFile()",
+        "description": "tempfile 模块可以安全地创建临时文件和目录。Python 代码示例 (tempfile)：TemporaryFile()、NamedTemporaryFile()、TemporaryDirectory()。"
+      },
+      "threading-module": {
+        "title": "Python threading 速查表 · Thread",
+        "description": "threading 模块可以让你在同一个进程中运行多个线程，并使用锁来协调它们。Python 代码示例 (threading)：Thread、start()、join()、Lock。"
+      },
+      "tomllib-module": {
+        "title": "Python tomllib 速查表 · tomllib.load()",
+        "description": "tomllib 模块可以在 Python 中解析 TOML 配置文件。Python 代码示例 (tomllib)：tomllib.load()、tomllib.loads()。"
+      },
+      "typing-module": {
+        "title": "Python typing 速查表 · TypedDict",
+        "description": "typing 模块为函数参数、返回值和数据结构提供类型提示。Python 代码示例 (typing)：TypedDict、list[str]、dict、tuple。"
+      },
+      "urllib-request-module": {
+        "title": "Python urllib.request 速查表 · urlopen()",
+        "description": "urllib.request 模块可以让你使用 Python 标准库从 URL 获取数据。Python 代码示例 (urllib.request)：urlopen()、read()、decode()、timeout。"
+      },
+      "zipfile-module": {
+        "title": "Python zipfile 速查表 · ZipFile",
+        "description": "列出 ZIP 文件内容、查看元数据和解压文件。Python 代码示例 (zipfile)：ZipFile、namelist()、getinfo()、extractall()。"
+      },
+      "zoneinfo-module": {
+        "title": "Python zoneinfo 速查表 · ZoneInfo",
+        "description": "zoneinfo 模块为 datetime 对象提供 IANA 时区支持。Python 代码示例 (zoneinfo)：ZoneInfo、astimezone()、utcoffset()。"
+      }
+    },
+    "example": "Python 示例：{code}"
+  },
   "home": {
+    "metaDescription": "速查 Python 3 列表、字符串、循环和函数的常用语法，对照示例查看运行结果。免费下载英文 PDF，可选单页速查表或九页示例指南。",
     "feature": {
       "badge": "免费实操课程",
       "title": "Python 速查表实战",
       "details": "入门 • 25 个实验 • 含证书"
     },
     "title": "Python 速查表",
-    "metaTitle": "Python 速查表 – Python 3 语法、示例与 PDF | LabEx",
+    "metaTitle": "Python 速查表 2027 – 常用语法、示例与免费 PDF | LabEx",
     "description": "速查 Python 3 列表、字符串、循环和函数的常用语法，复制示例、查看输出，或下载 PDF。",
     "viewOnGithub": "在 GitHub 上查看",
     "directory": "Python 参考手册",

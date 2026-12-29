@@ -50,14 +50,301 @@
     "description": "Извините, мы не смогли найти страницу, которую вы ищете.",
     "goBackHome": "Вернуться на главную"
   },
+  "seo": {
+    "imageAlt": "Шпаргалка по Python на тему «{topic}»",
+    "homeImageAlt": "Шпаргалка по Python",
+    "builtinTitle": "Python {name} – Синтаксис и примеры | Шпаргалка Python",
+    "builtins": {
+      "abs": "Как найти модуль числа?",
+      "aiter": "Как получить асинхронный итератор?",
+      "all": "Как проверить истинность всех элементов?",
+      "any": "Как проверить, есть ли хотя бы один истинный элемент?",
+      "ascii": "Как экранировать символы вне ASCII?",
+      "bin": "Как получить двоичную запись целого числа?",
+      "bool": "Как преобразовать значение в True или False?",
+      "breakpoint": "Как приостановить программу и проверить переменные?",
+      "bytearray": "Как создать изменяемый массив байтов?",
+      "bytes": "Как преобразовать строку в неизменяемую последовательность байтов?",
+      "callable": "Как проверить, можно ли вызвать объект?",
+      "chr": "Как получить символ по коду Unicode?",
+      "classmethod": "Как определить метод класса с параметром cls?",
+      "compile": "Как скомпилировать выражение в объект кода?",
+      "complex": "Как задать действительную и мнимую части комплексного числа?",
+      "delattr": "Как удалить атрибут по имени?",
+      "dict": "Как создать словарь из пар ключей и значений?",
+      "dir": "Как посмотреть атрибуты и методы объекта?",
+      "divmod": "Как получить частное и остаток от деления?",
+      "enumerate": "Как перебрать индексы и значения с заданного номера?",
+      "eval": "Как вычислить выражение из доверенного источника?",
+      "exec": "Как выполнить инструкции из доверенного источника?",
+      "filter": "Как отфильтровать элементы и получить список?",
+      "float": "Как преобразовать строку или целое число в число с плавающей точкой?",
+      "format": "Как задать число знаков после запятой?",
+      "frozenset": "Как создать неизменяемое множество без повторов?",
+      "getattr": "Как получить атрибут по имени и задать значение по умолчанию?",
+      "globals": "Как посмотреть глобальные имена модуля?",
+      "hasattr": "Как проверить наличие атрибута?",
+      "hash": "Как получить хеш объекта?",
+      "help": "Как открыть справку по типам и функциям?",
+      "hex": "Как получить шестнадцатеричную запись числа?",
+      "id": "Как узнать идентификатор объекта?",
+      "import": "Как импортировать модуль по имени?",
+      "input": "Как вывести приглашение и прочитать строку?",
+      "int": "Как преобразовать строку в число в заданной системе счисления?",
+      "isinstance": "Как проверить принадлежность объекта к классу?",
+      "issubclass": "Как проверить наследование классов?",
+      "iter": "Как создать итератор и получить значения через next()?",
+      "len": "Как узнать длину строки или число элементов списка?",
+      "list": "Как получить список из итерируемого объекта?",
+      "locals": "Как посмотреть локальные переменные?",
+      "map": "Как применить функцию к каждому элементу?",
+      "max": "Как найти максимальный элемент списка?",
+      "memoryview": "Как работать с буфером без копирования?",
+      "min": "Как найти минимальный элемент списка?",
+      "next": "Как получить следующий элемент итератора?",
+      "object": "Как создать экземпляр базового класса?",
+      "oct": "Как получить восьмеричную запись числа?",
+      "open": "Как открыть файл для чтения, записи или добавления текста?",
+      "ord": "Как узнать код символа Unicode?",
+      "pow": "Как возвести число в степень и указать модуль?",
+      "print": "Как задать разделитель и окончание строки через sep и end?",
+      "property": "Как обращаться к методу как к атрибуту?",
+      "range": "Как задать начало, границу и шаг последовательности?",
+      "repr": "Как получить представление объекта для отладки?",
+      "reversed": "Как обойти последовательность в обратном порядке?",
+      "round": "Как округлить число до заданной точности?",
+      "set": "Как создать множество и убрать дубликаты?",
+      "setattr": "Как задать атрибут по имени?",
+      "slice": "Как создать срез с заданными границами и шагом?",
+      "sorted": "Как отсортировать данные в новом списке?",
+      "staticmethod": "Как определить статический метод без self и cls?",
+      "str": "Как преобразовать число или объект в строку?",
+      "sum": "Как найти сумму элементов с начальным значением?",
+      "super": "Как вызвать унаследованный метод из подкласса?",
+      "tuple": "Как преобразовать итерируемый объект в кортеж?",
+      "type": "Как узнать тип объекта во время выполнения?",
+      "vars": "Как посмотреть атрибуты объекта в __dict__?",
+      "zip": "Как объединить элементы нескольких последовательностей в кортежи?"
+    },
+    "chapters": {
+      "args-and-kwargs": {
+        "title": "Шпаргалка по Python – *args & **kwargs · Примеры",
+        "description": "Передача произвольного числа аргументов и распаковка списков и словарей. Примеры на Python — *args, **kwargs."
+      },
+      "basics": {
+        "title": "Шпаргалка по Python – Основы · Примеры",
+        "description": "Операторы, переменные и преобразование типов. Примеры на Python — int(), str(), bool(), +=, :=."
+      },
+      "built-in-functions": {
+        "title": "Шпаргалка по Python – Встроенные функции · Примеры",
+        "description": "Встроенные функции и возвращаемые значения. Примеры на Python — len(), range(), sorted(), zip()."
+      },
+      "comprehensions": {
+        "title": "Шпаргалка по Python – Списковые включения",
+        "description": "Создание списков, множеств и словарей с условиями. Примеры на Python — [x for x in items if x > 0]."
+      },
+      "context-manager": {
+        "title": "Шпаргалка по Python – Менеджер контекста · Примеры",
+        "description": "Управление ресурсами и создание менеджера контекста. Примеры на Python — with, __enter__(), __exit__()."
+      },
+      "control-flow": {
+        "title": "Шпаргалка по Python – Управление потоком · Примеры",
+        "description": "Условия, циклы и досрочный выход из цикла. Примеры на Python — if, elif, else, for, while, break, continue."
+      },
+      "dataclasses": {
+        "title": "Шпаргалка по Python – Классы данных · Примеры",
+        "description": "Классы данных с аннотациями типов и значениями по умолчанию. Примеры на Python — @dataclass, __init__(), __repr__()."
+      },
+      "debugging": {
+        "title": "Шпаргалка по Python – Отладка · Примеры",
+        "description": "Поиск ошибок с помощью трассировки, проверок и журналов. Примеры на Python — assert, raise, traceback, logging."
+      },
+      "decorators": {
+        "title": "Шпаргалка по Python – Декораторы · Примеры",
+        "description": "Создание декораторов и передача аргументов функции. Примеры на Python — @decorator, wrapper, *args, **kwargs."
+      },
+      "dictionaries": {
+        "title": "Шпаргалка по Python – Словари · Примеры",
+        "description": "Получение и обновление значений, перебор ключей и пар. Примеры на Python — dict, get(), keys(), values(), items()."
+      },
+      "exception-handling": {
+        "title": "Шпаргалка по Python – Обработка исключений · Примеры",
+        "description": "Обработка нескольких исключений и освобождение ресурсов. Примеры на Python — try, except, finally, raise."
+      },
+      "file-directory-path": {
+        "title": "Шпаргалка по Python – Файлы и пути к директориям · Примеры",
+        "description": "Абсолютные и относительные пути, создание каталогов. Примеры на Python — Path.cwd(), os.path, pathlib."
+      },
+      "functions": {
+        "title": "Шпаргалка по Python – Функции · Примеры",
+        "description": "Аргументы функций, возвращаемые значения и области видимости. Примеры на Python — def, return, lambda, global."
+      },
+      "json-yaml": {
+        "title": "Шпаргалка по Python – JSON и YAML · Примеры",
+        "description": "Сравнение JSON и YAML, чтение файлов конфигурации. Примеры на Python — json.load(), json.dump(), ruamel.yaml."
+      },
+      "lists-and-tuples": {
+        "title": "Шпаргалка по Python – Списки и кортежи · Примеры",
+        "description": "Срезы и сортировка списков, распаковка кортежей. Примеры на Python — list, tuple, enumerate(), zip(), sort()."
+      },
+      "main": {
+        "title": "Шпаргалка по Python – __main__ · Примеры",
+        "description": "Различия между запуском скрипта и импортом модуля. Примеры на Python — if __name__ == '__main__'."
+      },
+      "manipulating-strings": {
+        "title": "Шпаргалка по Python – Работа со строками · Примеры",
+        "description": "Поиск, разбиение и объединение строк. Примеры на Python — split(), join(), strip(), startswith()."
+      },
+      "oop-basics": {
+        "title": "Шпаргалка по Python – ООП · Примеры",
+        "description": "Классы, объекты, инкапсуляция и наследование. Примеры на Python — class, self, __init__()."
+      },
+      "packaging": {
+        "title": "Шпаргалка по Python – Создание пакетов · Примеры",
+        "description": "Сравнение настроек сборки пакетов Python. Примеры на Python — setup.py, pyproject.toml, PEP 517, PEP 518."
+      },
+      "reading-and-writing-files": {
+        "title": "Шпаргалка по Python – Чтение и запись файлов · Примеры",
+        "description": "Чтение, запись и добавление текста в файлы. Примеры на Python — open(), read(), write(), with."
+      },
+      "regular-expressions": {
+        "title": "Шпаргалка по Python – Регулярные выражения · Примеры",
+        "description": "Символы регулярных выражений, группы и замена текста. Примеры на Python — re.compile(), group(), findall(), sub()."
+      },
+      "sets": {
+        "title": "Шпаргалка по Python – Множества · Примеры",
+        "description": "Удаление повторов, объединение и пересечение множеств. Примеры на Python — set(), add(), union(), intersection()."
+      },
+      "string-formatting": {
+        "title": "Шпаргалка по Python – Форматирование строк · Примеры",
+        "description": "Сравнение способов форматирования строк и чисел. Примеры на Python — f'{value}', str.format(), %."
+      },
+      "virtual-environments": {
+        "title": "Шпаргалка по Python – Виртуальные окружения · Примеры",
+        "description": "Создание виртуальных окружений и управление зависимостями. Примеры на Python — venv, virtualenv, Poetry, Pipenv, uv."
+      }
+    },
+    "modules": {
+      "argparse-module": {
+        "title": "Шпаргалка по Python – argparse · ArgumentParser",
+        "description": "Модуль argparse помогает создавать интерфейсы командной строки с позиционными аргументами, опциями, флагами и справочными сообщениями."
+      },
+      "collections-module": {
+        "title": "Шпаргалка по Python – collections · Counter",
+        "description": "Модуль collections предоставляет специализированные типы контейнеров, такие как Counter, defaultdict и deque."
+      },
+      "copy-module": {
+        "title": "Шпаргалка по Python – copy · copy()",
+        "description": "Разница между поверхностным и глубоким копированием. Примеры на Python (copy) — copy(), deepcopy()."
+      },
+      "csv-module": {
+        "title": "Шпаргалка по Python – CSV · reader()",
+        "description": "Чтение и запись CSV с помощью списков и словарей. Примеры на Python (csv) — reader(), writer(), DictReader, DictWriter."
+      },
+      "datetime-module": {
+        "title": "Шпаргалка по Python – datetime · date",
+        "description": "Получение и форматирование даты и времени. Примеры на Python (datetime) — date, time, datetime, strftime()."
+      },
+      "functools-module": {
+        "title": "Шпаргалка по Python – functools · partial()",
+        "description": "Модуль functools содержит инструменты для функций высшего порядка, такие как partial, reduce и lru_cache."
+      },
+      "hashlib-module": {
+        "title": "Шпаргалка по Python – hashlib · sha256()",
+        "description": "Вычисление SHA-256 для данных и файлов. Примеры на Python (hashlib) — sha256(), update(), hexdigest()."
+      },
+      "itertools-module": {
+        "title": "Шпаргалка по Python – itertools · accumulate()",
+        "description": "Накопительные суммы и сочетания элементов. Примеры на Python (itertools) — accumulate(), combinations(), combinations_with_replacement()."
+      },
+      "json-module": {
+        "title": "Шпаргалка по Python – JSON – loads() & dumps()",
+        "description": "Разбор строк JSON и преобразование словарей в JSON. Примеры на Python (json) — json.loads(), json.dumps()."
+      },
+      "logging-module": {
+        "title": "Шпаргалка по Python – logging · basicConfig()",
+        "description": "Модуль logging позволяет последовательно записывать сообщения debug, info, warning, error и exception."
+      },
+      "math-module": {
+        "title": "Шпаргалка по Python – math · sqrt()",
+        "description": "Модуль math предоставляет математические функции вроде sqrt, ceil, floor, pi и isclose."
+      },
+      "os-module": {
+        "title": "Шпаргалка по Python – os · getcwd()",
+        "description": "Работа с каталогами и объединение путей. Примеры на Python (os) — getcwd(), chdir(), makedirs(), os.path.join()."
+      },
+      "pathlib-module": {
+        "title": "Шпаргалка по Python – pathlib · Path",
+        "description": "Рекурсивный поиск файлов и относительные пути. Примеры на Python (pathlib) — Path, rglob(), relative_to(), replace()."
+      },
+      "random-module": {
+        "title": "Шпаргалка по Python – random · randint()",
+        "description": "Случайные числа, перемешивание списков и выборки. Примеры на Python (random) — randint(), choice(), shuffle(), sample()."
+      },
+      "re-module": {
+        "title": "Шпаргалка по Python – re · re.search()",
+        "description": "Модуль re позволяет искать, сопоставлять, разделять и заменять текст с помощью регулярных выражений."
+      },
+      "shelve-module": {
+        "title": "Шпаргалка по Python – shelve · shelve.open()",
+        "description": "Хранение и получение объектов по ключу. Примеры на Python (shelve) — shelve.open(), keys(), values()."
+      },
+      "sqlite3-module": {
+        "title": "Шпаргалка по Python – sqlite3 · connect()",
+        "description": "Модуль sqlite3 позволяет использовать базы данных SQLite прямо из Python без отдельного сервера баз данных."
+      },
+      "statistics-module": {
+        "title": "Шпаргалка по Python – statistics · mean()",
+        "description": "Модуль statistics предоставляет простые инструменты для вычисления средних, медиан и другой описательной статистики."
+      },
+      "subprocess-module": {
+        "title": "Шпаргалка по Python – subprocess · subprocess.run()",
+        "description": "Модуль subprocess позволяет запускать и управлять системными процессами. Примеры на Python (subprocess) — subprocess.run(), capture_output, returncode."
+      },
+      "sys-module": {
+        "title": "Шпаргалка по Python – sys · sys.argv",
+        "description": "Модуль sys дает доступ к деталям выполнения Python, таким как аргументы командной строки, путь импорта и текущая версия интерпретатора."
+      },
+      "tempfile-module": {
+        "title": "Шпаргалка по Python – tempfile · TemporaryFile()",
+        "description": "Модуль tempfile безопасно создает временные файлы и каталоги."
+      },
+      "threading-module": {
+        "title": "Шпаргалка по Python – threading · Thread",
+        "description": "Модуль threading позволяет запускать несколько потоков в одном процессе и координировать их с помощью блокировок."
+      },
+      "tomllib-module": {
+        "title": "Шпаргалка по Python – tomllib · tomllib.load()",
+        "description": "Модуль tomllib разбирает TOML-файлы конфигурации в Python. Примеры на Python (tomllib) — tomllib.load(), tomllib.loads()."
+      },
+      "typing-module": {
+        "title": "Шпаргалка по Python – typing · TypedDict",
+        "description": "Модуль typing предоставляет подсказки типов для аргументов функций, значений возврата и структур данных."
+      },
+      "urllib-request-module": {
+        "title": "Шпаргалка по Python – urllib.request · urlopen()",
+        "description": "Модуль urllib.request позволяет получать данные по URL с помощью стандартной библиотеки Python."
+      },
+      "zipfile-module": {
+        "title": "Шпаргалка по Python – zipfile · ZipFile",
+        "description": "Просмотр содержимого и распаковка ZIP-архивов. Примеры на Python (zipfile) — ZipFile, namelist(), getinfo(), extractall()."
+      },
+      "zoneinfo-module": {
+        "title": "Шпаргалка по Python – zoneinfo · ZoneInfo",
+        "description": "Модуль zoneinfo предоставляет поддержку часовых поясов IANA для объектов datetime."
+      }
+    },
+    "example": "Пример на Python — {code}"
+  },
   "home": {
+    "metaDescription": "Синтаксис Python 3 с примерами для списков, строк, циклов и функций. Скачайте бесплатно PDF на английском — памятку на одну страницу или руководство на девять.",
     "feature": {
       "badge": "Бесплатный практикум",
       "title": "Python по шпаргалке",
       "details": "Для начинающих • 25 практических работ • Сертификат"
     },
     "title": "Шпаргалка Python",
-    "metaTitle": "Шпаргалка Python – Синтаксис Python 3, примеры и PDF | LabEx",
+    "metaTitle": "Шпаргалка по Python 2027 – Бесплатный PDF и примеры | LabEx",
     "description": "Сверьтесь с синтаксисом Python, скопируйте готовый пример или скачайте PDF на одной странице.",
     "viewOnGithub": "Посмотреть на GitHub",
     "directory": "Справочник Python",

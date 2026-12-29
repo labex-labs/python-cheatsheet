@@ -10,7 +10,6 @@
   --sage: #eaf1df;
   --lavender: #eee8f8;
   --violet: #684990;
-  --serif: Georgia, "Songti SC", "Noto Serif CJK SC", serif;
   --header: 68px;
   --gutter: clamp(20px, 4vw, 56px);
   color-scheme: light;
@@ -59,7 +58,7 @@ body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: anti
 @media (max-width: 720px) {
   #sites { margin-left: 0; }
 }
-.site-name { font-size: 17px; font-weight: 550; letter-spacing: -.02em; padding-left: 16px; border-left: 1px solid var(--line); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.site-name { font-size: 17px; font-weight: 570; letter-spacing: -.03em; padding-left: 16px; border-left: 1px solid var(--line); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .site-nav, #reader-bar {
   position: sticky; top: 0; z-index: 50; height: var(--header);
   border-bottom: 1px solid var(--line); background: var(--paper);
@@ -72,9 +71,11 @@ body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: anti
   font-size: 14px; font-weight: 550; line-height: 1.4; cursor: pointer; transition: background .18s;
 }
 .pill { color: var(--paper); background: var(--ink); }
+.site-nav [data-login] { font-weight: 600; }
 .pill:hover { background: var(--accent); }
 .pill.secondary, #languages summary { background: var(--soft); color: var(--ink); }
 .pill.secondary:hover, #languages summary:hover, .locale-menu a[aria-current] { background: var(--sage); color: var(--accent); }
+#languages { font-weight: 550; }
 #languages summary { gap: 14px; list-style: none; }
 #languages summary svg { transition: transform .18s; }
 #languages[open] summary svg { transform: rotate(180deg); }
@@ -91,16 +92,15 @@ body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: anti
   display: grid; grid-template-columns: minmax(0, 1fr) min(32%, 350px); align-items: start;
   gap: 4%; padding-block: clamp(36px, 3.8vw, 52px) 40px;
 }
-.display-title, .signoff h2 {
-  font: 500 clamp(40px, 4.9vw, 68px)/1.1 var(--serif); letter-spacing: -.05em;
+.display-title {
+  font: 700 clamp(36px, 4vw, 54px)/1.16 var(--sans); letter-spacing: var(--heading-tracking);
   text-wrap: balance; overflow-wrap: anywhere;
 }
 .sheet-title { font-size: clamp(32px, 3.5vw, 46px); }
-:is(.display-title, .signoff h2):is(:lang(zh), :lang(ko), :lang(ja)) {
-  font-weight: 600; letter-spacing: -.025em; line-height: 1.3;
+.display-title:is(:lang(zh), :lang(ko), :lang(ja)) {
+  line-height: 1.3;
 }
 .opening h1:is(:lang(ja), :lang(ko)) { word-break: keep-all; }
-.opening h1:lang(ja) { font-size: clamp(40px, 4.55vw, 62px); }
 .description { margin-top: 14px; font-size: 16px; line-height: 1.65; color: var(--body); text-wrap: pretty; }
 .description a, .footline > a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
 .feature-card {
@@ -144,12 +144,18 @@ body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: anti
 .footer-links > div, .footer-links ul { display: grid; grid-template-rows: subgrid; }
 .footer-links > div { grid-row: span 7; }
 .footer-links ul { grid-row: span 6; }
-.footer-links h2 { margin-bottom: 10px; font-size: 16px; font-weight: 650; color: var(--ink); }
+.footer-links h2 { margin-bottom: 10px; font: 650 16px/1.5 var(--sans); letter-spacing: -.018em; color: var(--ink); }
+.footer-links h2:is(:lang(zh), :lang(ja), :lang(ko)) { letter-spacing: 0; }
 .footer-links a { display: inline-flex; align-items: center; min-height: 34px; }
 .footer-links a:is(:hover,:focus-visible) { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
 .signoff { padding: 52px 0 38px; }
-.signoff h2 { font-size: clamp(34px,4vw,54px); }
-.footline { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; padding: 20px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.signoff h2 {
+  font: 550 clamp(34px,4vw,54px)/1.1 var(--sans); letter-spacing: var(--heading-tracking);
+  text-wrap: balance; overflow-wrap: anywhere;
+}
+.signoff h2:is(:lang(zh), :lang(ja), :lang(ko)) { line-height: 1.3; }
+.signoff h2:lang(zh) { font-weight: 600; word-break: keep-all; }
+.footline { color: var(--body); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; padding: 20px 0; border-top: 1px solid var(--line); font-size: 14px; }
 .footline > a { display: inline-flex; align-items: center; justify-self: center; gap: 8px; font-weight: 500; text-align: center; }
 .footline > a:last-child { justify-self: end; text-align: right; }
 .footline svg { flex-shrink: 0; }
@@ -165,7 +171,7 @@ body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: anti
   .site-nav .pill, #languages summary { min-height: 36px; padding: 7px 10px; font-size: 13px; gap: 4px; }
   .brand { width: 77px; }
   .opening { padding-top: 28px; }
-  .opening h1, .opening h1:lang(ja) { font-size: min(40px, 10.75vw); }
+  .opening h1 { font-size: min(36px, 10.75vw); }
   .description { font-size: 16px; margin-top: 10px; }
   .site-footer { margin-top: 52px; }
   .signoff { padding-block: 44px 28px; }

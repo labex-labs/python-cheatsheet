@@ -22,7 +22,7 @@
   #pdf .locale-menu { left: 0; right: auto; }
 }
 .index-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 14px; }
-.index-heading h2, .related h2 { font-size: 22px; font-weight: 600; letter-spacing: -.035em; }
+.index-heading h2, .related h2 { font-size: 22px; font-weight: 600; letter-spacing: var(--heading-tracking); }
 .mini-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .mini, .directory-group { border: 1px solid var(--line); border-radius: 18px; background: var(--surface); overflow: hidden; }
 .mini h3 a, .directory-group h3 {

@@ -1,8 +1,10 @@
 ---
 import { SITE_PATH, SUPPORTED_LOCALES, type Locale } from '../../shared/site'
 import { groups } from '../lib/topics'
+import { locales, shareCard } from '../lib/og/share'
 import { modifiedTime as lastEdit } from '../lib/modified'
 import { canonical, translations, topicName } from '../lib/site'
+import builtinExamples from '../lib/builtin-examples.json'
 
 interface Props {
   lang: Locale
@@ -12,22 +14,54 @@ interface Props {
   meta: { title: string; description: string; date?: string }
 }
 const { lang, topic, label, heading, meta } = Astro.props
-const { title, description } = meta
+const t = translations(lang)
+const { seo } = t
+
+// Leave the page heading, search index and introductory copy independent of search snippets.
+function searchMetadata() {
+  if (!topic) return { title: t.home.metaTitle, description: t.home.metaDescription }
+  const [section, key] = topic.split('/')
+  if (section === 'builtin') {
+    const examples: Record<string, string> = builtinExamples
+    const purposes: Record<string, string> = seo.builtins
+    if (!examples[key] || !purposes[key]) return meta
+    const example = seo.example.replace('{code}', examples[key])
+    return {
+      title: seo.builtinTitle.replace('{name}', label),
+      description: purposes[key] + (lang === 'zh' || lang === 'ja' ? '' : ' ') + example,
+    }
+  }
+  const entries: Record<string, { title: string; description?: string }> =
+    section === 'cheatsheet' ? seo.chapters : section === 'modules' ? seo.modules : {}
+  return { ...meta, ...entries[key] }
+}
+const { title, description } = searchMetadata()
 const publishedTime = meta.date && new Date(meta.date).toISOString()
 const isArticle = Boolean(topic)
 const modifiedTime = lastEdit(lang, topic)
 const url = canonical(lang, topic)
-const image = canonical('en', 'screenshots/light.png')
+const imageTopic = topic.includes('/') ? topic : ''
+const card = shareCard(imageTopic)
+const image = canonical('en', 'og/' + card.image + '.png?v=' + card.hash)
+const alt = imageTopic ? t.seo.imageAlt.replace('{topic}', label) : t.seo.homeImageAlt
+const primaryImageOfPage = {
+  '@type': 'ImageObject', '@id': url + '#image', url: image, contentUrl: image,
+  width: 1200, height: 630, caption: alt, inLanguage: 'en',
+}
 const organization = { '@type': 'Organization', name: 'LabEx', url: 'https://labex.io' }
 const context = 'https://schema.org'
-const t = translations(lang)
 const category = groups.find(group => group.items.some(item => item.slug === topic))
 const items = isArticle ? [] : groups.flatMap(group => group.items).map(item => ({ ...item, name: topicName(lang, item) }))
 const data = [
   {
     '@context': context, '@type': isArticle ? 'WebPage' : 'CollectionPage', '@id': url, name: title, description, url, inLanguage: lang,
+    primaryImageOfPage, isAccessibleForFree: true,
+    breadcrumb: topic ? { '@id': url + '#breadcrumb' } : undefined,
+    encoding: isArticle ? undefined : [SITE_PATH + '/labex-python-cheatsheet.pdf', '/cheatsheets/pdf/python-cheatsheet.pdf'].map(path => ({
+      '@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: new URL(path, url).href, inLanguage: 'en',
+    })),
     mainEntity: isArticle ? { '@id': url + '#article' } : {
-      '@type': 'ItemList',
+      '@type': 'ItemList', numberOfItems: items.length,
       itemListElement: items.map(({ name, slug }, i) => ({
         '@type': 'ListItem', position: i + 1, name, url: canonical(lang, slug),
       })),
@@ -38,13 +72,14 @@ const data = [
   isArticle && {
     '@context': context, '@type': 'TechArticle', '@id': url + '#article',
     articleSection: category && t.sidebar.categories[category.id],
+    image, isAccessibleForFree: true,
     headline: heading, description, url, inLanguage: lang,
     author: organization, datePublished: publishedTime, dateModified: modifiedTime,
     publisher: { ...organization, logo: { '@type': 'ImageObject', url: canonical('en', 'android-chrome-192x192.png') } },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
   },
   topic && {
-    '@context': context, '@type': 'BreadcrumbList',
+    '@context': context, '@type': 'BreadcrumbList', '@id': url + '#breadcrumb',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: t.home.title, item: canonical(lang) },
       { '@type': 'ListItem', position: 2, name: label, item: url },
@@ -60,22 +95,29 @@ const tag = import.meta.env.VITE_GTAG?.trim()
 {SUPPORTED_LOCALES.map(locale => <link rel="alternate" hreflang={locale} href={canonical(locale, topic)} />)}
 <link rel="alternate" hreflang="x-default" href={canonical('en', topic)} />
 <meta name="description" content={description} />
+<meta name="robots" content="max-image-preview:large" />
 <meta name="author" content="LabEx" />
+<meta property="og:locale" content={locales[lang]} />
+{SUPPORTED_LOCALES.filter(locale => locale !== lang).map(locale =>
+  <meta property="og:locale:alternate" content={locales[locale]} />)}
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={url} />
 <meta property="og:type" content={isArticle ? 'article' : 'website'} />
 <meta property="og:image" content={image} />
-<meta property="og:image:alt" content={t.home.title} />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content={String(primaryImageOfPage.width)} />
+<meta property="og:image:height" content={String(primaryImageOfPage.height)} />
+<meta property="og:image:alt" content={alt} />
 <meta property="og:site_name" content="Python Cheat Sheet" />
 {isArticle && <meta property="article:author" content="LabEx" />}
 {publishedTime && <meta property="article:published_time" content={publishedTime} />}
-{modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
+{topic && modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={image} />
-<meta name="twitter:image:alt" content={t.home.title} />
+<meta name="twitter:image:alt" content={alt} />
 <meta name="twitter:site" content="@labex_io" />
 <meta name="twitter:creator" content="@labex_io" />
 {data.map(item => <script type="application/ld+json" is:inline set:html={JSON.stringify(item).replaceAll('<', '\\u003c')} />)}
