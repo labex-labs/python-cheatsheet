@@ -1,0 +1,88 @@
+export const groups = [
+  {
+    id: 'linux',
+    items: [
+      { slug: 'linux-commands', name: 'Linux Commands' },
+      { slug: 'ubuntu', name: 'Ubuntu' },
+      { slug: 'shell', name: 'Shell' },
+      { slug: 'powershell', name: 'PowerShell' },
+      { slug: 'jq', name: 'jq' },
+      { slug: 'tmux', name: 'tmux' },
+      { slug: 'vim', name: 'Vim' },
+      { slug: 'neovim', name: 'Neovim' },
+      { slug: 'rhel', name: 'Red Hat Enterprise Linux' },
+    ],
+  },
+  {
+    id: 'devops',
+    items: [
+      { slug: 'devops', name: 'DevOps' },
+      { slug: 'git', name: 'Git' },
+      { slug: 'claude-code', name: 'Claude Code' },
+      { slug: 'docker', name: 'Docker' },
+      { slug: 'kubernetes', name: 'Kubernetes' },
+      { slug: 'ansible', name: 'Ansible' },
+      { slug: 'jenkins', name: 'Jenkins' },
+    ],
+  },
+  {
+    id: 'programming',
+    items: [
+      { slug: 'python', name: 'Python' },
+      { slug: 'javascript', name: 'JavaScript' },
+      { slug: 'regex', name: 'Regex' },
+      { slug: 'java', name: 'Java' },
+      { slug: 'golang', name: 'Golang' },
+      { slug: 'c-programming', name: 'C' },
+      { slug: 'cpp', name: 'C++' },
+      { slug: 'gdb', name: 'GDB' },
+      { slug: 'rust', name: 'Rust' },
+      { slug: 'big-o-notation', name: 'Big O Notation' },
+    ],
+  },
+  {
+    id: 'databases',
+    items: [
+      { slug: 'database', name: 'Database' },
+      { slug: 'mysql', name: 'MySQL' },
+      { slug: 'postgresql', name: 'PostgreSQL' },
+      { slug: 'sqlite', name: 'SQLite' },
+      { slug: 'mongodb', name: 'MongoDB' },
+      { slug: 'redis', name: 'Redis' },
+    ],
+  },
+  {
+    id: 'web',
+    items: [
+      { slug: 'web-development', name: 'Web Development' },
+      { slug: 'html', name: 'HTML' },
+      { slug: 'markdown', name: 'Markdown' },
+      { slug: 'css', name: 'CSS' },
+      { slug: 'react', name: 'React' },
+    ],
+  },
+  {
+    id: 'data',
+    items: [
+      { slug: 'datascience', name: 'Data Science' },
+      { slug: 'conda', name: 'Conda' },
+      { slug: 'numpy', name: 'NumPy' },
+      { slug: 'pandas', name: 'Pandas' },
+      { slug: 'matplotlib', name: 'Matplotlib' },
+      { slug: 'sklearn', name: 'scikit-learn' },
+    ],
+  },
+  {
+    id: 'cybersecurity',
+    items: [
+      { slug: 'cybersecurity', name: 'Cybersecurity' },
+      { slug: 'subnetting', name: 'Subnetting' },
+      { slug: 'openssl', name: 'OpenSSL' },
+      { slug: 'kali', name: 'Kali Linux' },
+      { slug: 'nmap', name: 'Nmap' },
+      { slug: 'wireshark', name: 'Wireshark' },
+      { slug: 'hydra', name: 'Hydra' },
+      { slug: 'comptia', name: 'CompTIA' },
+    ],
+  },
+] as const

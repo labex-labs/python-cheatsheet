@@ -1,76 +1,58 @@
 ---
 import type { Locale } from '../../shared/site'
-import { collectionHref, translations } from '../lib/site'
+import { href, translations } from '../lib/site'
+import { footerDirectory } from '../lib/footer'
 import Github from './icons/Github.astro'
 import Icon from './Icon.astro'
 
-interface Props { lang: Locale }
-const { lang } = Astro.props
+interface Props { lang: Locale; topic?: string }
+const { lang, topic } = Astro.props
 const { footer: copy, home, tools } = translations(lang)
-const groups = [
-  {
-    label: copy.learn,
-    links: [
-      ['Linux Journey', 'https://labex.io/linuxjourney'],
-      [copy.allPaths, 'https://labex.io/skilltrees'],
-      [copy.labs, 'https://labex.io/free-labs'],
-      [copy.exercises, 'https://labex.io/exercises'],
-      [copy.challenges, 'https://labex.io/challenges'],
-      [copy.tutorials, 'https://labex.io/tutorials'],
-    ],
-  },
-  {
-    label: copy.playgrounds,
-    links: [
-      [copy.terminal, 'https://labex.io/playgrounds/linux'],
-      [copy.kali, 'https://labex.io/playgrounds/kali'],
-      [copy.dockerLab, 'https://labex.io/playgrounds/docker'],
-      [copy.kubernetesLab, 'https://labex.io/playgrounds/kubernetes'],
-      [copy.pythonLab, 'https://labex.io/playgrounds/python'],
-      [copy.gitLab, 'https://labex.io/playgrounds/git'],
-    ],
-  },
-  {
-    label: copy.paths,
-    links: [
-      ['Linux', 'https://labex.io/learn/linux'],
-      ['Python', 'https://labex.io/learn/python'],
-      [copy.security, 'https://labex.io/learn/cybersecurity'],
-      ['DevOps', 'https://labex.io/learn/devops'],
-      ['Docker', 'https://labex.io/learn/docker'],
-      ['Kubernetes', 'https://labex.io/learn/kubernetes'],
-    ],
-  },
-  {
-    label: copy.resources,
-    links: [
-      [copy.flashcards, 'https://labex.io/flashcards'],
-      [home.more, collectionHref(lang)],
-      [copy.forum, 'https://labex.io/forum'],
-      [copy.support, 'https://support.labex.io/'],
-      [copy.teams, 'https://labex.io/teams'],
-      [copy.pricing, 'https://labex.io/pricing'],
-    ],
-  },
-]
+const { columns, privacy, terms } = footerDirectory(lang)
+const current = topic === undefined ? undefined : href(lang, topic)
 ---
-<footer class="site-footer">
+<footer id="footer" class="site-footer">
   <div class="site-width">
-    <nav class="footer-links" aria-label={copy.explore}>
-      {groups.map(({ label, links }) => (
-        <div>
-          <h2>{label}</h2>
-          <ul>
-            {links.map(([name, url]) => <li><a href={url}>{name}</a></li>)}
-          </ul>
-        </div>
-      ))}
-    </nav>
     <div class="signoff">
       <h2>{copy.slogan}</h2>
     </div>
+    <nav class="footer-links" aria-label={copy.explore}>
+      <div class="footer-columns">
+        {columns.map((column, i) => (
+          <div class="footer-column">
+            {column.map(({ title, groups }, j) => (
+              <section>
+                <h2>
+                  {title}
+                  <button type="button" hidden aria-label={title} aria-controls={`footer-${i}-${j}`}>
+                    <Icon name="down" size={20} />
+                  </button>
+                </h2>
+                <div class="footer-groups" id={`footer-${i}-${j}`}>
+                  {groups.map(group => (
+                    <div>
+                      <h3>{group.title}</h3>
+                      <ul>
+                        {group.links.map(({ label, url }) => (
+                          <li>
+                            <a href={url} aria-label={label + ' · ' + title} aria-current={current === url ? 'page' : undefined}>{label}</a>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            ))}
+          </div>
+        ))}
+      </div>
+      <div class="footer-wordmark" id="footer-brand" aria-hidden="true"></div>
+    </nav>
     <div class="footline">
       <span>© {new Date().getFullYear()} LabEx</span>
+      <a href={privacy.url}>{privacy.label}</a>
+      <a href={terms.url}>{terms.label}</a>
       <a id="viewOnGithub" href="https://github.com/labex-labs/python-cheatsheet" target="_blank" rel="noreferrer"><Github />{home.viewOnGithub}</a>
       <a href="#top">{tools.top}<Icon name="up" size={15} /></a>
     </div>

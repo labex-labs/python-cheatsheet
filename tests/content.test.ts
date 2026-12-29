@@ -184,3 +184,43 @@ it('keeps all former blog destinations in the localized reference and search ind
     }
   }
 })
+
+it('renders the localized LabEx footer on the home, reference and error pages', () => {
+  for (const lang of SUPPORTED_LOCALES) {
+    const lab = (slug: string) => 'https://labex.io/' + route(lang, slug)
+    for (const page of ['', 'cheatsheet/basics', '404']) {
+      const { document } = parseHTML(read((route(lang, page) || 'index') + '.html'))
+      const columns = document.querySelectorAll('#footer .footer-column')
+      expect(Array.from(columns, column => column.children.length)).toEqual([1, 2, 2, 2])
+      const headings = document.querySelectorAll('.footer-columns h2')
+      expect(headings).toHaveLength(7)
+      for (const heading of headings) {
+        const button = heading.querySelector('button')!
+        expect(button.hidden).toBe(true)
+        expect(button.getAttribute('aria-label')).toBe(heading.textContent?.trim())
+        expect(button.getAttribute('aria-controls')).toBe(heading.nextElementSibling?.id)
+      }
+      const links = document.querySelectorAll<HTMLAnchorElement>('#footer a')
+      const urls = new Set(Array.from(links, link => link.href))
+      expect(links).toHaveLength(201)
+      const roadmapRoot = lang === 'zh' ? 'https://labex.io/zh/roadmaps' : 'https://labex.io/roadmaps'
+      for (const url of ['https://labex.io/cheatsheets/' + route(lang), roadmapRoot, lab('skilltrees'), lab('learn'), lab('linuxjourney'), lab('playgrounds')]) {
+        expect(urls.has(url), url).toBe(false)
+      }
+      expect([...urls].filter(url => url.startsWith(roadmapRoot + '/'))).toHaveLength(12)
+      expect(urls.size).toBe(links.length)
+      expect(Array.from(links).every(link => link.textContent?.trim())).toBe(true)
+      expect(document.querySelector('.footer-shortcuts')).toBeNull()
+      expect(Array.from(document.querySelectorAll('.footer-columns a'), link => link.getAttribute('href'))).toEqual(expect.arrayContaining([
+        'https://linux-commands.labex.io/' + route(lang),
+        href(lang), lab('playgrounds/linux'), lab('free-labs'),
+      ]))
+      expect(document.querySelector('#footer a[aria-current="page"]')?.getAttribute('href')).toBe(page ? undefined : href(lang))
+      for (const [prefix, count] of Object.entries({ learn: 43, courses: 24, 'linuxjourney/courses': 34, playgrounds: 18 })) {
+        expect([...urls].filter(url => url.startsWith(lab(prefix + '/')))).toHaveLength(count)
+      }
+      expect(urls.has('https://labex.io/cheatsheets/' + route(lang, 'ubuntu'))).toBe(true)
+      expect(urls.has('https://github.com/labex-labs/python-cheatsheet')).toBe(true)
+    }
+  }
+})

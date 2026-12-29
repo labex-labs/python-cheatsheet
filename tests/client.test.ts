@@ -50,7 +50,7 @@ it('reveals feedback and records one authenticated submission against the shared
   expect(JSON.parse(String(calls[0][1]?.body))).toEqual({ quizId: quiz.dataset.quiz, pagePath: '/cheatsheet/basics' })
 })
 
-it('connects the menu, theme, reader controls and copy button to a rendered article', async () => {
+it('connects the menu, footer, theme, reader controls and copy button to a rendered article', async () => {
   const { document } = parseHTML(readFileSync('dist/zh/cheatsheet/basics.html', 'utf8'))
   document.querySelector('#docsearch')?.remove()
   vi.stubGlobal('document', document)
@@ -64,6 +64,15 @@ it('connects the menu, theme, reader controls and copy button to a rendered arti
   await import('../src/client/site')
 
   const click = (selector: string) => document.querySelector<HTMLButtonElement>(selector)!.click()
+  const directory = document.querySelectorAll<HTMLButtonElement>('.footer-columns button')
+  expect(directory).toHaveLength(7)
+  expect(Array.from(directory).every(button => !button.hidden && button.getAttribute('aria-expanded') === 'false')).toBe(true)
+  directory[0].click()
+  expect(directory[0].getAttribute('aria-expanded')).toBe('true')
+  expect(directory[1].getAttribute('aria-expanded')).toBe('false')
+  directory[0].click()
+  expect(directory[0].getAttribute('aria-expanded')).toBe('false')
+
   const root = document.documentElement.classList
   const toc = document.querySelector<HTMLDetailsElement>('#mobile-toc')!
   toc.open = true

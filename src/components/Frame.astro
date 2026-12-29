@@ -26,7 +26,7 @@ const { quiz, codeBlock, tools } = translations(lang)
     <Navbar {lang} {topic} />
     <slot />
     <p id="feedback" role="status" aria-live="polite"></p>
-    <Footer {lang} />
+    <Footer {lang} topic={Astro.props.topic} />
     <script>
       import '../client/site'
     </script>

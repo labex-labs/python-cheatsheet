@@ -1,7 +1,7 @@
-    <script is:inline>
-      try {
-        const mode = localStorage.getItem('labex-theme') || localStorage.getItem('vueuse-color-scheme')
-        if (mode === 'dark' || (mode !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches))
-          document.documentElement.classList.add('dark')
-      } catch {}
-    </script>
+<script is:inline>
+  try {
+    if (localStorage.getItem('labex-theme') === 'dark') document.documentElement.classList.add('dark')
+  } catch {
+    // Keep the light default when storage is unavailable.
+  }
+</script>
