@@ -21,7 +21,8 @@
   },
   "common": {
     "language": "언어",
-    "downloadPdf": "PDF 다운로드",
+    "pdfHint": "로그인 없이 영문 PDF를 무료로 다운로드하세요.",
+    "downloadPdf": "PDF 무료 다운로드",
     "previousPage": "이전 페이지",
     "nextPage": "다음 페이지",
     "localeNames": {
@@ -337,7 +338,7 @@
     "example": "Python 예제 – {code}"
   },
   "home": {
-    "metaDescription": "Python 3 리스트, 문자열, 반복문, 함수 문법을 예제와 실행 결과로 확인하세요. 영문 한 페이지 요약본과 9페이지 가이드를 무료 PDF로 내려받을 수 있습니다.",
+    "metaDescription": "Python 3 리스트, 문자열, 반복문, 함수 문법을 예제로 확인하세요. 로그인 없이 영문 한 페이지 요약본과 9페이지 가이드를 PDF로 무료 다운로드할 수 있습니다.",
     "feature": {
       "badge": "무료 실습 강좌",
       "title": "Python 치트시트 실습",
@@ -345,7 +346,7 @@
     },
     "title": "Python 치트 시트",
     "metaTitle": "Python 치트 시트 2027 – 무료 PDF와 예제 | LabEx",
-    "description": "Python 문법을 확인하고 실행 가능한 예제를 복사하거나 한 페이지 PDF를 다운로드하세요.",
+    "description": "Python 3 문법을 찾아보고 예제를 복사해 실행 결과를 확인하세요. 로그인 없이 영문 PDF를 무료로 다운로드할 수 있습니다.",
     "viewOnGithub": "GitHub 에서 보기",
     "directory": "Python 레퍼런스",
     "cards": [

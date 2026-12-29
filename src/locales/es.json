@@ -21,7 +21,8 @@
   },
   "common": {
     "language": "Idioma",
-    "downloadPdf": "Descargar PDF",
+    "pdfHint": "PDF gratis en inglés sin iniciar sesión.",
+    "downloadPdf": "Descargar PDF gratis",
     "previousPage": "Página anterior",
     "nextPage": "Página siguiente",
     "localeNames": {
@@ -337,7 +338,7 @@
     "example": "Ejemplo en Python – {code}"
   },
   "home": {
-    "metaDescription": "Consulta la sintaxis de Python 3 con ejemplos de listas, cadenas, bucles y funciones. Descarga gratis el resumen de una página o la guía de nueve en PDF en inglés.",
+    "metaDescription": "Consulta ejemplos de Python 3. Descarga gratis el resumen de una página o la guía de nueve en PDF, ambos en inglés, sin iniciar sesión.",
     "feature": {
       "badge": "Curso práctico gratis",
       "title": "Guía práctica de Python",
@@ -345,7 +346,7 @@
     },
     "title": "Hoja de referencia Python",
     "metaTitle": "Hoja de referencia de Python 2027 – PDF gratis y ejemplos | LabEx",
-    "description": "Consulta la sintaxis de Python, copia ejemplos listos para ejecutar o descarga el PDF de una página.",
+    "description": "Consulta la sintaxis de Python 3, copia ejemplos y revisa los resultados. Descarga los PDF en inglés gratis sin iniciar sesión.",
     "viewOnGithub": "Ver en GitHub",
     "directory": "Referencia de Python",
     "cards": [

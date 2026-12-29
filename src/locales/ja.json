@@ -21,7 +21,8 @@
   },
   "common": {
     "language": "言語",
-    "downloadPdf": "PDF をダウンロード",
+    "pdfHint": "ログイン不要で英語版 PDF を無料ダウンロード。",
+    "downloadPdf": "PDF を無料ダウンロード",
     "previousPage": "前のページ",
     "nextPage": "次のページ",
     "localeNames": {
@@ -337,7 +338,7 @@
     "example": "Python の例：{code}"
   },
   "home": {
-    "metaDescription": "Python 3 のリスト、文字列、ループ、関数の構文をコード例と出力で確認。英語版の 1 ページの早見表と 9 ページのガイドを PDF で無料ダウンロードできます。",
+    "metaDescription": "Python 3 のリストや文字列、ループ、関数の構文を実例で確認。英語版の 1 ページの早見表と 9 ページのガイドを PDF で無料ダウンロードできます。ログイン不要です。",
     "feature": {
       "badge": "無料の実践コース",
       "title": "Python チートシートで実践",
@@ -345,7 +346,7 @@
     },
     "title": "Python チートシート",
     "metaTitle": "Python チートシート 2027 – 無料 PDF とコード例 | LabEx",
-    "description": "Python の構文を調べ、実行できるコード例をコピーしたり、1 ページの PDF をダウンロードしたりできます。",
+    "description": "Python 3 の構文を調べ、コード例をコピーして出力を確認できます。英語版 PDF はログイン不要で無料ダウンロードできます。",
     "viewOnGithub": "GitHub で見る",
     "directory": "Python リファレンス",
     "cards": [

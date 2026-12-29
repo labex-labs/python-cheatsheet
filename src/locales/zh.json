@@ -21,7 +21,8 @@
   },
   "common": {
     "language": "语言",
-    "downloadPdf": "下载 PDF",
+    "pdfHint": "免费下载英文版 PDF，无需登录。",
+    "downloadPdf": "免费下载 PDF",
     "previousPage": "上一页",
     "nextPage": "下一页",
     "localeNames": {
@@ -337,7 +338,7 @@
     "example": "Python 示例：{code}"
   },
   "home": {
-    "metaDescription": "速查 Python 3 列表、字符串、循环和函数的常用语法，对照示例查看运行结果。免费下载英文 PDF，可选单页速查表或九页示例指南。",
+    "metaDescription": "速查 Python 3 列表、字符串、循环和函数语法，查看示例及输出。免费下载英文版 PDF，可选单页速查表或九页指南，无需登录。",
     "feature": {
       "badge": "免费实操课程",
       "title": "Python 速查表实战",
@@ -345,7 +346,7 @@
     },
     "title": "Python 速查表",
     "metaTitle": "Python 速查表 2027 – 常用语法、示例与免费 PDF | LabEx",
-    "description": "速查 Python 3 列表、字符串、循环和函数的常用语法，复制示例、查看输出，或下载 PDF。",
+    "description": "速查 Python 3 语法，复制示例、查看输出。免费下载英文版 PDF，无需登录。",
     "viewOnGithub": "在 GitHub 上查看",
     "directory": "Python 参考手册",
     "cards": [

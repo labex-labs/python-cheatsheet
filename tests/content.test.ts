@@ -57,7 +57,12 @@ it('keeps the full reference and both PDFs available in the initial HTML', () =>
     for (const group of groups) {
       for (const item of group.items) expect(links).toContain(href(lang, item.slug))
     }
-    expect(Array.from(document.querySelectorAll('#pdf a'), a => a.getAttribute('href'))).toEqual([
+    const { common } = translations(lang)
+    const button = document.querySelector('#pdf summary.pdf-download')!
+    expect(button.textContent).toContain(common.downloadPdf)
+    expect(button.getAttribute('title')).toBe(common.pdfHint)
+    expect(document.querySelector('#pdf p')?.textContent).toBe(common.pdfHint)
+    expect(Array.from(document.querySelectorAll('#pdf a[download][hreflang="en"]'), a => a.getAttribute('href'))).toEqual([
       '/pythoncheatsheet/labex-python-cheatsheet.pdf', '/cheatsheets/pdf/python-cheatsheet.pdf',
     ])
     const collection = '/cheatsheets/' + (lang === 'en' ? '' : lang)

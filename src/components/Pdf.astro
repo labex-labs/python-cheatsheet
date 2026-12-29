@@ -8,9 +8,14 @@ const { lang } = Astro.props
 const { common } = translations(lang)
 ---
 <details id="pdf" class="relative">
-  <summary class="pill secondary"><Icon name="download" size={16}/>{common.downloadPdf}<Icon name="down" size={14}/></summary>
+  <summary class="pill pdf-download" title={common.pdfHint}>
+    <Icon name="download" size={18}/>{common.downloadPdf}
+    {lang !== 'en' && <span class="pdf-lang" lang="en">EN</span>}
+    <Icon name="down" size={14}/>
+  </summary>
   <div class="locale-menu">
-    <a href={SITE_PATH + '/labex-python-cheatsheet.pdf'} download>{common.onePage}<Icon name="download" size={16}/></a>
-    <a href="/cheatsheets/pdf/python-cheatsheet.pdf" download>{common.ninePages}<Icon name="download" size={16}/></a>
+    <p>{common.pdfHint}</p>
+    <a href={SITE_PATH + '/labex-python-cheatsheet.pdf'} hreflang="en" download>{common.onePage}<Icon name="download" size={16}/></a>
+    <a href="/cheatsheets/pdf/python-cheatsheet.pdf" hreflang="en" download>{common.ninePages}<Icon name="download" size={16}/></a>
   </div>
 </details>

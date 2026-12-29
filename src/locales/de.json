@@ -21,7 +21,8 @@
   },
   "common": {
     "language": "Sprache",
-    "downloadPdf": "PDF herunterladen",
+    "pdfHint": "Gratis-PDF auf Englisch ohne Anmeldung.",
+    "downloadPdf": "PDF gratis herunterladen",
     "previousPage": "Vorherige Seite",
     "nextPage": "Nächste Seite",
     "localeNames": {
@@ -336,7 +337,7 @@
     "example": "Python-Beispiel – {code}"
   },
   "home": {
-    "metaDescription": "Python 3 mit Beispielen für Listen, Strings, Schleifen und Funktionen. Lade den Einseiter oder den neunseitigen Leitfaden gratis als englisches PDF herunter.",
+    "metaDescription": "Python 3 mit praktischen Beispielen. Englische PDFs kostenlos und ohne Anmeldung herunterladen. Wähle den Einseiter oder den Leitfaden mit neun Seiten.",
     "feature": {
       "badge": "Kostenloser Praxiskurs",
       "title": "Python in der Praxis",
@@ -344,7 +345,7 @@
     },
     "title": "Python Spickzettel",
     "metaTitle": "Python Spickzettel 2027 – Gratis-PDF und Beispiele | LabEx",
-    "description": "Python-Syntax nachschlagen, ausführbare Beispiele kopieren oder das einseitige PDF herunterladen.",
+    "description": "Python-Syntax nachschlagen, Beispiele kopieren und Ausgaben prüfen. Beide englischen PDFs gibt es gratis ohne Anmeldung.",
     "viewOnGithub": "Auf GitHub anzeigen",
     "directory": "Python-Referenz",
     "cards": [

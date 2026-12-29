@@ -12,14 +12,21 @@
 }
 .header-link:hover, .project-links a:hover, .index-heading a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
 .opening .description { max-width: 43rem; }
-.hero-actions { display: flex; align-items: center; gap: 12px; margin-top: 24px; }
-.hero-actions .hero-search { margin-top: 0; max-width: 455px; }
+.hero-actions { container-type: inline-size; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 24px; }
+.hero-actions .hero-search { flex: 1 1 255px; min-width: 0; margin-top: 0; max-width: 455px; }
 .hero-actions .pill { min-height: 50px; }
-#pdf { flex: none; }
-#pdf .locale-menu { z-index: 25; }
+#pdf { flex: none; max-width: 100%; }
+#pdf .locale-menu { z-index: 25; width: min(240px, 85vw); }
+#pdf .locale-menu p {
+  margin: 0 4px 2px; padding: 6px 8px 10px; color: var(--muted);
+  font-size: 13px; line-height: 1.4; border-bottom: 1px solid var(--line);
+}
+#pdf .locale-menu a { align-items: center; font-weight: 550; color: var(--accent); }
+#pdf[open] .icon-down { transform: rotate(180deg); }
 .article-tools #pdf .locale-menu { left: 0; right: auto; }
-@media (max-width: 999px) {
-  #pdf .locale-menu { left: 0; right: auto; }
+@container (max-width: 580px) {
+  .hero-actions .hero-search { flex-basis: 100%; max-width: none; }
+  .hero-actions #pdf .locale-menu { left: 0; right: auto; }
 }
 .index-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 14px; }
 .index-heading h2, .related h2 { font-size: 22px; font-weight: 600; letter-spacing: var(--heading-tracking); }
@@ -83,12 +90,11 @@
 @media (max-width: 999px) {
   .header-link { display: none; }
   .mini-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-  .hero-actions { flex-wrap: wrap; }
-  .hero-actions .pill { min-height: 40px; }
+  .hero-actions .pill { min-height: 44px; }
 }
 @media (max-width: 720px) {
   .hero-actions { margin-top: 16px; gap: 8px; }
-  .hero-actions .pill { min-height: 40px; font-size: 13px; }
+  .hero-actions .pill { min-height: 44px; font-size: 13px; }
   .index-heading { margin-bottom: 10px; }
   .index-heading h2 { font-size: 20px; }
   .mini-grid { grid-template-columns: minmax(0, 1fr); }

@@ -73,8 +73,18 @@ body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: anti
 .pill { color: var(--paper); background: var(--ink); }
 .site-nav [data-login] { font-weight: 600; }
 .pill:hover { background: var(--accent); }
-.pill.secondary, #languages summary { background: var(--soft); color: var(--ink); }
-.pill.secondary:hover, #languages summary:hover, .locale-menu a[aria-current] { background: var(--sage); color: var(--accent); }
+.pdf-download {
+  background: var(--accent); color: var(--paper); font-weight: 650; min-height: 44px;
+  max-width: 100%; line-height: 1.35; text-align: center;
+}
+.pdf-download:is(:hover,:focus-visible) { background: var(--ink); }
+.pdf-download svg { flex: none; }
+.pdf-lang {
+  font-size: 10px; font-weight: 700; letter-spacing: .025em; line-height: 1.4;
+  padding: 0 4px; border-radius: 4px; border: 1px solid currentColor;
+}
+#languages summary { background: var(--soft); color: var(--ink); }
+#languages summary:hover, .locale-menu a[aria-current] { background: var(--sage); color: var(--accent); }
 #languages { font-weight: 550; }
 #languages summary { gap: 14px; list-style: none; }
 #languages summary svg { transition: transform .18s; }

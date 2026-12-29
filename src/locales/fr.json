@@ -21,7 +21,8 @@
   },
   "common": {
     "language": "Langue",
-    "downloadPdf": "Télécharger PDF",
+    "pdfHint": "PDF gratuit en anglais sans vous connecter.",
+    "downloadPdf": "Télécharger le PDF gratuit",
     "previousPage": "Page précédente",
     "nextPage": "Page suivante",
     "localeNames": {
@@ -337,7 +338,7 @@
     "example": "Exemple Python – {code}"
   },
   "home": {
-    "metaDescription": "Retrouvez la syntaxe de Python 3 avec des exemples de listes, boucles et fonctions. Téléchargez gratuitement la fiche ou le guide de neuf pages en PDF anglais.",
+    "metaDescription": "Explorez Python 3 par l’exemple. Téléchargez gratuitement la fiche d’une page ou le guide de neuf pages en PDF anglais, sans vous connecter.",
     "feature": {
       "badge": "Cours pratique gratuit",
       "title": "Python en pratique",
@@ -345,7 +346,7 @@
     },
     "title": "Aide-mémoire Python",
     "metaTitle": "Aide-mémoire Python 2027 – PDF gratuit et exemples | LabEx",
-    "description": "Consultez la syntaxe Python, copiez des exemples exécutables ou téléchargez le PDF d’une page.",
+    "description": "Consultez la syntaxe de Python 3, copiez les exemples et vérifiez les résultats. Téléchargez les PDF en anglais gratuitement sans vous connecter.",
     "viewOnGithub": "Voir sur GitHub",
     "directory": "Référence Python",
     "cards": [

@@ -21,7 +21,8 @@
   },
   "common": {
     "language": "Language",
-    "downloadPdf": "Download PDF",
+    "pdfHint": "Free PDF. No sign-in required.",
+    "downloadPdf": "Download Free PDF",
     "previousPage": "Previous page",
     "nextPage": "Next page",
     "localeNames": {
@@ -314,7 +315,7 @@
     "example": "Python example – {code}"
   },
   "home": {
-    "metaDescription": "Check Python 3 syntax for lists, strings, loops and functions with examples and output. Download the free one-page Python cheatsheet or the nine-page PDF guide.",
+    "metaDescription": "Explore Python 3 syntax with practical examples. Download a free one-page Python cheatsheet or nine-page PDF guide. No sign-in required.",
     "feature": {
       "badge": "Free Hands-On Course",
       "title": "Python Cheatsheet",
@@ -322,7 +323,7 @@
     },
     "title": "Python Cheat Sheet",
     "metaTitle": "Python Cheat Sheet 2027 – Free PDF & Examples | LabEx",
-    "description": "Look up Python 3 syntax for lists, strings, loops and functions. Copy an example, check its output or download the PDF.",
+    "description": "Look up Python 3 syntax, copy examples and check the output. Download either PDF for free. No sign-in required.",
     "viewOnGithub": "View on GitHub",
     "directory": "Python reference",
     "cards": [
