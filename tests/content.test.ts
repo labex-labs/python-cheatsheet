@@ -129,6 +129,13 @@ it('keeps the sitemap, canonical URLs, translations, search sections and links i
   }
 }, 30000)
 
+it('preserves published heading anchors across scripts and accented characters', () => {
+  expect(read('de/cheatsheet/file-directory-path.html')).toContain('id="grosse-einer-datei-in-bytes-abrufen"')
+  expect(read('fr/cheatsheet/basics.html')).toContain('id="operateurs-mathematiques"')
+  expect(read('zh/cheatsheet/basics.html')).toContain('id="数学运算符"')
+  expect(read('zh/cheatsheet/basics.html')).toContain('id="walrus-operator"')
+})
+
 it('ranks Python aliases and function names without listing unrelated sections', () => {
   const index = JSON.parse(read('search/en.json'))
   const find = (q: string) => searchIndex(index, q, '')

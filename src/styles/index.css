@@ -4,7 +4,6 @@
 @import './footer.css';
 @import './tools.css';
 @import './python.css';
-@import './docsearch.css';
 @import './print.css';
 @tailwind base;
 @tailwind components;

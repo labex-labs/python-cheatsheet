@@ -2,7 +2,6 @@ import MarkdownIt from 'markdown-it'
 import anchor from 'markdown-it-anchor'
 import prism from 'markdown-it-prism'
 import Prism from 'prismjs'
-import string from 'string'
 import { type Locale } from '../../shared/site'
 import { href, translations } from './site'
 import { readPage } from './topics'
@@ -17,7 +16,12 @@ export interface Quiz {
 
 Prism.languages.output = Prism.languages.plaintext
 const md = new MarkdownIt().use(prism).use(anchor, {
-  slugify: (text: string) => string(text).slugify().toString() || text.trim().replace(/\s+/g, '-'),
+  slugify(text: string) {
+    // Preserve published Latin slugs and keep the original heading when no ASCII slug remains.
+    const slug = text.normalize('NFD').replace(/ß/g, 'ss').replace(/[^\w\s-]/g, '')
+      .trim().toLowerCase().replace(/[-_\s]+/g, '-').replace(/^-/, '')
+    return slug || text.trim().replace(/\s+/g, '-')
+  },
 })
 const escape = md.utils.escapeHtml
 

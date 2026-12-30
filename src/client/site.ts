@@ -152,10 +152,3 @@ if (headings.length && typeof window !== 'undefined') {
 initCopy(labels)
 initSearch(labels.tools)
 initQuizzes(labels.quiz)
-
-const search = document.querySelector<HTMLElement>('#docsearch')
-if (search) {
-  import('@docsearch/js').then(({ default: docsearch }) => {
-    docsearch({ ...JSON.parse(search.dataset.config!), container: search })
-  })
-}

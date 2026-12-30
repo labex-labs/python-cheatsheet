@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import { parseHTML } from 'linkedom'
 import { afterEach, expect, it, vi } from 'vitest'
 import { initQuizzes } from '../src/client/quiz'
+import { initSearch } from '../src/client/search'
 
 afterEach(() => { vi.unstubAllGlobals() })
 
@@ -50,9 +51,25 @@ it('reveals feedback and records one authenticated submission against the shared
   expect(JSON.parse(String(calls[0][1]?.body))).toEqual({ quizId: quiz.dataset.quiz, pagePath: '/cheatsheet/basics' })
 })
 
+it('opens the local search dialog and loads the page language index only once', async () => {
+  const { document } = parseHTML(readFileSync('dist/zh/cheatsheet/basics.html', 'utf8'))
+  const dialog = Object.assign(document.querySelector('#search-dialog')!, { showModal: vi.fn() })
+  const request = vi.fn(async () => new Response(readFileSync('dist/search/zh.json', 'utf8')))
+  vi.stubGlobal('document', document)
+  vi.stubGlobal('location', { pathname: '/pythoncheatsheet/zh/cheatsheet/basics' })
+  vi.stubGlobal('fetch', request)
+  initSearch(JSON.parse(document.body.dataset.messages!).tools)
+  const open = document.querySelector<HTMLButtonElement>('[data-search]')!
+  open.click()
+  await vi.waitFor(() => expect(dialog.querySelector('#results a')).toBeTruthy())
+  expect(request).toHaveBeenCalledWith('/pythoncheatsheet/search/zh.json')
+  open.click()
+  expect(dialog.showModal).toHaveBeenCalledTimes(2)
+  expect(request).toHaveBeenCalledOnce()
+})
+
 it('connects the menu, footer, theme, reader controls and copy button to a rendered article', async () => {
   const { document } = parseHTML(readFileSync('dist/zh/cheatsheet/basics.html', 'utf8'))
-  document.querySelector('#docsearch')?.remove()
   vi.stubGlobal('document', document)
   vi.stubGlobal('location', { pathname: '/pythoncheatsheet/zh/cheatsheet/basics' })
   vi.stubGlobal('fetch', async () => new Response(null, { status: 401 }))

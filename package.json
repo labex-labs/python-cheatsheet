@@ -18,14 +18,12 @@
     "deploy": "pnpm --dir worker run deploy"
   },
   "dependencies": {
-    "@docsearch/js": "^3.9.0",
     "astro": "7.5.3",
     "markdown-it": "^14.4.0",
     "markdown-it-anchor": "^9.2.0",
     "markdown-it-prism": "^4.0.0",
     "prism-theme-vars": "^0.2.5",
     "prismjs": "^1.30.0",
-    "string": "^3.3.3",
     "yaml": "^2.8.2"
   },
   "devDependencies": {
@@ -38,7 +36,6 @@
     "@types/markdown-it": "^14.1.2",
     "@types/node": "^24.0.0",
     "@types/prismjs": "^1.26.5",
-    "@types/string": "0.0.34",
     "autoprefixer": "^10.4.22",
     "eslint": "^9.39.1",
     "fontkit": "2.0.4",

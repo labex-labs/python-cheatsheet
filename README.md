@@ -75,7 +75,7 @@ Visit [the local Workers site](http://localhost:8788/pythoncheatsheet/). Local p
 | `pnpm test` | Build the site and run the regression suite |
 | `pnpm run cf:build` | Build the Worker and static assets |
 
-Search works locally without credentials. To use DocSearch, supply `VITE_DOCSEARCH_APP_ID`, `VITE_DOCSEARCH_INDEX_NAME` and a public, search-only `VITE_DOCSEARCH_API_KEY`. Analytics is optional via `VITE_GTAG`.
+Search uses the local index generated for each language and requires no credentials. Analytics is optional via `VITE_GTAG`.
 
 ## Redirects
 
